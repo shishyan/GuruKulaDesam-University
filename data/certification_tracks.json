@@ -1,0 +1,83 @@
+{
+  "title_ta": "சான்றிதழ் & வாழ்வாதார இரட்டைப் பாதை (Dual-Track Soul + Livelihood Certification Roadmap)",
+  "subtitle_ta": "ஆன்ம வளர்ச்சியோடு மாணவர் உலக வாழ்வில் சுயசார்புடன் வாழவும், பள்ளி–கல்லூரி–பல்கலைக்கழக சான்றிதழ் தரநிலைகளை நிறைவேற்றவும் திட்டமிடப்பட்டுள்ள நடைமுறைப் பாடங்கள் (உள்ளடக்கம் இறுதி ஆய்வுக்குப் பின் இணைக்கப்படும்).",
+  "tracks": [
+    {
+      "tier_ta": "அனைத்துத் தரங்கள் (G1–G12)",
+      "subject_ta": "தமிழியல்",
+      "subject_en": "Tamizhiyal — Tamil Language & Communication",
+      "scope_ta": "தெளிவான தமிழ் வாசிப்பு, எழுத்து, பேச்சு, கட்டுரை மற்றும் இலக்கியத் தொடர்பாடல் திறன்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "அனைத்துத் தரங்கள் (G1–G12)",
+      "subject_ta": "கணிதவியல் (வேத கணிதம்)",
+      "subject_en": "Kanithaviyal — Practical Vedic Mathematics",
+      "scope_ta": "CBSE ஒலிம்பியாட் கணிதமல்ல — அன்றாட வாழ்க்கை, வணிகம், மனக்கணக்கு மற்றும் நடைமுறைப் பயன்பாட்டிற்கு உதவும் வேத கணிதக் கோட்பாடுகள்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "அனைத்துத் தரங்கள் (G1–G12)",
+      "subject_ta": "கணிணியல்",
+      "subject_en": "Kaniniyal — Practical Computing & Digital Craft",
+      "scope_ta": "அன்றாடக் கணினி இயக்கம், பாதுகாப்பான இணையப் பயன்பாடு, நிரலாக்கம் மற்றும் ஆவண உருவாக்கம்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "தரம் 4 முதல் 12 வரை (G4+)",
+      "subject_ta": "நுண்ணியல் (AI)",
+      "subject_en": "Nunniyal — Practical AI & Intelligent Tools",
+      "scope_ta": "செயற்கை நுண்ணறிவுக் கருவிகளை அறவழியிலும் ஆக்கபூர்வமான வாழ்வாதாரப் பணிகளிலும் பயன்படுத்தும் திறன்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "தரம் 4 முதல் 12 வரை (G4+)",
+      "subject_ta": "ஆசாரவியல்",
+      "subject_en": "Aacharaviyal — Bodycare, Hygiene & Daily Health",
+      "scope_ta": "அன்றாட உடல் தூய்மை, இயற்கை ஆரோக்கியம், சீரான உறக்கம், முதலுதவி மற்றும் நீண்ட ஆயுள் ஒழுக்கம்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "உயர்நிலை (G9–G12)",
+      "subject_ta": "உணவியல்",
+      "subject_en": "Unaviyal — Food Making & Culinary Self-Reliance",
+      "scope_ta": "சத்தான பாரம்பரிய மற்றும் அன்றாட உணவு தயாரிப்பு, சமையல் சுயசார்பு மற்றும் உணவுத் தூய்மை.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "உயர்நிலை (G9–G12)",
+      "subject_ta": "மனதியல்",
+      "subject_en": "Manathiyal — Mind Tuning & Emotional Clarity",
+      "scope_ta": "மன ஒருமைப்பாடு, சினம்–அழுத்தம் கையாளுதல், அமைதியான முடிவெடுத்தல் மற்றும் அக உறுதி.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "உயர்நிலை (G9–G12)",
+      "subject_ta": "தொழிலியல் & நிதியியல்",
+      "subject_en": "Thozhiliyal — Practical Finance, Budgeting & Craft",
+      "scope_ta": "அன்றாடக் கணக்குவழக்கு, சேமிப்பு, கடன் தவிர்ப்பு மற்றும் அறவழிப் பொருள் ஈட்டல்.",
+      "status_ta": "பரிந்துரைக்கப்பட்டது"
+    },
+    {
+      "tier_ta": "இளங்கலை (UG / College)",
+      "subject_ta": "இல்லறவியல்",
+      "subject_en": "Illaraviyal — Family Life, Parenting & Household Dharma",
+      "scope_ta": "நல்லற இல்லறம், வாழ்க்கைத் துணை ஒற்றுமை, குழந்தை வளர்ப்பு, முதியோர் பேணல் மற்றும் குடும்பப் பொருளாதாரம்.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "இளங்கலை (UG / College)",
+      "subject_ta": "மண்ணியல்",
+      "subject_en": "Manniyal — Natural Farming, Soil & Water Stewardship",
+      "scope_ta": "இயற்கை வேளாண்மை, மண் வளம், நாட்டு விதை பாதுகாப்பு, மழைநீர் சேகரிப்பு மற்றும் உணவுத் தன்னிறைவு.",
+      "status_ta": "திட்டமிடப்பட்டது"
+    },
+    {
+      "tier_ta": "இளங்கலை (UG / College)",
+      "subject_ta": "தொழில்முனைவியல் & சட்டவியல்",
+      "subject_en": "Dharmic Enterprise, Practical Law & Pedagogy",
+      "scope_ta": "சுயதொழில் உருவாக்கம், அடிப்படைச் சட்டம்–வரி–ஒப்பந்த விழிப்புணர்வு மற்றும் கற்பித்தல் கலை (கல்வியியல்).",
+      "status_ta": "பரிந்துரைக்கப்பட்டது"
+    }
+  ]
+}

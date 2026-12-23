@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>குருகுலப் பல்கலைக்கழகம் — 31 நூல் திறந்த நூலகம் | குரு குல தேசம்</title>
+  <meta name="description" content="பாலர் நிலை (Pre-KG) முதல் முனைவர் ஆய்வு (PhD) வரை 31 முழுமையான வேத–தமிழ் அறக் கல்வி நூல்கள் (1,379+ பாடங்கள்), நேரடி இணைய வகுப்பறை மற்றும் இலவச வண்ண / அச்சு PDF பதிப்புகள்.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/univ.css?v=1.0">
+</head>
+<body class="gkd-unified-page">
+  <header class="gkd-u-nav no-print">
+    <div class="gkd-u-nav-inner">
+      <a class="gkd-u-brand" href="https://www.gurukuladesam.com/">
+        <img src="./assets/logo.png" alt="குரு குல தேசம்">
+        <div>
+          <div class="gkd-u-brand-title">குரு குல தேசம்</div>
+          <div class="gkd-u-brand-sub">திறந்த இணையப் பள்ளி • கல்லூரி • பல்கலைக்கழகம்</div>
+        </div>
+      </a>
+      <nav class="gkd-u-links" aria-label="முதன்மை வழிகாட்டல்">
+        <a class="gkd-u-link" href="https://www.gurukuladesam.com/">முகப்பு</a>
+        <a class="gkd-u-link " href="./school/">பள்ளி (School)</a>
+        <a class="gkd-u-link " href="./college/">கல்லூரி (College)</a>
+        <a class="gkd-u-link active" href="./university/">பல்கலைக்கழகம் (University)</a>
+        <a class="gkd-u-link" href="https://github.com/shishyan/GuruKulaDesam-University" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="gkd-u-wrap">
+    <section class="gkd-u-hero">
+      <div>
+        <h1>குரு குல தேசம் — பள்ளி, கல்லூரி & பல்கலைக்கழகம்</h1>
+        <p>பாலர் நிலை (Pre-KG) முதல் முனைவர் ஆய்வு (PhD) வரை 31 முழுமையான வேத–தமிழ் அறக் கல்வி நூல்கள் (1,379+ பாடங்கள்), நேரடி இணைய வகுப்பறை மற்றும் இலவச வண்ண / அச்சு PDF பதிப்புகள்.</p>
+      </div>
+      <div class="gkd-u-stats"><div class="gkd-u-stat"><b>31</b><span>முழு நூல்கள்</span></div><div class="gkd-u-stat"><b>1,379</b><span>இணையப் பாடங்கள்</span></div><div class="gkd-u-stat"><b>100%</b><span>இலவசக் கல்வி</span></div></div>
+    </section>
+
+    <div class="gkd-u-tabs" role="tablist">
+      <button class="gkd-u-tab active" data-tab="paneShelf">1. நூலகம் & பாடநூல்கள்</button>
+      <button class="gkd-u-tab" data-tab="paneReader">2. பாட வகுப்பறை (Interactive Reader)</button>
+      <button class="gkd-u-tab" data-tab="paneProgress">3. தேர்ச்சி & சான்றிதழ்</button>
+      <button class="gkd-u-tab" data-tab="paneCert">4. வாழ்வாதார & சான்றிதழ் பாதை</button>
+    </div>
+
+    <section class="gkd-u-pane active" id="paneShelf">
+      <div class="gkd-u-toolbar">
+        <div class="gkd-u-pills"><button class="gkd-u-pill active" data-filter="all">அனைத்தும் (31)</button><button class="gkd-u-pill" data-filter="Pre-School">பாலர் (3)</button><button class="gkd-u-pill" data-filter="School">பள்ளி G1–12 (12)</button><button class="gkd-u-pill" data-filter="UG">இளங்கலை UG (6)</button><button class="gkd-u-pill" data-filter="PG">முதுகலை PG (6)</button><button class="gkd-u-pill" data-filter="PhD">முனைவர் PhD (4)</button></div>
+        <input id="booksSearch" class="gkd-u-search" type="search" placeholder="நூல், சாத்திரம் அல்லது தலைப்பு தேடுக...">
+      </div>
+      <div class="gkd-u-grid" id="booksShelfGrid"></div>
+      <div class="gkd-u-pager" id="booksShelfPager"></div>
+    </section>
+
+    <section class="gkd-u-pane" id="paneReader">
+      <div class="gkd-reader-bar">
+        <select id="selBook" class="gkd-select" aria-label="நூல் தேர்வு"></select>
+        <select id="selChapter" class="gkd-select" aria-label="இயல் தேர்வு"></select>
+        <select id="selLesson" class="gkd-select" aria-label="பாடம் தேர்வு"></select>
+      </div>
+      <div id="readerContent">
+        <div class="gkd-card-block">மேலே உள்ள பட்டியலில் ஏதேனும் ஒரு நூலைத் தேர்ந்தெடுத்துப் பாடத்தைப் படிக்கத் தொடங்குங்கள்.</div>
+      </div>
+    </section>
+
+    <section class="gkd-u-pane" id="paneProgress">
+      <div id="progressPaneBody"></div>
+    </section>
+
+    <section class="gkd-u-pane" id="paneCert">
+      <div id="certTracksBody"></div>
+    </section>
+  </main>
+
+  <footer class="gkd-u-footer">
+    குரு குல தேசம் • திறந்த இணையப் பள்ளி, கல்லூரி & பல்கலைக்கழகம் (Pre-KG → PhD • 31 நூல்கள் • 100% இலவச அறக் கல்வி) • <a href="https://www.gurukuladesam.com/">gurukuladesam.com</a>
+  </footer>
+
+  <script>
+    window.GKD_PORTAL_MODE = "all";
+    window.GKD_PORTAL_BASE = ".";
+  </script>
+  <script src="./assets/js/univ-portal.js?v=1.0"></script>
+</body>
+</html>
