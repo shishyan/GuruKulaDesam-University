@@ -4,137 +4,431 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vedic Wisdom Academy — by Guru Kula Desam | வேத ஞானக் கழகம்</title>
-  <meta name="description" content="Vedic Wisdom Academy by Guru Kula Desam: 100% free open library of 31 Vedic-Tamil wisdom books (1,488+ lessons), 3 Core Certifications across a 7-Level 24.5-Year maturation path (Brown to Pure White), pre-recorded animated classes, weekly Live Q&amp;A, and voluntary Guru-Dakshina.">
+  <meta name="description" content="Vedic Wisdom Academy by Guru Kula Desam: 31 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. 100% free to browse; voluntary Guru-Dakshina.">
+  <link rel="icon" type="image/png" href="./assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="./assets/logo.png">
-  <link rel="stylesheet" href="./assets/css/univ.css?v=3.0">
-  <link rel="stylesheet" href="./assets/css/academy-v3.css?v=3.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="./assets/css/editorial.css?v=4.0">
 </head>
-<body class="gkd-unified-page">
-  <header class="gkd-u-nav no-print">
-    <div class="gkd-u-nav-inner">
-      <a class="gkd-u-brand" href="./">
+<body class="vwa-site">
+  <header class="vwa-header no-print">
+    <div class="vwa-header-inner">
+      <a class="vwa-brand" href="./">
         <img src="./assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
         <div>
-          <div class="gkd-u-brand-title">Vedic Wisdom Academy</div>
-          <div class="gkd-u-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
+          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
         </div>
       </a>
-      <nav class="gkd-u-links" aria-label="Academy Navigation">
-        <a class="gkd-u-link active" href="./">Academy Home</a>
-        <a class="gkd-u-link" href="./school/">Foundation (L1–2)</a>
-        <a class="gkd-u-link" href="./college/">Advanced (L3–4)</a>
-        <a class="gkd-u-link" href="./university/">Mastery (L5–7)</a>
-        <a class="gkd-u-link" href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a>
+      <nav class="vwa-nav" aria-label="Primary Navigation">
+        <a href="./levels/">Levels (7)</a>
+        <a href="./books/">Books (31)</a>
+        <a href="./study-plan/">Study Plan</a>
+        <a href="./classroom/">Classes</a>
+        <a href="./about/">About</a>
       </nav>
+      <div class="vwa-header-actions">
+        <a class="vwa-nav-quiet" href="./my-learning/">My Learning</a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="./enroll/">Enroll Free</a>
+      </div>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+    </div>
+    <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
+      <a href="./">Home</a>
+      <a href="./levels/">7-Level Progression</a>
+      <a href="./books/">31-Book Open Library</a>
+      <a href="./study-plan/">Custom Study Plan</a>
+      <a href="./classroom/">Animated Classes &amp; Live Q&amp;A</a>
+      <a href="./about/">Mission &amp; Indian Authority</a>
+      <a href="./my-learning/">My Learning &amp; Quizzes</a>
+      <a class="vwa-btn vwa-btn-primary" href="./enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
     </div>
   </header>
 
-  <main class="gkd-u-wrap">
-    <section class="gkd-u-hero vwa-hero no-print">
-      <div>
-        <span class="vwa-eyebrow">🇮🇳 Sovereign Indian Dharmic Tradition • 100% Free to Browse • Voluntary Guru-Dakshina</span>
-        <h1>Vedic Wisdom Academy <span style="color:#fde68a;font-weight:700;font-size:0.78em;">by Guru Kula Desam</span></h1>
-        <p class="vwa-hero-sub">வேத ஞானக் கழகம் — Good Habits • Respect • Discipline • Freedom from Distraction</p>
-        <p>We do not compete with conventional schooling—we address the real gap: ethics, reverence, focus, and fulfilling one's true purpose in this birth. Explore <strong>31 complete Web &amp; PDF books (1,488+ lessons)</strong> across a lifelong <strong>7-Level, 24.5-Year maturation path</strong> (Brown → Pure White), with Mandatory Core + Parent-Chosen Electives, pre-recorded animated classes, weekly Live Q&amp;A, and on-demand 1-on-1 mentoring.</p>
-        <div class="vwa-hero-actions">
-          <button class="vwa-btn-primary" data-goto-tab="panePlanner">🧭 Build Custom Study Plan</button>
-          <button class="vwa-btn-ghost" data-goto-tab="paneShelf">📚 Browse 31 Books Free</button>
-          <button class="vwa-btn-gold" data-goto-tab="paneDakshina">🙏 Open Free Enrollment</button>
+  <main style="flex:1;">
+    
+        <!-- Split Editorial Hero -->
+        <section class="vwa-hero-split">
+          <div class="vwa-container">
+            <div class="vwa-hero-grid">
+              <div>
+                <div class="vwa-eyebrow">Vedic Wisdom Academy • by Guru Kula Desam</div>
+                <h1 class="vwa-h1">Timeless Vedic wisdom for focused, dignified living.</h1>
+                <p class="vwa-ta-sub">வேத ஞானக் கழகம் — நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு &amp; தெளிவான வாழ்க்கை</p>
+                <p class="vwa-lead">
+                  We do not compete with conventional schooling—we fill what is truly missing: daily good habits, respect for parents and teachers, inner steadiness, and freedom from constant distraction. Open worldwide across a 7-level, 24.5-year lifelong path.
+                </p>
+                <div class="vwa-hero-cta">
+                  <a class="vwa-btn vwa-btn-primary" href="./levels/">Explore the 7 Levels</a>
+                  <a class="vwa-btn vwa-btn-outline" href="./books/">Browse All 31 Books Free</a>
+                </div>
+                <div class="vwa-hero-meta">
+                  <div><strong>7 Levels</strong>24.5-Year Lifelong Path</div>
+                  <div><strong>31 Books</strong>1,488+ Open Lessons</div>
+                  <div><strong>100% Free</strong>Voluntary Guru-Dakshina</div>
+                </div>
+              </div>
+              <div class="vwa-cover-trio" aria-label="Featured Textbooks">
+                <a href="./books/panbiyal/" title="Panbiyal — Level 1"><img src="./assets/covers/cover_grade1.jpg" alt="Panbiyal Book Cover"></a>
+                <a href="./books/bhakthiyiyal/" title="Bhakthiyiyal — Level 3"><img src="./assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal Book Cover"></a>
+                <a href="./books/gnanaviyal/" title="Gnanaviyal — Level 5"><img src="./assets/covers/cover_grade11.jpg" alt="Gnanaviyal Book Cover"></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quiet 3-Pillar Open Gurukulam Strip -->
+        <section class="vwa-section-sm vwa-section-tint">
+          <div class="vwa-container">
+            <div class="vwa-pillars">
+              <div class="vwa-pillar">
+                <div class="vwa-pillar-num">01 • Open Access</div>
+                <h3>100% Free to Browse &amp; Learn</h3>
+                <p>Every book (Web &amp; PDF), pre-recorded animated class, and self-assessment is open worldwide—with zero paywalls and zero credit-card gates.</p>
+              </div>
+              <div class="vwa-pillar">
+                <div class="vwa-pillar-num">02 • Gurukulam Dharma</div>
+                <h3>Voluntary Guru-Dakshina Only</h3>
+                <p>Following India's sacred Gurukulam tradition, financial support is strictly an optional donation offered freely out of gratitude—never mandatory.</p>
+              </div>
+              <div class="vwa-pillar">
+                <div class="vwa-pillar-num">03 • Cultural Sovereignty</div>
+                <h3>Indian Dharmic Authority Only</h3>
+                <p>Standing exclusively under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities. No foreign body accredits Sanatana wisdom.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Three Core Certifications -->
+        <section class="vwa-section">
+          <div class="vwa-container">
+            <div class="vwa-section-head">
+              <div>
+                <div class="vwa-eyebrow">Structured Progression</div>
+                <h2 class="vwa-h2">Three Core Certifications</h2>
+                <p class="vwa-lead" style="font-size:0.98rem;">Each certification combines Mandatory Core books with Parent-Chosen Electives tailored to your family's goals.</p>
+              </div>
+              <a class="vwa-section-link" href="./study-plan/">Build Your Custom Study Plan →</a>
+            </div>
+            <div class="vwa-cert-grid">
+              <article class="vwa-cert-card">
+              <div>
+                <div class="vwa-cert-tag">1.5 Years (Level 1: 6 Months + Level 2: 1 Year)</div>
+                <h3 class="vwa-h3">Vedic Wisdom Foundation</h3>
+                <div class="vwa-cert-ta">வேத ஞான அடிப்படைச் சான்றிதழ்</div>
+                <p>Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions.</p>
+                <div class="vwa-cert-dots"><a class="vwa-crest-pill" href="./levels/level-1-seeker/"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</a><a class="vwa-crest-pill" href="./levels/level-2-disciple/"><span class="vwa-dot" style="background:#1D4ED8;border:1px solid #1D4ED8;"></span>L2 Blue</a></div>
+              </div>
+              <div>
+                <a class="vwa-section-link" href="./levels/level-1-seeker/">Explore Foundation →</a>
+              </div>
+            </article><article class="vwa-cert-card">
+              <div>
+                <div class="vwa-cert-tag">5 Years (Level 3: 2 Years + Level 4: 3 Years)</div>
+                <h3 class="vwa-h3">Vedic Wisdom Advanced</h3>
+                <div class="vwa-cert-ta">வேத ஞான மேம்பாட்டுச் சான்றிதழ்</div>
+                <p>Deepen Sanatana Dharma, cosmic harmony, Guru &amp; Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry.</p>
+                <div class="vwa-cert-dots"><a class="vwa-crest-pill" href="./levels/level-3-apprentice/"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span>L3 Green</a><a class="vwa-crest-pill" href="./levels/level-4-practitioner/"><span class="vwa-dot" style="background:#B45309;border:1px solid #B45309;"></span>L4 Gold</a></div>
+              </div>
+              <div>
+                <a class="vwa-section-link" href="./levels/level-3-apprentice/">Explore Advanced →</a>
+              </div>
+            </article><article class="vwa-cert-card">
+              <div>
+                <div class="vwa-cert-tag">18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)</div>
+                <h3 class="vwa-h3">Vedic Wisdom Mastery</h3>
+                <div class="vwa-cert-ta">வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</div>
+                <p>Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.</p>
+                <div class="vwa-cert-dots"><a class="vwa-crest-pill" href="./levels/level-5-master/"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>L5 Indigo</a><a class="vwa-crest-pill" href="./levels/level-6-scholar/"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</a><a class="vwa-crest-pill" href="./levels/level-7-fellow/"><span class="vwa-dot" style="background:#F8FAFC;border:1px solid #94A3B8;"></span>L7 White</a></div>
+              </div>
+              <div>
+                <a class="vwa-section-link" href="./levels/level-5-master/">Explore Mastery →</a>
+              </div>
+            </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7-Level Lifelong Journey (Links to 7 Dedicated Pages) -->
+        <section class="vwa-section vwa-section-tint">
+          <div class="vwa-container">
+            <div class="vwa-section-head">
+              <div>
+                <div class="vwa-eyebrow">24.5 Years of True Maturation</div>
+                <h2 class="vwa-h2">The Seven-Level Progression</h2>
+                <p class="vwa-lead" style="font-size:0.98rem;">From grounded Brown roots to luminous Pure White fellowship—select any level to open its dedicated curriculum page.</p>
+              </div>
+              <a class="vwa-section-link" href="./levels/">Compare All 7 Levels →</a>
+            </div>
+            <div class="vwa-levels-strip">
+              <a class="vwa-level-card" href="./levels/level-1-seeker/" style="background:#FBF4EC;border-color:#D6B89C;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#7C4A21;"></div>
+                <div class="vwa-level-kicker"><span>Level 1</span><span>Brown</span></div>
+                <div class="vwa-level-title">Seeker</div>
+                <div class="vwa-level-ta">வேத ஞான ஆர்வலர்</div>
+              </div>
+              <div class="vwa-level-dur">6 Months</div>
+            </a><a class="vwa-level-card" href="./levels/level-2-disciple/" style="background:#EFF6FF;border-color:#BFDBFE;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#1D4ED8;"></div>
+                <div class="vwa-level-kicker"><span>Level 2</span><span>Blue</span></div>
+                <div class="vwa-level-title">Disciple</div>
+                <div class="vwa-level-ta">வேத ஞான மாணவர்</div>
+              </div>
+              <div class="vwa-level-dur">1 Year</div>
+            </a><a class="vwa-level-card" href="./levels/level-3-apprentice/" style="background:#ECFDF5;border-color:#A7F3D0;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#047857;"></div>
+                <div class="vwa-level-kicker"><span>Level 3</span><span>Green</span></div>
+                <div class="vwa-level-title">Apprentice</div>
+                <div class="vwa-level-ta">வேத ஞானப் பயிற்சியாளர்</div>
+              </div>
+              <div class="vwa-level-dur">2 Years</div>
+            </a><a class="vwa-level-card" href="./levels/level-4-practitioner/" style="background:#FFFBEB;border-color:#FDE68A;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#B45309;"></div>
+                <div class="vwa-level-kicker"><span>Level 4</span><span>Gold</span></div>
+                <div class="vwa-level-title">Practitioner</div>
+                <div class="vwa-level-ta">வேத ஞான சாதகர்</div>
+              </div>
+              <div class="vwa-level-dur">3 Years</div>
+            </a><a class="vwa-level-card" href="./levels/level-5-master/" style="background:#EEF2FF;border-color:#C7D2FE;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#3730A3;"></div>
+                <div class="vwa-level-kicker"><span>Level 5</span><span>Indigo</span></div>
+                <div class="vwa-level-title">Master</div>
+                <div class="vwa-level-ta">வேத ஞான ஆசாரியர்</div>
+              </div>
+              <div class="vwa-level-dur">4 Years</div>
+            </a><a class="vwa-level-card" href="./levels/level-6-scholar/" style="background:#F5F3FF;border-color:#DDD6FE;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#6D28D9;"></div>
+                <div class="vwa-level-kicker"><span>Level 6</span><span>Violet</span></div>
+                <div class="vwa-level-title">Scholar</div>
+                <div class="vwa-level-ta">வேத ஞான அறிஞர்</div>
+              </div>
+              <div class="vwa-level-dur">6 Years</div>
+            </a><a class="vwa-level-card" href="./levels/level-7-fellow/" style="background:#FFFFFF;border-color:#C8C0B2;">
+              <div>
+                <div class="vwa-level-ribbon" style="background:#F8FAFC;border:1px solid #CBD5E1;"></div>
+                <div class="vwa-level-kicker"><span>Level 7</span><span>White</span></div>
+                <div class="vwa-level-title">Fellow</div>
+                <div class="vwa-level-ta">வேத ஞான மகா ஞானி</div>
+              </div>
+              <div class="vwa-level-dur">8 Years</div>
+            </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Inside the Classroom (Dark Editorial Contrast Feature) -->
+        <section class="vwa-section vwa-section-dark">
+          <div class="vwa-container">
+            <div class="vwa-class-grid">
+              <div>
+                <div class="vwa-video-frame">
+                  <button type="button" class="vwa-video-poster" data-vwa-embed="https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview" aria-label="Watch Sample Animated Class">
+                    <img src="./assets/img/sample-classroom-v4-poster.jpg" alt="Teacher Lotus Animated Classroom Preview">
+                    <span class="vwa-video-badge">Teacher Lotus • ஆசிரியை தாமரை</span>
+                    <span class="vwa-play-pill">▶ Watch Sample Class (6:35)</span>
+                  </button>
+                </div>
+                <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:0.84rem;color:#D8D1C7;">
+                  <span>மாதிரி அனிமேஷன் வகுப்பு — ஆசிரியை தாமரை • பக்தியியல் (பாடம் 2.1: குருவின் மேன்மை)</span>
+                  <a href="https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/view" target="_blank" rel="noopener" style="color:#FDE68A;font-weight:600;text-decoration:none;">Open Full HD Video ↗</a>
+                </div>
+              </div>
+              <div>
+                <div class="vwa-eyebrow vwa-eyebrow-dark">Calm, Distraction-Free Pedagogy</div>
+                <h2 class="vwa-h2" style="color:#FFFFFF;">How Students Learn</h2>
+                <div class="vwa-mode-stack" style="margin-top:22px;">
+                  <div class="vwa-mode-item">
+                    <h3>1. Pre-Recorded Animated Classes</h3>
+                    <p>Calm, broadcast-quality lessons guided by Teacher Lotus (ஆசிரியை தாமரை) for foundational levels and Guru (குரு) for mastery.</p>
+                  </div>
+                  <div class="vwa-mode-item">
+                    <h3>2. Weekly Live Interactive Q&amp;A</h3>
+                    <p>Live question circles across Americas, UK/Europe, India/Gulf, and Asia-Pacific timezones so diaspora families can participate comfortably.</p>
+                  </div>
+                  <div class="vwa-mode-item">
+                    <h3>3. On-Demand 1-on-1 Mentor Guidance</h3>
+                    <p>Personal guidance whenever a student or parent needs deeper clarity on habits, focus, or scripture.</p>
+                  </div>
+                </div>
+                <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
+                  <a class="vwa-btn vwa-btn-light" href="./classroom/">Explore Classroom &amp; Schedule</a>
+                  <a class="vwa-btn vwa-btn-ghost-dark" href="./books/bhakthiyiyal/">Read Matching Book</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Featured Books Preview -->
+        <section class="vwa-section">
+          <div class="vwa-container">
+            <div class="vwa-section-head">
+              <div>
+                <div class="vwa-eyebrow">Open Digital &amp; Print Library</div>
+                <h2 class="vwa-h2">Featured from the 31-Book Library</h2>
+                <p class="vwa-lead" style="font-size:0.98rem;">Every book has its own syllabus page, chapter-by-chapter Web Reader, and Color + Clean B&amp;W Print PDF.</p>
+              </div>
+              <a class="vwa-section-link" href="./books/">Browse All 31 Books →</a>
+            </div>
+            <div class="vwa-book-grid">
+              <a class="vwa-book-card" href="./books/panbiyal/" data-filter-tags="School,foundation,level-1" data-search-text="பண்பியல் Panbiyal — Virtues &amp; Foundations of a Golden Heart School Vedic Wisdom Seeker Brown book 1">
+      <div class="vwa-book-cover-wrap"><img src="./assets/covers/cover_grade1.jpg" alt="பண்பியல் — Panbiyal — Virtues &amp; Foundations of a Golden Heart" loading="lazy"></div>
+      <div class="vwa-book-body">
+        <div class="vwa-book-kicker">
+          <span>Book 1 • School</span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</span>
+        </div>
+        <div class="vwa-book-title-ta">பண்பியல்</div>
+        <div class="vwa-book-title-en">Panbiyal — Virtues &amp; Foundations of a Golden Heart</div>
+        <div class="vwa-book-foot">
+          <span>7 Chapters • 49 Lessons</span>
+          <span class="vwa-open-arrow">View Book →</span>
         </div>
       </div>
-      <div class="gkd-u-stats">
-        <div class="gkd-u-stat"><b>7</b><span>Levels • 24.5 Yrs</span></div>
-        <div class="gkd-u-stat"><b>31</b><span>Free Web+PDF Books</span></div>
-        <div class="gkd-u-stat"><b>100%</b><span>Open • No Paywall</span></div>
-      </div>
-    </section>
-
-    <div id="activeStudentStrip" class="gkd-student-strip no-print"></div>
-
-    <div class="gkd-u-tabs no-print" role="tablist">
-      <button class="gkd-u-tab active" data-tab="paneAcademy">1. Academy &amp; 7-Level Path</button>
-      <button class="gkd-u-tab" data-tab="panePlanner">2. Custom Study Plan (Core + Electives)</button>
-      <button class="gkd-u-tab" data-tab="paneShelf">3. 31-Book Open Library</button>
-      <button class="gkd-u-tab" data-tab="paneReader">4. Web Book Reader</button>
-      <button class="gkd-u-tab" data-tab="paneAssess">5. Assessments &amp; Quizzes</button>
-      <button class="gkd-u-tab" data-tab="panePdfViewer">6. Full-Book PDF Viewer</button>
-      <button class="gkd-u-tab" data-tab="paneProgress">7. Student &amp; Level Progress</button>
-      <button class="gkd-u-tab" data-tab="paneDakshina">8. Free Enrollment &amp; Guru-Dakshina</button>
-    </div>
-
-    <section class="gkd-u-pane active" id="paneAcademy">
-      <div id="academyHomeBody"></div>
-    </section>
-
-    <section class="gkd-u-pane" id="panePlanner">
-      <div id="studyPlannerBody"></div>
-    </section>
-
-    <section class="gkd-u-pane" id="paneShelf">
-      <div class="gkd-u-toolbar">
-        <div class="gkd-u-pills">
-          <button class="gkd-u-pill active" data-filter="all">அனைத்தும் / All (31)</button>
-          <button class="gkd-u-pill" data-filter="Pre-School">பாலர் / Early (3)</button>
-          <button class="gkd-u-pill" data-filter="School">அடிப்படை &amp; மேம்பாடு G1–12 (12)</button>
-          <button class="gkd-u-pill" data-filter="UG">இளங்கலை UG (6)</button>
-          <button class="gkd-u-pill" data-filter="PG">முதுகலை PG (6)</button>
-          <button class="gkd-u-pill" data-filter="PhD">முனைவர் PhD (4)</button>
+    </a>
+<a class="vwa-book-card" href="./books/bhakthiyiyal/" data-filter-tags="School,advanced,level-3" data-search-text="பக்தியியல் Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras School Vedic Wisdom Apprentice Green book 6">
+      <div class="vwa-book-cover-wrap"><img src="./assets/covers/cover_grade6.jpg" alt="பக்தியியல் — Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras" loading="lazy"></div>
+      <div class="vwa-book-body">
+        <div class="vwa-book-kicker">
+          <span>Book 6 • School</span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span>L3 Green</span>
         </div>
-        <input id="booksSearch" class="gkd-u-search" type="search" placeholder="Search book, scripture, or topic (நூல், சாத்திரம் தேடுக)...">
+        <div class="vwa-book-title-ta">பக்தியியல்</div>
+        <div class="vwa-book-title-en">Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras</div>
+        <div class="vwa-book-foot">
+          <span>8 Chapters • 56 Lessons</span>
+          <span class="vwa-open-arrow">View Book →</span>
+        </div>
       </div>
-      <div class="gkd-u-grid" id="booksShelfGrid"></div>
-      <div class="gkd-u-pager" id="booksShelfPager"></div>
-    </section>
-
-    <section class="gkd-u-pane" id="paneReader">
-      <div class="gkd-reader-bar">
-        <select id="selBook" class="gkd-select" aria-label="Book Selection"></select>
-        <select id="selChapter" class="gkd-select" aria-label="Chapter Selection"></select>
-        <select id="selLesson" class="gkd-select" aria-label="Lesson Selection"></select>
+    </a>
+<a class="vwa-book-card" href="./books/gnanaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="ஞானவியல் Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom School Vedic Wisdom Master Indigo book 11">
+      <div class="vwa-book-cover-wrap"><img src="./assets/covers/cover_grade11.jpg" alt="ஞானவியல் — Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom" loading="lazy"></div>
+      <div class="vwa-book-body">
+        <div class="vwa-book-kicker">
+          <span>Book 11 • School</span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>L5 Indigo</span>
+        </div>
+        <div class="vwa-book-title-ta">ஞானவியல்</div>
+        <div class="vwa-book-title-en">Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom</div>
+        <div class="vwa-book-foot">
+          <span>7 Chapters • 49 Lessons</span>
+          <span class="vwa-open-arrow">View Book →</span>
+        </div>
       </div>
-      <div id="readerContent">
-        <div class="gkd-card-block">Select any book above to begin reading chapter by chapter (மேலே உள்ள பட்டியலில் ஏதேனும் ஒரு நூலைத் தேர்ந்தெடுத்துப் படிக்கத் தொடங்குங்கள்).</div>
+    </a>
+<a class="vwa-book-card" href="./books/ramayanaviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="இராமாயணவியல் Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas) UG Vedic Wisdom Scholar Violet book 15">
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #1E293B 0%, #312E81 100%);">
+      <div class="vwa-mono-tier">Classical Volume • Book 15</div>
+      <div class="vwa-mono-center">
+        <div class="vwa-mono-ta" style="font-size:1.14rem;">இராமாயணவியல்</div>
+        <div class="vwa-mono-en">Ramayanaviyal</div>
       </div>
-    </section>
-
-    <section class="gkd-u-pane" id="paneAssess">
-      <div class="gkd-reader-bar">
-        <select id="quizBookSelect" class="gkd-select" aria-label="Assessment Book"></select>
-        <select id="quizChapterSelect" class="gkd-select" aria-label="Assessment Chapter"></select>
-        <button class="gkd-btn gkd-btn-indigo" id="btnRebuildQuiz">🔄 புதிய வினாத்தாள் (New Quiz)</button>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+    </div></div>
+      <div class="vwa-book-body">
+        <div class="vwa-book-kicker">
+          <span>Book 15 • UG</span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</span>
+        </div>
+        <div class="vwa-book-title-ta">இராமாயணவியல்</div>
+        <div class="vwa-book-title-en">Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas)</div>
+        <div class="vwa-book-foot">
+          <span>7 Chapters • 49 Lessons</span>
+          <span class="vwa-open-arrow">View Book →</span>
+        </div>
       </div>
-      <div id="assessContent">
-        <div class="gkd-card-block">Select a book and chapter above to start an interactive assessment.</div>
-      </div>
-    </section>
+    </a>
+            </div>
+          </div>
+        </section>
 
-    <section class="gkd-u-pane" id="panePdfViewer">
-      <div id="pdfViewerBody"></div>
-    </section>
-
-    <section class="gkd-u-pane" id="paneProgress">
-      <div id="progressPaneBody"></div>
-    </section>
-
-    <section class="gkd-u-pane" id="paneDakshina">
-      <div id="dakshinaBody"></div>
-    </section>
+        <!-- Gentle Closing CTA -->
+        <section class="vwa-section vwa-section-tint">
+          <div class="vwa-container" style="text-align:center;max-width:740px;">
+            <div class="vwa-eyebrow" style="justify-content:center;">Begin Without Barriers</div>
+            <h2 class="vwa-h2">Design Your Family's Study Plan Today</h2>
+            <p class="vwa-lead" style="margin:0 auto 28px;">
+              Choose your child's starting level, pair the Mandatory Core with Electives that matter most to your family, and start reading immediately—completely free.
+            </p>
+            <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+              <a class="vwa-btn vwa-btn-primary" href="./study-plan/">Customize Core + Electives</a>
+              <a class="vwa-btn vwa-btn-outline" href="./enroll/">Open Free Enrollment</a>
+            </div>
+          </div>
+        </section>
+        
   </main>
 
-  <footer class="gkd-u-footer no-print">
-    <strong>Vedic Wisdom Academy</strong> by Guru Kula Desam (வேத ஞானக் கழகம் • 7 Levels • 24.5-Year Lifelong Path • 31 Open Books • 100% Free &amp; Voluntary Guru-Dakshina • Sovereign Indian Dharmic Authority Only) • <a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com</a> <span id="gkdRevisionBadge" class="gkd-rev-badge"></span>
+  <footer class="vwa-footer no-print">
+    <div class="vwa-container">
+      <div class="vwa-footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+            <img src="./assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+            <div>
+              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
+              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+            </div>
+          </div>
+          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
+            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
+          </p>
+          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
+            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
+          </p>
+        </div>
+        <div>
+          <h4>7-Level Path (24.5 Yrs)</h4>
+          <ul>
+            <li><a href="./levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
+<li><a href="./levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
+<li><a href="./levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
+<li><a href="./levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
+<li><a href="./levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
+<li><a href="./levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
+<li><a href="./levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Academy</h4>
+          <ul>
+            <li><a href="./books/">31-Book Open Library</a></li>
+            <li><a href="./study-plan/">Custom Study Plan Builder</a></li>
+            <li><a href="./classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
+            <li><a href="./reader/">Web Book Reader</a></li>
+            <li><a href="./pdf/">Full-Book PDF Study Room</a></li>
+            <li><a href="./my-learning/">My Learning &amp; Assessments</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community &amp; Dharma</h4>
+          <ul>
+            <li><a href="./enroll/">Open Free Enrollment</a></li>
+            <li><a href="./enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
+            <li><a href="./about/">Mission &amp; Indian Authority</a></li>
+            <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
+            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="vwa-footer-bottom">
+        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
+        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+      </div>
+    </div>
   </footer>
 
-  <script>
-    window.GKD_PORTAL_MODE = "all";
-    window.GKD_PORTAL_BASE = ".";
-    window.GKD_DATA_BASE = "./data";
-    window.VWA_DEFAULT_LEVEL = 1;
-  </script>
-  <script src="./assets/js/univ-portal.js?v=3.0"></script>
-  <script src="./assets/js/academy-v3.js?v=3.0"></script>
+  <script>window.VWA_ROOT = ".";</script>
+  <script src="./assets/js/editorial.js?v=4.0"></script>
+  
 </body>
 </html>

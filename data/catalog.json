@@ -36,7 +36,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1vethAQJ2BD84q56O5lgAeHBuV_PhqlMP",
       "bw_pdf_id": "",
       "bw_pdf_url": "",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "anbiyal",
+      "primary_level": 1,
+      "cover": "assets/covers/cover_gradeA.jpg"
     },
     {
       "key": "B",
@@ -60,7 +63,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=18C-Md9IGLi-bwn178VKM6wOJXVVgZVme",
       "bw_pdf_id": "",
       "bw_pdf_url": "",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "ezhuthiyal",
+      "primary_level": 1,
+      "cover": "assets/covers/cover_gradeB.jpg"
     },
     {
       "key": "C",
@@ -84,7 +90,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1TMpZiKi25LiI9n_zTIZvOiwW3DNaVkzk",
       "bw_pdf_id": "",
       "bw_pdf_url": "",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "enniyal",
+      "primary_level": 1,
+      "cover": "assets/covers/cover_gradeC.jpg"
     },
     {
       "key": "1",
@@ -108,7 +117,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1xtq0A6ngFsJv3B9QgznWeNg9CUylYkMN",
       "bw_pdf_id": "1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep",
       "bw_pdf_url": "https://drive.google.com/open?id=1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "panbiyal",
+      "primary_level": 1,
+      "cover": "assets/covers/cover_grade1.jpg"
     },
     {
       "key": "2",
@@ -132,7 +144,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=14iMKUY-2170FzTvq2b2p3J3RQ5exu0ZN",
       "bw_pdf_id": "1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW",
       "bw_pdf_url": "https://drive.google.com/open?id=1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "gunaviyal",
+      "primary_level": 2,
+      "cover": "assets/covers/cover_grade2.jpg"
     },
     {
       "key": "3",
@@ -156,7 +171,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1ApELeevb0YOzOLC6aX3RHLh1fcOJt_Fh",
       "bw_pdf_id": "1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L",
       "bw_pdf_url": "https://drive.google.com/open?id=1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "kanmaviyal",
+      "primary_level": 2,
+      "cover": "assets/covers/cover_grade3.jpg"
     },
     {
       "key": "4",
@@ -180,7 +198,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1EZwlgYLiGBLiZF_ZblOWp2SS1VpWec8n",
       "bw_pdf_id": "1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq",
       "bw_pdf_url": "https://drive.google.com/open?id=1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "thanmaviyal",
+      "primary_level": 3,
+      "cover": "assets/covers/cover_grade4.jpg"
     },
     {
       "key": "5",
@@ -204,7 +225,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1omCBvTE8PMKkxlxRjLez37v373V4sq8m",
       "bw_pdf_id": "1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf",
       "bw_pdf_url": "https://drive.google.com/open?id=1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "andaviyal",
+      "primary_level": 3,
+      "cover": "assets/covers/cover_grade5.jpg"
     },
     {
       "key": "6",
@@ -228,7 +252,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1nDmPZ-ZVaayuN3rIrjQ4w3mDrwGVanaa",
       "bw_pdf_id": "1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G",
       "bw_pdf_url": "https://drive.google.com/open?id=1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "bhakthiyiyal",
+      "primary_level": 3,
+      "cover": "assets/covers/cover_grade6.jpg"
     },
     {
       "key": "7",
@@ -252,7 +279,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1kEKHTlKkoUmpxINd35M71tL6TgWL05D4",
       "bw_pdf_id": "1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm",
       "bw_pdf_url": "https://drive.google.com/open?id=1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "vazhviyal",
+      "primary_level": 4,
+      "cover": "assets/covers/cover_grade7.jpg"
     },
     {
       "key": "8",
@@ -276,7 +306,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1-db6QNpjC3rXol-vDlnKkuQHP1lkLFzf",
       "bw_pdf_id": "18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk",
       "bw_pdf_url": "https://drive.google.com/open?id=18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "poruliyal",
+      "primary_level": 4,
+      "cover": "assets/covers/cover_grade8_poruliyal.jpg"
     },
     {
       "key": "9",
@@ -300,7 +333,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1MDgKglRU_n1YtyAHDl7FjvON6wyR_Hwu",
       "bw_pdf_id": "1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s",
       "bw_pdf_url": "https://drive.google.com/open?id=1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "inbaviyal",
+      "primary_level": 4,
+      "cover": "assets/covers/cover_grade9_inbaviyal.jpg"
     },
     {
       "key": "10",
@@ -324,7 +360,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1uGXloRj0JvCG4yCk6D-BBOzO2710xAIj",
       "bw_pdf_id": "1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O",
       "bw_pdf_url": "https://drive.google.com/open?id=1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "meiyiyal",
+      "primary_level": 4,
+      "cover": "assets/covers/cover_grade10.jpg"
     },
     {
       "key": "11",
@@ -348,7 +387,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1Nf7h1lKXWsdIJhBnkqj1IAMLYMJnFZto",
       "bw_pdf_id": "1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG",
       "bw_pdf_url": "https://drive.google.com/open?id=1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "gnanaviyal",
+      "primary_level": 5,
+      "cover": "assets/covers/cover_grade11.jpg"
     },
     {
       "key": "12",
@@ -372,7 +414,10 @@
       "color_pdf_url": "https://drive.google.com/open?id=1ATIsbsOaAoqZycvFX8ETh91DUQJn1Vbh",
       "bw_pdf_id": "1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX",
       "bw_pdf_url": "https://drive.google.com/open?id=1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "yogaviyal",
+      "primary_level": 5,
+      "cover": "assets/covers/cover_grade12.jpg"
     },
     {
       "key": "13",
@@ -396,7 +441,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1orARXFU_m-SGweWQc3v_q1pr4OYdyqbZ",
       "bw_pdf_id": "14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
       "bw_pdf_url": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "sutraviyal",
+      "primary_level": 5
     },
     {
       "key": "14",
@@ -420,7 +467,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=14PexoyiOKbXQJQS2WObyr5eKmnwyy1Vf",
       "bw_pdf_id": "1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
       "bw_pdf_url": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "vedangaviyal",
+      "primary_level": 5
     },
     {
       "key": "15",
@@ -444,7 +493,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1_ZVEvjn7eTmLTErWfe9mugMebvpJ5iYm",
       "bw_pdf_id": "1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
       "bw_pdf_url": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "ramayanaviyal",
+      "primary_level": 6
     },
     {
       "key": "16",
@@ -468,7 +519,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1kHf6Cg-WeVjTmr7lNGE4COK-kmIKNqS3",
       "bw_pdf_id": "1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
       "bw_pdf_url": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "bharataviyal",
+      "primary_level": 6
     },
     {
       "key": "17",
@@ -492,7 +545,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1QP9o1-5r4Fcxo9PelKJtyLI9yXEvOPjR",
       "bw_pdf_id": "17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
       "bw_pdf_url": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "ilakkanaviyal",
+      "primary_level": 5
     },
     {
       "key": "18",
@@ -516,7 +571,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1n9DNHB25PL99TGPW2wFOUdQT_5wzVW6e",
       "bw_pdf_id": "1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
       "bw_pdf_url": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "shastraviyal",
+      "primary_level": 6
     },
     {
       "key": "19",
@@ -540,7 +597,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1p8JBmoMFa0vd8gSaMq78A_797MzBndtF",
       "bw_pdf_id": "1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
       "bw_pdf_url": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "veda-mantraviyal",
+      "primary_level": 6
     },
     {
       "key": "20",
@@ -564,7 +623,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1xSN2Qi06Lg9niA4QLTyR_6Jh0WCIz1jb",
       "bw_pdf_id": "1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
       "bw_pdf_url": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "agamaviyal",
+      "primary_level": 6
     },
     {
       "key": "21",
@@ -588,7 +649,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1erL15CGvPgCIx3S3JFKc04rM_SbeMr67",
       "bw_pdf_id": "1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
       "bw_pdf_url": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "bhashyaviyal",
+      "primary_level": 7
     },
     {
       "key": "22",
@@ -612,7 +675,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1IxjteIOfSw8W4qqb5T5wJDZrKo7wUMdU",
       "bw_pdf_id": "1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
       "bw_pdf_url": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "upavedaviyal",
+      "primary_level": 4
     },
     {
       "key": "23",
@@ -636,7 +701,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1jND021gZ-UIAwh7mZK-iOIKTBai4eS5M",
       "bw_pdf_id": "1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
       "bw_pdf_url": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "purana-vasishthaviyal",
+      "primary_level": 6
     },
     {
       "key": "24",
@@ -660,7 +727,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1i3ku8e_pe_Kh-0XLFQ1o_1z6y-A-T2yq",
       "bw_pdf_id": "1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
       "bw_pdf_url": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "madalaya-marabiyal",
+      "primary_level": 7
     },
     {
       "key": "25",
@@ -684,7 +753,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1vGaAHPbXQmW4BfYOdfv7A40QCjTyXmxM",
       "bw_pdf_id": "1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
       "bw_pdf_url": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "vada-shastra",
+      "primary_level": 7
     },
     {
       "key": "26",
@@ -708,7 +779,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1yhbOZrfqIYw5Z896Wh_31nFA3F8LQrL1",
       "bw_pdf_id": "1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
       "bw_pdf_url": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "olai-chuvadiyiyal",
+      "primary_level": 7
     },
     {
       "key": "27",
@@ -732,7 +805,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1o3QwzaaIdMz44GRRqpFRRdjLqD6Pr19g",
       "bw_pdf_id": "1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
       "bw_pdf_url": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "samarasa-sampradaya",
+      "primary_level": 7
     },
     {
       "key": "28",
@@ -756,7 +831,9 @@
       "color_pdf_url": "https://drive.google.com/open?id=1IRIjTae5qRGUodb_-rytLxqWxPoYpWBz",
       "bw_pdf_id": "1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
       "bw_pdf_url": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
-      "revision": "2026.12.24.02"
+      "revision": "2026.12.24.02",
+      "slug": "kovil-agama-dharma",
+      "primary_level": 7
     }
   ]
 }

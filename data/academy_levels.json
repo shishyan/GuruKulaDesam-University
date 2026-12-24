@@ -4,7 +4,12 @@
   "academy_name_ta": "வேத ஞானக் கழகம் — குரு குல தேசம்",
   "domain_planned": "gurukuladesam.org",
   "total_maturation_years": 24.5,
-  "languages_roadmap": ["Tamil (Live)", "English (Live Portal / Lectures Next)", "Telugu (Planned)", "Hindi (Planned)"],
+  "languages_roadmap": [
+    "Tamil (Live)",
+    "English (Live Portal / Lectures Next)",
+    "Telugu (Planned)",
+    "Hindi (Planned)"
+  ],
   "authority_statement_en": "Vedic Wisdom Academy stands strictly under Indian Dharmic, Vedic, and statutory Indian traditional scholarly authorities. No foreign body holds authority to accredit timeless Sanatana Vedic wisdom.",
   "authority_statement_ta": "வேத ஞானக் கழகம் பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.",
   "guru_dakshina_policy_en": "All 31 books (Web & PDF), pre-recorded animated sessions, assessments, and course materials are 100% free to browse and study—with zero upfront payment gates. Enrollment is open to every sincere seeker worldwide. Course support is strictly voluntary Guru-Dakshina (optional donation), offered freely out of gratitude.",
@@ -14,7 +19,10 @@
       "id": "foundation",
       "name_en": "Vedic Wisdom Foundation",
       "name_ta": "வேத ஞான அடிப்படைச் சான்றிதழ்",
-      "levels": [1, 2],
+      "levels": [
+        1,
+        2
+      ],
       "duration_label": "1.5 Years (Level 1: 6 Months + Level 2: 1 Year)",
       "summary_en": "Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions."
     },
@@ -22,7 +30,10 @@
       "id": "advanced",
       "name_en": "Vedic Wisdom Advanced",
       "name_ta": "வேத ஞான மேம்பாட்டுச் சான்றிதழ்",
-      "levels": [3, 4],
+      "levels": [
+        3,
+        4
+      ],
       "duration_label": "5 Years (Level 3: 2 Years + Level 4: 3 Years)",
       "summary_en": "Deepen Sanatana Dharma, cosmic harmony, Guru & Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry."
     },
@@ -30,7 +41,11 @@
       "id": "mastery",
       "name_en": "Vedic Wisdom Mastery",
       "name_ta": "வேத ஞான நிறைவுப் பட்டயம் & ஆய்வு",
-      "levels": [5, 6, 7],
+      "levels": [
+        5,
+        6,
+        7
+      ],
       "duration_label": "18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)",
       "summary_en": "Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages."
     }
@@ -51,8 +66,19 @@
       "color_soft": "rgba(139, 90, 43, 0.22)",
       "text_color": "#FDE8D3",
       "meaning_en": "Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.",
-      "mandatory_books": ["1", "A", "B", "C"],
-      "elective_books": ["2", "5", "6", "7"]
+      "mandatory_books": [
+        "1",
+        "A",
+        "B",
+        "C"
+      ],
+      "elective_books": [
+        "2",
+        "5",
+        "6",
+        "7"
+      ],
+      "slug": "level-1-seeker"
     },
     {
       "level": 2,
@@ -69,8 +95,17 @@
       "color_soft": "rgba(37, 99, 235, 0.22)",
       "text_color": "#DBEAFE",
       "meaning_en": "Understanding natural tendencies, personal accountability (Karma), and attentive listening.",
-      "mandatory_books": ["2", "3"],
-      "elective_books": ["4", "5", "6", "7"]
+      "mandatory_books": [
+        "2",
+        "3"
+      ],
+      "elective_books": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "slug": "level-2-disciple"
     },
     {
       "level": 3,
@@ -87,8 +122,18 @@
       "color_soft": "rgba(5, 150, 105, 0.22)",
       "text_color": "#D1FAE5",
       "meaning_en": "Living Sanatana Dharma, cosmic interconnectedness, Guru Bhakti, Pathi Bhakti, and sacred chants.",
-      "mandatory_books": ["4", "5", "6"],
-      "elective_books": ["7", "8", "15", "16"]
+      "mandatory_books": [
+        "4",
+        "5",
+        "6"
+      ],
+      "elective_books": [
+        "7",
+        "8",
+        "15",
+        "16"
+      ],
+      "slug": "level-3-apprentice"
     },
     {
       "level": 4,
@@ -105,8 +150,19 @@
       "color_soft": "rgba(217, 119, 6, 0.24)",
       "text_color": "#FEF3C7",
       "meaning_en": "Applying civic wisdom, ethical wealth, emotional mastery, and clear discernment in daily life.",
-      "mandatory_books": ["7", "8", "9", "10"],
-      "elective_books": ["11", "15", "16", "22"]
+      "mandatory_books": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "elective_books": [
+        "11",
+        "15",
+        "16",
+        "22"
+      ],
+      "slug": "level-4-practitioner"
     },
     {
       "level": 5,
@@ -123,8 +179,18 @@
       "color_soft": "rgba(67, 56, 202, 0.26)",
       "text_color": "#E0E7FF",
       "meaning_en": "Principal Upanishads, Patanjali Iyamam & Niyamam, Six Darshana Sutras, and guiding junior seekers.",
-      "mandatory_books": ["11", "12", "13"],
-      "elective_books": ["14", "17", "18", "22"]
+      "mandatory_books": [
+        "11",
+        "12",
+        "13"
+      ],
+      "elective_books": [
+        "14",
+        "17",
+        "18",
+        "22"
+      ],
+      "slug": "level-5-master"
     },
     {
       "level": 6,
@@ -141,8 +207,20 @@
       "color_soft": "rgba(124, 58, 237, 0.26)",
       "text_color": "#EDE9FE",
       "meaning_en": "Comprehensive mastery of complete Valmiki & Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.",
-      "mandatory_books": ["15", "16", "18", "19"],
-      "elective_books": ["14", "17", "20", "22", "23"]
+      "mandatory_books": [
+        "15",
+        "16",
+        "18",
+        "19"
+      ],
+      "elective_books": [
+        "14",
+        "17",
+        "20",
+        "22",
+        "23"
+      ],
+      "slug": "level-6-scholar"
     },
     {
       "level": 7,
@@ -159,8 +237,19 @@
       "color_soft": "rgba(248, 250, 252, 0.18)",
       "text_color": "#FFFFFF",
       "meaning_en": "Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham & Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.",
-      "mandatory_books": ["21", "24"],
-      "elective_books": ["20", "23", "25", "26", "27", "28"]
+      "mandatory_books": [
+        "21",
+        "24"
+      ],
+      "elective_books": [
+        "20",
+        "23",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "slug": "level-7-fellow"
     }
   ],
   "sample_classroom": {

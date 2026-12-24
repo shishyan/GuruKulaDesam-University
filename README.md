@@ -1,11 +1,17 @@
 # Vedic Wisdom Academy — by Guru Kula Desam (`வேத ஞானக் கழகம்`)
 
-**Vedic Wisdom Academy by Guru Kula Desam** is a 100% open, distraction-free online academy reinforcing foundational good habits, respect, discipline, virtues, and deep Vedic–Tamil scriptural maturation across a **7-Level, 24.5-Year lifelong path**.
+**Vedic Wisdom Academy by Guru Kula Desam** is a modern, serene, multi-page online academy (52 dedicated pages) reinforcing foundational good habits, respect, discipline, virtues, and lifelong Vedic–Tamil scriptural maturation across a **7-Level, 24.5-Year progression**.
 
-- **100% Free to Browse & Learn (Zero Paywalls):** All 31 books (Web & PDF), pre-recorded animated sessions, assessments, and study planners are freely accessible worldwide.
-- **Voluntary Guru-Dakshina Only:** Course support is strictly optional and donation-based in the timeless Gurukulam tradition.
+- **100% Free to Browse & Learn (Zero Paywalls):** All 31 books (dedicated syllabus pages, Web Book Reader, Color & Clean B&W Print PDFs), pre-recorded animated classes, and assessments are open worldwide.
+- **Voluntary Guru-Dakshina Only:** Tuition support is strictly optional and donation-based in the timeless Gurukulam tradition.
 - **Sovereign Indian Dharmic Authority Only:** Standing exclusively under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
 - **4-Language Roadmap:** Tamil (Live), English (Global Portal Live / Lectures Next), Telugu & Hindi (Planned upon core finalization).
+
+## 52-Page Editorial Architecture (SSOT Generator: `scripts/build_academy_site.py`)
+- **10 Common Editorial & Learning Pages:** `/` (Home), `/levels/`, `/books/`, `/study-plan/`, `/classroom/`, `/enroll/`, `/about/`, `/reader/`, `/pdf/`, `/my-learning/`
+- **7 Dedicated Level Pages:** `/levels/level-1-seeker/` (Brown • 6 Months) through `/levels/level-7-fellow/` (White • 8 Years)
+- **31 Dedicated Book Syllabus Pages:** `/books/<slug>/` for every book (`A, B, C, 1..28`) with full chapter-by-chapter & lesson-by-lesson navigation
+- **4 Certification Hubs (Backwards-Compatible):** `/school/` (Foundation), `/college/` (Advanced), `/university/` (Mastery), `/academy/`
 
 ## 3 Core Certifications & 7-Level Progression (24.5 Years)
 
@@ -19,18 +25,8 @@
 | **6** | **Vedic Wisdom Scholar** | வேத ஞான அறிஞர் | Vedic Wisdom Mastery | 6 Years | **Violet** |
 | **7** | **Vedic Wisdom Fellow** | வேத ஞான மகா ஞானி | Vedic Wisdom Mastery | 8 Years | **White** |
 
-## Live Portals
-- **Academy Home (All 7 Levels & 31 Books):** https://shishyan.github.io/GuruKulaDesam-University/
-- **Vedic Wisdom Foundation (`Levels 1–2`):** https://shishyan.github.io/GuruKulaDesam-University/school/
-- **Vedic Wisdom Advanced (`Levels 3–4`):** https://shishyan.github.io/GuruKulaDesam-University/college/
-- **Vedic Wisdom Mastery (`Levels 5–7`):** https://shishyan.github.io/GuruKulaDesam-University/university/
-
 ## Connecting Custom Domain (`gurukuladesam.org`)
-All asset and data paths are fully relative (`./` and `../`), so this repository is ready for **`https://gurukuladesam.org/`** with zero code changes:
-1. Add 4 apex `A` records for `@` at your DNS registrar pointing to GitHub Pages:
-   - `185.199.108.153`
-   - `185.199.109.153`
-   - `185.199.110.153`
-   - `185.199.111.153`
-2. Add a `CNAME` record for `www` pointing to `shishyan.github.io`.
-3. In GitHub Repository **Settings → Pages → Custom domain**, enter `gurukuladesam.org`, click Save, and enable **Enforce HTTPS**.
+All paths across all 52 pages are relative, so this repository is ready for **`https://gurukuladesam.org/`** with zero code changes:
+1. Add 4 apex `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+2. Add a `CNAME` record for `www` → `shishyan.github.io`
+3. In GitHub **Settings → Pages → Custom domain**, enter `gurukuladesam.org` and enable **Enforce HTTPS**.
