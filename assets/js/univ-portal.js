@@ -1,14 +1,40 @@
-/* Guru Kula Desam Open School, College & University — Interactive 31-Book LMS & Reader */
+/* Guru Kula Desam Open School, College & University — Complete Online School LMS (v2.0)
+ * 1. Embedded In-Page PDF Viewer (Drive Preview iframe + Color/B&W toggle + 31-Book Switcher + Notes & Bookmarks + Fullscreen)
+ * 2. Interactive Chapter Assessment & Quiz Engine (Part A: 5 Auto-Graded MCQs = 10m; Part B: 2 Written Reflections = 10m; Official Score Storage)
+ * 3. Multi-Student & Classroom Management Dashboard (Roster, Visual Mastery Bars, GPA/Grade, Teacher Remarks, JSON Export/Import, Printable Report Card)
+ */
 (function () {
   "use strict";
 
   const BASE = window.GKD_PORTAL_BASE || ".";
   const PORTAL_MODE = window.GKD_PORTAL_MODE || "all"; // 'school' | 'college' | 'university' | 'all'
-  const STORAGE_KEY = "gkd_univ_progress_v1";
+  const LEGACY_STORAGE_KEY = "gkd_univ_progress_v1";
+  const STORAGE_KEY = "gkd_univ_lms_v2";
+
+  const GRADE_OPTIONS = [
+    "பாலர் நிலை (Pre-KG / LKG / UKG)",
+    "தரம் 1 — பண்பியல் (Grade 1)",
+    "தரம் 2 — குணவியல் (Grade 2)",
+    "தரம் 3 — கன்மவியல் (Grade 3)",
+    "தரம் 4 — தன்மவியல் (Grade 4)",
+    "தரம் 5 — அறவியல் (Grade 5)",
+    "தரம் 6 — வாழ்வியல் (Grade 6)",
+    "தரம் 7 — பக்தியியல் (Grade 7)",
+    "தரம் 8 — கதையியல் (Grade 8)",
+    "தரம் 9 — சாத்திரவியல் (Grade 9)",
+    "தரம் 10 — ஞானவியல் (Grade 10)",
+    "தரம் 11 — மெய்யியல் (Grade 11)",
+    "தரம் 12 — யோகவியல் (Grade 12)",
+    "இளங்கலை — கல்லூரி (UG / Shastri)",
+    "முதுகலை — பல்கலைக்கழகம் (PG / Acharya)",
+    "முனைவர் ஆய்வு (PhD / Vidyavaridhi)",
+  ];
 
   let CATALOG = null;
   let CERT_TRACKS = null;
   let BOOK_CACHE = {};
+
+  // Shelf state
   let activeSubFilter = "all";
   let searchQuery = "";
   let shelfPage = 1;
@@ -22,17 +48,28 @@
   let curStep = 1;
   let curSchPage = 0;
 
-  function loadProgress() {
-    try {
-      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"studentName":"","completed":{}}');
-    } catch {
-      return { studentName: "", completed: {} };
-    }
-  }
-  function saveProgress(p) {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(p)); } catch {}
-  }
+  // PDF Viewer state
+  let pdfBookKey = null;
+  let pdfEdition = "color"; // 'color' | 'bw'
+  let pdfNotesOpen = true;
+  let pdfExpanded = false;
 
+  // Assessment / Quiz state
+  let quizBookKey = null;
+  let quizBookData = null;
+  let quizChIdx = 0;
+  let quizSeed = 0;
+  let currentQuizPaper = null;
+  let quizSubmittedResult = null;
+
+  // Dashboard state
+  let dashShowAllBooks = false;
+  let dashToastMsg = "";
+  let dashEditingStudentId = null;
+
+  /* =====================================================================
+     UTILITIES & GOOGLE DRIVE EMBED CONVERSION
+     ===================================================================== */
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;")
@@ -41,6 +78,311 @@
       .replace(/"/g, "&quot;");
   }
 
+  function truncate(s, maxLen) {
+    const str = String(s || "").trim().replace(/\s+/g, " ");
+    if (str.length <= maxLen) return str;
+    return str.slice(0, maxLen - 1).trim() + "…";
+  }
+
+  function todayIso() {
+    return new Date().toISOString().slice(0, 10);
+  }
+
+  function formatTimestamp(ts) {
+    if (!ts) return "";
+    try {
+      const d = new Date(ts);
+      if (isNaN(d.getTime())) return String(ts).slice(0, 10);
+      return d.toLocaleString("ta-IN", { year: "numeric", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" });
+    } catch {
+      return String(ts).slice(0, 16);
+    }
+  }
+
+  function extractDriveId(url) {
+    if (!url) return "";
+    const s = String(url).trim();
+    let m = s.match(/[?&]id=([a-zA-Z0-9_-]{15,})/);
+    if (m) return m[1];
+    m = s.match(/\/file\/d\/([a-zA-Z0-9_-]{15,})/);
+    if (m) return m[1];
+    m = s.match(/\/d\/([a-zA-Z0-9_-]{15,})/);
+    if (m) return m[1];
+    if (/^[a-zA-Z0-9_-]{20,}$/.test(s)) return s;
+    return "";
+  }
+
+  function toDrivePreviewUrl(url) {
+    const id = extractDriveId(url);
+    return id ? `https://drive.google.com/file/d/${id}/preview` : "";
+  }
+
+  function toDriveDownloadUrl(url) {
+    const id = extractDriveId(url);
+    return id ? `https://drive.google.com/uc?export=download&id=${id}` : url;
+  }
+
+  function scoreToGrade(pct) {
+    if (pct >= 90) return { grade: "A+", gpa: 4.0, label: "சிறப்புத் தேர்ச்சி (Distinction)" };
+    if (pct >= 80) return { grade: "A", gpa: 3.7, label: "முதல் வகுப்பு (First Class)" };
+    if (pct >= 70) return { grade: "B+", gpa: 3.3, label: "மிக நன்று (Very Good)" };
+    if (pct >= 60) return { grade: "B", gpa: 3.0, label: "நன்று (Good)" };
+    if (pct >= 40) return { grade: "C", gpa: 2.3, label: "தேர்ச்சி (Pass)" };
+    return { grade: "R", gpa: 1.0, label: "மீள்பயிற்சி (Retry)" };
+  }
+
+  /* =====================================================================
+     MULTI-STUDENT LMS STORAGE (gkd_univ_lms_v2 + v1 auto-migration)
+     ===================================================================== */
+  function generateStudentId(existingStudents) {
+    const existing = new Set((existingStudents || []).map((s) => s.id));
+    for (let tries = 0; tries < 50; tries++) {
+      const num = 1001 + Math.floor(Math.random() * 8990);
+      const id = `GKD-2026-${num}`;
+      if (!existing.has(id)) return id;
+    }
+    return `GKD-2026-${Date.now().toString().slice(-4)}`;
+  }
+
+  function defaultGradeForPortal() {
+    if (PORTAL_MODE === "college") return "இளங்கலை — கல்லூரி (UG / Shastri)";
+    if (PORTAL_MODE === "university") return "முதுகலை — பல்கலைக்கழகம் (PG / Acharya)";
+    return "தரம் 1 — பண்பியல் (Grade 1)";
+  }
+
+  function normalizeStudent(st, existing) {
+    return {
+      id: (st && st.id && String(st.id).trim()) || generateStudentId(existing),
+      name: (st && st.name && String(st.name).trim()) || "குருகுல மாணவர்",
+      grade: (st && st.grade && String(st.grade).trim()) || defaultGradeForPortal(),
+      enrolledDate: (st && st.enrolledDate) || todayIso(),
+      completed: (st && st.completed && typeof st.completed === "object") ? st.completed : {},
+      assessments: Array.isArray(st && st.assessments) ? st.assessments : [],
+      notes: (st && st.notes && typeof st.notes === "object") ? st.notes : {},
+      teacherRemarks: (st && typeof st.teacherRemarks === "string") ? st.teacherRemarks : "",
+    };
+  }
+
+  function loadLmsState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.students) && parsed.students.length > 0) {
+          parsed.students = parsed.students.map((s) => normalizeStudent(s, parsed.students));
+          if (!parsed.students.some((s) => s.id === parsed.activeStudentId)) {
+            parsed.activeStudentId = parsed.students[0].id;
+          }
+          return parsed;
+        }
+      }
+    } catch {}
+
+    // Migrate legacy v1 progress cleanly
+    let legacyName = "";
+    let legacyCompleted = {};
+    try {
+      const leg = JSON.parse(localStorage.getItem(LEGACY_STORAGE_KEY) || "null");
+      if (leg && typeof leg === "object") {
+        legacyName = leg.studentName || "";
+        legacyCompleted = leg.completed || {};
+      }
+    } catch {}
+
+    const first = normalizeStudent({
+      id: "GKD-2026-1001",
+      name: legacyName || "குருகுல மாணவர்",
+      grade: defaultGradeForPortal(),
+      enrolledDate: todayIso(),
+      completed: legacyCompleted,
+      assessments: [],
+      notes: {},
+      teacherRemarks: "",
+    }, []);
+    const fresh = { version: 2, activeStudentId: first.id, students: [first] };
+    saveLmsState(fresh);
+    return fresh;
+  }
+
+  function saveLmsState(state) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {}
+  }
+
+  function getActiveStudent(stateOpt) {
+    const st = stateOpt || loadLmsState();
+    return st.students.find((s) => s.id === st.activeStudentId) || st.students[0];
+  }
+
+  function mutateActiveStudent(mutator) {
+    const st = loadLmsState();
+    const stu = st.students.find((s) => s.id === st.activeStudentId) || st.students[0];
+    mutator(stu, st);
+    saveLmsState(st);
+    renderActiveStudentStrip();
+    return stu;
+  }
+
+  function getBookBestAssessments(stu, bookKey) {
+    const bestByCh = {};
+    (stu.assessments || []).forEach((a) => {
+      if (String(a.bookKey) !== String(bookKey)) return;
+      const k = String(a.chapterIndex);
+      if (!bestByCh[k] || a.percentage > bestByCh[k].percentage) {
+        bestByCh[k] = a;
+      }
+    });
+    return bestByCh;
+  }
+
+  function computeStudentMetrics(stu, scopeBooks) {
+    const completedKeys = Object.keys(stu.completed || {});
+    const totalScopeLessons = scopeBooks.reduce((s, b) => s + (b.has_json ? (b.lessons || 0) : 0), 0);
+    const doneScope = scopeBooks.reduce(
+      (s, b) => s + (b.has_json ? completedKeys.filter((k) => k.startsWith(`b${b.key}:`)).length : 0),
+      0
+    );
+
+    const uniqueChBest = {};
+    (stu.assessments || []).forEach((a) => {
+      const ck = `b${a.bookKey}:c${a.chapterIndex}`;
+      if (!uniqueChBest[ck] || a.percentage > uniqueChBest[ck].percentage) {
+        uniqueChBest[ck] = a;
+      }
+    });
+    const bestList = Object.values(uniqueChBest);
+    const chaptersAssessed = bestList.length;
+    const avgQuizPct = chaptersAssessed > 0
+      ? Math.round(bestList.reduce((s, a) => s + (a.percentage || 0), 0) / chaptersAssessed)
+      : null;
+    const gradeInfo = avgQuizPct != null ? scoreToGrade(avgQuizPct) : null;
+
+    let notesBooksCount = 0;
+    let totalBookmarks = 0;
+    Object.values(stu.notes || {}).forEach((n) => {
+      if (!n) return;
+      const hasText = Boolean(n.text && n.text.trim());
+      const bms = Array.isArray(n.bookmarks) ? n.bookmarks.length : 0;
+      if (hasText || bms > 0) notesBooksCount += 1;
+      totalBookmarks += bms;
+    });
+
+    return {
+      totalScopeLessons,
+      doneScope,
+      lessonPct: totalScopeLessons > 0 ? Math.round((doneScope / totalScopeLessons) * 100) : 0,
+      chaptersAssessed,
+      totalAttempts: (stu.assessments || []).length,
+      avgQuizPct,
+      gradeInfo,
+      notesBooksCount,
+      totalBookmarks,
+    };
+  }
+
+  function renderActiveStudentStrip() {
+    const strip = document.getElementById("activeStudentStrip");
+    if (!strip) return;
+    const st = loadLmsState();
+    const stu = getActiveStudent(st);
+    const scopeBooks = CATALOG
+      ? CATALOG.books.filter((b) => PORTAL_MODE === "all" || b.portal === PORTAL_MODE)
+      : [];
+    const m = computeStudentMetrics(stu, scopeBooks);
+
+    strip.innerHTML = `
+      <div class="gkd-student-strip-left">
+        <span style="color:#fde68a;font-weight:800;">👤 மாணவர்:</span>
+        <select id="quickStudentSwitch" class="gkd-select" style="padding:4px 9px;font-size:0.8rem;" aria-label="மாணவர் மாற்று">
+          ${st.students.map((s) => `<option value="${esc(s.id)}" ${s.id === stu.id ? "selected" : ""}>${esc(s.name)} (${esc(s.id)})</option>`).join("")}
+        </select>
+        <span class="gkd-student-id-tag">${esc(stu.id)}</span>
+        <span style="color:#cbd5e1;">${esc(stu.grade)}</span>
+      </div>
+      <div class="gkd-student-strip-left">
+        <span style="color:#5eead4;font-weight:700;">✅ ${m.doneScope} பாடங்கள்</span>
+        <span style="color:#c7d2fe;font-weight:700;">📝 ${m.chaptersAssessed} தேர்வுகள்${m.avgQuizPct != null ? ` (${m.avgQuizPct}% • ${m.gradeInfo.grade})` : ""}</span>
+        <button class="gkd-btn gkd-btn-sm gkd-btn-gold" id="btnStripManage">வகுப்பு மேலாண்மை →</button>
+      </div>`;
+
+    const sw = document.getElementById("quickStudentSwitch");
+    if (sw) {
+      sw.onchange = () => {
+        const cur = loadLmsState();
+        cur.activeStudentId = sw.value;
+        saveLmsState(cur);
+        onStudentChanged();
+      };
+    }
+    const mg = document.getElementById("btnStripManage");
+    if (mg) mg.onclick = () => switchMainTab("paneProgress");
+  }
+
+  function onStudentChanged() {
+    renderActiveStudentStrip();
+    renderShelf();
+    if (curBookData) renderLesson();
+    if (pdfBookKey) renderPdfViewerPane();
+    if (quizBookData) {
+      populateQuizSelectors();
+      renderAssessmentPane();
+    }
+    const progPane = document.getElementById("paneProgress");
+    if (progPane && progPane.classList.contains("active")) {
+      renderProgressPane();
+    }
+  }
+
+  /* =====================================================================
+     BOOK JSON LOADER & TAB SWITCHER
+     ===================================================================== */
+  async function ensureBookJson(bookKey) {
+    const k = String(bookKey);
+    if (BOOK_CACHE[k]) return BOOK_CACHE[k];
+    const resp = await fetch(`${BASE}/data/books/book${k}.json`);
+    if (!resp.ok) return null;
+    BOOK_CACHE[k] = await resp.json();
+    return BOOK_CACHE[k];
+  }
+
+  function switchMainTab(tabId) {
+    document.querySelectorAll(".gkd-u-tab").forEach((el) => {
+      el.classList.toggle("active", el.dataset.tab === tabId);
+    });
+    document.querySelectorAll(".gkd-u-pane").forEach((el) => {
+      el.classList.toggle("active", el.id === tabId);
+    });
+    if (tabId === "paneProgress") renderProgressPane();
+    if (tabId === "paneCert") renderCertTracksPane();
+    if (tabId === "panePdfViewer") {
+      if (!pdfBookKey && CATALOG && CATALOG.books.length) {
+        const firstScoped = CATALOG.books.find((b) => PORTAL_MODE === "all" || b.portal === PORTAL_MODE) || CATALOG.books[0];
+        pdfBookKey = String(firstScoped.key);
+      }
+      renderPdfViewerPane();
+    }
+    if (tabId === "paneAssess") {
+      if (!quizBookKey && CATALOG) {
+        const firstReadable = CATALOG.books.find((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE))
+          || CATALOG.books.find((b) => b.has_json);
+        if (firstReadable) {
+          openChapterQuiz(firstReadable.key, 0);
+          return;
+        }
+      } else if (quizBookKey && !quizBookData) {
+        openChapterQuiz(quizBookKey, quizChIdx || 0);
+        return;
+      }
+    }
+    if (tabId === "paneReader" && curBookKey && !curBookData) {
+      openBookInReader(curBookKey, curChIdx, curLesIdx);
+    }
+  }
+
+  /* =====================================================================
+     TAB 1: BOOK SHELF (ZERO EXTERNAL PDF REDIRECTS!)
+     ===================================================================== */
   function filteredBooks() {
     if (!CATALOG) return [];
     return CATALOG.books.filter((b) => {
@@ -56,34 +398,25 @@
     });
   }
 
-  function switchMainTab(tabId) {
-    document.querySelectorAll(".gkd-u-tab").forEach((el) => {
-      el.classList.toggle("active", el.dataset.tab === tabId);
-    });
-    document.querySelectorAll(".gkd-u-pane").forEach((el) => {
-      el.classList.toggle("active", el.id === tabId);
-    });
-    if (tabId === "paneProgress") renderProgressPane();
-    if (tabId === "paneCert") renderCertTracksPane();
-  }
-
   function renderShelf() {
     const grid = document.getElementById("booksShelfGrid");
     const pager = document.getElementById("booksShelfPager");
-    if (!grid) return;
+    if (!grid || !CATALOG) return;
 
     const list = filteredBooks();
     const totalPages = Math.max(1, Math.ceil(list.length / CARDS_PER_PAGE));
     if (shelfPage > totalPages) shelfPage = totalPages;
     const slice = list.slice((shelfPage - 1) * CARDS_PER_PAGE, shelfPage * CARDS_PER_PAGE);
 
-    const prog = loadProgress();
+    const stu = getActiveStudent();
     grid.innerHTML = slice.map((b) => {
       const tierCls = b.tier === "UG" ? "ug" : (b.tier === "PG" ? "pg" : (b.tier === "PhD" ? "phd" : ""));
       const doneCount = b.has_json
-        ? Object.keys(prog.completed || {}).filter((k) => k.startsWith(`b${b.key}:`)).length
+        ? Object.keys(stu.completed || {}).filter((k) => k.startsWith(`b${b.key}:`)).length
         : 0;
       const pct = b.lessons > 0 ? Math.round((doneCount / b.lessons) * 100) : 0;
+      const bestMap = getBookBestAssessments(stu, b.key);
+      const assessedCount = Object.keys(bestMap).length;
       const covUrl = `${BASE}/assets/covers/${b.cover_thumb}`;
       return `
         <article class="gkd-book-card">
@@ -99,19 +432,25 @@
             <span>📖 ${b.chapters} இயல்கள் • ${b.lessons} பாடங்கள்</span>
             ${b.pages_color ? `<span>📄 ${b.pages_color} பக்.</span>` : ""}
             ${b.has_json ? `<span>✅ ${pct}%</span>` : ""}
+            ${assessedCount > 0 ? `<span style="color:#c7d2fe;">📝 ${assessedCount}/${b.chapters} தேர்வு</span>` : ""}
           </div>
           <div class="gkd-book-actions">
-            ${b.has_json ? `<button class="gkd-btn gkd-btn-primary" data-open-book="${esc(b.key)}">வகுப்பறையில் படிக்க →</button>` : ""}
-            ${b.pdf_color ? `<a class="gkd-btn gkd-btn-gold" href="${esc(b.pdf_color)}" target="_blank" rel="noopener">வண்ண PDF</a>` : ""}
-            ${b.pdf_bw ? `<a class="gkd-btn" href="${esc(b.pdf_bw)}" target="_blank" rel="noopener">அச்சு B&W</a>` : ""}
+            ${b.has_json ? `<button class="gkd-btn gkd-btn-primary" data-open-book="${esc(b.key)}">வகுப்பறை →</button>` : ""}
+            ${b.pdf_color ? `<button class="gkd-btn ${b.has_json ? "gkd-btn-gold" : "gkd-btn-primary"}" data-open-pdf="${esc(b.key)}" data-pdf-ed="color">📖 வண்ண PDF</button>` : ""}
+            ${b.pdf_bw ? `<button class="gkd-btn" data-open-pdf="${esc(b.key)}" data-pdf-ed="bw">🖨️ அச்சு B&amp;W</button>` : ""}
+            ${b.has_json ? `<button class="gkd-btn gkd-btn-indigo" data-open-quiz="${esc(b.key)}">📝 தேர்வு</button>` : ""}
           </div>
         </article>`;
     }).join("") || `<div class="gkd-card-block">பொருந்தும் நூல்கள் இல்லை.</div>`;
 
     grid.querySelectorAll("[data-open-book]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        openBookInReader(btn.dataset.openBook, 0, 0);
-      });
+      btn.addEventListener("click", () => openBookInReader(btn.dataset.openBook, 0, 0));
+    });
+    grid.querySelectorAll("[data-open-pdf]").forEach((btn) => {
+      btn.addEventListener("click", () => openPdfViewer(btn.dataset.openPdf, btn.dataset.pdfEd || "color"));
+    });
+    grid.querySelectorAll("[data-open-quiz]").forEach((btn) => {
+      btn.addEventListener("click", () => openChapterQuiz(btn.dataset.openQuiz, 0));
     });
 
     if (pager) {
@@ -130,6 +469,9 @@
     }
   }
 
+  /* =====================================================================
+     TAB 2: INTERACTIVE CLASSROOM READER
+     ===================================================================== */
   async function openBookInReader(bookKey, chIdx, lesIdx) {
     switchMainTab("paneReader");
     const box = document.getElementById("readerContent");
@@ -141,15 +483,12 @@
     curStep = 1;
     curSchPage = 0;
 
-    if (!BOOK_CACHE[curBookKey]) {
-      const resp = await fetch(`${BASE}/data/books/book${curBookKey}.json`);
-      if (!resp.ok) {
-        if (box) box.innerHTML = `<div class="gkd-card-block">நூலை ஏற்ற இயலவில்லை.</div>`;
-        return;
-      }
-      BOOK_CACHE[curBookKey] = await resp.json();
+    const data = await ensureBookJson(curBookKey);
+    if (!data) {
+      if (box) box.innerHTML = `<div class="gkd-card-block">நூலை ஏற்ற இயலவில்லை.</div>`;
+      return;
     }
-    curBookData = BOOK_CACHE[curBookKey];
+    curBookData = data;
     populateReaderSelectors();
     renderLesson();
   }
@@ -161,7 +500,8 @@
     if (!selBook || !selCh || !selLes || !CATALOG) return;
 
     const readable = CATALOG.books.filter((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
-    selBook.innerHTML = readable.map((b) => `<option value="${esc(b.key)}" ${String(b.key) === curBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`).join("");
+    const list = readable.some((b) => String(b.key) === curBookKey) ? readable : CATALOG.books.filter((b) => b.has_json);
+    selBook.innerHTML = list.map((b) => `<option value="${esc(b.key)}" ${String(b.key) === curBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`).join("");
     selBook.onchange = () => openBookInReader(selBook.value, 0, 0);
 
     if (!curBookData) return;
@@ -180,9 +520,9 @@
     const les = ch && ch.lessons[curLesIdx];
     if (!les) return;
 
-    const prog = loadProgress();
+    const stu = getActiveStudent();
     const lesId = `b${curBookKey}:${les.code}`;
-    const isDone = Boolean(prog.completed && prog.completed[lesId]);
+    const isDone = Boolean(stu.completed && stu.completed[lesId]);
     const catMeta = CATALOG.books.find((b) => String(b.key) === curBookKey) || {};
 
     const stepLabels = [
@@ -236,8 +576,8 @@
       stepHtml = `<div class="gkd-qa-grid">${qOrder.map(([k, lbl]) => `
         <div class="gkd-card-block" style="margin:0;">
           <h4>${lbl}</h4>
-          <p style="margin:0 0 8px;font-weight:700;color:#fff;">${esc(qs[k] || "")}</p>
-          <p style="margin:0;color:#cbd5e1;font-size:0.88rem;">${esc(ans[k] || "")}</p>
+          <p style="margin:0 0 8px;font-weight:700;color:#fff;">${esc(qs[k] || "இப்பாடத்தின் சிந்தனை வினா")}</p>
+          <p style="margin:0;color:#cbd5e1;font-size:0.88rem;">${esc(ans[k] || les.meaning || "")}</p>
         </div>`).join("")}</div>`;
     } else if (curStep === 4) {
       const d3 = les.duty_3ds || {};
@@ -248,20 +588,27 @@
           <div class="gkd-card-block" style="margin:0;border-top:3px solid #fbbf24;"><h4>03 • கண்ணியம் (Integrity)</h4><div>${esc(d3.kanniyam || "")}</div></div>
         </div>
         ${les.activity ? `<div class="gkd-card-block"><h4>செயல்வடிவப் பயிற்சி / ஆய்வுப் பணி</h4><div>${esc(les.activity)}</div></div>` : ""}
-        ${les.key_takeaway ? `<div class="gkd-card-block"><h4>★ மையக் கருத்து</h4><div style="color:#fde68a;font-weight:700;">${esc(les.key_takeaway)}</div></div>` : ""}`;
+        ${les.key_takeaway ? `<div class="gkd-card-block"><h4>★ மையக் கருத்து</h4><div style="color:#fde68a;font-weight:700;">${esc(les.key_takeaway)}</div></div>` : ""}
+        <div class="gkd-card-block" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <span>இயல் ${curChIdx + 1} பாடங்களைப் பயின்றீர்களா? உடனே இயல் தேர்வை எழுதி மதிப்பெண் பெறுங்கள்!</span>
+          <button class="gkd-btn gkd-btn-indigo" id="btnStep4Quiz">📝 இப்பகுதித் தேர்வு எழுதுக (20 மதிப்.) →</button>
+        </div>`;
     } else {
       const stParas = (les.story_paragraphs || []).map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("");
       stepHtml = `
         <div class="gkd-card-block">
           <h4>${esc(les.story_title || "துணைக் கதை & மரபு வரலாறு")}</h4>
           ${les.story_source ? `<div style="font-size:0.78rem;color:#fde68a;margin-bottom:8px;">மூலம்: ${esc(les.story_source)}</div>` : ""}
-          ${stParas || "<p>இப்பாடத்தின் முழு நூல் வடிவத்தை கீழே உள்ள PDF பதிவிறக்கத்தில் காணலாம்.</p>"}
+          ${stParas || "<p>இப்பாடத்தின் முழு நூல் வடிவத்தை கீழே உள்ள உட்பொதிக்கப்பட்ட PDF வாசிப்பியில் காணலாம்.</p>"}
           ${les.story_moral ? `<div style="margin-top:8px;color:#5eead4;font-weight:700;">★ நீதி: ${esc(les.story_moral)}</div>` : ""}
         </div>
-        <div class="gkd-card-block" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-          <span style="font-weight:700;">இந்நூலின் முழு அச்சுப் பதிப்பு:</span>
-          ${catMeta.pdf_color ? `<a class="gkd-btn gkd-btn-gold" href="${esc(catMeta.pdf_color)}" target="_blank" rel="noopener">வண்ண PDF பதிவிறக்கம்</a>` : ""}
-          ${catMeta.pdf_bw ? `<a class="gkd-btn" href="${esc(catMeta.pdf_bw)}" target="_blank" rel="noopener">கருப்பு–வெள்ளை அச்சு PDF</a>` : ""}
+        <div class="gkd-card-block" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <span style="font-weight:700;">இந்நூலை இத்தளத்திலேயே PDF வடிவில் படிக்க:</span>
+            ${catMeta.pdf_color ? `<button class="gkd-btn gkd-btn-gold" id="btnStep5PdfColor">📖 வண்ணப் பதிப்பு (Color PDF)</button>` : ""}
+            ${catMeta.pdf_bw ? `<button class="gkd-btn" id="btnStep5PdfBw">🖨️ அச்சுப் பதிப்பு (B&amp;W PDF)</button>` : ""}
+          </div>
+          <button class="gkd-btn gkd-btn-indigo" id="btnStep5Quiz">📝 இப்பகுதித் தேர்வு எழுதுக</button>
         </div>`;
     }
 
@@ -273,10 +620,12 @@
             <h2>${esc(les.title_ta)}</h2>
             <div style="font-size:0.84rem;color:#94a3b8;">${esc(les.title_en || "")}</div>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <div style="display:flex;gap:7px;flex-wrap:wrap;">
             <button class="gkd-btn ${isDone ? "gkd-btn-gold" : "gkd-btn-primary"}" id="btnToggleDone">${isDone ? "✅ நிறைவு பெற்றது" : "☐ நிறைவு எனக் குறி"}</button>
-            <button class="gkd-btn" id="btnPrevLes">← முந்தைய பாடம்</button>
-            <button class="gkd-btn" id="btnNextLes">அடுத்த பாடம் →</button>
+            <button class="gkd-btn gkd-btn-indigo" id="btnTakeChapterQuiz">📝 இப்பகுதித் தேர்வு எழுதுக</button>
+            ${catMeta.pdf_color ? `<button class="gkd-btn" id="btnHeadPdf">📄 PDF நூல்</button>` : ""}
+            <button class="gkd-btn" id="btnPrevLes">← முந்தைய</button>
+            <button class="gkd-btn" id="btnNextLes">அடுத்த →</button>
           </div>
         </div>
         <div class="gkd-step-tabs">
@@ -294,16 +643,28 @@
     if (sn) sn.onclick = () => { curSchPage += 1; renderLesson(); };
 
     document.getElementById("btnToggleDone").onclick = () => {
-      const p = loadProgress();
-      if (!p.completed) p.completed = {};
-      if (p.completed[lesId]) delete p.completed[lesId];
-      else p.completed[lesId] = new Date().toISOString().slice(0, 10);
-      saveProgress(p);
+      mutateActiveStudent((s) => {
+        if (!s.completed) s.completed = {};
+        if (s.completed[lesId]) delete s.completed[lesId];
+        else s.completed[lesId] = todayIso();
+      });
       renderLesson();
       renderShelf();
     };
     document.getElementById("btnPrevLes").onclick = () => stepLesson(-1);
     document.getElementById("btnNextLes").onclick = () => stepLesson(1);
+    document.getElementById("btnTakeChapterQuiz").onclick = () => openChapterQuiz(curBookKey, curChIdx);
+
+    const bHeadPdf = document.getElementById("btnHeadPdf");
+    if (bHeadPdf) bHeadPdf.onclick = () => openPdfViewer(curBookKey, "color");
+    const bS4Q = document.getElementById("btnStep4Quiz");
+    if (bS4Q) bS4Q.onclick = () => openChapterQuiz(curBookKey, curChIdx);
+    const bS5Q = document.getElementById("btnStep5Quiz");
+    if (bS5Q) bS5Q.onclick = () => openChapterQuiz(curBookKey, curChIdx);
+    const bS5C = document.getElementById("btnStep5PdfColor");
+    if (bS5C) bS5C.onclick = () => openPdfViewer(curBookKey, "color");
+    const bS5B = document.getElementById("btnStep5PdfBw");
+    if (bS5B) bS5B.onclick = () => openPdfViewer(curBookKey, "bw");
   }
 
   function stepLesson(delta) {
@@ -319,41 +680,1248 @@
     renderLesson();
   }
 
-  function renderProgressPane() {
-    const el = document.getElementById("progressPaneBody");
-    if (!el || !CATALOG) return;
-    const p = loadProgress();
-    const completedKeys = Object.keys(p.completed || {});
-    const scopeBooks = CATALOG.books.filter((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
-    const totalScopeLessons = scopeBooks.reduce((s, b) => s + (b.lessons || 0), 0);
-    const doneScope = scopeBooks.reduce((s, b) => s + completedKeys.filter((k) => k.startsWith(`b${b.key}:`)).length, 0);
+  /* =====================================================================
+     TAB 4: EMBEDDED IN-PAGE PDF VIEWER (#panePdfViewer)
+     ===================================================================== */
+  function openPdfViewer(bookKey, edition) {
+    pdfBookKey = String(bookKey);
+    const book = CATALOG && CATALOG.books.find((b) => String(b.key) === pdfBookKey);
+    if (book) {
+      if (edition === "bw" && book.pdf_bw) pdfEdition = "bw";
+      else if (book.pdf_color) pdfEdition = "color";
+      else if (book.pdf_bw) pdfEdition = "bw";
+    } else {
+      pdfEdition = edition || "color";
+    }
+    switchMainTab("panePdfViewer");
+    renderPdfViewerPane();
+  }
 
-    el.innerHTML = `
-      <div class="gkd-card-block" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
-        <div>
-          <h4 style="margin:0 0 6px;">மாணவர் / ஆய்வாளர் பதிவு (100% இலவசம்)</h4>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            <input id="inpStudentName" class="gkd-u-search" style="min-width:220px;" placeholder="உங்கள் பெயரை உள்ளிடுக..." value="${esc(p.studentName || "")}">
-            <button class="gkd-btn gkd-btn-primary" id="btnSaveStudent">பெயரைச் சேமி</button>
-            <button class="gkd-btn gkd-btn-gold" onclick="window.print()">சான்றிதழ் அச்சிடு</button>
+  function renderPdfViewerPane() {
+    const wrap = document.getElementById("pdfViewerBody");
+    if (!wrap || !CATALOG) return;
+
+    const book = CATALOG.books.find((b) => String(b.key) === String(pdfBookKey)) || CATALOG.books[0];
+    if (!book) return;
+    pdfBookKey = String(book.key);
+
+    if (pdfEdition === "bw" && !book.pdf_bw) pdfEdition = "color";
+    const activeUrl = pdfEdition === "bw" ? book.pdf_bw : book.pdf_color;
+    const previewUrl = toDrivePreviewUrl(activeUrl);
+    const downloadUrl = toDriveDownloadUrl(activeUrl);
+
+    const stu = getActiveStudent();
+    const noteRec = (stu.notes && stu.notes[pdfBookKey]) || { text: "", bookmarkPage: "", bookmarks: [], updatedAt: "" };
+    const bookmarks = Array.isArray(noteRec.bookmarks) ? noteRec.bookmarks : [];
+
+    // Group all 31 books by tier for clean 31-book dropdown
+    const tiers = [
+      ["Pre-School", "பாலர் நிலை (Pre-School • 3 நூல்கள்)"],
+      ["School", "பள்ளிப் பாடநூல்கள் (தரம் 1–12 • 12 நூல்கள்)"],
+      ["UG", "கல்லூரி — இளங்கலை (UG • 6 நூல்கள்)"],
+      ["PG", "பல்கலைக்கழகம் — முதுகலை (PG • 6 நூல்கள்)"],
+      ["PhD", "முனைவர் ஆய்வு (PhD • 4 நூல்கள்)"],
+    ];
+    const bookOptionsHtml = tiers.map(([tKey, tLbl]) => {
+      const grp = CATALOG.books.filter((b) => b.tier === tKey);
+      if (!grp.length) return "";
+      return `<optgroup label="${esc(tLbl)}">${grp.map((b) =>
+        `<option value="${esc(b.key)}" ${String(b.key) === pdfBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`
+      ).join("")}</optgroup>`;
+    }).join("");
+
+    wrap.innerHTML = `
+      <div class="gkd-pdf-shell ${pdfExpanded ? "gkd-pdf-expanded" : ""}" id="pdfViewerShell">
+        <div class="gkd-pdf-toolbar">
+          <div class="gkd-pdf-toolbar-group">
+            <select id="pdfBookSelect" class="gkd-select" aria-label="31 நூல்கள் தேர்வு" style="max-width:300px;">
+              ${bookOptionsHtml}
+            </select>
+            <div class="gkd-seg-group" role="group" aria-label="PDF பதிப்பு தேர்வு">
+              <button class="gkd-seg-btn ${pdfEdition === "color" ? "active" : ""}" id="btnPdfColor" ${book.pdf_color ? "" : "disabled"}>🎨 வண்ணப் பதிப்பு (Color PDF)</button>
+              <button class="gkd-seg-btn ${pdfEdition === "bw" ? "active" : ""}" id="btnPdfBw" ${book.pdf_bw ? "" : "disabled"} title="${book.pdf_bw ? "கருப்பு-வெள்ளை அச்சுப் பதிப்பு" : "இந்நூலுக்கு வண்ணப் பதிப்பு மட்டுமே உள்ளது"}">🖨️ அச்சுப் பதிப்பு (Clean B&amp;W)</button>
+            </div>
+          </div>
+          <div class="gkd-pdf-toolbar-group">
+            ${book.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnPdfToReader">வகுப்பறை →</button>` : ""}
+            <button class="gkd-btn gkd-btn-sm ${pdfNotesOpen ? "gkd-btn-gold" : ""}" id="btnTogglePdfNotes">${pdfNotesOpen ? "📝 குறிப்புகள் மறை" : "📝 குறிப்புகள் & பக்கம்"}</button>
+            <button class="gkd-btn gkd-btn-sm" id="btnPdfFullscreen">${pdfExpanded ? "✕ முழுத்திரை மூடு" : "⛶ முழுத்திரை"}</button>
+            ${downloadUrl ? `<a class="gkd-link-subtle" href="${esc(downloadUrl)}" target="_blank" rel="noopener" title="இரண்டாம் நிலைப் பதிவிறக்க இணைப்பு">⬇ பதிவிறக்கம்</a>` : ""}
           </div>
         </div>
-        <div class="gkd-u-stat"><b>${doneScope} / ${totalScopeLessons}</b><span>நிறைவு பெற்ற பாடங்கள்</span></div>
-      </div>
-      <div class="gkd-card-block" style="text-align:center;border:1.5px solid rgba(251,191,36,0.45);padding:22px;">
-        <div style="font-size:0.8rem;color:#5eead4;font-weight:700;">குரு குல தேசம் • திறந்த இணையக் கல்வி & பல்கலைக்கழகம்</div>
-        <h3 style="margin:6px 0;color:#fde68a;font-size:1.35rem;">கல்வித் தேர்ச்சிச் சான்றிதழ் (Certificate of Study)</h3>
-        <p style="margin:6px 0;color:#e2e8f0;"><b>${esc(p.studentName || "குருகுல மாணவர்")}</b> அவர்கள் இப்பாடப்பிரிவில் <b>${doneScope}</b> பாடங்களை நிறைவு செய்துள்ளார்.</p>
+
+        <div class="gkd-pdf-workspace ${pdfNotesOpen ? "" : "notes-collapsed"}" id="pdfWorkspace">
+          <div class="gkd-pdf-frame-wrap">
+            ${previewUrl
+              ? `<iframe class="gkd-pdf-iframe" id="pdfIframe" src="${esc(previewUrl)}" title="${esc(book.title_ta)} PDF" allow="autoplay; fullscreen" allowfullscreen></iframe>`
+              : `<div class="gkd-card-block" style="margin:20px;">இந்நூலுக்கான PDF இணைப்பு கிடைக்கவில்லை.</div>`}
+          </div>
+
+          <aside class="gkd-pdf-notes-panel" aria-label="தனிப்பட்ட ஆய்வுக் குறிப்புகள்">
+            <div>
+              <div style="font-size:0.74rem;color:#5eead4;font-weight:700;">👤 ${esc(stu.name)} • ${esc(book.tier_ta)}</div>
+              <h4 style="margin:3px 0 0;color:#fde68a;font-size:0.95rem;">${esc(book.title_ta)} — குறிப்புகள்</h4>
+              <div style="font-size:0.75rem;color:#94a3b8;">${book.pages_color ? `மொத்தப் பக்கங்கள்: ${book.pages_color}` : ""}</div>
+            </div>
+
+            <div style="border-top:1px solid var(--border);padding-top:10px;">
+              <div style="font-size:0.8rem;font-weight:700;color:#fff;margin-bottom:6px;">🔖 பக்க அடையாளம் (Page Bookmark)</div>
+              <div class="gkd-form-row" style="margin-bottom:6px;">
+                <input type="number" min="1" max="1500" id="inpBmPage" class="gkd-input" style="width:92px;padding:6px 9px;" placeholder="பக்கம் #" value="${esc(noteRec.bookmarkPage || "")}">
+                <input type="text" id="inpBmLabel" class="gkd-input" style="flex:1;min-width:120px;padding:6px 9px;" placeholder="குறிப்பு (எ.கா. இயல் 2)">
+              </div>
+              <button class="gkd-btn gkd-btn-sm gkd-btn-gold" id="btnAddBookmark" style="width:100%;justify-content:center;">🔖 பக்கம் அடையாளமிடு</button>
+              <div class="gkd-bm-list" id="pdfBookmarkList" style="margin-top:8px;">
+                ${bookmarks.length ? bookmarks.map((bm, idx) => `
+                  <div class="gkd-bm-chip">
+                    <span><b style="color:#fde68a;">பக். ${esc(bm.page)}</b>${bm.label ? ` — ${esc(bm.label)}` : ""}</span>
+                    <button class="gkd-btn gkd-btn-sm gkd-btn-danger" data-del-bm="${idx}" style="padding:2px 6px;">✕</button>
+                  </div>`).join("") : `<div style="font-size:0.76rem;color:#94a3b8;">இன்னும் பக்க அடையாளங்கள் சேர்க்கப்படவில்லை.</div>`}
+              </div>
+            </div>
+
+            <div style="border-top:1px solid var(--border);padding-top:10px;display:flex;flex-direction:column;gap:6px;flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-size:0.8rem;font-weight:700;color:#fff;">📝 தனிப்பட்ட ஆய்வுக் குறிப்புகள்</span>
+                <span id="pdfNoteSavedTag" style="font-size:0.72rem;color:#5eead4;">${noteRec.updatedAt ? `சேமிக்கப்பட்டது` : ""}</span>
+              </div>
+              <textarea id="txtPdfNotes" class="gkd-textarea" rows="9" placeholder="இந்நூலில் நீங்கள் கற்ற முக்கியக் கருத்துகள், வினாக்கள், சுலோக மேற்கோள்களை இங்கே எழுதிச் சேமிக்கலாம்...">${esc(noteRec.text || "")}</textarea>
+              <button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnSavePdfNote" style="justify-content:center;">💾 குறிப்புகளைச் சேமி</button>
+            </div>
+          </aside>
+        </div>
       </div>`;
-    document.getElementById("btnSaveStudent").onclick = () => {
-      const val = document.getElementById("inpStudentName").value.trim();
-      const pr = loadProgress();
-      pr.studentName = val;
-      saveProgress(pr);
-      renderProgressPane();
+
+    const sel = document.getElementById("pdfBookSelect");
+    if (sel) sel.onchange = () => openPdfViewer(sel.value, pdfEdition);
+
+    const bCol = document.getElementById("btnPdfColor");
+    if (bCol) bCol.onclick = () => { if (book.pdf_color) { pdfEdition = "color"; renderPdfViewerPane(); } };
+    const bBw = document.getElementById("btnPdfBw");
+    if (bBw) bBw.onclick = () => { if (book.pdf_bw) { pdfEdition = "bw"; renderPdfViewerPane(); } };
+
+    const bReader = document.getElementById("btnPdfToReader");
+    if (bReader) bReader.onclick = () => openBookInReader(book.key, 0, 0);
+
+    const bNotes = document.getElementById("btnTogglePdfNotes");
+    if (bNotes) {
+      bNotes.onclick = () => {
+        pdfNotesOpen = !pdfNotesOpen;
+        const ws = document.getElementById("pdfWorkspace");
+        if (ws) ws.classList.toggle("notes-collapsed", !pdfNotesOpen);
+        bNotes.textContent = pdfNotesOpen ? "📝 குறிப்புகள் மறை" : "📝 குறிப்புகள் & பக்கம்";
+        bNotes.classList.toggle("gkd-btn-gold", pdfNotesOpen);
+      };
+    }
+
+    const bFs = document.getElementById("btnPdfFullscreen");
+    if (bFs) {
+      bFs.onclick = () => {
+        const shell = document.getElementById("pdfViewerShell");
+        if (!shell) return;
+        if (document.fullscreenElement) {
+          document.exitFullscreen().catch(() => {});
+          pdfExpanded = false;
+          shell.classList.remove("gkd-pdf-expanded");
+          bFs.textContent = "⛶ முழுத்திரை";
+        } else if (!pdfExpanded && shell.requestFullscreen) {
+          shell.requestFullscreen().catch(() => {
+            pdfExpanded = true;
+            shell.classList.add("gkd-pdf-expanded");
+            bFs.textContent = "✕ முழுத்திரை மூடு";
+          });
+        } else {
+          pdfExpanded = !pdfExpanded;
+          shell.classList.toggle("gkd-pdf-expanded", pdfExpanded);
+          bFs.textContent = pdfExpanded ? "✕ முழுத்திரை மூடு" : "⛶ முழுத்திரை";
+        }
+      };
+    }
+
+    const saveCurrentNotes = () => {
+      const txt = (document.getElementById("txtPdfNotes") || {}).value || "";
+      const pg = (document.getElementById("inpBmPage") || {}).value || "";
+      mutateActiveStudent((s) => {
+        if (!s.notes) s.notes = {};
+        const prev = s.notes[pdfBookKey] || { bookmarks: [] };
+        s.notes[pdfBookKey] = {
+          text: txt,
+          bookmarkPage: pg,
+          bookmarks: Array.isArray(prev.bookmarks) ? prev.bookmarks : [],
+          updatedAt: new Date().toISOString(),
+        };
+      });
+      const tag = document.getElementById("pdfNoteSavedTag");
+      if (tag) tag.textContent = "✓ சேமிக்கப்பட்டது (" + new Date().toLocaleTimeString("ta-IN", { hour: "2-digit", minute: "2-digit" }) + ")";
+    };
+
+    let noteTimer = null;
+    const txtEl = document.getElementById("txtPdfNotes");
+    if (txtEl) {
+      txtEl.addEventListener("input", () => {
+        clearTimeout(noteTimer);
+        noteTimer = setTimeout(saveCurrentNotes, 550);
+      });
+    }
+    const btnSaveN = document.getElementById("btnSavePdfNote");
+    if (btnSaveN) btnSaveN.onclick = saveCurrentNotes;
+
+    const btnBm = document.getElementById("btnAddBookmark");
+    if (btnBm) {
+      btnBm.onclick = () => {
+        const pgVal = (document.getElementById("inpBmPage") || {}).value.trim();
+        const lblVal = (document.getElementById("inpBmLabel") || {}).value.trim();
+        if (!pgVal) return;
+        mutateActiveStudent((s) => {
+          if (!s.notes) s.notes = {};
+          const prev = s.notes[pdfBookKey] || { text: (txtEl && txtEl.value) || "", bookmarks: [] };
+          const list = Array.isArray(prev.bookmarks) ? prev.bookmarks.slice() : [];
+          list.unshift({ page: pgVal, label: lblVal, date: todayIso() });
+          s.notes[pdfBookKey] = {
+            text: (txtEl && txtEl.value) || prev.text || "",
+            bookmarkPage: pgVal,
+            bookmarks: list.slice(0, 25),
+            updatedAt: new Date().toISOString(),
+          };
+        });
+        renderPdfViewerPane();
+      };
+    }
+
+    wrap.querySelectorAll("[data-del-bm]").forEach((btn) => {
+      btn.onclick = () => {
+        const idx = Number(btn.dataset.delBm);
+        mutateActiveStudent((s) => {
+          if (s.notes && s.notes[pdfBookKey] && Array.isArray(s.notes[pdfBookKey].bookmarks)) {
+            s.notes[pdfBookKey].bookmarks.splice(idx, 1);
+            s.notes[pdfBookKey].updatedAt = new Date().toISOString();
+          }
+        });
+        renderPdfViewerPane();
+      };
+    });
+  }
+
+  /* =====================================================================
+     TAB 3: COMPLETE INTERACTIVE ASSESSMENT & QUIZ ENGINE (#paneAssess)
+     ===================================================================== */
+  function seededShuffle(arr, seed) {
+    const out = arr.slice();
+    let s = (seed + 1) * 9301 + 49297;
+    for (let i = out.length - 1; i > 0; i--) {
+      s = (s * 9301 + 49297) % 233280;
+      const j = Math.floor((s / 233280) * (i + 1));
+      const tmp = out[i];
+      out[i] = out[j];
+      out[j] = tmp;
+    }
+    return out;
+  }
+
+  function lessonVerse(les) {
+    return ((les.sacred_text_study && les.sacred_text_study.stanzas_ta) || les.verse_ta || "").trim();
+  }
+
+  function lessonSource(les) {
+    return (les.source || (les.sacred_text_study && les.sacred_text_study.tradition_ta) || "").trim();
+  }
+
+  function buildUniqueOptions(correctText, candidatePool, seed) {
+    const norm = (x) => String(x || "").trim().replace(/\s+/g, " ");
+    const target = truncate(norm(correctText), 210);
+    const seen = new Set([target.toLowerCase()]);
+    const distractors = [];
+    for (const c of seededShuffle(candidatePool, seed)) {
+      const t = truncate(norm(c), 210);
+      if (!t || seen.has(t.toLowerCase())) continue;
+      seen.add(t.toLowerCase());
+      distractors.push(t);
+      if (distractors.length >= 3) break;
+    }
+    if (distractors.length < 3) return null;
+    const all = seededShuffle([
+      { text: target, isCorrect: true },
+      ...distractors.map((d) => ({ text: d, isCorrect: false })),
+    ], seed + 7);
+    const correctIndex = all.findIndex((o) => o.isCorrect);
+    return { options: all.map((o) => o.text), correctIndex };
+  }
+
+  function buildChapterAssessment(bookData, chIdx, seedOffset) {
+    const ch = bookData.chapters[chIdx];
+    const lessons = (ch && ch.lessons) ? ch.lessons : [];
+    const allBookLessons = bookData.chapters.reduce((acc, c) => acc.concat(c.lessons || []), []);
+    const baseSeed = (Number(bookData.grade || bookData.book_num || 1) * 31) + (chIdx * 17) + (seedOffset * 53);
+
+    const ordered = seededShuffle(lessons, baseSeed);
+    const pickLes = (i) => ordered[i % ordered.length];
+
+    const chapterMeanings = lessons.map((l) => l.meaning).filter(Boolean);
+    const bookMeanings = allBookLessons.map((l) => l.meaning).filter(Boolean);
+    const chapterTitles = lessons.map((l) => `${l.code} • ${l.title_ta}`);
+    const chapterSources = lessons.map(lessonSource).filter(Boolean);
+    const bookSources = allBookLessons.map(lessonSource).filter(Boolean);
+
+    const mcqs = [];
+
+    // Q1: verse_ta -> meaning
+    {
+      const les = pickLes(0);
+      const opts = buildUniqueOptions(les.meaning, chapterMeanings.concat(bookMeanings), baseSeed + 1);
+      if (opts) {
+        mcqs.push({
+          id: "q1",
+          typeLabel: "திருவாக்கு → பொருள்",
+          prompt: "கீழ்க்காணும் திருவாக்கு / மூலப்பாடலின் சரியான பொருள் எது?",
+          quote: truncate(lessonVerse(les), 240),
+          options: opts.options,
+          correctIndex: opts.correctIndex,
+          explain: `பாடம் ${les.code} (${les.title_ta}) • மூலம்: ${lessonSource(les) || "பாடநூல்"} — பொருள்: ${les.meaning}`,
+        });
+      }
+    }
+
+    // Q2: meaning -> title_ta
+    {
+      const les = pickLes(1);
+      const opts = buildUniqueOptions(`${les.code} • ${les.title_ta}`, chapterTitles, baseSeed + 2);
+      if (opts) {
+        mcqs.push({
+          id: "q2",
+          typeLabel: "பொருள் → பாடம்",
+          prompt: "கீழ்க்காணும் அறக்கருத்தை உணர்த்தும் பாடம் எது?",
+          quote: truncate(les.meaning || les.key_takeaway, 230),
+          options: opts.options,
+          correctIndex: opts.correctIndex,
+          explain: `இது பாடம் ${les.code} — "${les.title_ta}" பாடத்தின் மையப் பொருள் ஆகும்.`,
+        });
+      }
+    }
+
+    // Q3: title_ta + verse_ta -> source (fallback to verse_ta -> meaning if <4 distinct sources)
+    {
+      const les = pickLes(2);
+      const src = lessonSource(les);
+      let opts = src ? buildUniqueOptions(src, chapterSources.concat(bookSources), baseSeed + 3) : null;
+      if (opts) {
+        mcqs.push({
+          id: "q3",
+          typeLabel: "பாடம் → மூல நூல்",
+          prompt: `"${les.title_ta}" (பாடம் ${les.code}) பாடத்தில் இடம்பெறும் திருவாக்கின் மூல நூல் எது?`,
+          quote: truncate(lessonVerse(les), 200),
+          options: opts.options,
+          correctIndex: opts.correctIndex,
+          explain: `பாடம் ${les.code} (${les.title_ta}) திருவாக்கின் மூலம்: ${src}.`,
+        });
+      } else {
+        const fbOpts = buildUniqueOptions(les.meaning, chapterMeanings.concat(bookMeanings), baseSeed + 13);
+        if (fbOpts) {
+          mcqs.push({
+            id: "q3",
+            typeLabel: "திருவாக்கு → பொருள்",
+            prompt: `"${les.title_ta}" பாடத்தின் திருவாக்கு உணர்த்தும் பொருள் எது?`,
+            quote: truncate(lessonVerse(les), 220),
+            options: fbOpts.options,
+            correctIndex: fbOpts.correctIndex,
+            explain: `பாடம் ${les.code} (${les.title_ta}) — பொருள்: ${les.meaning}`,
+          });
+        }
+      }
+    }
+
+    // Helper for Q4 & Q5: questions <-> question_answers with fallback to 3D / takeaway
+    const qaKeysPrimary = ["what", "why", "who", "how", "when", "where", "while"];
+    const allChapterAnswers = [];
+    lessons.forEach((l) => {
+      if (l.question_answers) {
+        qaKeysPrimary.forEach((k) => { if (l.question_answers[k]) allChapterAnswers.push(l.question_answers[k]); });
+      }
+    });
+    const allChapterKadamai = lessons.map((l) => l.duty_3ds && l.duty_3ds.kadamai).filter(Boolean);
+    const allChapterTakeaways = lessons.map((l) => l.key_takeaway || l.meaning).filter(Boolean);
+
+    function addQaOr3dQuestion(id, lesIdxOffset, preferredKeys, seedAdd) {
+      const les = pickLes(lesIdxOffset);
+      if (les.questions && les.question_answers) {
+        for (const k of preferredKeys) {
+          const q = les.questions[k];
+          const a = les.question_answers[k];
+          if (q && a) {
+            const opts = buildUniqueOptions(a, allChapterAnswers.concat(chapterMeanings), baseSeed + seedAdd);
+            if (opts) {
+              mcqs.push({
+                id,
+                typeLabel: "வினா → விடை",
+                prompt: `${q} (${les.code} • ${les.title_ta})`,
+                quote: "",
+                options: opts.options,
+                correctIndex: opts.correctIndex,
+                explain: `பாடம் ${les.code} (${les.title_ta}) — சரியான விடை: ${a}`,
+              });
+              return;
+            }
+          }
+        }
+      }
+      // Fallback: title_ta -> 3D kadamai or key_takeaway
+      const kadamai = les.duty_3ds && les.duty_3ds.kadamai;
+      const ansText = kadamai || les.key_takeaway || les.meaning;
+      const pool = kadamai ? allChapterKadamai.concat(allChapterTakeaways) : allChapterTakeaways.concat(bookMeanings);
+      const opts = buildUniqueOptions(ansText, pool, baseSeed + seedAdd + 11);
+      if (opts) {
+        mcqs.push({
+          id,
+          typeLabel: kadamai ? "3D கடமை → பாடம்" : "மையக் கருத்து",
+          prompt: kadamai
+            ? `"${les.title_ta}" (பாடம் ${les.code}) உணர்த்தும் நடைமுறைக் 'கடமை (Duty)' எது?`
+            : `"${les.title_ta}" (பாடம் ${les.code}) பாடத்தின் மையக் கருத்து எது?`,
+          quote: "",
+          options: opts.options,
+          correctIndex: opts.correctIndex,
+          explain: `பாடம் ${les.code} (${les.title_ta}) — ${ansText}`,
+        });
+      }
+    }
+
+    addQaOr3dQuestion("q4", 3, ["why", "what", "who", "how"], 4);
+    addQaOr3dQuestion("q5", 4, ["how", "when", "while", "where", "what"], 5);
+
+    // Part B: 2 Written Reflection Prompts (2 x 5 = 10 marks)
+    const p1Les = pickLes(5 % ordered.length);
+    const inquiryQ =
+      (p1Les.questions && (p1Les.questions.why || p1Les.questions.how)) ||
+      `"${p1Les.title_ta}" என்ற பாடம் ஏன் நம் அன்றாட வாழ்விற்கு அவசியமானது? இதை எவ்வாறு கடைப்பிடிக்கலாம்?`;
+
+    const p2Les = pickLes(0);
+    const d3Sample = p2Les.duty_3ds || {};
+
+    return {
+      bookKey: String(quizBookKey),
+      bookTitle: bookData.title_ta,
+      chapterIndex: chIdx,
+      chapterTitle: ch.title_ta,
+      mcqs,
+      partB: [
+        {
+          id: "pb1",
+          title: "பகுதி ஆ — வினா 1: சுய விசாரணை (Why / How Reflection • 5 மதிப்பெண்கள்)",
+          prompt: `${inquiryQ}\n(குறிப்பு: பாடம் ${p1Les.code} — "${p1Les.title_ta}" அடிப்படையில் உங்கள் சொந்த சிந்தனையுடன் 3–5 வரிகளில் எழுதுக.)`,
+          hint: (p1Les.question_answers && (p1Les.question_answers.why || p1Les.question_answers.how)) || p1Les.meaning || "",
+          rubric: [
+            { label: "பாடத்தின் மூலக்கருத்தைத் தெளிவாக விளக்கினேன்", marks: 2 },
+            { label: "ஏன் / எப்படி என்ற காரணத்தை ஆழமாகச் சிந்தித்து எழுதினேன்", marks: 2 },
+            { label: "வாழ்வியல் எடுத்துக்காட்டு அல்லது திருவாக்கு குறிப்பிட்டேன்", marks: 1 },
+          ],
+        },
+        {
+          id: "pb2",
+          title: "பகுதி ஆ — வினா 2: 3D அறவாழ்வுப் பயிற்சி (கடமை • கட்டுப்பாடு • கண்ணியம் • 5 மதிப்பெண்கள்)",
+          prompt: `"இயல் ${chIdx + 1}: ${ch.title_ta}" பாடத்திலிருந்து நீங்கள் உங்கள் குடும்பம், கல்வி அல்லது சமூக வாழ்வில் நடைமுறைப்படுத்தப் போகும் கடமை (Duty), கட்டுப்பாடு (Discipline), கண்ணியம் (Integrity) ஆகிய மூன்றையும் எழுதுக.`,
+          hint: `கடமை: ${d3Sample.kadamai || "-"} | கட்டுப்பாடு: ${d3Sample.kattuppadu || "-"} | கண்ணியம்: ${d3Sample.kanniyam || "-"}`,
+          rubric: [
+            { label: "கடமை (Duty) — தெளிவான செயல் திட்டம் எழுதினேன்", marks: 2 },
+            { label: "கட்டுப்பாடு (Discipline) — தவிர்க்க வேண்டிய/கடைப்பிடிக்க வேண்டிய ஒழுக்கம் எழுதினேன்", marks: 2 },
+            { label: "கண்ணியம் (Integrity) — உயர்ந்த பண்பு உறுதியை வெளிப்படுத்தினேன்", marks: 1 },
+          ],
+        },
+      ],
     };
   }
 
+  async function openChapterQuiz(bookKey, chIdx) {
+    switchMainTab("paneAssess");
+    const box = document.getElementById("assessContent");
+    if (box) box.innerHTML = `<div class="gkd-card-block">இயல் வினாத்தாள் உருவாக்கப்படுகிறது...</div>`;
+
+    quizBookKey = String(bookKey);
+    quizChIdx = chIdx || 0;
+    quizSubmittedResult = null;
+
+    const data = await ensureBookJson(quizBookKey);
+    if (!data) {
+      if (box) box.innerHTML = `<div class="gkd-card-block">இந்நூலின் தேர்வுத் தரவை ஏற்ற இயலவில்லை.</div>`;
+      return;
+    }
+    quizBookData = data;
+    currentQuizPaper = buildChapterAssessment(quizBookData, quizChIdx, quizSeed);
+    populateQuizSelectors();
+    renderAssessmentPane();
+  }
+
+  function populateQuizSelectors() {
+    const selB = document.getElementById("quizBookSelect");
+    const selC = document.getElementById("quizChapterSelect");
+    if (!selB || !selC || !CATALOG) return;
+
+    const readable = CATALOG.books.filter((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
+    const list = readable.some((b) => String(b.key) === quizBookKey) ? readable : CATALOG.books.filter((b) => b.has_json);
+    selB.innerHTML = list.map((b) =>
+      `<option value="${esc(b.key)}" ${String(b.key) === quizBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`
+    ).join("");
+    selB.onchange = () => { quizSeed = 0; openChapterQuiz(selB.value, 0); };
+
+    if (!quizBookData) return;
+    const stu = getActiveStudent();
+    const bestMap = getBookBestAssessments(stu, quizBookKey);
+    selC.innerHTML = quizBookData.chapters.map((c, i) => {
+      const best = bestMap[String(i)];
+      const tag = best ? ` ✓ [${best.grade} • ${best.totalScore}/${best.maxScore}]` : "";
+      return `<option value="${i}" ${i === quizChIdx ? "selected" : ""}>இயல் ${i + 1}: ${esc(c.title_ta)}${tag}</option>`;
+    }).join("");
+    selC.onchange = () => { quizSeed = 0; openChapterQuiz(quizBookKey, Number(selC.value)); };
+  }
+
+  function renderAssessmentPane() {
+    const box = document.getElementById("assessContent");
+    if (!box || !currentQuizPaper) return;
+
+    const p = currentQuizPaper;
+    const stu = getActiveStudent();
+    const res = quizSubmittedResult;
+    const pastAttempts = (stu.assessments || [])
+      .filter((a) => String(a.bookKey) === String(p.bookKey) && Number(a.chapterIndex) === Number(p.chapterIndex))
+      .slice()
+      .reverse();
+
+    let resultBannerHtml = "";
+    if (res) {
+      resultBannerHtml = `
+        <div class="gkd-score-banner">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <div class="gkd-grade-circle">${esc(res.grade)}</div>
+            <div>
+              <div style="font-size:0.78rem;color:#5eead4;font-weight:700;">தேர்வு மதிப்பீடு சேமிக்கப்பட்டது • ${esc(stu.name)} (${esc(stu.id)})</div>
+              <h3 style="margin:2px 0;color:#fff;font-size:1.2rem;">மொத்த மதிப்பெண்: ${res.totalScore} / ${res.maxScore} (${res.percentage}%)</h3>
+              <div style="font-size:0.84rem;color:#cbd5e1;">
+                பகுதி அ (MCQ): <b>${res.partAScore} / 10</b> • பகுதி ஆ (எழுத்துப் பயிற்சி): <b>${res.partBScore} / 10</b> • நிலை: <b style="color:#fde68a;">${esc(res.gradeLabel)}</b>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="gkd-btn gkd-btn-indigo" id="btnRetakeQuiz">🔄 மீண்டும் தேர்வு எழுதுக</button>
+            <button class="gkd-btn gkd-btn-gold" id="btnViewReportFromQuiz">📊 தேர்ச்சி அறிக்கை →</button>
+          </div>
+        </div>`;
+    }
+
+    const partAHtml = p.mcqs.map((q, qi) => {
+      const review = res && res.mcqReview ? res.mcqReview[qi] : null;
+      return `
+        <div class="gkd-mcq-card" data-mcq-idx="${qi}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+            <span class="gkd-book-badge ug" style="margin:0;">வினா ${qi + 1} • ${esc(q.typeLabel)}</span>
+            <span style="font-size:0.76rem;color:#fde68a;font-weight:700;">2 மதிப்பெண்கள்</span>
+          </div>
+          <div class="gkd-mcq-qtext">${esc(q.prompt)}</div>
+          ${q.quote ? `<div class="gkd-mcq-quote">${esc(q.quote)}</div>` : ""}
+          <div class="gkd-mcq-options">
+            ${q.options.map((opt, oi) => {
+              let cls = "";
+              let checked = "";
+              if (review) {
+                if (oi === review.chosenIndex) checked = "checked";
+                if (oi === q.correctIndex) cls = "correct";
+                else if (oi === review.chosenIndex && !review.isCorrect) cls = "wrong";
+              }
+              return `
+                <label class="gkd-mcq-opt ${cls}">
+                  <input type="radio" name="mcq_${qi}" value="${oi}" ${checked} ${res ? "disabled" : ""}>
+                  <span><b>${String.fromCharCode(65 + oi)}.</b> ${esc(opt)}</span>
+                </label>`;
+            }).join("")}
+          </div>
+          ${review ? `
+            <div class="gkd-mcq-explain ${review.isCorrect ? "" : "wrong"}">
+              <b>${review.isCorrect ? "✔ சரியான விடை! (+2 மதிப்பெண்கள்)" : "✘ தவறான விடை (0 மதிப்பெண்கள்)"}</b><br>
+              ${esc(q.explain)}
+            </div>` : ""}
+        </div>`;
+    }).join("");
+
+    const partBHtml = p.partB.map((pb, pi) => {
+      const savedAns = res && res.writtenPartB ? (pi === 0 ? res.writtenPartB.q1Answer : res.writtenPartB.q2Answer) : "";
+      const savedSc = res && res.writtenPartB ? (pi === 0 ? res.writtenPartB.q1Score : res.writtenPartB.q2Score) : null;
+      return `
+        <div class="gkd-mcq-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <span class="gkd-book-badge pg" style="margin:0;">${esc(pb.title)}</span>
+            ${savedSc != null ? `<span class="gkd-toast">மதிப்பெண்: ${savedSc} / 5</span>` : `<span style="font-size:0.76rem;color:#fde68a;font-weight:700;">5 மதிப்பெண்கள்</span>`}
+          </div>
+          <div class="gkd-mcq-qtext">${esc(pb.prompt)}</div>
+          <textarea id="txtPartB_${pi}" class="gkd-textarea" rows="4" ${res ? "readonly" : ""} placeholder="உங்கள் சுய சிந்தனை / அறவாழ்வுப் பயிற்சி விடையை இங்கே எழுதுக...">${esc(savedAns)}</textarea>
+          <details style="margin-top:8px;font-size:0.8rem;color:#94a3b8;">
+            <summary style="cursor:pointer;color:#5eead4;font-weight:700;">💡 பாட வழிகாட்டிக் குறிப்பைக் காண்க (Hint)</summary>
+            <div style="margin-top:6px;padding:8px 10px;background:rgba(15,31,52,0.7);border-radius:8px;color:#cbd5e1;">${esc(pb.hint)}</div>
+          </details>
+          <div class="gkd-rubric-list">
+            <div style="font-size:0.76rem;color:#fde68a;font-weight:700;">சுய மதிப்பீடு / ஆசிரியர் மதிப்பீட்டு அளவுகோல் (Rubric — மொத்தம் 5 மதிப்.):</div>
+            ${pb.rubric.map((r, ri) => `
+              <label class="gkd-rubric-item">
+                <input type="checkbox" class="pb-rubric-${pi}" data-marks="${r.marks}" ${res ? "disabled" : ""}>
+                <span>${esc(r.label)} <b>(+${r.marks})</b></span>
+              </label>`).join("")}
+            <div class="gkd-form-row" style="margin-top:4px;font-size:0.78rem;color:#94a3b8;">
+              <label for="teacherOverride_${pi}">ஆசிரியர் நேரடி மதிப்பெண் (விருப்பத் தேர்வு):</label>
+              <select id="teacherOverride_${pi}" class="gkd-select" style="padding:3px 8px;font-size:0.78rem;" ${res ? "disabled" : ""}>
+                <option value="auto">சுய மதிப்பீடு (Rubric) பயன்படுத்து</option>
+                <option value="5">5 / 5 (மிகச் சிறப்பு)</option>
+                <option value="4">4 / 5 (நன்று)</option>
+                <option value="3">3 / 5 (திருப்தி)</option>
+                <option value="2">2 / 5 (மேம்படுத்தலாம்)</option>
+                <option value="1">1 / 5 (தொடக்க முயற்சி)</option>
+                <option value="0">0 / 5</option>
+              </select>
+            </div>
+          </div>
+        </div>`;
+    }).join("");
+
+    const historyHtml = pastAttempts.length ? `
+      <div class="gkd-card-block" style="margin-top:16px;">
+        <h4>📜 இவ்வியலின் கடந்த தேர்வுப் பதிவுகள் (${pastAttempts.length})</h4>
+        <div style="overflow-x:auto;">
+          <table class="gkd-cert-table">
+            <thead>
+              <tr><th>தேதி &amp; நேரம்</th><th>பகுதி அ (MCQ)</th><th>பகுதி ஆ (எழுத்து)</th><th>மொத்தம்</th><th>தரம்</th><th>ஆசிரியர் மதிப்பாய்வு</th></tr>
+            </thead>
+            <tbody>
+              ${pastAttempts.map((a) => `
+                <tr>
+                  <td>${esc(formatTimestamp(a.timestamp))}</td>
+                  <td>${a.partAScore} / 10</td>
+                  <td>${a.partBScore} / 10</td>
+                  <td><b>${a.totalScore} / ${a.maxScore} (${a.percentage}%)</b></td>
+                  <td><span class="gkd-status-pill">${esc(a.grade)}</span></td>
+                  <td>
+                    <details>
+                      <summary style="cursor:pointer;color:#5eead4;font-size:0.78rem;">விடை காண்க / திருத்து</summary>
+                      <div style="margin-top:6px;font-size:0.78rem;color:#cbd5e1;max-width:340px;">
+                        <div><b>வினா 1 (${a.writtenPartB ? a.writtenPartB.q1Score : 0}/5):</b> ${esc((a.writtenPartB && a.writtenPartB.q1Answer) || "(எழுதப்படவில்லை)")}</div>
+                        <div style="margin-top:4px;"><b>வினா 2 (${a.writtenPartB ? a.writtenPartB.q2Score : 0}/5):</b> ${esc((a.writtenPartB && a.writtenPartB.q2Answer) || "(எழுதப்படவில்லை)")}</div>
+                        <div class="gkd-form-row" style="margin-top:6px;">
+                          <label>ஆசிரியர் Part B:</label>
+                          <input type="number" min="0" max="10" value="${a.partBScore}" data-edit-attempt-score="${esc(a.id)}" class="gkd-input" style="width:66px;padding:3px 6px;font-size:0.78rem;">
+                          <button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-save-attempt-score="${esc(a.id)}">புதுப்பி</button>
+                        </div>
+                      </div>
+                    </details>
+                  </td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+      </div>` : "";
+
+    box.innerHTML = `
+      <div class="gkd-quiz-shell">
+        <div class="gkd-lesson-head">
+          <div>
+            <div style="font-size:0.78rem;color:#5eead4;font-weight:700;">${esc(p.bookTitle)} • இயல் ${p.chapterIndex + 1} மதிப்பீட்டுத் தேர்வு</div>
+            <h2>${esc(p.chapterTitle)}</h2>
+            <div style="font-size:0.82rem;color:#94a3b8;">மொத்த மதிப்பெண்கள்: 20 (பகுதி அ: 5×2 = 10 • பகுதி ஆ: 2×5 = 10) • மாணவர்: <b style="color:#fde68a;">${esc(stu.name)}</b></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="gkd-btn" id="btnQuizBackReader">← வகுப்பறைக்குத் திரும்பு</button>
+          </div>
+        </div>
+
+        ${resultBannerHtml}
+
+        <div class="gkd-quiz-section-title">
+          <h3>பகுதி அ — பல்தேர்வு வினாக்கள் (Auto-Graded MCQs • 5 × 2 = 10 மதிப்பெண்கள்)</h3>
+        </div>
+        ${partAHtml}
+
+        <div class="gkd-quiz-section-title">
+          <h3>பகுதி ஆ — சுய விசாரணை &amp; 3D அறவாழ்வு எழுத்துப் பயிற்சி (2 × 5 = 10 மதிப்பெண்கள்)</h3>
+        </div>
+        ${partBHtml}
+
+        ${!res ? `
+          <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;flex-wrap:wrap;">
+            <button class="gkd-btn gkd-btn-primary" id="btnSubmitQuiz" style="padding:10px 22px;font-size:0.9rem;">✅ தேர்வைச் சமர்ப்பி &amp; மதிப்பீடு காண்க</button>
+          </div>` : ""}
+
+        ${historyHtml}
+      </div>`;
+
+    // Selection highlight on radio click
+    box.querySelectorAll(".gkd-mcq-opt input[type='radio']").forEach((inp) => {
+      inp.addEventListener("change", () => {
+        const card = inp.closest(".gkd-mcq-card");
+        if (!card) return;
+        card.querySelectorAll(".gkd-mcq-opt").forEach((l) => l.classList.remove("selected"));
+        const lbl = inp.closest(".gkd-mcq-opt");
+        if (lbl) lbl.classList.add("selected");
+      });
+    });
+
+    const bBack = document.getElementById("btnQuizBackReader");
+    if (bBack) bBack.onclick = () => openBookInReader(p.bookKey, p.chapterIndex, 0);
+
+    const bSubmit = document.getElementById("btnSubmitQuiz");
+    if (bSubmit) bSubmit.onclick = gradeAndSaveCurrentQuiz;
+
+    const bRetake = document.getElementById("btnRetakeQuiz");
+    if (bRetake) {
+      bRetake.onclick = () => {
+        quizSeed += 1;
+        quizSubmittedResult = null;
+        currentQuizPaper = buildChapterAssessment(quizBookData, quizChIdx, quizSeed);
+        renderAssessmentPane();
+      };
+    }
+
+    const bRep = document.getElementById("btnViewReportFromQuiz");
+    if (bRep) bRep.onclick = () => switchMainTab("paneProgress");
+
+    box.querySelectorAll("[data-save-attempt-score]").forEach((btn) => {
+      btn.onclick = () => {
+        const aid = btn.dataset.saveAttemptScore;
+        const inp = box.querySelector(`[data-edit-attempt-score="${aid}"]`);
+        if (!inp) return;
+        const newPb = Math.max(0, Math.min(10, Number(inp.value) || 0));
+        mutateActiveStudent((s) => {
+          const att = (s.assessments || []).find((x) => x.id === aid);
+          if (att) {
+            att.partBScore = newPb;
+            att.totalScore = att.partAScore + newPb;
+            att.percentage = Math.round((att.totalScore / att.maxScore) * 100);
+            const gi = scoreToGrade(att.percentage);
+            att.grade = gi.grade;
+            att.gradeLabel = gi.label;
+          }
+        });
+        populateQuizSelectors();
+        renderAssessmentPane();
+        renderShelf();
+      };
+    });
+  }
+
+  function gradeAndSaveCurrentQuiz() {
+    if (!currentQuizPaper) return;
+    const p = currentQuizPaper;
+
+    // Grade Part A
+    let partAScore = 0;
+    const mcqReview = p.mcqs.map((q, qi) => {
+      const checked = document.querySelector(`input[name="mcq_${qi}"]:checked`);
+      const chosenIndex = checked ? Number(checked.value) : -1;
+      const isCorrect = chosenIndex === q.correctIndex;
+      if (isCorrect) partAScore += 2;
+      return { chosenIndex, correctIndex: q.correctIndex, isCorrect };
+    });
+
+    // Grade Part B
+    const partBScores = [0, 0];
+    const partBAnswers = ["", ""];
+    for (let pi = 0; pi < 2; pi++) {
+      const ans = ((document.getElementById(`txtPartB_${pi}`) || {}).value || "").trim();
+      partBAnswers[pi] = ans;
+      const ov = (document.getElementById(`teacherOverride_${pi}`) || {}).value || "auto";
+      if (ov !== "auto") {
+        partBScores[pi] = Math.max(0, Math.min(5, Number(ov)));
+      } else {
+        let rub = 0;
+        document.querySelectorAll(`.pb-rubric-${pi}:checked`).forEach((cb) => {
+          rub += Number(cb.dataset.marks || 0);
+        });
+        // If written reflection is meaningful (>= 12 chars) and rubric not checked, award baseline 3/5; if blank, 0
+        if (ans.length < 10) {
+          partBScores[pi] = 0;
+        } else if (rub > 0) {
+          partBScores[pi] = Math.min(5, rub);
+        } else {
+          partBScores[pi] = ans.length >= 60 ? 4 : 3;
+        }
+      }
+    }
+
+    const partBScore = partBScores[0] + partBScores[1];
+    const maxScore = (p.mcqs.length * 2) + 10;
+    const totalScore = partAScore + partBScore;
+    const percentage = Math.round((totalScore / maxScore) * 100);
+    const gi = scoreToGrade(percentage);
+
+    const record = {
+      id: `att_${Date.now()}_${Math.floor(Math.random() * 1000)}`,
+      bookKey: p.bookKey,
+      bookTitle: p.bookTitle,
+      chapterIndex: p.chapterIndex,
+      chapterTitle: p.chapterTitle,
+      partAScore,
+      partBScore,
+      totalScore,
+      maxScore,
+      percentage,
+      grade: gi.grade,
+      gradeLabel: gi.label,
+      writtenPartB: {
+        q1Prompt: p.partB[0].prompt,
+        q1Answer: partBAnswers[0],
+        q1Score: partBScores[0],
+        q2Prompt: p.partB[1].prompt,
+        q2Answer: partBAnswers[1],
+        q2Score: partBScores[1],
+      },
+      mcqReview,
+      timestamp: new Date().toISOString(),
+    };
+
+    mutateActiveStudent((s) => {
+      if (!Array.isArray(s.assessments)) s.assessments = [];
+      s.assessments.push(record);
+    });
+
+    quizSubmittedResult = record;
+    populateQuizSelectors();
+    renderAssessmentPane();
+    renderShelf();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  /* =====================================================================
+     TAB 5: STUDENT & CLASSROOM MANAGEMENT DASHBOARD (#paneProgress)
+     ===================================================================== */
+  function renderProgressPane() {
+    const el = document.getElementById("progressPaneBody");
+    if (!el || !CATALOG) return;
+
+    const st = loadLmsState();
+    const stu = getActiveStudent(st);
+    const scopeBooks = CATALOG.books.filter((b) => dashShowAllBooks || PORTAL_MODE === "all" || b.portal === PORTAL_MODE);
+    const m = computeStudentMetrics(stu, scopeBooks);
+    const logoSrc = `${BASE}/assets/logo.png`;
+
+    const rosterHtml = st.students.map((s) => {
+      const sm = computeStudentMetrics(s, CATALOG.books);
+      const isAct = s.id === stu.id;
+      const isEditing = dashEditingStudentId === s.id;
+      if (isEditing) {
+        return `
+          <div class="gkd-roster-card active-student">
+            <div style="font-size:0.76rem;color:#fde68a;font-weight:700;">மாணவர் விவரம் திருத்தம்</div>
+            <input id="editStuName" class="gkd-input" value="${esc(s.name)}" placeholder="மாணவர் பெயர்">
+            <select id="editStuGrade" class="gkd-select">
+              ${GRADE_OPTIONS.map((g) => `<option value="${esc(g)}" ${g === s.grade ? "selected" : ""}>${esc(g)}</option>`).join("")}
+            </select>
+            <input id="editStuId" class="gkd-input" value="${esc(s.id)}" placeholder="GKD-2026-XXXX">
+            <div class="gkd-form-row">
+              <button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnConfirmEditStu">💾 சேமி</button>
+              <button class="gkd-btn gkd-btn-sm" id="btnCancelEditStu">ரத்து</button>
+            </div>
+          </div>`;
+      }
+      return `
+        <div class="gkd-roster-card ${isAct ? "active-student" : ""}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <span class="gkd-student-id-tag">${esc(s.id)}</span>
+            ${isAct ? `<span class="gkd-status-pill">★ செயலில் உள்ளவர்</span>` : ""}
+          </div>
+          <div style="font-weight:800;color:#fff;font-size:0.96rem;">${esc(s.name)}</div>
+          <div style="font-size:0.78rem;color:#94a3b8;">${esc(s.grade)}</div>
+          <div style="font-size:0.78rem;color:#cbd5e1;">
+            ✅ ${sm.doneScope} பாடங்கள் • 📝 ${sm.chaptersAssessed} தேர்வுகள்${sm.avgQuizPct != null ? ` (${sm.avgQuizPct}% • ${sm.gradeInfo.grade})` : ""}
+          </div>
+          <div class="gkd-form-row" style="margin-top:4px;">
+            ${!isAct ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" data-switch-stu="${esc(s.id)}">தேர்ந்தெடு</button>` : ""}
+            <button class="gkd-btn gkd-btn-sm" data-edit-stu="${esc(s.id)}">✎ திருத்து</button>
+            ${st.students.length > 1 ? `<button class="gkd-btn gkd-btn-sm gkd-btn-danger" data-del-stu="${esc(s.id)}">நீக்கு</button>` : ""}
+          </div>
+        </div>`;
+    }).join("");
+
+    // Per-book visual mastery rows
+    const masteryCardsHtml = scopeBooks.map((b) => {
+      const done = b.has_json
+        ? Object.keys(stu.completed || {}).filter((k) => k.startsWith(`b${b.key}:`)).length
+        : 0;
+      const pct = b.has_json && b.lessons > 0 ? Math.round((done / b.lessons) * 100) : 0;
+      const bestMap = getBookBestAssessments(stu, b.key);
+      const assessedChs = Object.values(bestMap);
+      const avgB = assessedChs.length
+        ? Math.round(assessedChs.reduce((s, a) => s + a.percentage, 0) / assessedChs.length)
+        : null;
+      const noteObj = stu.notes && stu.notes[String(b.key)];
+      const hasNote = Boolean(noteObj && ((noteObj.text && noteObj.text.trim()) || (noteObj.bookmarks && noteObj.bookmarks.length)));
+      return `
+        <div class="gkd-mastery-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+            <div>
+              <span class="gkd-book-badge ${b.tier === "UG" ? "ug" : (b.tier === "PG" ? "pg" : (b.tier === "PhD" ? "phd" : ""))}">${esc(b.tier_ta)}</span>
+              <div style="font-weight:800;color:#fff;font-size:0.92rem;">${esc(b.title_ta)}</div>
+            </div>
+            <span style="font-size:0.78rem;color:#fde68a;font-weight:700;">${b.has_json ? `${pct}%` : "PDF நூல்"}</span>
+          </div>
+          ${b.has_json ? `<div class="gkd-prog-bar"><div class="gkd-prog-fill" style="width:${pct}%;"></div></div>` : ""}
+          <div style="font-size:0.76rem;color:#cbd5e1;display:flex;gap:10px;flex-wrap:wrap;">
+            ${b.has_json ? `<span>✅ பாடங்கள்: <b>${done}/${b.lessons}</b></span>` : `<span>📄 ${b.pages_color || 0} பக்கங்கள்</span>`}
+            ${b.has_json ? `<span>📝 தேர்வு: <b>${assessedChs.length}/${b.chapters}</b>${avgB != null ? ` (${avgB}%)` : ""}</span>` : ""}
+            ${hasNote ? `<span style="color:#5eead4;">🔖 குறிப்பு${noteObj.bookmarkPage ? ` (பக்.${esc(noteObj.bookmarkPage)})` : ""}</span>` : ""}
+          </div>
+          <div class="gkd-form-row">
+            ${b.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" data-dash-read="${esc(b.key)}">📖 படி</button>` : ""}
+            ${b.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-indigo" data-dash-quiz="${esc(b.key)}">📝 தேர்வு</button>` : ""}
+            ${b.pdf_color ? `<button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-dash-pdf="${esc(b.key)}">📄 PDF</button>` : ""}
+          </div>
+        </div>`;
+    }).join("");
+
+    // Transcript table rows (only books with activity, or first 5 scoped if none yet)
+    const activeTranscriptBooks = CATALOG.books.filter((b) => {
+      const done = Object.keys(stu.completed || {}).filter((k) => k.startsWith(`b${b.key}:`)).length;
+      const bestMap = getBookBestAssessments(stu, b.key);
+      return done > 0 || Object.keys(bestMap).length > 0;
+    });
+    const transcriptRows = (activeTranscriptBooks.length ? activeTranscriptBooks : scopeBooks.slice(0, 5)).map((b) => {
+      const done = Object.keys(stu.completed || {}).filter((k) => k.startsWith(`b${b.key}:`)).length;
+      const bestMap = getBookBestAssessments(stu, b.key);
+      const assessed = Object.values(bestMap);
+      const avgB = assessed.length
+        ? Math.round(assessed.reduce((s, a) => s + a.percentage, 0) / assessed.length)
+        : null;
+      const gB = avgB != null ? scoreToGrade(avgB).grade : (done > 0 ? "பயில்கிறார்" : "—");
+      return `
+        <tr>
+          <td><b>${esc(b.tier_ta)}</b></td>
+          <td>${esc(b.title_ta)} <span style="font-size:0.75rem;color:#64748b;">(${esc(b.title_en)})</span></td>
+          <td>${done} / ${b.lessons}</td>
+          <td>${assessed.length} / ${b.chapters}</td>
+          <td>${avgB != null ? `${avgB}%` : "—"}</td>
+          <td><span class="gkd-status-pill">${esc(gB)}</span></td>
+        </tr>`;
+    }).join("");
+
+    const recentAssessments = (stu.assessments || []).slice(-6).reverse();
+
+    el.innerHTML = `
+      <!-- 1. Multi-Student Classroom Roster Manager -->
+      <div class="gkd-card-block no-print">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <div>
+            <h4 style="margin:0;">👨‍👩‍👧‍👦 மாணவர் &amp; வகுப்புப் பட்டியல் (Multi-Student &amp; Classroom Manager)</h4>
+            <div style="font-size:0.78rem;color:#94a3b8;">பெற்றோர் / ஆசிரியர் பல மாணவர்களைச் சேர்த்து ஒவ்வொருவரின் முன்னேற்றம், தேர்வு, குறிப்புகளைத் தனித்தனியாக நிர்வகிக்கலாம்.</div>
+          </div>
+          ${dashToastMsg ? `<span class="gkd-toast">${esc(dashToastMsg)}</span>` : ""}
+        </div>
+
+        <div class="gkd-form-row" style="background:rgba(15,31,52,0.7);padding:10px 12px;border-radius:11px;border:1px solid var(--border);margin-bottom:10px;">
+          <input id="inpNewStuName" class="gkd-input" style="min-width:190px;flex:1;" placeholder="புதிய மாணவர் பெயர் (எ.கா. கார்த்திக்)">
+          <select id="selNewStuGrade" class="gkd-select" style="max-width:260px;">
+            ${GRADE_OPTIONS.map((g) => `<option value="${esc(g)}">${esc(g)}</option>`).join("")}
+          </select>
+          <input id="inpNewStuId" class="gkd-input" style="width:155px;" placeholder="ID (தானாக உருவாகும்)" value="${esc(generateStudentId(st.students))}">
+          <button class="gkd-btn gkd-btn-primary" id="btnAddStudent">+ மாணவர் சேர்</button>
+        </div>
+
+        <div class="gkd-roster-grid">${rosterHtml}</div>
+      </div>
+
+      <!-- 2. Visual Mastery KPIs -->
+      <div class="gkd-kpi-grid no-print">
+        <div class="gkd-kpi-card">
+          <b>${m.doneScope} / ${m.totalScopeLessons}</b>
+          <span>நிறைவு பெற்ற பாடங்கள் (${m.lessonPct}%)</span>
+        </div>
+        <div class="gkd-kpi-card">
+          <b>${m.chaptersAssessed}</b>
+          <span>தேர்வு எழுதிய இயல்கள் (${m.totalAttempts} முயற்சிகள்)</span>
+        </div>
+        <div class="gkd-kpi-card">
+          <b>${m.avgQuizPct != null ? `${m.avgQuizPct}%` : "—"}</b>
+          <span>சராசரித் தேர்வு மதிப்பெண்</span>
+        </div>
+        <div class="gkd-kpi-card">
+          <b>${m.gradeInfo ? `${m.gradeInfo.grade} (${m.gradeInfo.gpa.toFixed(1)})` : "—"}</b>
+          <span>ஒட்டுமொத்தத் தரம் &amp; GPA</span>
+        </div>
+        <div class="gkd-kpi-card">
+          <b>${m.notesBooksCount} நூல் • ${m.totalBookmarks}</b>
+          <span>ஆய்வுக் குறிப்புகள் &amp; பக்க அடையாளங்கள்</span>
+        </div>
+      </div>
+
+      <!-- 3. Teacher / Parent Management Tools (Remarks + JSON Export/Import + Print) -->
+      <div class="gkd-card-block no-print">
+        <h4>🧑‍🏫 ஆசிரியர் / பெற்றோர் மேலாண்மைக் கருவிகள் (Remarks • Backup • Official Print)</h4>
+        <div style="margin-bottom:10px;">
+          <label for="txtTeacherRemarks" style="display:block;font-size:0.8rem;color:#cbd5e1;margin-bottom:5px;">
+            <b>${esc(stu.name)}</b> அவர்களுக்கான ஆசிரியர் / வழிகாட்டி கருத்துரை (மதிப்பெண் சான்றிதழில் அச்சாகும்):
+          </label>
+          <textarea id="txtTeacherRemarks" class="gkd-textarea" rows="3" placeholder="மாணவரின் ஒழுக்கம், 3D அறவாழ்வுப் பயிற்சி மற்றும் கல்வி முன்னேற்றம் குறித்த கருத்துரை...">${esc(stu.teacherRemarks || "")}</textarea>
+        </div>
+        <div class="gkd-form-row">
+          <button class="gkd-btn gkd-btn-primary" id="btnSaveRemarks">💾 கருத்துரை சேமி</button>
+          <button class="gkd-btn gkd-btn-gold" id="btnPrintReport">🖨️ மதிப்பெண் சான்றிதழ் &amp; பட்டயம் அச்சிடு</button>
+          <button class="gkd-btn gkd-btn-indigo" id="btnExportJson">⬇ முழு தரவு ஏற்றுமதி (Export JSON)</button>
+          <label class="gkd-btn" style="cursor:pointer;">
+            ⬆ தரவு மீட்டெடுப்பு (Import JSON)
+            <input type="file" id="inpImportJson" accept="application/json,.json" style="display:none;">
+          </label>
+        </div>
+      </div>
+
+      <!-- 4. Per-Book Visual Mastery Tracker -->
+      <div class="gkd-card-block no-print">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <h4 style="margin:0;">📈 நூல் வாரியான தேர்ச்சி முன்னேற்றம் (${scopeBooks.length} நூல்கள்)</h4>
+          ${PORTAL_MODE !== "all" ? `
+            <button class="gkd-btn gkd-btn-sm" id="btnToggleAllBooks">
+              ${dashShowAllBooks ? "இப்பிரிவு நூல்கள் மட்டும் காண்க" : "அனைத்து 31 நூல்களையும் காண்க"}
+            </button>` : ""}
+        </div>
+        <div class="gkd-mastery-grid">${masteryCardsHtml}</div>
+      </div>
+
+      <!-- 5. OFFICIAL PRINTABLE REPORT CARD / TRANSCRIPT & DHARMA COMPLETION CERTIFICATE -->
+      <section class="gkd-report-card" id="printableReportCard">
+        <div class="gkd-report-header">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img src="${esc(logoSrc)}" alt="குரு குல தேசம்" style="width:54px;height:54px;border-radius:50%;border:2px solid #fbbf24;object-fit:cover;">
+            <div>
+              <div style="font-size:0.78rem;color:#5eead4;font-weight:700;">குரு குல தேசம் • திறந்த இணையப் பள்ளி, கல்லூரி &amp; பல்கலைக்கழகம்</div>
+              <h2 style="margin:2px 0;color:#fde68a;font-size:1.3rem;">அதிகாரப்பூர்வ கல்வித் தேர்ச்சி அறிக்கை &amp; அறநெறிச் சான்றிதழ்</h2>
+              <div style="font-size:0.8rem;color:#94a3b8;">Official Academic Transcript, Report Card &amp; Dharma Completion Certificate</div>
+            </div>
+          </div>
+          <div style="text-align:right;font-size:0.82rem;">
+            <div><span class="gkd-student-id-tag">${esc(stu.id)}</span></div>
+            <div style="margin-top:4px;">தேதி: <b>${esc(todayIso())}</b></div>
+          </div>
+        </div>
+
+        <div class="gkd-kpi-grid" style="margin-bottom:14px;">
+          <div class="gkd-kpi-card">
+            <span style="display:block;">மாணவர் பெயர் (Student Name)</span>
+            <b style="font-size:1.08rem;">${esc(stu.name)}</b>
+          </div>
+          <div class="gkd-kpi-card">
+            <span style="display:block;">வகுப்பு / பிரிவு (Grade / Program)</span>
+            <b style="font-size:0.95rem;">${esc(stu.grade)}</b>
+          </div>
+          <div class="gkd-kpi-card">
+            <span style="display:block;">நிறைவு பாடங்கள் &amp; தேர்வுகள்</span>
+            <b style="font-size:1.05rem;">${m.doneScope} பாடங்கள் • ${m.chaptersAssessed} இயல்கள்</b>
+          </div>
+          <div class="gkd-kpi-card">
+            <span style="display:block;">சராசரி &amp; தரம் (GPA)</span>
+            <b style="font-size:1.08rem;">${m.avgQuizPct != null ? `${m.avgQuizPct}% • ${m.gradeInfo.grade} (${m.gradeInfo.gpa.toFixed(1)})` : "பயில்கிறார்"}</b>
+          </div>
+        </div>
+
+        <h4 style="margin:12px 0 8px;color:#fde68a;">பாடநூல் தேர்ச்சிப் பட்டியல் (Course Mastery Transcript)</h4>
+        <div style="overflow-x:auto;margin-bottom:14px;">
+          <table class="gkd-cert-table">
+            <thead>
+              <tr><th>நிலை</th><th>பாடநூல்</th><th>பாடங்கள்</th><th>தேர்வு இயல்கள்</th><th>சராசரி</th><th>தரம்</th></tr>
+            </thead>
+            <tbody>${transcriptRows}</tbody>
+          </table>
+        </div>
+
+        ${recentAssessments.length ? `
+          <h4 style="margin:12px 0 8px;color:#fde68a;">சமீபத்திய இயல் தேர்வு மதிப்பெண்கள் (Recent Assessments)</h4>
+          <div style="overflow-x:auto;margin-bottom:14px;">
+            <table class="gkd-cert-table">
+              <thead>
+                <tr><th>நூல் &amp; இயல்</th><th>பகுதி அ</th><th>பகுதி ஆ</th><th>மொத்தம்</th><th>தரம்</th><th>தேதி</th></tr>
+              </thead>
+              <tbody>
+                ${recentAssessments.map((a) => `
+                  <tr>
+                    <td><b>${esc(a.bookTitle)}</b> — இயல் ${a.chapterIndex + 1}: ${esc(a.chapterTitle)}</td>
+                    <td>${a.partAScore}/10</td>
+                    <td>${a.partBScore}/10</td>
+                    <td><b>${a.totalScore}/${a.maxScore} (${a.percentage}%)</b></td>
+                    <td><span class="gkd-status-pill">${esc(a.grade)}</span></td>
+                    <td>${esc((a.timestamp || "").slice(0, 10))}</td>
+                  </tr>`).join("")}
+              </tbody>
+            </table>
+          </div>` : ""}
+
+        <div class="gkd-card-block" style="margin-bottom:14px;">
+          <h4>ஆசிரியர் / பெற்றோர் கருத்துரை (Teacher / Mentor Remarks)</h4>
+          <p style="margin:0;">${esc(stu.teacherRemarks || "மாணவர் இல்லறம், தர்மம், பக்தி, ஞானம் ஆகிய நான்கு நெறிகளிலும் 3D அறவாழ்வுப் பயிற்சியுடன் சிறப்பாகக் கல்வி பயின்று வருகிறார்.")}</p>
+        </div>
+
+        <div style="text-align:center;padding:12px;border:1px dashed rgba(251,191,36,0.45);border-radius:12px;">
+          <div style="font-size:0.86rem;font-weight:700;color:#fde68a;">✦ அறநெறிப் பட்டயச் சான்று (Dharma Study Declaration) ✦</div>
+          <p style="margin:6px 0 0;font-size:0.86rem;">
+            <b>${esc(stu.name)}</b> (${esc(stu.id)}) அவர்கள் குரு குல தேசம் திறந்த இணையக் கல்வி அமைப்பில்
+            <b>${m.doneScope}</b> பாடங்களை நிறைவு செய்து, <b>${m.chaptersAssessed}</b> இயல் தேர்வுகளில் பங்கேற்று
+            வேத–தமிழ் அறக் கல்வியில் சிறந்து விளங்குகிறார் என இதன் மூலம் சான்றளிக்கப்படுகிறது.
+          </p>
+        </div>
+
+        <div class="gkd-sign-row">
+          <div class="gkd-sign-box">ஆசிரியர் / பெற்றோர் கையொப்பம்<br>(Teacher / Parent Signature)</div>
+          <div class="gkd-sign-box">மாணவர் கையொப்பம்<br>(Student Signature)</div>
+          <div class="gkd-sign-box">குரு குல தேசம் — ஆச்சாரியர் முத்திரை<br>(gurukuladesam.com • 100% Free Dharma LMS)</div>
+        </div>
+      </section>`;
+
+    // Bind Dashboard actions
+    document.getElementById("btnAddStudent").onclick = () => {
+      const name = (document.getElementById("inpNewStuName") || {}).value.trim();
+      const grade = (document.getElementById("selNewStuGrade") || {}).value;
+      const customId = (document.getElementById("inpNewStuId") || {}).value.trim();
+      if (!name) {
+        dashToastMsg = "⚠ தயவுசெய்து மாணவர் பெயரை உள்ளிடவும்.";
+        renderProgressPane();
+        return;
+      }
+      const cur = loadLmsState();
+      const id = customId && !cur.students.some((s) => s.id === customId) ? customId : generateStudentId(cur.students);
+      const added = normalizeStudent({ id, name, grade, enrolledDate: todayIso() }, cur.students);
+      cur.students.push(added);
+      cur.activeStudentId = added.id;
+      saveLmsState(cur);
+      dashToastMsg = `✓ "${added.name}" (${added.id}) சேர்க்கப்பட்டார்!`;
+      onStudentChanged();
+    };
+
+    el.querySelectorAll("[data-switch-stu]").forEach((btn) => {
+      btn.onclick = () => {
+        const cur = loadLmsState();
+        cur.activeStudentId = btn.dataset.switchStu;
+        saveLmsState(cur);
+        dashEditingStudentId = null;
+        dashToastMsg = "✓ மாணவர் மாற்றப்பட்டார்.";
+        onStudentChanged();
+      };
+    });
+
+    el.querySelectorAll("[data-edit-stu]").forEach((btn) => {
+      btn.onclick = () => {
+        dashEditingStudentId = btn.dataset.editStu;
+        renderProgressPane();
+      };
+    });
+
+    const bConfEdit = document.getElementById("btnConfirmEditStu");
+    if (bConfEdit) {
+      bConfEdit.onclick = () => {
+        const cur = loadLmsState();
+        const target = cur.students.find((s) => s.id === dashEditingStudentId);
+        if (target) {
+          const newName = (document.getElementById("editStuName") || {}).value.trim();
+          const newGrade = (document.getElementById("editStuGrade") || {}).value;
+          const newId = (document.getElementById("editStuId") || {}).value.trim();
+          if (newName) target.name = newName;
+          if (newGrade) target.grade = newGrade;
+          if (newId && (newId === target.id || !cur.students.some((s) => s.id === newId))) {
+            if (cur.activeStudentId === target.id) cur.activeStudentId = newId;
+            target.id = newId;
+          }
+          saveLmsState(cur);
+        }
+        dashEditingStudentId = null;
+        dashToastMsg = "✓ மாணவர் விவரம் புதுப்பிக்கப்பட்டது.";
+        onStudentChanged();
+      };
+    }
+    const bCancEdit = document.getElementById("btnCancelEditStu");
+    if (bCancEdit) bCancEdit.onclick = () => { dashEditingStudentId = null; renderProgressPane(); };
+
+    el.querySelectorAll("[data-del-stu]").forEach((btn) => {
+      btn.onclick = () => {
+        const cur = loadLmsState();
+        if (cur.students.length <= 1) return;
+        cur.students = cur.students.filter((s) => s.id !== btn.dataset.delStu);
+        if (!cur.students.some((s) => s.id === cur.activeStudentId)) {
+          cur.activeStudentId = cur.students[0].id;
+        }
+        saveLmsState(cur);
+        dashToastMsg = "✓ மாணவர் நீக்கப்பட்டார்.";
+        onStudentChanged();
+      };
+    });
+
+    document.getElementById("btnSaveRemarks").onclick = () => {
+      const rem = (document.getElementById("txtTeacherRemarks") || {}).value.trim();
+      mutateActiveStudent((s) => { s.teacherRemarks = rem; });
+      dashToastMsg = "✓ ஆசிரியர் கருத்துரை சேமிக்கப்பட்டது.";
+      renderProgressPane();
+    };
+
+    document.getElementById("btnPrintReport").onclick = () => window.print();
+
+    document.getElementById("btnExportJson").onclick = () => {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        platform: "Guru Kula Desam Open School, College & University LMS",
+        data: loadLmsState(),
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `gkd-lms-backup-${todayIso()}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      dashToastMsg = "✓ முழு LMS தரவு JSON கோப்பாகப் பதிவிறக்கப்பட்டது.";
+      renderProgressPane();
+    };
+
+    const inpImp = document.getElementById("inpImportJson");
+    if (inpImp) {
+      inpImp.onchange = (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const raw = JSON.parse(String(reader.result || "{}"));
+            const incoming = raw.data && raw.data.students ? raw.data : (raw.students ? raw : null);
+            if (!incoming || !Array.isArray(incoming.students) || !incoming.students.length) {
+              throw new Error("Invalid format");
+            }
+            const cleaned = {
+              version: 2,
+              activeStudentId: incoming.activeStudentId || incoming.students[0].id,
+              students: incoming.students.map((s) => normalizeStudent(s, incoming.students)),
+            };
+            if (!cleaned.students.some((s) => s.id === cleaned.activeStudentId)) {
+              cleaned.activeStudentId = cleaned.students[0].id;
+            }
+            saveLmsState(cleaned);
+            dashToastMsg = `✓ ${cleaned.students.length} மாணவர் தரவுகள் வெற்றிகரமாக மீட்டெடுக்கப்பட்டன!`;
+            onStudentChanged();
+          } catch {
+            dashToastMsg = "⚠ செல்லுபடியாகும் GKD LMS JSON கோப்பைத் தேர்ந்தெடுக்கவும்.";
+            renderProgressPane();
+          }
+        };
+        reader.readAsText(file);
+      };
+    }
+
+    const bTogAll = document.getElementById("btnToggleAllBooks");
+    if (bTogAll) {
+      bTogAll.onclick = () => {
+        dashShowAllBooks = !dashShowAllBooks;
+        renderProgressPane();
+      };
+    }
+
+    el.querySelectorAll("[data-dash-read]").forEach((b) => {
+      b.onclick = () => openBookInReader(b.dataset.dashRead, 0, 0);
+    });
+    el.querySelectorAll("[data-dash-quiz]").forEach((b) => {
+      b.onclick = () => openChapterQuiz(b.dataset.dashQuiz, 0);
+    });
+    el.querySelectorAll("[data-dash-pdf]").forEach((b) => {
+      b.onclick = () => openPdfViewer(b.dataset.dashPdf, "color");
+    });
+  }
+
+  /* =====================================================================
+     TAB 6: CERTIFICATION TRACKS
+     ===================================================================== */
   function renderCertTracksPane() {
     const el = document.getElementById("certTracksBody");
     if (!el || !CERT_TRACKS) return;
@@ -364,7 +1932,7 @@
         <div style="overflow-x:auto;">
           <table class="gkd-cert-table">
             <thead>
-              <tr><th>பிரிவு (Tier)</th><th>பாடத் தலைப்பு (Subject)</th><th>நோக்கம் & வாழ்வாதாரத் திறன் (Scope)</th><th>நிலை (Status)</th></tr>
+              <tr><th>பிரிவு (Tier)</th><th>பாடத் தலைப்பு (Subject)</th><th>நோக்கம் &amp; வாழ்வாதாரத் திறன் (Scope)</th><th>நிலை (Status)</th></tr>
             </thead>
             <tbody>
               ${CERT_TRACKS.tracks.map((t) => `
@@ -380,6 +1948,9 @@
       </div>`;
   }
 
+  /* =====================================================================
+     INITIALIZATION
+     ===================================================================== */
   async function init() {
     document.querySelectorAll(".gkd-u-tab").forEach((btn) => {
       btn.addEventListener("click", () => switchMainTab(btn.dataset.tab));
@@ -401,6 +1972,29 @@
         renderShelf();
       });
     }
+    const btnRebuild = document.getElementById("btnRebuildQuiz");
+    if (btnRebuild) {
+      btnRebuild.addEventListener("click", () => {
+        if (!quizBookData) return;
+        quizSeed += 1;
+        quizSubmittedResult = null;
+        currentQuizPaper = buildChapterAssessment(quizBookData, quizChIdx, quizSeed);
+        renderAssessmentPane();
+      });
+    }
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && pdfExpanded) {
+        pdfExpanded = false;
+        renderPdfViewerPane();
+      }
+    });
+    document.addEventListener("fullscreenchange", () => {
+      const bFs = document.getElementById("btnPdfFullscreen");
+      if (bFs) {
+        const isFs = Boolean(document.fullscreenElement) || pdfExpanded;
+        bFs.textContent = isFs ? "✕ முழுத்திரை மூடு" : "⛶ முழுத்திரை";
+      }
+    });
 
     const [catResp, certResp] = await Promise.all([
       fetch(`${BASE}/data/catalog.json`),
@@ -408,17 +2002,31 @@
     ]);
     CATALOG = await catResp.json();
     CERT_TRACKS = await certResp.json();
+
+    renderActiveStudentStrip();
     renderShelf();
 
-    // Auto-load first readable book in reader selector
-    const firstReadable = CATALOG.books.find((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
+    // Auto-prepare default reader/quiz/pdf selections
+    const firstReadable = CATALOG.books.find((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE))
+      || CATALOG.books.find((b) => b.has_json);
     if (firstReadable) {
       curBookKey = String(firstReadable.key);
+      quizBookKey = String(firstReadable.key);
       populateReaderSelectors();
-      const params = new URLSearchParams(window.location.search);
-      if (params.get("book")) {
-        openBookInReader(params.get("book"), Number(params.get("ch") || 0), Number(params.get("les") || 0));
-      }
+    }
+    const firstScoped = CATALOG.books.find((b) => PORTAL_MODE === "all" || b.portal === PORTAL_MODE) || CATALOG.books[0];
+    if (firstScoped) {
+      pdfBookKey = String(firstScoped.key);
+    }
+
+    // Deep-link URL query parameters support
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("pdf")) {
+      openPdfViewer(params.get("pdf"), params.get("edition") || "color");
+    } else if (params.get("quiz")) {
+      openChapterQuiz(params.get("quiz"), Number(params.get("ch") || 0));
+    } else if (params.get("book")) {
+      openBookInReader(params.get("book"), Number(params.get("ch") || 0), Number(params.get("les") || 0));
     }
   }
 

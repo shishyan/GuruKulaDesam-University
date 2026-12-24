@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>குருகுலப் பல்கலைக்கழகம் (முதுகலை PG & முனைவர் PhD) | குரு குல தேசம்</title>
+  <title>குருகுலப் பல்கலைக்கழகம் (முதுகலை PG &amp; முனைவர் PhD) | குரு குல தேசம்</title>
   <meta name="description" content="சதுர்வேதம், 28 சைவ–வைணவ–சாக்த ஆகமங்கள், பிரஸ்தானத்ரய ஒப்பீட்டுப் பாஷ்யங்கள், 4 உபவேதங்கள், யோக வாசிஷ்டம்–புராணங்கள், பாரத மடாலயங்கள் மற்றும் வாத-சாத்திர–ஓலைச்சுவடி–சமரச–ஆலய முனைவர் ஆய்வுப் பேரேடுகள்.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/univ.css?v=1.0">
+  <link rel="stylesheet" href="../assets/css/univ.css?v=2.0">
 </head>
 <body class="gkd-unified-page">
   <header class="gkd-u-nav no-print">
@@ -31,19 +31,23 @@
   </header>
 
   <main class="gkd-u-wrap">
-    <section class="gkd-u-hero">
+    <section class="gkd-u-hero no-print">
       <div>
-        <h1>குருகுலப் பல்கலைக்கழகம் (University • PG & PhD)</h1>
+        <h1>குருகுலப் பல்கலைக்கழகம் (University • PG &amp; PhD)</h1>
         <p>சதுர்வேதம், 28 சைவ–வைணவ–சாக்த ஆகமங்கள், பிரஸ்தானத்ரய ஒப்பீட்டுப் பாஷ்யங்கள், 4 உபவேதங்கள், யோக வாசிஷ்டம்–புராணங்கள், பாரத மடாலயங்கள் மற்றும் வாத-சாத்திர–ஓலைச்சுவடி–சமரச–ஆலய முனைவர் ஆய்வுப் பேரேடுகள்.</p>
       </div>
-      <div class="gkd-u-stats"><div class="gkd-u-stat"><b>10</b><span>PG & PhD நூல்கள்</span></div><div class="gkd-u-stat"><b>490</b><span>ஆய்வுப் பகுதிகள்</span></div><div class="gkd-u-stat"><b>5+</b><span>பல்கலை ஒத்திசைவு</span></div></div>
+      <div class="gkd-u-stats"><div class="gkd-u-stat"><b>10</b><span>PG &amp; PhD நூல்கள்</span></div><div class="gkd-u-stat"><b>490</b><span>ஆய்வுப் பகுதிகள்</span></div><div class="gkd-u-stat"><b>5+</b><span>பல்கலை ஒத்திசைவு</span></div></div>
     </section>
 
-    <div class="gkd-u-tabs" role="tablist">
-      <button class="gkd-u-tab active" data-tab="paneShelf">1. நூலகம் & பாடநூல்கள்</button>
-      <button class="gkd-u-tab" data-tab="paneReader">2. பாட வகுப்பறை (Interactive Reader)</button>
-      <button class="gkd-u-tab" data-tab="paneProgress">3. தேர்ச்சி & சான்றிதழ்</button>
-      <button class="gkd-u-tab" data-tab="paneCert">4. வாழ்வாதார & சான்றிதழ் பாதை</button>
+    <div id="activeStudentStrip" class="gkd-student-strip no-print"></div>
+
+    <div class="gkd-u-tabs no-print" role="tablist">
+      <button class="gkd-u-tab active" data-tab="paneShelf">1. நூலகம் &amp; பாடநூல்கள்</button>
+      <button class="gkd-u-tab" data-tab="paneReader">2. பாட வகுப்பறை (Reader)</button>
+      <button class="gkd-u-tab" data-tab="paneAssess">3. தேர்வு &amp; மதிப்பீடு</button>
+      <button class="gkd-u-tab" data-tab="panePdfViewer">4. நூல் PDF வாசிப்பு</button>
+      <button class="gkd-u-tab" data-tab="paneProgress">5. மாணவர் &amp; வகுப்பு மேலாண்மை</button>
+      <button class="gkd-u-tab" data-tab="paneCert">6. வாழ்வாதார &amp; சான்றிதழ் பாதை</button>
     </div>
 
     <section class="gkd-u-pane active" id="paneShelf">
@@ -66,6 +70,21 @@
       </div>
     </section>
 
+    <section class="gkd-u-pane" id="paneAssess">
+      <div class="gkd-reader-bar">
+        <select id="quizBookSelect" class="gkd-select" aria-label="தேர்வு நூல்"></select>
+        <select id="quizChapterSelect" class="gkd-select" aria-label="தேர்வு இயல்"></select>
+        <button class="gkd-btn gkd-btn-indigo" id="btnRebuildQuiz">🔄 புதிய வினாத்தாள்</button>
+      </div>
+      <div id="assessContent">
+        <div class="gkd-card-block">மேலே நூல் மற்றும் இயலைத் தேர்ந்தெடுத்து இயல் தேர்வைத் தொடங்குங்கள்.</div>
+      </div>
+    </section>
+
+    <section class="gkd-u-pane" id="panePdfViewer">
+      <div id="pdfViewerBody"></div>
+    </section>
+
     <section class="gkd-u-pane" id="paneProgress">
       <div id="progressPaneBody"></div>
     </section>
@@ -75,14 +94,14 @@
     </section>
   </main>
 
-  <footer class="gkd-u-footer">
-    குரு குல தேசம் • திறந்த இணையப் பள்ளி, கல்லூரி & பல்கலைக்கழகம் (Pre-KG → PhD • 31 நூல்கள் • 100% இலவச அறக் கல்வி) • <a href="https://www.gurukuladesam.com/">gurukuladesam.com</a>
+  <footer class="gkd-u-footer no-print">
+    குரு குல தேசம் • திறந்த இணையப் பள்ளி, கல்லூரி &amp; பல்கலைக்கழகம் (Pre-KG → PhD • 31 நூல்கள் • 100% இலவச அறக் கல்வி) • <a href="https://www.gurukuladesam.com/">gurukuladesam.com</a>
   </footer>
 
   <script>
     window.GKD_PORTAL_MODE = "university";
     window.GKD_PORTAL_BASE = "..";
   </script>
-  <script src="../assets/js/univ-portal.js?v=1.0"></script>
+  <script src="../assets/js/univ-portal.js?v=2.0"></script>
 </body>
 </html>
