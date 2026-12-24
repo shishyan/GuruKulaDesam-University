@@ -1,5 +1,12 @@
 {
+  "revision": "2026.12.24.02",
+  "updated_at": "2026-12-24T03:25:21Z",
   "generated": "2026-12-24",
+  "source_of_truth": "Vedic_777_Books/data/",
+  "backend_base_url": "https://shishyan.github.io/GuruKulaDesam-University/data",
+  "total_books": 31,
+  "total_chapters": 214,
+  "total_lessons": 1488,
   "folders": {
     "k12_color": "https://drive.google.com/open?id=1xVg7oHLCchhV4g0WacfVwhtwg0RfdXT1",
     "k12_bw": "https://drive.google.com/open?id=16UPUxVTiWYRhydNxYjYu-z08V2pgL9Ya",
@@ -13,14 +20,23 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் A • Pre-KG",
       "title_ta": "அன்பியல்",
-      "title_en": "Anbiyal — Humantics A–Z Virtues Picture Book",
-      "chapters": 26,
-      "lessons": 26,
-      "has_json": false,
+      "title_en": "Anbiyal — Humantics A–Z & Tamil Uyir Virtues Picture Book",
+      "chapters": 6,
+      "lessons": 39,
+      "has_json": true,
       "cover_thumb": "cover_gradeA.jpg",
       "pages_color": 60,
       "pdf_color": "https://drive.google.com/open?id=1vethAQJ2BD84q56O5lgAeHBuV_PhqlMP",
-      "pdf_bw": ""
+      "pdf_bw": "",
+      "sources_line": "26 HUMANTICS நற்பண்புகள் (A–Z) • 13 தமிழ் உயிர் & ஆய்த எழுத்துகள் (ஔவையார் ஆத்திசூடி) • ஆசிரியர் சொல்லும் சிறுகதைகள்",
+      "chapters_count": 6,
+      "lessons_count": 39,
+      "web_json": "books/bookA.json",
+      "color_pdf_id": "1vethAQJ2BD84q56O5lgAeHBuV_PhqlMP",
+      "color_pdf_url": "https://drive.google.com/open?id=1vethAQJ2BD84q56O5lgAeHBuV_PhqlMP",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "B",
@@ -28,14 +44,23 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் B • LKG",
       "title_ta": "எழுத்தியல்",
-      "title_en": "Ezhuthiyal — Tamil Uyir & Aathichoodi Virtues",
-      "chapters": 12,
-      "lessons": 12,
-      "has_json": false,
+      "title_en": "Ezhuthiyal — Tamil Mei & Aathichoodi Uyirmei Virtues",
+      "chapters": 6,
+      "lessons": 36,
+      "has_json": true,
       "cover_thumb": "cover_gradeB.jpg",
       "pages_color": 40,
       "pdf_color": "https://drive.google.com/open?id=18C-Md9IGLi-bwn178VKM6wOJXVVgZVme",
-      "pdf_bw": ""
+      "pdf_bw": "",
+      "sources_line": "18 தமிழ் மெய் எழுத்து நற்பண்புகள் (க்–ன்) • 18 ஆத்திசூடி உயிர்மெய் அறநெறிகள் (க–ன) • பஞ்ச நல்ல பழக்கங்கள்",
+      "chapters_count": 6,
+      "lessons_count": 36,
+      "web_json": "books/bookB.json",
+      "color_pdf_id": "18C-Md9IGLi-bwn178VKM6wOJXVVgZVme",
+      "color_pdf_url": "https://drive.google.com/open?id=18C-Md9IGLi-bwn178VKM6wOJXVVgZVme",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "C",
@@ -43,14 +68,23 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் C • UKG",
       "title_ta": "எண்ணியல்",
-      "title_en": "Enniyal — Sacred Numbers & Early Wisdom",
-      "chapters": 10,
-      "lessons": 10,
-      "has_json": false,
+      "title_en": "Enniyal — Kondrai Vendhan & Sacred Numbers 1–10",
+      "chapters": 5,
+      "lessons": 34,
+      "has_json": true,
       "cover_thumb": "cover_gradeC.jpg",
       "pages_color": 36,
       "pdf_color": "https://drive.google.com/open?id=1TMpZiKi25LiI9n_zTIZvOiwW3DNaVkzk",
-      "pdf_bw": ""
+      "pdf_bw": "",
+      "sources_line": "24 கொன்றை வேந்தன் அறநெறிகள் (ஔவையார்) • 1–10 வேத அற எண்கள் • இருபக்க ஓவியக் கதைகள்",
+      "chapters_count": 5,
+      "lessons_count": 34,
+      "web_json": "books/bookC.json",
+      "color_pdf_id": "1TMpZiKi25LiI9n_zTIZvOiwW3DNaVkzk",
+      "color_pdf_url": "https://drive.google.com/open?id=1TMpZiKi25LiI9n_zTIZvOiwW3DNaVkzk",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "1",
@@ -66,7 +100,15 @@
       "cover_thumb": "cover_grade1.jpg",
       "pages_color": 439,
       "pdf_color": "https://drive.google.com/open?id=1xtq0A6ngFsJv3B9QgznWeNg9CUylYkMN",
-      "pdf_bw": "https://drive.google.com/open?id=1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep"
+      "pdf_bw": "https://drive.google.com/open?id=1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book1.json",
+      "color_pdf_id": "1xtq0A6ngFsJv3B9QgznWeNg9CUylYkMN",
+      "color_pdf_url": "https://drive.google.com/open?id=1xtq0A6ngFsJv3B9QgznWeNg9CUylYkMN",
+      "bw_pdf_id": "1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep",
+      "bw_pdf_url": "https://drive.google.com/open?id=1DvZO-kVgxgkOb_Kr5WVrb5tWKwZq79ep",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "2",
@@ -82,7 +124,15 @@
       "cover_thumb": "cover_grade2.jpg",
       "pages_color": 460,
       "pdf_color": "https://drive.google.com/open?id=14iMKUY-2170FzTvq2b2p3J3RQ5exu0ZN",
-      "pdf_bw": "https://drive.google.com/open?id=1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW"
+      "pdf_bw": "https://drive.google.com/open?id=1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book2.json",
+      "color_pdf_id": "14iMKUY-2170FzTvq2b2p3J3RQ5exu0ZN",
+      "color_pdf_url": "https://drive.google.com/open?id=14iMKUY-2170FzTvq2b2p3J3RQ5exu0ZN",
+      "bw_pdf_id": "1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW",
+      "bw_pdf_url": "https://drive.google.com/open?id=1BTxsRT6gFeVfCnujaOKxUcYfaigywUcW",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "3",
@@ -98,7 +148,15 @@
       "cover_thumb": "cover_grade3.jpg",
       "pages_color": 487,
       "pdf_color": "https://drive.google.com/open?id=1ApELeevb0YOzOLC6aX3RHLh1fcOJt_Fh",
-      "pdf_bw": "https://drive.google.com/open?id=1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L"
+      "pdf_bw": "https://drive.google.com/open?id=1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book3.json",
+      "color_pdf_id": "1ApELeevb0YOzOLC6aX3RHLh1fcOJt_Fh",
+      "color_pdf_url": "https://drive.google.com/open?id=1ApELeevb0YOzOLC6aX3RHLh1fcOJt_Fh",
+      "bw_pdf_id": "1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L",
+      "bw_pdf_url": "https://drive.google.com/open?id=1vzf9h8WA0pC7Qm9I6DsRMDSBZXnv9k5L",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "4",
@@ -114,7 +172,15 @@
       "cover_thumb": "cover_grade4.jpg",
       "pages_color": 487,
       "pdf_color": "https://drive.google.com/open?id=1EZwlgYLiGBLiZF_ZblOWp2SS1VpWec8n",
-      "pdf_bw": "https://drive.google.com/open?id=1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq"
+      "pdf_bw": "https://drive.google.com/open?id=1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book4.json",
+      "color_pdf_id": "1EZwlgYLiGBLiZF_ZblOWp2SS1VpWec8n",
+      "color_pdf_url": "https://drive.google.com/open?id=1EZwlgYLiGBLiZF_ZblOWp2SS1VpWec8n",
+      "bw_pdf_id": "1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq",
+      "bw_pdf_url": "https://drive.google.com/open?id=1yu6Uk8n2h9I79-wNZzwm2AkopCXrrxpq",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "5",
@@ -130,7 +196,15 @@
       "cover_thumb": "cover_grade5.jpg",
       "pages_color": 486,
       "pdf_color": "https://drive.google.com/open?id=1omCBvTE8PMKkxlxRjLez37v373V4sq8m",
-      "pdf_bw": "https://drive.google.com/open?id=1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf"
+      "pdf_bw": "https://drive.google.com/open?id=1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book5.json",
+      "color_pdf_id": "1omCBvTE8PMKkxlxRjLez37v373V4sq8m",
+      "color_pdf_url": "https://drive.google.com/open?id=1omCBvTE8PMKkxlxRjLez37v373V4sq8m",
+      "bw_pdf_id": "1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf",
+      "bw_pdf_url": "https://drive.google.com/open?id=1_VmAqSLDTmZYBikawQNO-guYOgOgBxvf",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "6",
@@ -146,7 +220,15 @@
       "cover_thumb": "cover_grade12.jpg",
       "pages_color": 709,
       "pdf_color": "https://drive.google.com/open?id=1nDmPZ-ZVaayuN3rIrjQ4w3mDrwGVanaa",
-      "pdf_bw": "https://drive.google.com/open?id=1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G"
+      "pdf_bw": "https://drive.google.com/open?id=1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G",
+      "chapters_count": 8,
+      "lessons_count": 56,
+      "web_json": "books/book6.json",
+      "color_pdf_id": "1nDmPZ-ZVaayuN3rIrjQ4w3mDrwGVanaa",
+      "color_pdf_url": "https://drive.google.com/open?id=1nDmPZ-ZVaayuN3rIrjQ4w3mDrwGVanaa",
+      "bw_pdf_id": "1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G",
+      "bw_pdf_url": "https://drive.google.com/open?id=1ci-vit4QapNxafus60XI3Kx2Ez9K2b9G",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "7",
@@ -162,7 +244,15 @@
       "cover_thumb": "cover_grade6.jpg",
       "pages_color": 471,
       "pdf_color": "https://drive.google.com/open?id=1kEKHTlKkoUmpxINd35M71tL6TgWL05D4",
-      "pdf_bw": "https://drive.google.com/open?id=1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm"
+      "pdf_bw": "https://drive.google.com/open?id=1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book7.json",
+      "color_pdf_id": "1kEKHTlKkoUmpxINd35M71tL6TgWL05D4",
+      "color_pdf_url": "https://drive.google.com/open?id=1kEKHTlKkoUmpxINd35M71tL6TgWL05D4",
+      "bw_pdf_id": "1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm",
+      "bw_pdf_url": "https://drive.google.com/open?id=1O9YSqBTzL25JaGDuVgyU5IKdWwFRNfAm",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "8",
@@ -178,7 +268,15 @@
       "cover_thumb": "cover_grade8_poruliyal.jpg",
       "pages_color": 531,
       "pdf_color": "https://drive.google.com/open?id=1-db6QNpjC3rXol-vDlnKkuQHP1lkLFzf",
-      "pdf_bw": "https://drive.google.com/open?id=18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk"
+      "pdf_bw": "https://drive.google.com/open?id=18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book8.json",
+      "color_pdf_id": "1-db6QNpjC3rXol-vDlnKkuQHP1lkLFzf",
+      "color_pdf_url": "https://drive.google.com/open?id=1-db6QNpjC3rXol-vDlnKkuQHP1lkLFzf",
+      "bw_pdf_id": "18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk",
+      "bw_pdf_url": "https://drive.google.com/open?id=18tGzIeWmgvW-QeJFSFm6KksV9Oivy-pk",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "9",
@@ -194,7 +292,15 @@
       "cover_thumb": "cover_grade9_inbaviyal.jpg",
       "pages_color": 556,
       "pdf_color": "https://drive.google.com/open?id=1MDgKglRU_n1YtyAHDl7FjvON6wyR_Hwu",
-      "pdf_bw": "https://drive.google.com/open?id=1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s"
+      "pdf_bw": "https://drive.google.com/open?id=1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book9.json",
+      "color_pdf_id": "1MDgKglRU_n1YtyAHDl7FjvON6wyR_Hwu",
+      "color_pdf_url": "https://drive.google.com/open?id=1MDgKglRU_n1YtyAHDl7FjvON6wyR_Hwu",
+      "bw_pdf_id": "1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s",
+      "bw_pdf_url": "https://drive.google.com/open?id=1KPvs1Wx7LNRLFAZdvmYFbiBQSAf3K_6s",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "10",
@@ -210,7 +316,15 @@
       "cover_thumb": "cover_grade8.jpg",
       "pages_color": 594,
       "pdf_color": "https://drive.google.com/open?id=1uGXloRj0JvCG4yCk6D-BBOzO2710xAIj",
-      "pdf_bw": "https://drive.google.com/open?id=1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O"
+      "pdf_bw": "https://drive.google.com/open?id=1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book10.json",
+      "color_pdf_id": "1uGXloRj0JvCG4yCk6D-BBOzO2710xAIj",
+      "color_pdf_url": "https://drive.google.com/open?id=1uGXloRj0JvCG4yCk6D-BBOzO2710xAIj",
+      "bw_pdf_id": "1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O",
+      "bw_pdf_url": "https://drive.google.com/open?id=1Ucdvxf9LxY38pKwq7RMGBFGV9_2Nqg-O",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "11",
@@ -226,7 +340,15 @@
       "cover_thumb": "cover_grade11.jpg",
       "pages_color": 644,
       "pdf_color": "https://drive.google.com/open?id=1Nf7h1lKXWsdIJhBnkqj1IAMLYMJnFZto",
-      "pdf_bw": "https://drive.google.com/open?id=1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG"
+      "pdf_bw": "https://drive.google.com/open?id=1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book11.json",
+      "color_pdf_id": "1Nf7h1lKXWsdIJhBnkqj1IAMLYMJnFZto",
+      "color_pdf_url": "https://drive.google.com/open?id=1Nf7h1lKXWsdIJhBnkqj1IAMLYMJnFZto",
+      "bw_pdf_id": "1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG",
+      "bw_pdf_url": "https://drive.google.com/open?id=1fQ47kRdWA0gSkHnMrKb-klPR-sgDO9qG",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "12",
@@ -242,7 +364,15 @@
       "cover_thumb": "cover_grade10.jpg",
       "pages_color": 640,
       "pdf_color": "https://drive.google.com/open?id=1ATIsbsOaAoqZycvFX8ETh91DUQJn1Vbh",
-      "pdf_bw": "https://drive.google.com/open?id=1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX"
+      "pdf_bw": "https://drive.google.com/open?id=1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book12.json",
+      "color_pdf_id": "1ATIsbsOaAoqZycvFX8ETh91DUQJn1Vbh",
+      "color_pdf_url": "https://drive.google.com/open?id=1ATIsbsOaAoqZycvFX8ETh91DUQJn1Vbh",
+      "bw_pdf_id": "1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX",
+      "bw_pdf_url": "https://drive.google.com/open?id=1Y6S72BiGzWsiA8vl7n7LKRXvV-baXSgX",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "13",
@@ -258,7 +388,15 @@
       "cover_thumb": "cover_grade11.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1orARXFU_m-SGweWQc3v_q1pr4OYdyqbZ",
-      "pdf_bw": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx"
+      "pdf_bw": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book13.json",
+      "color_pdf_id": "1orARXFU_m-SGweWQc3v_q1pr4OYdyqbZ",
+      "color_pdf_url": "https://drive.google.com/open?id=1orARXFU_m-SGweWQc3v_q1pr4OYdyqbZ",
+      "bw_pdf_id": "14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
+      "bw_pdf_url": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "14",
@@ -274,7 +412,15 @@
       "cover_thumb": "cover_grade5.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=14PexoyiOKbXQJQS2WObyr5eKmnwyy1Vf",
-      "pdf_bw": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh"
+      "pdf_bw": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book14.json",
+      "color_pdf_id": "14PexoyiOKbXQJQS2WObyr5eKmnwyy1Vf",
+      "color_pdf_url": "https://drive.google.com/open?id=14PexoyiOKbXQJQS2WObyr5eKmnwyy1Vf",
+      "bw_pdf_id": "1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
+      "bw_pdf_url": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "15",
@@ -290,7 +436,15 @@
       "cover_thumb": "cover_grade4.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1_ZVEvjn7eTmLTErWfe9mugMebvpJ5iYm",
-      "pdf_bw": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK"
+      "pdf_bw": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book15.json",
+      "color_pdf_id": "1_ZVEvjn7eTmLTErWfe9mugMebvpJ5iYm",
+      "color_pdf_url": "https://drive.google.com/open?id=1_ZVEvjn7eTmLTErWfe9mugMebvpJ5iYm",
+      "bw_pdf_id": "1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
+      "bw_pdf_url": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "16",
@@ -306,7 +460,15 @@
       "cover_thumb": "cover_grade3.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1kHf6Cg-WeVjTmr7lNGE4COK-kmIKNqS3",
-      "pdf_bw": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3"
+      "pdf_bw": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book16.json",
+      "color_pdf_id": "1kHf6Cg-WeVjTmr7lNGE4COK-kmIKNqS3",
+      "color_pdf_url": "https://drive.google.com/open?id=1kHf6Cg-WeVjTmr7lNGE4COK-kmIKNqS3",
+      "bw_pdf_id": "1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
+      "bw_pdf_url": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "17",
@@ -322,7 +484,15 @@
       "cover_thumb": "cover_grade9_inbaviyal.jpg",
       "pages_color": 549,
       "pdf_color": "https://drive.google.com/open?id=1QP9o1-5r4Fcxo9PelKJtyLI9yXEvOPjR",
-      "pdf_bw": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12"
+      "pdf_bw": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book17.json",
+      "color_pdf_id": "1QP9o1-5r4Fcxo9PelKJtyLI9yXEvOPjR",
+      "color_pdf_url": "https://drive.google.com/open?id=1QP9o1-5r4Fcxo9PelKJtyLI9yXEvOPjR",
+      "bw_pdf_id": "17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
+      "bw_pdf_url": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "18",
@@ -338,7 +508,15 @@
       "cover_thumb": "cover_grade12.jpg",
       "pages_color": 550,
       "pdf_color": "https://drive.google.com/open?id=1n9DNHB25PL99TGPW2wFOUdQT_5wzVW6e",
-      "pdf_bw": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG"
+      "pdf_bw": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book18.json",
+      "color_pdf_id": "1n9DNHB25PL99TGPW2wFOUdQT_5wzVW6e",
+      "color_pdf_url": "https://drive.google.com/open?id=1n9DNHB25PL99TGPW2wFOUdQT_5wzVW6e",
+      "bw_pdf_id": "1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
+      "bw_pdf_url": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "19",
@@ -354,7 +532,15 @@
       "cover_thumb": "cover_grade8.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1p8JBmoMFa0vd8gSaMq78A_797MzBndtF",
-      "pdf_bw": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS"
+      "pdf_bw": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book19.json",
+      "color_pdf_id": "1p8JBmoMFa0vd8gSaMq78A_797MzBndtF",
+      "color_pdf_url": "https://drive.google.com/open?id=1p8JBmoMFa0vd8gSaMq78A_797MzBndtF",
+      "bw_pdf_id": "1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
+      "bw_pdf_url": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "20",
@@ -370,7 +556,15 @@
       "cover_thumb": "cover_grade12.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=1xSN2Qi06Lg9niA4QLTyR_6Jh0WCIz1jb",
-      "pdf_bw": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W"
+      "pdf_bw": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book20.json",
+      "color_pdf_id": "1xSN2Qi06Lg9niA4QLTyR_6Jh0WCIz1jb",
+      "color_pdf_url": "https://drive.google.com/open?id=1xSN2Qi06Lg9niA4QLTyR_6Jh0WCIz1jb",
+      "bw_pdf_id": "1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
+      "bw_pdf_url": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "21",
@@ -386,7 +580,15 @@
       "cover_thumb": "cover_grade11.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=1erL15CGvPgCIx3S3JFKc04rM_SbeMr67",
-      "pdf_bw": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o"
+      "pdf_bw": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book21.json",
+      "color_pdf_id": "1erL15CGvPgCIx3S3JFKc04rM_SbeMr67",
+      "color_pdf_url": "https://drive.google.com/open?id=1erL15CGvPgCIx3S3JFKc04rM_SbeMr67",
+      "bw_pdf_id": "1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
+      "bw_pdf_url": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "22",
@@ -402,7 +604,15 @@
       "cover_thumb": "cover_grade8_poruliyal.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1IxjteIOfSw8W4qqb5T5wJDZrKo7wUMdU",
-      "pdf_bw": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j"
+      "pdf_bw": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book22.json",
+      "color_pdf_id": "1IxjteIOfSw8W4qqb5T5wJDZrKo7wUMdU",
+      "color_pdf_url": "https://drive.google.com/open?id=1IxjteIOfSw8W4qqb5T5wJDZrKo7wUMdU",
+      "bw_pdf_id": "1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
+      "bw_pdf_url": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "23",
@@ -418,7 +628,15 @@
       "cover_thumb": "cover_grade6.jpg",
       "pages_color": 539,
       "pdf_color": "https://drive.google.com/open?id=1jND021gZ-UIAwh7mZK-iOIKTBai4eS5M",
-      "pdf_bw": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24"
+      "pdf_bw": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book23.json",
+      "color_pdf_id": "1jND021gZ-UIAwh7mZK-iOIKTBai4eS5M",
+      "color_pdf_url": "https://drive.google.com/open?id=1jND021gZ-UIAwh7mZK-iOIKTBai4eS5M",
+      "bw_pdf_id": "1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
+      "bw_pdf_url": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "24",
@@ -434,7 +652,15 @@
       "cover_thumb": "cover_grade10.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1i3ku8e_pe_Kh-0XLFQ1o_1z6y-A-T2yq",
-      "pdf_bw": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz"
+      "pdf_bw": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book24.json",
+      "color_pdf_id": "1i3ku8e_pe_Kh-0XLFQ1o_1z6y-A-T2yq",
+      "color_pdf_url": "https://drive.google.com/open?id=1i3ku8e_pe_Kh-0XLFQ1o_1z6y-A-T2yq",
+      "bw_pdf_id": "1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
+      "bw_pdf_url": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "25",
@@ -450,7 +676,15 @@
       "cover_thumb": "cover_grade11.jpg",
       "pages_color": 560,
       "pdf_color": "https://drive.google.com/open?id=1vGaAHPbXQmW4BfYOdfv7A40QCjTyXmxM",
-      "pdf_bw": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot"
+      "pdf_bw": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book25.json",
+      "color_pdf_id": "1vGaAHPbXQmW4BfYOdfv7A40QCjTyXmxM",
+      "color_pdf_url": "https://drive.google.com/open?id=1vGaAHPbXQmW4BfYOdfv7A40QCjTyXmxM",
+      "bw_pdf_id": "1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
+      "bw_pdf_url": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "26",
@@ -466,7 +700,15 @@
       "cover_thumb": "cover_grade8.jpg",
       "pages_color": 547,
       "pdf_color": "https://drive.google.com/open?id=1yhbOZrfqIYw5Z896Wh_31nFA3F8LQrL1",
-      "pdf_bw": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp"
+      "pdf_bw": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book26.json",
+      "color_pdf_id": "1yhbOZrfqIYw5Z896Wh_31nFA3F8LQrL1",
+      "color_pdf_url": "https://drive.google.com/open?id=1yhbOZrfqIYw5Z896Wh_31nFA3F8LQrL1",
+      "bw_pdf_id": "1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
+      "bw_pdf_url": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "27",
@@ -482,7 +724,15 @@
       "cover_thumb": "cover_grade12.jpg",
       "pages_color": 543,
       "pdf_color": "https://drive.google.com/open?id=1o3QwzaaIdMz44GRRqpFRRdjLqD6Pr19g",
-      "pdf_bw": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv"
+      "pdf_bw": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book27.json",
+      "color_pdf_id": "1o3QwzaaIdMz44GRRqpFRRdjLqD6Pr19g",
+      "color_pdf_url": "https://drive.google.com/open?id=1o3QwzaaIdMz44GRRqpFRRdjLqD6Pr19g",
+      "bw_pdf_id": "1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
+      "bw_pdf_url": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
+      "revision": "2026.12.24.02"
     },
     {
       "key": "28",
@@ -498,7 +748,15 @@
       "cover_thumb": "cover_grade5.jpg",
       "pages_color": 551,
       "pdf_color": "https://drive.google.com/open?id=1IRIjTae5qRGUodb_-rytLxqWxPoYpWBz",
-      "pdf_bw": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP"
+      "pdf_bw": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book28.json",
+      "color_pdf_id": "1IRIjTae5qRGUodb_-rytLxqWxPoYpWBz",
+      "color_pdf_url": "https://drive.google.com/open?id=1IRIjTae5qRGUodb_-rytLxqWxPoYpWBz",
+      "bw_pdf_id": "1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
+      "bw_pdf_url": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
+      "revision": "2026.12.24.02"
     }
   ]
 }
