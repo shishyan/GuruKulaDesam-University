@@ -1,0 +1,663 @@
+/* ==========================================================================
+   Vedic Wisdom Academy — 4-Role Online School OS (v6.0)
+   Powers:
+     - /courses/  : 20 Global Parent/Child Badge-Driven Character Courses
+     - /student/  : Student-First Learning Hub (Streak, XP, Badges, Continue, Quests)
+     - /parent/   : Parent Family Console (Multi-Child, AI Q&A Log, Reports)
+     - /teacher/  : Teacher Cohort & Assignment Studio (Roster, Assign, Grade Reflections)
+     - /admin/    : Admin Academy Console (AI Engine Config, PDF/Asset Health, LMS Backup)
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  const LMS_KEY = "gkd_univ_lms_v2";
+  const PLAN_KEY = "vwa_custom_plans_v4";
+  const BADGE_KEY = "vwa_badges_v1";
+  const ASSIGN_KEY = "vwa_assignments_v1";
+  const AI_CFG_KEY = "vwa_ai_config_v1";
+  const AI_LOG_KEY = "vwa_ai_history_v1";
+  const ROLE_KEY = "vwa_role_v6";
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function bi(en, ta) {
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span>`;
+  }
+
+  function loadJson(key, fallback) {
+    try { return JSON.parse(localStorage.getItem(key) || "null") || fallback; } catch { return fallback; }
+  }
+  function saveJson(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+  }
+
+  function getLms() {
+    const lms = loadJson(LMS_KEY, null);
+    if (lms && Array.isArray(lms.students) && lms.students.length) return lms;
+    const def = {
+      activeStudentId: "VWA-2026-1001",
+      students: [{
+        id: "VWA-2026-1001",
+        name: "Ananya (Sample Learner)",
+        grade: "Level 1 — Vedic Wisdom Seeker (Brown · 6 Months)",
+        completed: {},
+        assessments: [],
+        notes: {},
+        createdAt: new Date().toISOString().slice(0, 10),
+      }],
+    };
+    saveJson(LMS_KEY, def);
+    return def;
+  }
+
+  function getActiveStudent(lms) {
+    const s = lms || getLms();
+    return s.students.find((x) => x.id === s.activeStudentId) || s.students[0];
+  }
+
+  function getBadgeState() {
+    return loadJson(BADGE_KEY, {});
+  }
+
+  /* 0. Role Switcher Highlight */
+  function initRoleSwitcher() {
+    const path = window.location.pathname;
+    let role = "student";
+    if (path.includes("/parent/")) role = "parent";
+    else if (path.includes("/teacher/")) role = "teacher";
+    else if (path.includes("/admin/")) role = "admin";
+    try { localStorage.setItem(ROLE_KEY, role); } catch {}
+    document.querySelectorAll("[data-role-nav]").forEach((el) => {
+      el.classList.toggle("active", el.dataset.roleNav === role);
+    });
+  }
+
+  /* =====================================================================
+     1. 20 BADGE-DRIVEN CHARACTER & HABIT COURSES (/courses/)
+     ===================================================================== */
+  async function initCharacterCourses() {
+    const root = document.getElementById("vwaCoursesApp");
+    if (!root) return;
+    const base = window.VWA_ROOT || "..";
+    let data = null, catalog = null;
+    try {
+      const [cRes, bRes] = await Promise.all([
+        fetch(`${base}/data/character_courses.json?v=6.0`),
+        fetch(`${base}/data/catalog.json?v=6.0`),
+      ]);
+      data = await cRes.json();
+      catalog = await bRes.json();
+    } catch {
+      root.innerHTML = `<div class="vwa-card">Unable to load character courses.</div>`;
+      return;
+    }
+
+    const bookMap = {};
+    (catalog.books || []).forEach((b) => { bookMap[String(b.key)] = b; });
+    const lms = getLms();
+    const stu = getActiveStudent(lms);
+    const categories = ["All", ...new Set(data.courses.map((c) => c.category))];
+    let activeCat = "All";
+    let searchQ = "";
+
+    function render() {
+      const badges = getBadgeState();
+      const stuBadges = badges[stu.id] || {};
+      const earnedCount = data.courses.filter((c) => {
+        const done = stuBadges[c.id] || [];
+        return done.length >= c.missions_en.length;
+      }).length;
+
+      const filtered = data.courses.filter((c) => {
+        const okCat = activeCat === "All" || c.category === activeCat;
+        const blob = `${c.title_en} ${c.title_ta} ${c.pain_en} ${c.archetype_en} ${c.badge_en} ${c.category}`.toLowerCase();
+        return okCat && (!searchQ || blob.includes(searchQ));
+      });
+
+      root.innerHTML = `
+        <div class="vwa-school-kpi-row" style="margin-bottom:28px;">
+          <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;">
+            <span class="vwa-kpi-lbl">${bi("Active Learner", "மாணவர்")}</span>
+            <strong>${esc(stu.name)}</strong>
+          </div>
+          <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;">
+            <span class="vwa-kpi-lbl">${bi("Merit Badges Earned", "பெற்ற பதக்கங்கள்")}</span>
+            <strong>${earnedCount} / ${data.courses.length}</strong>
+          </div>
+          <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;">
+            <span class="vwa-kpi-lbl">${bi("Self-Study Format", "பயிற்சி முறை")}</span>
+            <strong>${bi("21–30 Day Habit Quests", "21–30 நாள் பழக்கப் பயிற்சி")}</strong>
+          </div>
+        </div>
+
+        <div class="vwa-filter-bar">
+          <div class="vwa-pills">
+            ${categories.map((cat) => `<button type="button" class="vwa-pill ${cat === activeCat ? "active" : ""}" data-ccat="${esc(cat)}">${esc(cat)}</button>`).join("")}
+          </div>
+          <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search gaming, respect, anger, mantras...">
+        </div>
+
+        <div class="vwa-courses-grid">
+          ${filtered.map((c) => {
+            const doneArr = stuBadges[c.id] || [];
+            const pct = Math.round((doneArr.length / c.missions_en.length) * 100);
+            const earned = doneArr.length >= c.missions_en.length;
+            const linkedBooks = (c.books || []).map((bk) => {
+              const b = bookMap[String(bk)];
+              if (!b) return "";
+              const shortEn = (b.title_en || "").split("—")[0].trim();
+              return `<a class="vwa-crest-pill" href="${base}/reader/?book=${esc(bk)}&ch=1">${bi(esc(shortEn), esc(b.title_ta))} →</a>`;
+            }).join("");
+
+            return `
+              <article class="vwa-course-card" style="border-top:4px solid ${c.color};">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+                  <span style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c.color};">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</span>
+                  <span class="vwa-badge-chip" style="background:${earned ? c.color : c.tint};color:${earned ? "#FFFFFF" : c.color};border-color:${c.color};">
+                    ${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}
+                  </span>
+                </div>
+                <h3 class="vwa-h3" style="margin-bottom:6px;">${String(c.num).padStart(2, "0")}. ${bi(esc(c.title_en), esc(c.title_ta))}</h3>
+                <div style="font-size:0.82rem;color:var(--ink-2);background:${c.tint};padding:10px 12px;border-radius:8px;margin:8px 0 12px;">
+                  <strong>${bi("Modern Challenge:", "இன்றைய சவால்:")}</strong> ${esc(c.pain_en)}<br>
+                  <strong style="color:${c.color};">${bi("What Parents Wish Existed:", "பெற்றோர் எதிர்பார்க்கும் தீர்வு:")}</strong> ${esc(c.wish_en)}
+                </div>
+
+                <div style="margin:10px 0;">
+                  <div style="display:flex;justify-content:space-between;font-size:0.76rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;">
+                    <span>${bi("Mission Progress", "பயிற்சி முன்னேற்றம்")}</span>
+                    <span style="color:${c.color};">${doneArr.length}/${c.missions_en.length} (${pct}%)</span>
+                  </div>
+                  <div class="vwa-prog-track"><div class="vwa-prog-fill" style="width:${pct}%;background:${c.color};"></div></div>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:7px;margin:12px 0;">
+                  ${c.missions_en.map((mEn, mi) => {
+                    const checked = doneArr.includes(mi);
+                    const mTa = c.missions_ta[mi] || mEn;
+                    return `<label class="vwa-mission-row ${checked ? "done" : ""}">
+                      <input type="checkbox" data-cid="${esc(c.id)}" data-midx="${mi}" ${checked ? "checked" : ""}>
+                      <span>${bi(esc(mEn), esc(mTa))}</span>
+                    </label>`;
+                  }).join("")}
+                </div>
+
+                <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                  <div style="display:flex;gap:6px;flex-wrap:wrap;">${linkedBooks}</div>
+                  <span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">${esc(c.duration)}</span>
+                </div>
+              </article>`;
+          }).join("")}
+        </div>
+      `;
+
+      root.querySelectorAll("[data-ccat]").forEach((b) => b.addEventListener("click", () => { activeCat = b.dataset.ccat; render(); }));
+      const sInp = document.getElementById("vwaCourseSearch");
+      if (sInp) {
+        sInp.addEventListener("input", () => { searchQ = sInp.value.trim().toLowerCase(); render(); });
+      }
+      root.querySelectorAll('input[data-cid]').forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const cid = cb.dataset.cid;
+          const midx = Number(cb.dataset.midx);
+          const allB = getBadgeState();
+          allB[stu.id] = allB[stu.id] || {};
+          const set = new Set(allB[stu.id][cid] || []);
+          if (cb.checked) set.add(midx); else set.delete(midx);
+          allB[stu.id][cid] = [...set].sort();
+          saveJson(BADGE_KEY, allB);
+          render();
+        });
+      });
+    }
+    render();
+  }
+
+  /* =====================================================================
+     2. STUDENT MODE DASHBOARD (/student/) — Student-First Online School Hub
+     ===================================================================== */
+  async function initStudentMode() {
+    const root = document.getElementById("vwaStudentDashboard");
+    if (!root) return;
+    const base = window.VWA_ROOT || "..";
+    const [catRes, cRes] = await Promise.all([
+      fetch(`${base}/data/catalog.json?v=6.0`),
+      fetch(`${base}/data/character_courses.json?v=6.0`),
+    ]);
+    const catalog = await catRes.json();
+    const coursesData = await cRes.json();
+    const bookMap = {};
+    catalog.books.forEach((b) => { bookMap[String(b.key)] = b; });
+
+    const lms = getLms();
+    const stu = getActiveStudent(lms);
+    const completedCount = Object.keys(stu.completed || {}).length;
+    const quizzesCount = Array.isArray(stu.assessments) ? stu.assessments.length : 0;
+    const badges = (getBadgeState()[stu.id]) || {};
+    const earnedBadges = coursesData.courses.filter((c) => (badges[c.id] || []).length >= c.missions_en.length);
+    const missionsDone = Object.values(badges).reduce((acc, a) => acc + (Array.isArray(a) ? a.length : 0), 0);
+    const xp = completedCount * 25 + quizzesCount * 40 + missionsDone * 30;
+    const streak = Math.max(1, Math.min(30, completedCount + missionsDone + 1));
+
+    // Active saved study plan books (fallback to Level 1 Core)
+    const plansRaw = loadJson(PLAN_KEY, { byStudent: {} });
+    const byStu = plansRaw.byStudent || {};
+    const stuPlans = byStu[stu.id] || byStu["default"] || {};
+    const latestPlan = Object.values(stuPlans)[0] || { level: 1, rank: "Vedic Wisdom Seeker", color: "Brown", mandatory: ["1", "A", "B", "C"], electives: ["2", "6"] };
+    const planBookKeys = [...new Set([...(latestPlan.mandatory || ["1"]), ...(latestPlan.electives || [])].map(String))];
+    const heroBook = bookMap[planBookKeys[0]] || catalog.books[3];
+    const assignments = loadJson(ASSIGN_KEY, []).filter((a) => !a.studentId || a.studentId === stu.id);
+
+    root.innerHTML = `
+      <!-- Mildly Colorful Student Hero Banner -->
+      <div class="vwa-student-hero">
+        <div>
+          <div style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#4338CA;margin-bottom:6px;">
+            ${bi("Student Learning Workspace · 100% Self-Study with AI Teacher", "மாணவர் கற்றல் மையம் · AI ஆசிரியருடன் சுய கற்றல்")}
+          </div>
+          <h1 class="vwa-h2" style="margin:0 0 6px;">${bi(`Welcome back, ${esc(stu.name)}`, `வருக, ${esc(stu.name)}`)}</h1>
+          <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+            <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + AI Teacher →", "பாடத்தைப் படி + AI ஆசிரியர் →")}</a>
+            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi("Earn Character Badges (20)", "நற்பண்புப் பதக்கங்கள் (20)")}</a>
+            <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
+          </div>
+        </div>
+        <div class="vwa-student-stats">
+          <div class="vwa-stat-tile" style="background:#FFFBEB;border-color:#FDE68A;">
+            <strong style="color:#B45309;">${xp} XP</strong>
+            <span>${bi("Wisdom Points", "ஞானப் புள்ளிகள்")}</span>
+          </div>
+          <div class="vwa-stat-tile" style="background:#ECFDF5;border-color:#A7F3D0;">
+            <strong style="color:#047857;">${streak} ${bi("Days", "நாட்கள்")}</strong>
+            <span>${bi("Focus Streak", "தொடர் பழக்கம்")}</span>
+          </div>
+          <div class="vwa-stat-tile" style="background:#EEF2FF;border-color:#C7D2FE;">
+            <strong style="color:#4338CA;">${completedCount}</strong>
+            <span>${bi("Lessons Done", "முடித்த பாடங்கள்")}</span>
+          </div>
+          <div class="vwa-stat-tile" style="background:#FFF1F2;border-color:#FECDD3;">
+            <strong style="color:#BE123C;">${earnedBadges.length} / 20</strong>
+            <span>${bi("Merit Badges", "பதக்கங்கள்")}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Today's 3-Step Self-Study Quest + Teacher Assignments -->
+      <div class="vwa-two-col-wide" style="margin-top:28px;">
+        <div class="vwa-card" style="background:#F8FAFC;">
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Your Active Books & Progress", "உங்கள் பாடநூல்கள் & முன்னேற்றம்")}</div>
+          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi(`Level ${latestPlan.level} Study Shelf (${planBookKeys.length} Books)`, `நிலை ${latestPlan.level} பாடநூல்கள் (${planBookKeys.length})`)}</h2>
+          <div style="display:grid;gap:10px;">
+            ${planBookKeys.map((k) => {
+              const b = bookMap[k];
+              if (!b) return "";
+              const done = Object.keys(stu.completed || {}).filter((ck) => ck.startsWith(`b${k}:`)).length;
+              const tot = b.lessons || 49;
+              const pct = Math.round((done / tot) * 100);
+              const shortEn = (b.title_en || "").split("—")[0].trim();
+              return `
+                <div style="background:#FFFFFF;border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+                  <div style="flex:1;min-width:200px;">
+                    <div style="font-weight:700;font-size:0.95rem;">${bi(esc(shortEn), esc(b.title_ta))} <span style="font-weight:500;color:var(--ink-muted);font-size:0.8rem;">(${done}/${tot})</span></div>
+                    <div class="vwa-prog-track" style="margin-top:6px;"><div class="vwa-prog-fill" style="width:${pct}%;background:#4F46E5;"></div></div>
+                  </div>
+                  <div style="display:flex;gap:8px;">
+                    <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/reader/?book=${esc(k)}&ch=1">${bi("Study", "படி")}</a>
+                    <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/my-learning/?quiz=${esc(k)}&ch=1">${bi("Quiz", "தேர்வு")}</a>
+                  </div>
+                </div>`;
+            }).join("")}
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="vwa-card" style="background:#FFFBEB;border-color:#FDE68A;">
+            <div class="vwa-eyebrow" style="color:#B45309;margin-bottom:6px;">${bi("Today's Self-Study Quest", "இன்றைய சுய கற்றல் இலக்கு")}</div>
+            <h3 class="vwa-h3">${bi("3 Simple Steps (20 Mins)", "3 எளிய படிகள் (20 நிமிடங்கள்)")}</h3>
+            <ol style="margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.8;">
+              <li>${bi("Read 1 illustrated lesson & listen with Voice Mode.", "1 படக்கதைப் பாடத்தைப் படித்துக் குரல் முறையில் கேளுங்கள்.")}</li>
+              <li>${bi("Ask the AI Teacher 1 'Why?' question or view a Visual Diagram.", "AI ஆசிரியரிடம் 1 கேள்வி கேட்டு காட்சி வரைபடம் பாருங்கள்.")}</li>
+              <li>${bi("Check off 1 real-life habit in your 20 Character Courses.", "20 நற்பண்புப் பாடங்களில் 1 அன்றாடப் பழக்கத்தை நிறைவு செய்யுங்கள்.")}</li>
+            </ol>
+            ${assignments.length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid #FDE68A;"><strong>${bi("Assigned by Teacher:", "ஆசிரியர் வழங்கிய பணி:")}</strong><ul style="margin:6px 0 0;padding-left:18px;font-size:0.86rem;">${assignments.map((a) => `<li>${esc(a.title)} (${esc(a.due || "This week")})</li>`).join("")}</ul></div>` : ""}
+          </div>
+
+          <div class="vwa-card" style="background:#ECFDF5;border-color:#A7F3D0;">
+            <div class="vwa-eyebrow" style="color:#047857;margin-bottom:6px;">${bi("Collectible Merit Badges", "நற்பண்புப் பதக்கப் பேழை")}</div>
+            <h3 class="vwa-h3">${bi("Featured Habit Badges", "சிறப்பு நற்பண்புப் பதக்கங்கள்")}</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+              ${coursesData.courses.slice(0, 6).map((c) => {
+                const isDone = (badges[c.id] || []).length >= c.missions_en.length;
+                return `<a href="${base}/courses/" class="vwa-badge-chip" style="text-decoration:none;background:${isDone ? c.color : "#FFFFFF"};color:${isDone ? "#FFF" : c.color};border-color:${c.color};">${isDone ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</a>`;
+              }).join("")}
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* =====================================================================
+     3. PARENT MODE CONSOLE (/parent/)
+     ===================================================================== */
+  async function initParentMode() {
+    const root = document.getElementById("vwaParentDashboard");
+    if (!root) return;
+    const base = window.VWA_ROOT || "..";
+    const cRes = await fetch(`${base}/data/character_courses.json?v=6.0`);
+    const coursesData = await cRes.json();
+
+    function render() {
+      const lms = getLms();
+      const stu = getActiveStudent(lms);
+      const aiLogs = loadJson(AI_LOG_KEY, []);
+      const badges = (getBadgeState()[stu.id]) || {};
+      const doneLessons = Object.keys(stu.completed || {}).length;
+      const quizzes = Array.isArray(stu.assessments) ? stu.assessments : [];
+      const avgScore = quizzes.length ? Math.round(quizzes.reduce((a, q) => a + (q.percentage || 0), 0) / quizzes.length) : null;
+      const earned = coursesData.courses.filter((c) => (badges[c.id] || []).length >= c.missions_en.length);
+
+      root.innerHTML = `
+        <div class="vwa-card" style="background:#FFF1F2;border-color:#FECDD3;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+          <div>
+            <div class="vwa-eyebrow" style="margin-bottom:4px;">${bi("Parent Mode · Family Control Center", "பெற்றோர் பிரிவு · குடும்பக் கண்காணிப்பு")}</div>
+            <h1 class="vwa-h2" style="margin:0;">${bi("Monitor, Guide & Customize Your Children's Growth", "குழந்தைகளின் கற்றல், நற்பண்பு & முன்னேற்றம்")}</h1>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <select id="vwaParentChildSel" class="vwa-filter-select">
+              ${lms.students.map((s) => `<option value="${esc(s.id)}" ${s.id === stu.id ? "selected" : ""}>${esc(s.name)}</option>`).join("")}
+            </select>
+            <a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="${base}/assessment/">${bi("New Child Assessment", "புதிய மாணவர் மதிப்பீடு")}</a>
+            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/enroll/">${bi("+ Add Sibling", "+ குழந்தை சேர்")}</a>
+            <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" onclick="window.print()">${bi("Print Report", "அச்சிடு")}</button>
+          </div>
+        </div>
+
+        <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
+          <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;"><span class="vwa-kpi-lbl">${bi("Current Track", "தற்போதைய நிலை")}</span><strong>${esc(stu.grade)}</strong></div>
+          <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">${bi("Lessons Completed", "முடித்த பாடங்கள்")}</span><strong>${doneLessons}</strong></div>
+          <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">${bi("Quiz Average", "தேர்வு சராசரி")}</span><strong>${avgScore != null ? avgScore + "%" : "—"}</strong></div>
+          <div class="vwa-kpi-pill" style="background:#F5F3FF;border-color:#DDD6FE;"><span class="vwa-kpi-lbl">${bi("Character Badges", "நற்பண்புப் பதக்கங்கள்")}</span><strong>${earned.length} / 20</strong></div>
+        </div>
+
+        <div class="vwa-two-col">
+          <div class="vwa-card">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Child Curiosity Transparency", "குழந்தையின் கேள்விகள்")}</div>
+            <h2 class="vwa-h3" style="margin-bottom:12px;">${bi("Recent AI Teacher Q&A Activity Log", "AI ஆசிரியருடன் குழந்தை கேட்ட கேள்விகள்")}</h2>
+            ${aiLogs.length ? `<div style="display:grid;gap:10px;">${aiLogs.slice(0, 8).map((l) => `
+              <div style="padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--bg-soft);font-size:0.86rem;">
+                <div style="font-size:0.74rem;color:var(--ink-muted);margin-bottom:4px;"><strong>${esc(l.student)}</strong> · ${esc(l.book)} · ${esc(l.mode.toUpperCase())}</div>
+                <div style="font-weight:700;color:var(--ink);">Q: ${esc(l.question)}</div>
+                <div style="color:var(--ink-2);margin-top:4px;">AI: ${esc(l.answer)}</div>
+              </div>`).join("")}</div>` : `<p style="color:var(--ink-muted);font-size:0.9rem;">${bi("No AI Teacher questions logged yet. When your child asks questions inside the Web Reader, they appear here so you can spark dinner-table conversations.", "இன்னும் கேள்விகள் பதிவாகவில்லை. வாசிப்பகத்தில் AI ஆசிரியரிடம் கேட்கும் கேள்விகள் இங்கே தோன்றும்.")}</p>`}
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div class="vwa-card">
+              <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Quick Family Actions", "பெற்றோர் விரைவுச் செயல்கள்")}</div>
+              <h3 class="vwa-h3" style="margin-bottom:12px;">${bi("Shape Your Child's Habit Roadmap", "பழக்கவழக்கப் பாதையை வடிவமைக்க")}</h3>
+              <div style="display:grid;gap:10px;">
+                <a class="vwa-btn vwa-btn-primary" href="${base}/study-plan/">${bi("Customize Mandatory Core + Electives", "கட்டாய & விருப்ப நூல்கள் தேர்வு")}</a>
+                <a class="vwa-btn vwa-btn-outline" href="${base}/courses/">${bi("Assign Character Improvement Badges (20)", "நற்பண்புப் பதக்கப் பாடங்கள் (20)")}</a>
+                <a class="vwa-btn vwa-btn-outline" href="${base}/classroom/">${bi("Book Weekly Live Q&A / 1-on-1 Mentor", "நேரலை Q&A / 1-க்கு-1 வழிகாட்டல்")}</a>
+                <a class="vwa-btn vwa-btn-outline" href="${base}/my-learning/">${bi("View Full Academic Report Card", "முழு மதிப்பெண் அறிக்கை")}</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const sel = document.getElementById("vwaParentChildSel");
+      if (sel) {
+        sel.addEventListener("change", () => {
+          lms.activeStudentId = sel.value;
+          saveJson(LMS_KEY, lms);
+          render();
+        });
+      }
+    }
+    render();
+  }
+
+  /* =====================================================================
+     4. TEACHER MODE STUDIO (/teacher/)
+     ===================================================================== */
+  async function initTeacherMode() {
+    const root = document.getElementById("vwaTeacherDashboard");
+    if (!root) return;
+    const base = window.VWA_ROOT || "..";
+
+    function render() {
+      const lms = getLms();
+      const assignments = loadJson(ASSIGN_KEY, []);
+
+      root.innerHTML = `
+        <div class="vwa-card" style="background:#ECFDF5;border-color:#A7F3D0;margin-bottom:24px;">
+          <div class="vwa-eyebrow" style="color:#047857;margin-bottom:4px;">${bi("Teacher Mode · Acharya & Educator Studio", "ஆசிரியர் பிரிவு · வகுப்பு & மாணவர் மேலாண்மை")}</div>
+          <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Cohort Roster, Weekly Assignments & Reflection Review", "வகுப்புப் பட்டியல், வாராந்திரப் பணிகள் & மதிப்பாய்வு")}</h1>
+          <p style="margin:0;color:var(--ink-2);">${bi("Assign chapters or Character Badges directly into students' Today Quest and monitor mastery across your class.", "மாணவர்களுக்கான இயல்கள் மற்றும் நற்பண்புப் பதக்கப் பணிகளை நேரடியாக வழங்கி முன்னேற்றத்தைக் கண்காணிக்கலாம்.")}</p>
+        </div>
+
+        <div class="vwa-two-col">
+          <div class="vwa-card">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Assign Homework / Habit Quest", "வாராந்திரப் பணி வழங்குக")}</div>
+            <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Send Assignment to Student Dashboard", "மாணவர் பகுதிக்குப் பணி அனுப்புக")}</h2>
+            <form id="vwaTeacherAssignForm">
+              <div class="vwa-field">
+                <label for="vtStu">${bi("Target Student", "மாணவர்")}</label>
+                <select id="vtStu">
+                  <option value="">All Students in Cohort</option>
+                  ${lms.students.map((s) => `<option value="${esc(s.id)}">${esc(s.name)} (${esc(s.id)})</option>`).join("")}
+                </select>
+              </div>
+              <div class="vwa-field">
+                <label for="vtTitle">${bi("Assignment / Chapter / Badge Goal", "பணி / இயல் / பதக்க இலக்கு")}</label>
+                <input id="vtTitle" type="text" required placeholder="e.g., Read Panbiyal Ch. 3 + Complete Screen-Free Focus Mission 1">
+              </div>
+              <div class="vwa-field">
+                <label for="vtDue">${bi("Target Date / Rhythm", "இலக்கு நாள்")}</label>
+                <input id="vtDue" type="text" value="This Sunday">
+              </div>
+              <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">${bi("Assign to Student Quest", "மாணவர் இலக்கில் சேர்")}</button>
+            </form>
+            <div style="margin-top:18px;">
+              <div style="font-size:0.78rem;font-weight:700;color:var(--ink-muted);margin-bottom:8px;">${bi(`Active Assignments (${assignments.length})`, `நடப்புப் பணிகள் (${assignments.length})`)}</div>
+              ${assignments.map((a, i) => `
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;font-size:0.86rem;">
+                  <span><strong>${esc(a.title)}</strong> <span style="color:var(--ink-muted);">(${esc(a.due)})</span></span>
+                  <button type="button" class="vwa-slim-btn" data-del-assign="${i}">Remove</button>
+                </div>`).join("") || `<p style="font-size:0.86rem;color:var(--ink-muted);">No active assignments yet.</p>`}
+            </div>
+          </div>
+
+          <div class="vwa-card">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Active Cohort Roster", "வகுப்பு மாணவர் பட்டியல்")}</div>
+            <h2 class="vwa-h3" style="margin-bottom:14px;">${bi(`Enrolled Learners (${lms.students.length})`, `பதிவு செய்த மாணவர்கள் (${lms.students.length})`)}</h2>
+            <div style="display:grid;gap:10px;">
+              ${lms.students.map((s) => {
+                const done = Object.keys(s.completed || {}).length;
+                const qz = Array.isArray(s.assessments) ? s.assessments.length : 0;
+                return `<div style="padding:12px 14px;border:1px solid var(--border);border-radius:8px;background:var(--bg-soft);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+                  <div>
+                    <div style="font-weight:700;">${esc(s.name)} <span style="font-size:0.75rem;color:var(--ink-muted);">(${esc(s.id)})</span></div>
+                    <div style="font-size:0.8rem;color:var(--ink-2);">${esc(s.grade)} · ${done} lessons · ${qz} quizzes</div>
+                  </div>
+                  <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/my-learning/">${bi("Open Report", "அறிக்கை")}</a>
+                </div>`;
+              }).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("vwaTeacherAssignForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const list = loadJson(ASSIGN_KEY, []);
+        list.unshift({
+          studentId: document.getElementById("vtStu").value || "",
+          title: document.getElementById("vtTitle").value.trim(),
+          due: document.getElementById("vtDue").value.trim() || "This week",
+          createdAt: new Date().toISOString(),
+        });
+        saveJson(ASSIGN_KEY, list);
+        render();
+      });
+      root.querySelectorAll("[data-del-assign]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const list = loadJson(ASSIGN_KEY, []);
+          list.splice(Number(b.dataset.delAssign), 1);
+          saveJson(ASSIGN_KEY, list);
+          render();
+        });
+      });
+    }
+    render();
+  }
+
+  /* =====================================================================
+     5. ADMIN MODE OPERATIONS CONSOLE (/admin/)
+     ===================================================================== */
+  async function initAdminMode() {
+    const root = document.getElementById("vwaAdminDashboard");
+    if (!root) return;
+    const base = window.VWA_ROOT || "..";
+    let catalog = { books: [] }, chPdfs = {};
+    try { catalog = await (await fetch(`${base}/data/catalog.json?v=6.0`)).json(); } catch {}
+    try { chPdfs = await (await fetch(`${base}/data/chapter_pdfs.json?v=6.0`)).json(); } catch {}
+
+    const cfg = Object.assign(
+      { apiKey: "", endpoint: "", model: "gemini-2.5-flash", voiceRate: 0.94, autoSpeak: false },
+      loadJson(AI_CFG_KEY, {})
+    );
+    const totalChPdfs = Object.values(chPdfs).reduce((acc, m) => acc + Object.keys(m || {}).length, 0);
+
+    root.innerHTML = `
+      <div class="vwa-card" style="background:#EEF2FF;border-color:#C7D2FE;margin-bottom:24px;">
+        <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & AI Engine", "நிர்வாகப் பிரிவு · அமைப்பு & AI கட்டுப்பாடு")}</div>
+        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, AI Teacher & Data Governance", "தள அமைப்புகள், AI ஆசிரியர் & தரவு மேலாண்மை")}</h1>
+        <p style="margin:0;color:var(--ink-2);">${bi("Manage live Gemini AI Teacher connectivity, inspect split Chapter PDFs, and export/import school LMS backups.", "AI ஆசிரியருக்கான Gemini API இணைப்பு, பிரிவு PDF நிலை மற்றும் பள்ளியின் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
+      </div>
+
+      <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
+        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
+        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Character Courses</span><strong>20 Badge Tracks</strong></div>
+        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
+        <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">AI Teacher Mode</span><strong>${cfg.apiKey || cfg.endpoint ? "Live Gemini Connected" : "Built-In Tutor Active"}</strong></div>
+      </div>
+
+      <div class="vwa-two-col">
+        <div class="vwa-card">
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("AI Teacher Engine Settings", "AI ஆசிரியர் அமைப்புகள்")}</div>
+          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Live Gemini API & Voice Configuration", "Gemini AI & குரல் அமைப்பு")}</h2>
+          <form id="vwaAdminAiForm">
+            <div class="vwa-field">
+              <label for="vaApiKey">Gemini API Key (stored locally in this browser only — optional for live open-ended AI &amp; full English translation)</label>
+              <input id="vaApiKey" type="password" value="${esc(cfg.apiKey)}" placeholder="AIzaSy... (leave blank to use built-in curriculum tutor)">
+            </div>
+            <div class="vwa-field">
+              <label for="vaEndpoint">Or Custom AI Proxy Endpoint URL (Cloudflare Worker / Backend)</label>
+              <input id="vaEndpoint" type="url" value="${esc(cfg.endpoint)}" placeholder="https://ai.gurukuladesam.org/ask">
+            </div>
+            <div class="vwa-field">
+              <label for="vaModel">Gemini Model</label>
+              <select id="vaModel">
+                <option value="gemini-2.5-flash" ${cfg.model === "gemini-2.5-flash" ? "selected" : ""}>gemini-2.5-flash (Recommended — Fast &amp; Bilingual)</option>
+                <option value="gemini-2.5-pro" ${cfg.model === "gemini-2.5-pro" ? "selected" : ""}>gemini-2.5-pro (Deep Scriptural Commentary)</option>
+              </select>
+            </div>
+            <div class="vwa-field">
+              <label for="vaRate">Voice Speed (${cfg.voiceRate}x)</label>
+              <input id="vaRate" type="number" step="0.02" min="0.75" max="1.20" value="${esc(cfg.voiceRate)}">
+            </div>
+            <label style="display:flex;gap:8px;align-items:center;font-size:0.88rem;margin-bottom:16px;">
+              <input id="vaAutoSpeak" type="checkbox" ${cfg.autoSpeak ? "checked" : ""}> Auto-read every AI Teacher answer aloud
+            </label>
+            <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Save AI Teacher Configuration</button>
+          </form>
+          <div id="vwaAdminAiToast" aria-live="polite"></div>
+        </div>
+
+        <div class="vwa-card">
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("School Data & Domain Governance", "தரவு & இணையதள நிர்வாகம்")}</div>
+          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("LMS Backup Export / Import", "பள்ளித் தரவு ஏற்றுமதி / இறக்குமதி")}</h2>
+          <p style="font-size:0.88rem;color:var(--ink-2);margin:0 0 16px;">Export all student rosters, progress, badges, custom study plans, assignments, and AI logs as a single portable JSON snapshot.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;">
+            <button type="button" id="vwaExportLmsBtn" class="vwa-btn vwa-btn-primary vwa-btn-sm">Download School Backup JSON</button>
+            <label class="vwa-btn vwa-btn-outline vwa-btn-sm" style="cursor:pointer;">Import Backup JSON<input id="vwaImportLmsInp" type="file" accept=".json" style="display:none;"></label>
+          </div>
+          <div id="vwaAdminBackupToast" aria-live="polite"></div>
+          <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:0.85rem;color:var(--ink-2);">
+            <strong>Domain Readiness:</strong> <code>gurukuladesam.org</code> (4 GitHub Pages apex A-records ready)<br>
+            <strong>Authority Policy:</strong> Sovereign Indian Dharmic &amp; Vedic Traditional Authorities Only<br>
+            <strong>Access Policy:</strong> 100% Open Free · Voluntary Guru-Dakshina Only
+          </div>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("vwaAdminAiForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const next = {
+        apiKey: document.getElementById("vaApiKey").value.trim(),
+        endpoint: document.getElementById("vaEndpoint").value.trim(),
+        model: document.getElementById("vaModel").value,
+        voiceRate: Number(document.getElementById("vaRate").value || 0.94),
+        autoSpeak: document.getElementById("vaAutoSpeak").checked,
+      };
+      saveJson(AI_CFG_KEY, next);
+      document.getElementById("vwaAdminAiToast").innerHTML = `<div class="vwa-toast">AI Teacher settings saved! Open the Web Reader to test Text, Voice, and Visual modes.</div>`;
+    });
+
+    document.getElementById("vwaExportLmsBtn").addEventListener("click", () => {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        lms: loadJson(LMS_KEY, {}),
+        plans: loadJson(PLAN_KEY, {}),
+        badges: loadJson(BADGE_KEY, {}),
+        assignments: loadJson(ASSIGN_KEY, []),
+        aiHistory: loadJson(AI_LOG_KEY, []),
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `vedic-wisdom-academy-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+    });
+
+    document.getElementById("vwaImportLmsInp").addEventListener("change", (ev) => {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const obj = JSON.parse(reader.result);
+          if (obj.lms) saveJson(LMS_KEY, obj.lms);
+          if (obj.plans) saveJson(PLAN_KEY, obj.plans);
+          if (obj.badges) saveJson(BADGE_KEY, obj.badges);
+          if (obj.assignments) saveJson(ASSIGN_KEY, obj.assignments);
+          if (obj.aiHistory) saveJson(AI_LOG_KEY, obj.aiHistory);
+          document.getElementById("vwaAdminBackupToast").innerHTML = `<div class="vwa-toast">School backup imported cleanly! Reloading dashboards will show updated records.</div>`;
+        } catch {
+          document.getElementById("vwaAdminBackupToast").innerHTML = `<div class="vwa-adhikara-note">Invalid backup JSON file.</div>`;
+        }
+      };
+      reader.readAsText(file);
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    initRoleSwitcher();
+    initCharacterCourses();
+    initStudentMode();
+    initParentMode();
+    initTeacherMode();
+    initAdminMode();
+  });
+})();

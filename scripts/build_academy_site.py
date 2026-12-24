@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-Vedic Wisdom Academy by Guru Kula Desam — v5.0 Executive Minimalism & Bilingual EN | தமிழ் Generator
-Generates 53 full-width, zero-clutter pages from our single SSOT JSONs:
-  11 Common Editorial & Workspace Pages:
-     /, /assessment/, /levels/, /books/, /study-plan/, /classroom/, /enroll/, /about/,
+Vedic Wisdom Academy by Guru Kula Desam — v6.0 Student-First AI Online School Generator
+Generates 58 full-width, mildly colorful bilingual (EN | தமிழ்) pages from SSOT JSONs:
+  16 Common Online School & Workspace Pages:
+     /, /student/, /parent/, /teacher/, /admin/, /courses/,
+     /assessment/, /levels/, /books/, /study-plan/, /classroom/, /enroll/, /about/,
      /reader/, /pdf/, /my-learning/
    7 Dedicated Level Pages:
      /levels/level-1-seeker/ ... /levels/level-7-fellow/
@@ -177,24 +178,25 @@ def render_shell(
           <ul>{levels_footer}</ul>
         </div>
         <div>
-          <h4>{bi("Academy", "கழகம்")}</h4>
+          <h4>{bi("Online School", "இணையப் பள்ளி")}</h4>
           <ul>
+            <li><a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a></li>
+            <li><a href="{r}/courses/">{bi("20 Character & Habit Courses", "20 நற்பண்புப் பதக்கப் பாடங்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <li><a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a></li>
-            <li><a href="{r}/study-plan/">{bi("Custom Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a></li>
-            <li><a href="{r}/classroom/">{bi("Classes & Live Q&A", "வகுப்புகள் & நேரலை Q&A")}</a></li>
-            <li><a href="{r}/reader/">{bi("Web Book Reader", "வலை நூல் வாசிப்பகம்")}</a></li>
-            <li><a href="{r}/pdf/">{bi("Full-Book PDF Study Room", "முழு நூல் PDF வாசிப்பகம்")}</a></li>
+            <li><a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a></li>
+            <li><a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் PDF வாசிப்பகம்")}</a></li>
           </ul>
         </div>
         <div>
-          <h4>{bi("Governance & Access", "நெறிமுறை & சேர்க்கை")}</h4>
+          <h4>{bi("4-Role Portals & Governance", "பங்குப் பிரிவுகள் & நெறிமுறை")}</h4>
           <ul>
+            <li><a href="{r}/parent/">{bi("Parent Mode (Family Console)", "பெற்றோர் பிரிவு")}</a></li>
+            <li><a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a></li>
+            <li><a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a></li>
+            <li><a href="{r}/study-plan/">{bi("Custom Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a></li>
             <li><a href="{r}/enroll/">{bi("Open Free Enrollment", "இலவச மாணவர் பதிவு")}</a></li>
-            <li><a href="{r}/enroll/#guru-dakshina">{bi("Voluntary Guru-Dakshina", "தன்னார்வக் குருதட்சணை")}</a></li>
-            <li><a href="{r}/my-learning/">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</a></li>
             <li><a href="{r}/about/">{bi("Mission & Indian Authority", "நோக்கம் & பாரத அதிகாரம்")}</a></li>
-            <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
           </ul>
         </div>
       </div>
@@ -227,7 +229,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=5.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=6.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -240,32 +242,38 @@ def render_shell(
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="{r}/levels/"{nav_cls("levels")}>{bi("Levels", "நிலைகள்")}</a>
+        <a href="{r}/courses/"{nav_cls("courses")}>{bi("Courses", "பாடங்கள்")}</a>
         <a href="{r}/books/"{nav_cls("books")}>{bi("Books", "நூல்கள்")}</a>
+        <a href="{r}/levels/"{nav_cls("levels")}>{bi("Levels", "நிலைகள்")}</a>
         <a href="{r}/assessment/"{nav_cls("assessment")}>{bi("Assessment", "மதிப்பீடு")}</a>
-        <a href="{r}/study-plan/"{nav_cls("study-plan")}>{bi("Study Plan", "பாடத்திட்டம்")}</a>
         <a href="{r}/classroom/"{nav_cls("classroom")}>{bi("Classes", "வகுப்புகள்")}</a>
-        <a href="{r}/about/"{nav_cls("about")}>{bi("About", "எங்களைப் பற்றி")}</a>
       </nav>
       <div class="vwa-header-actions">
+        <div class="vwa-role-bar" role="navigation" aria-label="School Mode Switcher">
+          <a class="vwa-role-link{" active" if active_nav == "student" else ""}" data-role-nav="student" href="{r}/student/">{bi("Student", "மாணவர்")}</a>
+          <a class="vwa-role-link{" active" if active_nav == "parent" else ""}" data-role-nav="parent" href="{r}/parent/">{bi("Parent", "பெற்றோர்")}</a>
+          <a class="vwa-role-link{" active" if active_nav == "teacher" else ""}" data-role-nav="teacher" href="{r}/teacher/">{bi("Teacher", "ஆசிரியர்")}</a>
+          <a class="vwa-role-link{" active" if active_nav == "admin" else ""}" data-role-nav="admin" href="{r}/admin/">{bi("Admin", "நிர்வாகம்")}</a>
+        </div>
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
         </div>
-        <a class="vwa-nav-quiet{" active" if active_nav == "my-learning" else ""}" href="{r}/my-learning/">{bi("My Learning", "எனது கற்றல்")}</a>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/enroll/">{bi("Enroll Free", "இலவசப் பதிவு")}</a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="{r}/">{bi("Home", "முகப்பு")}</a>
-      <a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a>
-      <a href="{r}/levels/">{bi("7-Level Progression", "7-நிலை பயணம்")}</a>
+      <a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a>
+      <a href="{r}/parent/">{bi("Parent Mode (Family Console)", "பெற்றோர் பிரிவு")}</a>
+      <a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a>
+      <a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a>
+      <a href="{r}/courses/">{bi("20 Character & Habit Courses", "20 நற்பண்புப் பதக்கப் பாடங்கள்")}</a>
       <a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a>
-      <a href="{r}/study-plan/">{bi("Custom Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a>
+      <a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a>
+      <a href="{r}/levels/">{bi("7-Level Progression", "7-நிலை பயணம்")}</a>
+      <a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a>
       <a href="{r}/classroom/">{bi("Classes & Live Q&A", "வகுப்புகள் & நேரலை Q&A")}</a>
-      <a href="{r}/about/">{bi("About & Indian Authority", "நோக்கம் & பாரத அதிகாரம்")}</a>
-      <a href="{r}/my-learning/">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</a>
       <a class="vwa-btn vwa-btn-primary" href="{r}/enroll/" style="width:100%;">{bi("Enroll Free", "இலவசப் பதிவு")}</a>
     </div>
   </header>
@@ -276,7 +284,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=5.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=6.0"></script>
   {extra_scripts}
 </body>
 </html>
@@ -366,54 +374,121 @@ def main():
         featured_cards = "\n".join(render_book_card(book_map[k], level_by_book, levels_map, r) for k in ["1", "6", "11", "15"] if k in book_map)
 
         body = f'''
-        <section class="vwa-hero-split">
+        <section class="vwa-hero-split" style="background:linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);">
           <div class="vwa-container">
             <div class="vwa-hero-grid">
               <div>
-                <div class="vwa-invocation"><strong>{bi("Om Saha Navavatu", "ஓம் சஹ நாவவது")}</strong> <span>{bi("May teacher and student be illumined together", "ஆசிரியரும் மாணவரும் இணைந்து அறிவொளி பெறட்டும்")}</span></div>
+                <div class="vwa-invocation"><strong>{bi("Om Saha Navavatu", "ஓம் சஹ நாவவது")}</strong> <span>{bi("AI-Guided Self-Study Online School · 100% Free", "AI ஆசிரியர் வழிகாட்டும் இணையப் பள்ளி · 100% இலவசம்")}</span></div>
                 <div class="vwa-eyebrow">{bi("Vedic Wisdom Academy · by Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</div>
-                <h1 class="vwa-h1">{bi("Timeless Vedic wisdom for focused, dignified living.", "கவனமும் கண்ணியமும் நிறைந்த வேத அறக்கல்வி.")}</h1>
+                <h1 class="vwa-h1">{bi("The student-first AI online school for character, focus & Vedic clarity.", "நல்லொழுக்கம், கவனம் & வேதத் தெளிவு வளர்க்கும் மாணவர் இணையப் பள்ளி.")}</h1>
                 <p class="vwa-lead">
-                  {bi("We do not compete with conventional schooling—we address what is truly missing: daily good habits, respect for parents and teachers, inner steadiness, and freedom from digital distraction across a structured 7-level, 24.5-year path.", "வழக்கமான பள்ளிப் படிப்புடன் போட்டியிடாமல், இன்றைய தலைமுறைக்குத் தேவையான நல்லொழுக்கம், பெற்றோர்–ஆசிரியர் மரியாதை, மன அமைதி மற்றும் கவனச் சிதறலற்ற வாழ்வை 7 நிலைகள் கொண்ட 24.5 ஆண்டுப் பயணமாக வழங்குகிறோம்.")}
+                  {bi("100% self-paced learning with an interactive AI Teacher (Text, Voice & Visual Diagrams), 20 badge-driven habit courses to overcome gaming addiction & build respect, and 31 illustrated Vedic books across 7 mastery levels.", "உரை, குரல் மற்றும் காட்சி வரைபடங்களுடன் உதவும் AI ஆசிரியர், விளையாட்டு அடிமைத்தனம் நீக்கி மரியாதை வளர்க்கும் 20 நற்பண்புப் பதக்கப் பாடங்கள் மற்றும் 31 வண்ணப் பாடநூல்களுடன் முழுமையான சுய கற்றல் பள்ளி.")}
                 </p>
                 <div class="vwa-hero-cta">
-                  <a class="vwa-btn vwa-btn-crimson" href="{r}/assessment/">{bi("Take Child Assessment →", "மாணவர் திறன் மதிப்பீடு →")}</a>
-                  <a class="vwa-btn vwa-btn-primary" href="{r}/levels/">{bi("Explore 7 Levels", "7 நிலைகளைக் காண்க")}</a>
-                  <a class="vwa-btn vwa-btn-outline" href="{r}/books/">{bi("31 Open Books", "31 திறந்த நூல்கள்")}</a>
+                  <a class="vwa-btn vwa-btn-crimson" href="{r}/student/">{bi("Enter Student Mode →", "மாணவர் பகுதிக்குள் செல்க →")}</a>
+                  <a class="vwa-btn vwa-btn-primary" href="{r}/courses/">{bi("20 Character Courses", "20 நற்பண்புப் பாடங்கள்")}</a>
+                  <a class="vwa-btn vwa-btn-outline" href="{r}/assessment/">{bi("Child Assessment", "மாணவர் மதிப்பீடு")}</a>
                 </div>
                 <div class="vwa-hero-meta">
-                  <div><strong>{bi("7 Levels", "7 நிலைகள்")}</strong>{bi("24.5-Year Lifelong Path", "24.5 ஆண்டு வளர்ச்சிப் பாதை")}</div>
-                  <div><strong>{bi("31 Books", "31 நூல்கள்")}</strong>{bi("1,488+ Open Lessons", "1,488+ திறந்த பாடங்கள்")}</div>
-                  <div><strong>{bi("100% Free", "100% இலவசம்")}</strong>{bi("Voluntary Guru-Dakshina", "தன்னார்வக் குருதட்சணை")}</div>
+                  <div><strong>{bi("AI Teacher", "AI ஆசிரியர்")}</strong>{bi("Text · Voice · Visual", "உரை · குரல் · காட்சி")}</div>
+                  <div><strong>{bi("20 Badges", "20 பதக்கங்கள்")}</strong>{bi("Habit & Character Tracks", "நற்பண்புப் பயிற்சிகள்")}</div>
+                  <div><strong>{bi("31 Books", "31 நூல்கள்")}</strong>{bi("Illustrated Web + Chapter PDFs", "படக்கதை வலை + இயல் PDF")}</div>
+                  <div><strong>{bi("4 Modes", "4 பிரிவுகள்")}</strong>{bi("Student · Parent · Teacher · Admin", "மாணவர் · பெற்றோர் · ஆசிரியர் · நிர்வாகம்")}</div>
                 </div>
               </div>
               <div class="vwa-cover-trio" aria-label="Featured Books">
-                <a href="{r}/books/panbiyal/"><img src="{r}/assets/covers/cover_grade1.jpg" alt="Panbiyal"><figcaption>{bi("L1 · Panbiyal", "நிலை 1 · பண்பியல்")}</figcaption></a>
-                <a href="{r}/books/bhakthiyiyal/"><img src="{r}/assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal"><figcaption>{bi("L3 · Bhakthiyiyal", "நிலை 3 · பக்தியியல்")}</figcaption></a>
-                <a href="{r}/books/gnanaviyal/"><img src="{r}/assets/covers/cover_grade11.jpg" alt="Gnanaviyal"><figcaption>{bi("L5 · Gnanaviyal", "நிலை 5 · ஞானவியல்")}</figcaption></a>
+                <a href="{r}/reader/?book=1&ch=1"><img src="{r}/assets/covers/cover_grade1.jpg" alt="Panbiyal"><figcaption>{bi("Read L1 · Panbiyal", "நிலை 1 · பண்பியல்")}</figcaption></a>
+                <a href="{r}/reader/?book=6&ch=1"><img src="{r}/assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal"><figcaption>{bi("Read L3 · Bhakthiyiyal", "நிலை 3 · பக்தியியல்")}</figcaption></a>
+                <a href="{r}/reader/?book=12&ch=1"><img src="{r}/assets/covers/cover_grade12.jpg" alt="Yogaviyal"><figcaption>{bi("Read L5 · Yogaviyal", "நிலை 5 · யோகவியல்")}</figcaption></a>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:#FFFFFF;">
+          <div class="vwa-container">
+            <div class="vwa-section-head" style="margin-bottom:24px;">
+              <div>
+                <div class="vwa-eyebrow">{bi("4 Dedicated School Workspaces", "4 தனிப்பயன் பள்ளிப் பிரிவுகள்")}</div>
+                <h2 class="vwa-h2">{bi("Choose Your Mode", "உங்கள் பிரிவைத் தேர்ந்தெடுக்கவும்")}</h2>
+              </div>
+              <a class="vwa-section-link" href="{r}/reader/?book=1&ch=1">{bi("Launch AI Study Studio →", "AI வாசிப்பகத்தைத் திற →")}</a>
+            </div>
+            <div class="vwa-role-cards-grid">
+              <a class="vwa-role-card" href="{r}/student/" style="background:#EEF2FF;border-color:#C7D2FE;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#4338CA;margin-bottom:6px;">{bi("01 · Student Mode", "01 · மாணவர் பிரிவு")}</div>
+                  <h3 class="vwa-h3">{bi("Learn, Earn XP & Badges", "படி, XP & பதக்கங்கள் பெறு")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Streaks, active books, Today's 3-Step Self-Study Quest, interactive quizzes, and 24/7 AI Teacher.", "தொடர் பழக்கம், பாடநூல்கள், இன்றைய 3-படி இலக்கு மற்றும் 24/7 AI ஆசிரியர் வழிகாட்டல்.")}</p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#4338CA;">{bi("Open Student Hub →", "மாணவர் மையம் →")}</span>
+              </a>
+              <a class="vwa-role-card" href="{r}/parent/" style="background:#FFF1F2;border-color:#FECDD3;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#BE123C;margin-bottom:6px;">{bi("02 · Parent Mode", "02 · பெற்றோர் பிரிவு")}</div>
+                  <h3 class="vwa-h3">{bi("Guide & Track Family", "குடும்ப முன்னேற்றம்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Multi-child switcher, Child Diagnostic Assessment, AI Teacher Q&A transparency log & printable reports.", "பல குழந்தைகள் கண்காணிப்பு, திறன் மதிப்பீடு, AI கேள்விப் பதிவு & அச்சு அறிக்கை.")}</p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#BE123C;">{bi("Open Parent Console →", "பெற்றோர் பகுதி →")}</span>
+              </a>
+              <a class="vwa-role-card" href="{r}/teacher/" style="background:#ECFDF5;border-color:#A7F3D0;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#047857;margin-bottom:6px;">{bi("03 · Teacher Mode", "03 · ஆசிரியர் பிரிவு")}</div>
+                  <h3 class="vwa-h3">{bi("Cohort & Assignments", "வகுப்பு & பணிகள்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Assign weekly chapters and habit badges directly into students' Today Quest and review mastery.", "வாராந்திர இயல்கள் & நற்பண்புப் பணிகளை மாணவர்களுக்கு நேரடியாக வழங்குங்கள்.")}</p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#047857;">{bi("Open Teacher Studio →", "ஆசிரியர் பகுதி →")}</span>
+              </a>
+              <a class="vwa-role-card" href="{r}/admin/" style="background:#FFFBEB;border-color:#FDE68A;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#B45309;margin-bottom:6px;">{bi("04 · Admin Mode", "04 · நிர்வாகப் பிரிவு")}</div>
+                  <h3 class="vwa-h3">{bi("AI Engine & LMS Control", "AI & தளக் கட்டுப்பாடு")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Configure live Gemini AI Teacher & voice speed, inspect 31 books/PDFs, export/import school backup JSON.", "Gemini AI ஆசிரியர் அமைப்பு, 31 நூல் & PDF நிலை மற்றும் முழுத் தரவு காப்பு.")}</p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#B45309;">{bi("Open Admin Console →", "நிர்வாகப் பகுதி →")}</span>
+              </a>
             </div>
           </div>
         </section>
 
         <section class="vwa-section-sm vwa-section-tint">
           <div class="vwa-container">
-            <div class="vwa-pillars">
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">{bi("01 · Open Access", "01 · திறந்த அணுகல்")}</div>
-                <h3>{bi("100% Free to Browse & Learn", "அனைவருக்கும் 100% இலவசம்")}</h3>
-                <p>{bi("All 31 Web & PDF books, animated classes, child assessments, and chapter quizzes are open worldwide—zero paywalls.", "அனைத்து 31 நூல்கள் (வலை & PDF), அனிமேஷன் வகுப்புகள், மதிப்பீடுகள் மற்றும் தேர்வுகள் உலகம் முழுவதும் இலவசமாகத் திறந்துள்ளன.")}</p>
+            <div class="vwa-section-head" style="margin-bottom:24px;">
+              <div>
+                <div class="vwa-eyebrow">{bi("Solving 20 Modern Global Parent Challenges", "இன்றைய பெற்றோரின் 20 முக்கிய சவால்களுக்குத் தீர்வு")}</div>
+                <h2 class="vwa-h2">{bi("20 Badge-Driven Character & Habit Courses", "20 நற்பண்பு & பழக்க மேம்பாட்டுப் பதக்கப் பாடங்கள்")}</h2>
               </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">{bi("02 · Gurukulam Dharma", "02 · குருகுல தர்மம்")}</div>
-                <h3>{bi("Voluntary Guru-Dakshina Only", "தன்னார்வக் குருதட்சணை மட்டுமே")}</h3>
-                <p>{bi("Following timeless Gurukulam ethics, support is offered purely out of gratitude—never as mandatory tuition.", "பண்டைய குருகுல மரபின்படி குருதட்சணை (கல்வி நன்றிக்கடன்) முழுமையாகத் தன்னார்வமானது; கட்டாயக் கட்டணம் ஏதுமில்லை.")}</p>
-              </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">{bi("03 · Sovereign Lineage", "03 · பாரத மரபு")}</div>
-                <h3>{bi("Indian Dharmic Authority Only", "இந்திய வேத–தர்ம அதிகாரம் மட்டுமே")}</h3>
-                <p>{bi("Aligned strictly with Indian Dharmic, Vedic, Matham, and statutory Indian traditional scholarly authorities.", "பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள், மடாலயங்கள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.")}</p>
-              </div>
+              <a class="vwa-section-link" href="{r}/courses/">{bi("Explore All 20 Courses →", "20 பாடங்களையும் காண்க →")}</a>
+            </div>
+            <div class="vwa-role-cards-grid">
+              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #E11D48;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#FFF1F2;color:#E11D48;border-color:#E11D48;">{bi("Screen-Free Focus Crest", "திரை வென்ற கவனம்")}</span>
+                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Reduce Gaming & Screen Addiction", "விளையாட்டு & திரை அடிமைத்தனம் வெல்ல")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Replace dopamine scrolling with real-life Vedic self-mastery quests in 21 days.", "21 நாட்களில் திரை அடிமைத்தனத்தை வென்று மனக் கட்டுப்பாடு வளர்க்க.")}</p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #059669;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#ECFDF5;color:#059669;border-color:#059669;">{bi("Earth & Friend Builder", "நட்பு & இயற்கை")}</span>
+                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Increase Physical & Social Interest", "உடல் உழைப்பு & நேரடி நட்பு")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Move from bedroom isolation to joyful outdoor play, sports, and eye-contact conversation.", "அறைத் தனிமையிலிருந்து வெளிப்புற விளையாட்டு மற்றும் உற்சாக நட்புக்கு.")}</p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #D97706;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#FFFBEB;color:#D97706;border-color:#D97706;">{bi("Dignity & Respect Shield", "மரியாதைக் கவசம்")}</span>
+                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Learn & Earn Respect", "மரியாதை கற்றுப் பெறுதல்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("End back-talk and eye-rolling—discover why respect for parents & elders earns true trust.", "பெற்றோர்–பெரியோர் மரியாதை மூலம் தன்னம்பிக்கையும் நற்பெயரும் பெற.")}</p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #7C3AED;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#F5F3FF;color:#7C3AED;border-color:#7C3AED;">{bi("Sacred Sound Keeper", "புனித ஒலிக் காவலர்")}</span>
+                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Learn Sacred Mantras & Virtues", "புனித மந்திரங்கள் & நற்பண்புகள்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Master clear pronunciation, real meanings, and peaceful daily chanting habits.", "தெளிவான உச்சரிப்பு, பொருள் மற்றும் தினசரி மந்திரப் பயிற்சி.")}</p>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -1105,9 +1180,8 @@ def main():
 
     # =====================================================================
     # 8. ULTRA-CLEAN FULL-WIDTH WORKSPACES (/reader/, /pdf/, /my-learning/)
-    #    ZERO 8-bar stacking! Only 1 slim 48px utility bar below 64px header!
     # =====================================================================
-    # 8A. /reader/ — Edge-to-Edge Notion/Stripe-Docs Reader
+    # 8A. /reader/ — 3-Pane AI-Guided Interactive Study Studio (Chapters | Book | AI Teacher)
     rd_path = "reader/index.html"
     rd_r = rel_root(rd_path)
     rd_body = f'''
@@ -1121,22 +1195,26 @@ def main():
       <div class="vwa-slim-group">
         <button type="button" id="vwaFontDec" class="vwa-slim-btn" title="Smaller text">A−</button>
         <button type="button" id="vwaFontInc" class="vwa-slim-btn" title="Larger text">A+</button>
+        <button type="button" id="vwaAiToggle" class="vwa-slim-btn active">{bi("AI Teacher", "AI ஆசிரியர்")}</button>
         <button type="button" id="vwaZenToggle" class="vwa-slim-btn">{bi("Focus", "கவனம்")}</button>
-        <a id="vwaSlimPdfLink" class="vwa-slim-btn" href="{rd_r}/pdf/">{bi("PDF", "PDF")}</a>
+        <a id="vwaSlimPdfLink" class="vwa-slim-btn" href="{rd_r}/pdf/">{bi("Chapter PDF", "PDF")}</a>
         <a id="vwaSlimQuizLink" class="vwa-slim-btn" href="{rd_r}/my-learning/">{bi("Quiz", "தேர்வு")}</a>
         <a id="vwaSlimSylLink" class="vwa-slim-btn" href="{rd_r}/books/">{bi("Syllabus", "பாடத்திட்டம்")}</a>
       </div>
     </div>
 
-    <div class="gkd-u-wrap">
-      <div id="activeStudentStrip" style="display:none;"></div>
-      <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
-      <section class="gkd-u-pane active" id="paneReader">
-        <div id="readerContent"><div style="padding:48px;text-align:center;color:var(--ink-muted);">{bi("Loading book…", "நூல் ஏற்றப்படுகிறது…")}</div></div>
-      </section>
-      <section class="gkd-u-pane" id="panePdfViewer" style="display:none;"><div id="pdfViewerBody"></div></section>
-      <section class="gkd-u-pane" id="paneAssess" style="display:none;"><div id="assessContent"></div></section>
-      <section class="gkd-u-pane" id="paneProgress" style="display:none;"><div id="progressPaneBody"></div></section>
+    <div id="vwaStudioShell" class="vwa-studio-shell">
+      <div class="gkd-u-wrap">
+        <div id="activeStudentStrip" style="display:none;"></div>
+        <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
+        <section class="gkd-u-pane active" id="paneReader">
+          <div id="readerContent"><div style="padding:48px;text-align:center;color:var(--ink-muted);">{bi("Loading book…", "நூல் ஏற்றப்படுகிறது…")}</div></div>
+        </section>
+        <section class="gkd-u-pane" id="panePdfViewer" style="display:none;"><div id="pdfViewerBody"></div></section>
+        <section class="gkd-u-pane" id="paneAssess" style="display:none;"><div id="assessContent"></div></section>
+        <section class="gkd-u-pane" id="paneProgress" style="display:none;"><div id="progressPaneBody"></div></section>
+      </div>
+      <aside id="vwaAiTeacherPanel" class="vwa-ai-panel no-print" aria-label="Interactive AI Teacher"></aside>
     </div>
     '''
     rd_scripts = f'''
@@ -1145,7 +1223,8 @@ def main():
       window.GKD_PORTAL_BASE = "{rd_r}";
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
-    <script src="{rd_r}/assets/js/univ-portal.js?v=5.0"></script>
+    <script src="{rd_r}/assets/js/univ-portal.js?v=6.0"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=6.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;
@@ -1175,10 +1254,10 @@ def main():
       }});
     </script>
     '''
-    write_page(rd_path, render_shell(rd_path, "Web Book Reader | Vedic Wisdom Academy", "Distraction-free full-width Web Book Reader.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=5.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
+    write_page(rd_path, render_shell(rd_path, "AI-Guided Web Book Reader | Vedic Wisdom Academy", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
     generated.append(rd_path)
 
-    # 8B. /pdf/ — Full-Viewport In-Page PDF Study Room
+    # 8B. /pdf/ — Full-Viewport Chapter-Split In-Page PDF Study Room
     pf_path = "pdf/index.html"
     pf_r = rel_root(pf_path)
     pf_body = f'''
@@ -1186,14 +1265,14 @@ def main():
       <div id="activeStudentStrip" style="display:none;"></div>
       <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
       <section class="gkd-u-pane" id="paneReader" style="display:none;"><select id="selBook"></select><select id="selChapter"></select><select id="selLesson"></select><div id="readerContent"></div></section>
-      <section class="gkd-u-pane active" id="panePdfViewer"><div id="pdfViewerBody"><div style="padding:48px;text-align:center;color:var(--ink-muted);">{bi("Loading Full-Book PDF Study Room…", "PDF வாசிப்பகம் ஏற்றப்படுகிறது…")}</div></div></section>
+      <section class="gkd-u-pane active" id="panePdfViewer"><div id="pdfViewerBody"><div style="padding:48px;text-align:center;color:var(--ink-muted);">{bi("Loading Chapter-Split PDF Study Room…", "PDF வாசிப்பகம் ஏற்றப்படுகிறது…")}</div></div></section>
       <section class="gkd-u-pane" id="paneAssess" style="display:none;"><div id="assessContent"></div></section>
       <section class="gkd-u-pane" id="paneProgress" style="display:none;"><div id="progressPaneBody"></div></section>
     </div>
     '''
     pf_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{pf_r}";window.GKD_DATA_BASE="{pf_r}/data";</script>
-    <script src="{pf_r}/assets/js/univ-portal.js?v=5.0"></script>
+    <script src="{pf_r}/assets/js/univ-portal.js?v=6.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1203,23 +1282,24 @@ def main():
       }});
     </script>
     '''
-    write_page(pf_path, render_shell(pf_path, "Full-Book PDF Study Room | Vedic Wisdom Academy", "Read Color and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=5.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
+    write_page(pf_path, render_shell(pf_path, "Chapter-Split PDF Study Room | Vedic Wisdom Academy", "Read fast chapter-split Color PDFs and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=6.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
     generated.append(pf_path)
 
-    # 8C. /my-learning/ — Clean 2-Tab Progress & Quizzes Dashboard (NO nested Reader/PDF clutter!)
+    # 8C. /my-learning/ — Clean 2-Tab Progress & Quizzes Dashboard
     ml_path = "my-learning/index.html"
     ml_r = rel_root(ml_path)
     ml_body = f'''
     <div class="vwa-slim-bar no-print">
       <div class="vwa-slim-group">
-        <strong style="font-family:var(--font-display);font-size:0.94rem;margin-right:8px;">{bi("My Learning", "எனது கற்றல்")}</strong>
+        <strong style="font-family:var(--font-display);font-size:0.94rem;margin-right:8px;">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</strong>
         <button class="gkd-u-tab active vwa-slim-btn" data-tab="paneProgress">{bi("Progress & Study Plan", "முன்னேற்றம் & பாடத்திட்டம்")}</button>
         <button class="gkd-u-tab vwa-slim-btn" data-tab="paneAssess">{bi("Chapter Quizzes", "இயல் தேர்வுகள்")}</button>
       </div>
       <div class="vwa-slim-group">
-        <a class="vwa-slim-btn" href="{ml_r}/assessment/">{bi("Child Assessment", "மாணவர் மதிப்பீடு")}</a>
-        <a class="vwa-slim-btn" href="{ml_r}/reader/">{bi("Open Reader", "வாசிப்பகம்")}</a>
-        <a class="vwa-slim-btn" href="{ml_r}/pdf/">{bi("Open PDF", "PDF நூல்")}</a>
+        <a class="vwa-slim-btn" href="{ml_r}/student/">{bi("Student Hub", "மாணவர் மையம்")}</a>
+        <a class="vwa-slim-btn" href="{ml_r}/courses/">{bi("20 Courses", "20 பாடங்கள்")}</a>
+        <a class="vwa-slim-btn" href="{ml_r}/reader/">{bi("AI Reader", "AI வாசிப்பகம்")}</a>
+        <a class="vwa-slim-btn" href="{ml_r}/pdf/">{bi("Chapter PDF", "PDF நூல்")}</a>
       </div>
     </div>
     <div class="gkd-u-wrap">
@@ -1240,7 +1320,7 @@ def main():
     '''
     ml_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{ml_r}";window.GKD_DATA_BASE="{ml_r}/data";</script>
-    <script src="{ml_r}/assets/js/univ-portal.js?v=5.0"></script>
+    <script src="{ml_r}/assets/js/univ-portal.js?v=6.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1250,8 +1330,45 @@ def main():
       }});
     </script>
     '''
-    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Vedic Wisdom Academy", "Track learner progress, saved study plans, and interactive chapter quizzes.", "my-learning", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=5.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
+    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Vedic Wisdom Academy", "Track learner progress, saved study plans, and interactive chapter quizzes.", "student", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=6.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
     generated.append(ml_path)
+
+    # =====================================================================
+    # 8D. v6.0 ONLINE SCHOOL OS PAGES: /courses/, /student/, /parent/, /teacher/, /admin/
+    # =====================================================================
+    co_path = "courses/index.html"
+    co_r = rel_root(co_path)
+    write_page(co_path, render_shell(co_path, "20 Badge-Driven Character & Habit Courses | Vedic Wisdom Academy", "20 real-world badge-driven courses tackling gaming addiction, respect, physical play, virtues, and sacred mantras.", "courses", f'''
+    <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:linear-gradient(135deg,#EEF2FF 0%,#FFFBEB 55%,#ECFDF5 100%);">
+      <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
+        <div>
+          <nav class="vwa-breadcrumb"><a href="{co_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("20 Character Courses", "20 நற்பண்புப் பாடங்கள்")}</span></nav>
+          <div class="vwa-eyebrow">{bi("Built from 20 Global Parent & Child Archetypes", "உலகளாவிய 20 பெற்றோர்–மாணவர் சவால்களுக்கான தீர்வு")}</div>
+          <h1 class="vwa-h1">{bi("20 Badge-Driven Character & Habit Courses", "20 நற்பண்பு & பழக்க மேம்பாட்டுப் பதக்கப் பாடங்கள்")}</h1>
+          <p class="vwa-lead">{bi("Practical 21–30 day habit tracks—reduce gaming addiction, boost outdoor & social interest, earn respect, master virtues, and learn sacred mantras. Check off real-life missions to earn every Merit Badge!", "விளையாட்டு அடிமைத்தனத்தை வெல்ல, உடல் உழைப்பு & நட்பை வளர்க்க, மரியாதை பெற மற்றும் புனித மந்திரங்களைக் கற்க 20 செயல்வடிவப் பதக்கப் பாடங்கள்.")}</p>
+        </div>
+        <a class="vwa-btn vwa-btn-crimson" href="{co_r}/assessment/">{bi("Match Courses via Assessment →", "மதிப்பீடு மூலம் பாடப் பரிந்துரை →")}</a>
+      </div>
+    </section>
+    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 20 Character Courses…", "20 நற்பண்புப் பாடங்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
+    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=6.0"></script>'))
+    generated.append(co_path)
+
+    for role_slug, role_nav, role_title, role_desc, mount_id in [
+        ("student/index.html", "student", "Student Mode — Self-Study Hub | Vedic Wisdom Academy", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
+        ("parent/index.html", "parent", "Parent Mode — Family Console | Vedic Wisdom Academy", "Monitor siblings, review AI Teacher Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
+        ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Vedic Wisdom Academy", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
+        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Vedic Wisdom Academy", "Configure live Gemini AI Teacher and voice settings, inspect 31-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
+    ]:
+        rr = rel_root(role_slug)
+        write_page(role_slug, render_shell(role_slug, role_title, role_desc, role_nav, f'''
+        <section class="vwa-section-sm">
+          <div class="vwa-container">
+            <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
+          </div>
+        </section>
+        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=6.0"></script>'))
+        generated.append(role_slug)
 
     # =====================================================================
     # 9. BACKWARDS-COMPATIBLE CERTIFICATION HUBS (/school/, /college/, /university/)
@@ -1276,7 +1393,7 @@ def main():
         ''', academy))
         generated.append(rel_path)
 
-    print(f"SUCCESS: Generated {len(generated)} v5.0 executive bilingual pages!")
+    print(f"SUCCESS: Generated {len(generated)} v6.0 Online School bilingual pages!")
 
 
 if __name__ == "__main__":

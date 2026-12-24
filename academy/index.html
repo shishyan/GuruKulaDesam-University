@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=5.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=6.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
@@ -33,86 +33,159 @@
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../courses/"><span class="t-en">Courses</span><span class="t-ta">பாடங்கள்</span></a>
         <a href="../books/"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
         <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
-        <a href="../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
         <a href="../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
-        <a href="../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
+        <div class="vwa-role-bar" role="navigation" aria-label="School Mode Switcher">
+          <a class="vwa-role-link" data-role-nav="student" href="../student/"><span class="t-en">Student</span><span class="t-ta">மாணவர்</span></a>
+          <a class="vwa-role-link" data-role-nav="parent" href="../parent/"><span class="t-en">Parent</span><span class="t-ta">பெற்றோர்</span></a>
+          <a class="vwa-role-link" data-role-nav="teacher" href="../teacher/"><span class="t-en">Teacher</span><span class="t-ta">ஆசிரியர்</span></a>
+          <a class="vwa-role-link" data-role-nav="admin" href="../admin/"><span class="t-en">Admin</span><span class="t-ta">நிர்வாகம்</span></a>
+        </div>
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
         </div>
-        <a class="vwa-nav-quiet" href="../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
-      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
-      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span></a>
+      <a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span></a>
+      <a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span></a>
+      <a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span></a>
+      <a href="../courses/"><span class="t-en">20 Character & Habit Courses</span><span class="t-ta">20 நற்பண்புப் பதக்கப் பாடங்கள்</span></a>
       <a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
-      <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span></a>
+      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
       <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
-      <a href="../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
-      <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
       <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-        <section class="vwa-hero-split">
+        <section class="vwa-hero-split" style="background:linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);">
           <div class="vwa-container">
             <div class="vwa-hero-grid">
               <div>
-                <div class="vwa-invocation"><strong><span class="t-en">Om Saha Navavatu</span><span class="t-ta">ஓம் சஹ நாவவது</span></strong> <span><span class="t-en">May teacher and student be illumined together</span><span class="t-ta">ஆசிரியரும் மாணவரும் இணைந்து அறிவொளி பெறட்டும்</span></span></div>
+                <div class="vwa-invocation"><strong><span class="t-en">Om Saha Navavatu</span><span class="t-ta">ஓம் சஹ நாவவது</span></strong> <span><span class="t-en">AI-Guided Self-Study Online School · 100% Free</span><span class="t-ta">AI ஆசிரியர் வழிகாட்டும் இணையப் பள்ளி · 100% இலவசம்</span></span></div>
                 <div class="vwa-eyebrow"><span class="t-en">Vedic Wisdom Academy · by Guru Kula Desam</span><span class="t-ta">வேத ஞானக் கழகம் · குரு குல தேசம்</span></div>
-                <h1 class="vwa-h1"><span class="t-en">Timeless Vedic wisdom for focused, dignified living.</span><span class="t-ta">கவனமும் கண்ணியமும் நிறைந்த வேத அறக்கல்வி.</span></h1>
+                <h1 class="vwa-h1"><span class="t-en">The student-first AI online school for character, focus & Vedic clarity.</span><span class="t-ta">நல்லொழுக்கம், கவனம் & வேதத் தெளிவு வளர்க்கும் மாணவர் இணையப் பள்ளி.</span></h1>
                 <p class="vwa-lead">
-                  <span class="t-en">We do not compete with conventional schooling—we address what is truly missing: daily good habits, respect for parents and teachers, inner steadiness, and freedom from digital distraction across a structured 7-level, 24.5-year path.</span><span class="t-ta">வழக்கமான பள்ளிப் படிப்புடன் போட்டியிடாமல், இன்றைய தலைமுறைக்குத் தேவையான நல்லொழுக்கம், பெற்றோர்–ஆசிரியர் மரியாதை, மன அமைதி மற்றும் கவனச் சிதறலற்ற வாழ்வை 7 நிலைகள் கொண்ட 24.5 ஆண்டுப் பயணமாக வழங்குகிறோம்.</span>
+                  <span class="t-en">100% self-paced learning with an interactive AI Teacher (Text, Voice & Visual Diagrams), 20 badge-driven habit courses to overcome gaming addiction & build respect, and 31 illustrated Vedic books across 7 mastery levels.</span><span class="t-ta">உரை, குரல் மற்றும் காட்சி வரைபடங்களுடன் உதவும் AI ஆசிரியர், விளையாட்டு அடிமைத்தனம் நீக்கி மரியாதை வளர்க்கும் 20 நற்பண்புப் பதக்கப் பாடங்கள் மற்றும் 31 வண்ணப் பாடநூல்களுடன் முழுமையான சுய கற்றல் பள்ளி.</span>
                 </p>
                 <div class="vwa-hero-cta">
-                  <a class="vwa-btn vwa-btn-crimson" href="../assessment/"><span class="t-en">Take Child Assessment →</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு →</span></a>
-                  <a class="vwa-btn vwa-btn-primary" href="../levels/"><span class="t-en">Explore 7 Levels</span><span class="t-ta">7 நிலைகளைக் காண்க</span></a>
-                  <a class="vwa-btn vwa-btn-outline" href="../books/"><span class="t-en">31 Open Books</span><span class="t-ta">31 திறந்த நூல்கள்</span></a>
+                  <a class="vwa-btn vwa-btn-crimson" href="../student/"><span class="t-en">Enter Student Mode →</span><span class="t-ta">மாணவர் பகுதிக்குள் செல்க →</span></a>
+                  <a class="vwa-btn vwa-btn-primary" href="../courses/"><span class="t-en">20 Character Courses</span><span class="t-ta">20 நற்பண்புப் பாடங்கள்</span></a>
+                  <a class="vwa-btn vwa-btn-outline" href="../assessment/"><span class="t-en">Child Assessment</span><span class="t-ta">மாணவர் மதிப்பீடு</span></a>
                 </div>
                 <div class="vwa-hero-meta">
-                  <div><strong><span class="t-en">7 Levels</span><span class="t-ta">7 நிலைகள்</span></strong><span class="t-en">24.5-Year Lifelong Path</span><span class="t-ta">24.5 ஆண்டு வளர்ச்சிப் பாதை</span></div>
-                  <div><strong><span class="t-en">31 Books</span><span class="t-ta">31 நூல்கள்</span></strong><span class="t-en">1,488+ Open Lessons</span><span class="t-ta">1,488+ திறந்த பாடங்கள்</span></div>
-                  <div><strong><span class="t-en">100% Free</span><span class="t-ta">100% இலவசம்</span></strong><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></div>
+                  <div><strong><span class="t-en">AI Teacher</span><span class="t-ta">AI ஆசிரியர்</span></strong><span class="t-en">Text · Voice · Visual</span><span class="t-ta">உரை · குரல் · காட்சி</span></div>
+                  <div><strong><span class="t-en">20 Badges</span><span class="t-ta">20 பதக்கங்கள்</span></strong><span class="t-en">Habit & Character Tracks</span><span class="t-ta">நற்பண்புப் பயிற்சிகள்</span></div>
+                  <div><strong><span class="t-en">31 Books</span><span class="t-ta">31 நூல்கள்</span></strong><span class="t-en">Illustrated Web + Chapter PDFs</span><span class="t-ta">படக்கதை வலை + இயல் PDF</span></div>
+                  <div><strong><span class="t-en">4 Modes</span><span class="t-ta">4 பிரிவுகள்</span></strong><span class="t-en">Student · Parent · Teacher · Admin</span><span class="t-ta">மாணவர் · பெற்றோர் · ஆசிரியர் · நிர்வாகம்</span></div>
                 </div>
               </div>
               <div class="vwa-cover-trio" aria-label="Featured Books">
-                <a href="../books/panbiyal/"><img src="../assets/covers/cover_grade1.jpg" alt="Panbiyal"><figcaption><span class="t-en">L1 · Panbiyal</span><span class="t-ta">நிலை 1 · பண்பியல்</span></figcaption></a>
-                <a href="../books/bhakthiyiyal/"><img src="../assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal"><figcaption><span class="t-en">L3 · Bhakthiyiyal</span><span class="t-ta">நிலை 3 · பக்தியியல்</span></figcaption></a>
-                <a href="../books/gnanaviyal/"><img src="../assets/covers/cover_grade11.jpg" alt="Gnanaviyal"><figcaption><span class="t-en">L5 · Gnanaviyal</span><span class="t-ta">நிலை 5 · ஞானவியல்</span></figcaption></a>
+                <a href="../reader/?book=1&ch=1"><img src="../assets/covers/cover_grade1.jpg" alt="Panbiyal"><figcaption><span class="t-en">Read L1 · Panbiyal</span><span class="t-ta">நிலை 1 · பண்பியல்</span></figcaption></a>
+                <a href="../reader/?book=6&ch=1"><img src="../assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal"><figcaption><span class="t-en">Read L3 · Bhakthiyiyal</span><span class="t-ta">நிலை 3 · பக்தியியல்</span></figcaption></a>
+                <a href="../reader/?book=12&ch=1"><img src="../assets/covers/cover_grade12.jpg" alt="Yogaviyal"><figcaption><span class="t-en">Read L5 · Yogaviyal</span><span class="t-ta">நிலை 5 · யோகவியல்</span></figcaption></a>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:#FFFFFF;">
+          <div class="vwa-container">
+            <div class="vwa-section-head" style="margin-bottom:24px;">
+              <div>
+                <div class="vwa-eyebrow"><span class="t-en">4 Dedicated School Workspaces</span><span class="t-ta">4 தனிப்பயன் பள்ளிப் பிரிவுகள்</span></div>
+                <h2 class="vwa-h2"><span class="t-en">Choose Your Mode</span><span class="t-ta">உங்கள் பிரிவைத் தேர்ந்தெடுக்கவும்</span></h2>
+              </div>
+              <a class="vwa-section-link" href="../reader/?book=1&ch=1"><span class="t-en">Launch AI Study Studio →</span><span class="t-ta">AI வாசிப்பகத்தைத் திற →</span></a>
+            </div>
+            <div class="vwa-role-cards-grid">
+              <a class="vwa-role-card" href="../student/" style="background:#EEF2FF;border-color:#C7D2FE;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#4338CA;margin-bottom:6px;"><span class="t-en">01 · Student Mode</span><span class="t-ta">01 · மாணவர் பிரிவு</span></div>
+                  <h3 class="vwa-h3"><span class="t-en">Learn, Earn XP & Badges</span><span class="t-ta">படி, XP & பதக்கங்கள் பெறு</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);"><span class="t-en">Streaks, active books, Today's 3-Step Self-Study Quest, interactive quizzes, and 24/7 AI Teacher.</span><span class="t-ta">தொடர் பழக்கம், பாடநூல்கள், இன்றைய 3-படி இலக்கு மற்றும் 24/7 AI ஆசிரியர் வழிகாட்டல்.</span></p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#4338CA;"><span class="t-en">Open Student Hub →</span><span class="t-ta">மாணவர் மையம் →</span></span>
+              </a>
+              <a class="vwa-role-card" href="../parent/" style="background:#FFF1F2;border-color:#FECDD3;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#BE123C;margin-bottom:6px;"><span class="t-en">02 · Parent Mode</span><span class="t-ta">02 · பெற்றோர் பிரிவு</span></div>
+                  <h3 class="vwa-h3"><span class="t-en">Guide & Track Family</span><span class="t-ta">குடும்ப முன்னேற்றம்</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);"><span class="t-en">Multi-child switcher, Child Diagnostic Assessment, AI Teacher Q&A transparency log & printable reports.</span><span class="t-ta">பல குழந்தைகள் கண்காணிப்பு, திறன் மதிப்பீடு, AI கேள்விப் பதிவு & அச்சு அறிக்கை.</span></p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#BE123C;"><span class="t-en">Open Parent Console →</span><span class="t-ta">பெற்றோர் பகுதி →</span></span>
+              </a>
+              <a class="vwa-role-card" href="../teacher/" style="background:#ECFDF5;border-color:#A7F3D0;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#047857;margin-bottom:6px;"><span class="t-en">03 · Teacher Mode</span><span class="t-ta">03 · ஆசிரியர் பிரிவு</span></div>
+                  <h3 class="vwa-h3"><span class="t-en">Cohort & Assignments</span><span class="t-ta">வகுப்பு & பணிகள்</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);"><span class="t-en">Assign weekly chapters and habit badges directly into students' Today Quest and review mastery.</span><span class="t-ta">வாராந்திர இயல்கள் & நற்பண்புப் பணிகளை மாணவர்களுக்கு நேரடியாக வழங்குங்கள்.</span></p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#047857;"><span class="t-en">Open Teacher Studio →</span><span class="t-ta">ஆசிரியர் பகுதி →</span></span>
+              </a>
+              <a class="vwa-role-card" href="../admin/" style="background:#FFFBEB;border-color:#FDE68A;">
+                <div>
+                  <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#B45309;margin-bottom:6px;"><span class="t-en">04 · Admin Mode</span><span class="t-ta">04 · நிர்வாகப் பிரிவு</span></div>
+                  <h3 class="vwa-h3"><span class="t-en">AI Engine & LMS Control</span><span class="t-ta">AI & தளக் கட்டுப்பாடு</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);"><span class="t-en">Configure live Gemini AI Teacher & voice speed, inspect 31 books/PDFs, export/import school backup JSON.</span><span class="t-ta">Gemini AI ஆசிரியர் அமைப்பு, 31 நூல் & PDF நிலை மற்றும் முழுத் தரவு காப்பு.</span></p>
+                </div>
+                <span style="font-weight:700;font-size:0.84rem;color:#B45309;"><span class="t-en">Open Admin Console →</span><span class="t-ta">நிர்வாகப் பகுதி →</span></span>
+              </a>
             </div>
           </div>
         </section>
 
         <section class="vwa-section-sm vwa-section-tint">
           <div class="vwa-container">
-            <div class="vwa-pillars">
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num"><span class="t-en">01 · Open Access</span><span class="t-ta">01 · திறந்த அணுகல்</span></div>
-                <h3><span class="t-en">100% Free to Browse & Learn</span><span class="t-ta">அனைவருக்கும் 100% இலவசம்</span></h3>
-                <p><span class="t-en">All 31 Web & PDF books, animated classes, child assessments, and chapter quizzes are open worldwide—zero paywalls.</span><span class="t-ta">அனைத்து 31 நூல்கள் (வலை & PDF), அனிமேஷன் வகுப்புகள், மதிப்பீடுகள் மற்றும் தேர்வுகள் உலகம் முழுவதும் இலவசமாகத் திறந்துள்ளன.</span></p>
+            <div class="vwa-section-head" style="margin-bottom:24px;">
+              <div>
+                <div class="vwa-eyebrow"><span class="t-en">Solving 20 Modern Global Parent Challenges</span><span class="t-ta">இன்றைய பெற்றோரின் 20 முக்கிய சவால்களுக்குத் தீர்வு</span></div>
+                <h2 class="vwa-h2"><span class="t-en">20 Badge-Driven Character & Habit Courses</span><span class="t-ta">20 நற்பண்பு & பழக்க மேம்பாட்டுப் பதக்கப் பாடங்கள்</span></h2>
               </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num"><span class="t-en">02 · Gurukulam Dharma</span><span class="t-ta">02 · குருகுல தர்மம்</span></div>
-                <h3><span class="t-en">Voluntary Guru-Dakshina Only</span><span class="t-ta">தன்னார்வக் குருதட்சணை மட்டுமே</span></h3>
-                <p><span class="t-en">Following timeless Gurukulam ethics, support is offered purely out of gratitude—never as mandatory tuition.</span><span class="t-ta">பண்டைய குருகுல மரபின்படி குருதட்சணை (கல்வி நன்றிக்கடன்) முழுமையாகத் தன்னார்வமானது; கட்டாயக் கட்டணம் ஏதுமில்லை.</span></p>
-              </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num"><span class="t-en">03 · Sovereign Lineage</span><span class="t-ta">03 · பாரத மரபு</span></div>
-                <h3><span class="t-en">Indian Dharmic Authority Only</span><span class="t-ta">இந்திய வேத–தர்ம அதிகாரம் மட்டுமே</span></h3>
-                <p><span class="t-en">Aligned strictly with Indian Dharmic, Vedic, Matham, and statutory Indian traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள், மடாலயங்கள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span></p>
-              </div>
+              <a class="vwa-section-link" href="../courses/"><span class="t-en">Explore All 20 Courses →</span><span class="t-ta">20 பாடங்களையும் காண்க →</span></a>
+            </div>
+            <div class="vwa-role-cards-grid">
+              <a class="vwa-role-card" href="../courses/" style="background:#FFFFFF;border-top:4px solid #E11D48;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#FFF1F2;color:#E11D48;border-color:#E11D48;"><span class="t-en">Screen-Free Focus Crest</span><span class="t-ta">திரை வென்ற கவனம்</span></span>
+                  <h3 class="vwa-h3" style="margin-top:10px;"><span class="t-en">Reduce Gaming & Screen Addiction</span><span class="t-ta">விளையாட்டு & திரை அடிமைத்தனம் வெல்ல</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);"><span class="t-en">Replace dopamine scrolling with real-life Vedic self-mastery quests in 21 days.</span><span class="t-ta">21 நாட்களில் திரை அடிமைத்தனத்தை வென்று மனக் கட்டுப்பாடு வளர்க்க.</span></p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="../courses/" style="background:#FFFFFF;border-top:4px solid #059669;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#ECFDF5;color:#059669;border-color:#059669;"><span class="t-en">Earth & Friend Builder</span><span class="t-ta">நட்பு & இயற்கை</span></span>
+                  <h3 class="vwa-h3" style="margin-top:10px;"><span class="t-en">Increase Physical & Social Interest</span><span class="t-ta">உடல் உழைப்பு & நேரடி நட்பு</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);"><span class="t-en">Move from bedroom isolation to joyful outdoor play, sports, and eye-contact conversation.</span><span class="t-ta">அறைத் தனிமையிலிருந்து வெளிப்புற விளையாட்டு மற்றும் உற்சாக நட்புக்கு.</span></p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="../courses/" style="background:#FFFFFF;border-top:4px solid #D97706;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#FFFBEB;color:#D97706;border-color:#D97706;"><span class="t-en">Dignity & Respect Shield</span><span class="t-ta">மரியாதைக் கவசம்</span></span>
+                  <h3 class="vwa-h3" style="margin-top:10px;"><span class="t-en">Learn & Earn Respect</span><span class="t-ta">மரியாதை கற்றுப் பெறுதல்</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);"><span class="t-en">End back-talk and eye-rolling—discover why respect for parents & elders earns true trust.</span><span class="t-ta">பெற்றோர்–பெரியோர் மரியாதை மூலம் தன்னம்பிக்கையும் நற்பெயரும் பெற.</span></p>
+                </div>
+              </a>
+              <a class="vwa-role-card" href="../courses/" style="background:#FFFFFF;border-top:4px solid #7C3AED;">
+                <div>
+                  <span class="vwa-badge-chip" style="background:#F5F3FF;color:#7C3AED;border-color:#7C3AED;"><span class="t-en">Sacred Sound Keeper</span><span class="t-ta">புனித ஒலிக் காவலர்</span></span>
+                  <h3 class="vwa-h3" style="margin-top:10px;"><span class="t-en">Learn Sacred Mantras & Virtues</span><span class="t-ta">புனித மந்திரங்கள் & நற்பண்புகள்</span></h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);"><span class="t-en">Master clear pronunciation, real meanings, and peaceful daily chanting habits.</span><span class="t-ta">தெளிவான உச்சரிப்பு, பொருள் மற்றும் தினசரி மந்திரப் பயிற்சி.</span></p>
+                </div>
+              </a>
             </div>
           </div>
         </section>
@@ -386,24 +459,25 @@
 <li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
         </div>
         <div>
-          <h4><span class="t-en">Academy</span><span class="t-ta">கழகம்</span></h4>
+          <h4><span class="t-en">Online School</span><span class="t-ta">இணையப் பள்ளி</span></h4>
           <ul>
+            <li><a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span></a></li>
+            <li><a href="../courses/"><span class="t-en">20 Character & Habit Courses</span><span class="t-ta">20 நற்பண்புப் பதக்கப் பாடங்கள்</span></a></li>
             <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
             <li><a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a></li>
-            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
-            <li><a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a></li>
-            <li><a href="../reader/"><span class="t-en">Web Book Reader</span><span class="t-ta">வலை நூல் வாசிப்பகம்</span></a></li>
-            <li><a href="../pdf/"><span class="t-en">Full-Book PDF Study Room</span><span class="t-ta">முழு நூல் PDF வாசிப்பகம்</span></a></li>
+            <li><a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span></a></li>
+            <li><a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் PDF வாசிப்பகம்</span></a></li>
           </ul>
         </div>
         <div>
-          <h4><span class="t-en">Governance & Access</span><span class="t-ta">நெறிமுறை & சேர்க்கை</span></h4>
+          <h4><span class="t-en">4-Role Portals & Governance</span><span class="t-ta">பங்குப் பிரிவுகள் & நெறிமுறை</span></h4>
           <ul>
+            <li><a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span></a></li>
+            <li><a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span></a></li>
+            <li><a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
             <li><a href="../enroll/"><span class="t-en">Open Free Enrollment</span><span class="t-ta">இலவச மாணவர் பதிவு</span></a></li>
-            <li><a href="../enroll/#guru-dakshina"><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></a></li>
-            <li><a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a></li>
             <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
-            <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
           </ul>
         </div>
       </div>
@@ -415,7 +489,7 @@
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=5.0"></script>
+  <script src="../assets/js/editorial.js?v=6.0"></script>
   
 </body>
 </html>

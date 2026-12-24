@@ -1,0 +1,608 @@
+{
+  "title_en": "20 Badge-Driven Character & Life-Habit Mastery Courses",
+  "title_ta": "20 நற்பண்பு & வாழ்வியல் பழக்கவழக்கப் பட்டயப் பாடங்கள்",
+  "subtitle_en": "Designed from 20 real parent & child archetypes across the globe—solving modern screen addiction, disrespect, anxiety, and identity drift through practical Vedic habits and collectible merit badges.",
+  "subtitle_ta": "உலகளாவிய 20 பெற்றோர்–குழந்தை சவால்களை ஆராய்ந்து, திரை அடிமைத்தனம், மரியாதைக் குறைவு, கோபம் மற்றும் கவனச் சிதறலைத் தீர்க்கும் நடைமுறை வேதப் பயிற்சிப் பாடங்கள்.",
+  "courses": [
+    {
+      "id": "reduce-gaming-addiction",
+      "num": 1,
+      "category": "Focus & Digital Wellness",
+      "category_ta": "கவனம் & திரைக் கட்டுப்பாடு",
+      "archetype_en": "The Screen-Hooked Gamer & Exhausted Tech-City Parent",
+      "pain_en": "Endless Roblox/YouTube dopamine loops, angry meltdowns when devices turn off, and shrinking attention spans.",
+      "wish_en": "A calm daily self-control system that helps kids WANT to put screens down without family shouting matches.",
+      "title_en": "Reduce Gaming Addiction & Reclaim Deep Focus",
+      "title_ta": "விளையாட்டு & திரை அடிமைத்தனத்தை வெல்லுதல்",
+      "badge_en": "Screen-Free Focus Crest",
+      "badge_ta": "கவன வெற்றிப் பதக்கம்",
+      "color": "#4F46E5",
+      "tint": "#EEF2FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 7–16",
+      "books": ["2", "12", "10"],
+      "missions_en": [
+        "Complete a 24-hour 'Dopamine Sunset' (zero screens 1 hour before sleep) for 3 days.",
+        "Study Gunaviyal: spot Tamas/Rajas screen triggers before clicking play.",
+        "Replace 30 minutes of gaming with 1 outdoor or creative physical challenge.",
+        "Teach a sibling or parent one focus breathing rule from Yogaviyal (Iyamam)."
+      ],
+      "missions_ta": [
+        "தூங்குவதற்கு 1 மணி நேரம் முன்பு திரைகளை நிறுத்தும் பழக்கத்தை 3 நாட்கள் கடைப்பிடித்தல்.",
+        "குணவியல்: திரை ஈர்ப்பைத் தூண்டும் தாமச–ரஜோ உணர்வுகளை அறிதல்.",
+        "30 நிமிட வீடியோ கேமிற்குப் பதில் நேரடி விளையாட்டு அல்லது கைத்திறன் செயல் செய்தல்.",
+        "யோகவியல் (இயமம்) கவன ஒருமைப்பாட்டுப் பயிற்சியைக் குடும்பத்துடன் பகிர்தல்."
+      ]
+    },
+    {
+      "id": "physical-social-interest",
+      "num": 2,
+      "category": "Social & Physical Vitality",
+      "category_ta": "உடல் நலம் & சமூக உறவு",
+      "archetype_en": "The Shy Indoor Kid & Worried Suburban Diaspora Parent",
+      "pain_en": "Avoiding outdoor play, shyness around real peers, preferring online avatars over eye contact and sports.",
+      "wish_en": "Practical confidence missions that draw children back into joyful outdoor games, teamwork, and warm face-to-face friendships.",
+      "title_en": "Increase Physical & Real-World Social Interest",
+      "title_ta": "நேரடி விளையாட்டு & சமூக நட்பை வளர்த்தல்",
+      "badge_en": "Real-World Explorer Badge",
+      "badge_ta": "நேரடி நட்புப் பதக்கம்",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 6–15",
+      "books": ["7", "1", "9"],
+      "missions_en": [
+        "Spend 45 minutes outdoors playing a physical game or walking with family 4 days this week.",
+        "Start a warm face-to-face conversation with 2 real neighbors, elders, or classmates.",
+        "Read Vazhviyal on joyful community living and host a 15-minute screen-free family board game.",
+        "Practice greeting elders with eye contact, a smile, and Namaskaram daily."
+      ],
+      "missions_ta": [
+        "வாரத்தில் 4 நாட்கள் தலா 45 நிமிடங்கள் திறந்தவெளி விளையாட்டு அல்லது நடைப்பயிற்சி செய்தல்.",
+        "அண்டை வீட்டார் அல்லது நண்பர்கள் இருவரிடம் நேரில் அன்புடன் உரையாடுதல்.",
+        "வாழ்வியல் பாடத்தைக் கற்று குடும்பத்துடன் திரைகளற்ற நேரடி விளையாட்டு விளையாடுதல்.",
+        "பெரியவர்களைப் புன்னகையோடும் வணக்கத்தோடும் தினமும் வரவேற்றல்."
+      ]
+    },
+    {
+      "id": "learn-and-earn-respect",
+      "num": 3,
+      "category": "Respect & Family Harmony",
+      "category_ta": "மரியாதை & குடும்பப் பண்பு",
+      "archetype_en": "The Backtalking Pre-Teen & Heartbroken Traditional Parent",
+      "pain_en": "Eye-rolling, sharp tone with parents and grandparents, interrupting elders, and growing entitlement.",
+      "wish_en": "A dignified way for kids to understand WHY respect builds personal power—and earn trust and respect back.",
+      "title_en": "Learn & Earn Genuine Respect",
+      "title_ta": "மரியாதை கற்றுப் போற்றுதல் & பெறுதல்",
+      "badge_en": "Dignity & Respect Crest",
+      "badge_ta": "கண்ணிய மரியாதைப் பதக்கம்",
+      "color": "#BE123C",
+      "tint": "#FFF1F2",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 7–17",
+      "books": ["1", "4", "15"],
+      "missions_en": [
+        "Read Panbiyal Ch. 2 (Annaiyum Pithavum) and write 3 quiet things your parents do for you unseen.",
+        "Practice the '3-Second Pause' before replying whenever corrected—zero eye-rolling or raised voice.",
+        "Serve water or help an elder/parent once daily without being asked.",
+        "Keep one promise completely on time all week to earn higher family trust."
+      ],
+      "missions_ta": [
+        "பண்பியல் இயல் 2 (அன்னையும் பிதாவும்) படித்துப் பெற்றோர் செய்யும் 3 அமைதியான தியாகங்களை எழுதுதல்.",
+        "திருத்தப்படும்போது 3 விநாடி அமைதி காத்துப் பணிவுடன் பதிலளித்தல்.",
+        "கேட்காமலேயே தினமும் பெற்றோர் அல்லது பெரியவர்களுக்கு ஒரு சிறு உதவி செய்தல்.",
+        "கொடுத்த வாக்கை ஒரு வாரம் முழுவதும் தவறாமல் காத்து நம்பிக்கையைப் பெறுதல்."
+      ]
+    },
+    {
+      "id": "learn-golden-virtues",
+      "num": 4,
+      "category": "Core Character",
+      "category_ta": "அடிப்படை நற்பண்பு",
+      "archetype_en": "The Early-Years Parent Building Lifelong Foundations",
+      "pain_en": "White lies to escape trouble, hoarding toys from siblings, and fear of standing up for what is right.",
+      "wish_en": "Engaging, memorable stories that turn honesty, compassion, and courage into automatic childhood instincts.",
+      "title_en": "Learn Golden Virtues (Truth, Kindness & Courage)",
+      "title_ta": "பொன்னான நற்பண்புகள் (வாய்மை, அன்பு, துணிவு)",
+      "badge_en": "Golden Heart Badge",
+      "badge_ta": "பொன்மனப் பதக்கம்",
+      "color": "#D97706",
+      "tint": "#FFFBEB",
+      "duration": "30 Days · 4 Missions",
+      "ages": "Ages 5–12",
+      "books": ["1", "A", "B"],
+      "missions_en": [
+        "Read Panbiyal Ch. 3 (Light of Truth) and tell the whole truth even when a mistake happens.",
+        "Leave water or grains for birds/animals and reflect on Jeevakarunya (Compassion for All).",
+        "Share your favorite snack or turn willingly with a sibling or friend.",
+        "Complete the Chapter 1 & Chapter 3 Self-Inquiry reflections with the AI Teacher."
+      ],
+      "missions_ta": [
+        "பண்பியல் இயல் 3 (வாய்மை ஒளி) படித்துத் தவறு நடந்தாலும் முழு உண்மையைக் கூறுதல்.",
+        "பறவைகள்/உயிர்களுக்கு நீர்–உணவு வைத்து ஜீவகாருண்ய அன்பை உணர்தல்.",
+        "உடன்பிறந்தோர் அல்லது நண்பருடன் விருப்பமான பொருளை மகிழ்ச்சியுடன் பகிர்தல்.",
+        "இயல் 1 & 3 சுய விசாரணைகளை AI ஆசிரியருடன் நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "learn-sacred-mantras",
+      "num": 5,
+      "category": "Devotion & Chants",
+      "category_ta": "பக்தி & மந்திர ஒலி",
+      "archetype_en": "The Cultural-Roots Family Seeking Calm Morning & Evening Chants",
+      "pain_en": "Children do not know basic daily shlokas, feel disconnected in temples, and struggle to settle their mind at bedtime.",
+      "wish_en": "Clear pronunciation, simple word-by-word meaning, and joyful voice practice for authentic Vedic mantras & Tamil pathigams.",
+      "title_en": "Learn Sacred Mantras, Shlokas & Calming Chants",
+      "title_ta": "புனித மந்திரங்கள், சுலோகங்கள் & பதிகம் கற்றல்",
+      "badge_en": "Sacred Resonance Crest",
+      "badge_ta": "மந்திர ஒலிப் பதக்கம்",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "duration": "30 Days · 4 Missions",
+      "ages": "Ages 5–18+",
+      "books": ["6", "19", "C"],
+      "missions_en": [
+        "Listen & chant Om Saha Navavatu with AI Teacher Voice Mode until pronounced clearly.",
+        "Learn the word-by-word meaning of 3 foundational shlokas from Bhakthiyiyal.",
+        "Chant a 2-minute gratitude prayer before breakfast and bedtime for 7 consecutive days.",
+        "Recite one Tamil Thirumurai or Divya Prabandham verse aloud to your family."
+      ],
+      "missions_ta": [
+        "AI ஆசிரியரின் குரல் முறையில் ஓம் சஹ நாவவது மந்திரத்தைத் தெளிவாக உச்சரித்தல்.",
+        "பக்தியியலில் உள்ள 3 அடிப்படைச் சுலோகங்களின் பதவுரை அறிதல்.",
+        "7 நாட்கள் தொடர்ந்து காலை & இரவு 2 நிமிட நன்றி மந்திரம் ஓதுதல்.",
+        "ஒரு திருமுறை அல்லது திவ்வியப் பிரபந்தப் பாடலைக் குடும்பத்தினர் முன் பாடுதல்."
+      ]
+    },
+    {
+      "id": "anger-reset-calmness",
+      "num": 6,
+      "category": "Emotional Mastery",
+      "category_ta": "உணர்வு சமநிலை",
+      "archetype_en": "The Quick-Tempered Child & Stressed Working Parent",
+      "pain_en": "Explosive frustration over small setbacks, slamming doors, tears during games, and harsh outbursts.",
+      "wish_en": "Concrete step-by-step Vedic tools that help kids recognize rising anger in 5 seconds and cool down naturally.",
+      "title_en": "Anger Reset & Emotional Calmness",
+      "title_ta": "சினம் தவிர்த்தல் & மன அமைதிப் பயிற்சி",
+      "badge_en": "Steady Mind Badge",
+      "badge_ta": "அமைதி மனப் பதக்கம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 6–16",
+      "books": ["2", "9", "10"],
+      "missions_en": [
+        "Identify your top 3 anger triggers in Gunaviyal and name them calmly.",
+        "Use 5 slow belly breaths whenever losing a game or hearing 'no' this week.",
+        "Write one calming Thirukkural on anger control and place it on your study desk.",
+        "Practice apologizing quickly and sincerely within 10 minutes after any upset."
+      ],
+      "missions_ta": [
+        "குணவியல் பாடத்தில் சினத்தைத் தூண்டும் 3 காரணிகளைக் கண்டறிதல்.",
+        "தோல்வி அல்லது மறுப்பு நேரும்போது 5 ஆழமான மூச்சுப் பயிற்சி செய்தல்.",
+        "வெகுளாமை குறித்த ஒரு திருக்குறளை மேசையில் எழுதி வைத்தல்.",
+        "மனவருத்தம் ஏற்பட்டால் 10 நிமிடத்திற்குள் பணிவுடன் மன்னிப்புக் கேட்டல்."
+      ]
+    },
+    {
+      "id": "study-focus-discipline",
+      "num": 7,
+      "category": "Focus & Digital Wellness",
+      "category_ta": "கவனம் & படிப்பு ஒழுக்கம்",
+      "archetype_en": "The Distracted Homework Procrastinator",
+      "pain_en": "20-minute assignments stretching into 3 painful hours, constant tab-switching, and daydreaming.",
+      "wish_en": "Calm single-task focus rituals (Ekagrata) that make schoolwork faster and leave more free play time.",
+      "title_en": "Unshakeable Focus & Study Discipline (Ekagrata)",
+      "title_ta": "ஒருமுகக் கவனம் & படிப்பு ஒழுக்கம் (ஏகாக்ரதா)",
+      "badge_en": "Ekagrata Focus Crest",
+      "badge_ta": "ஏகாக்ரதா கவனப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 8–18",
+      "books": ["12", "13", "3"],
+      "missions_en": [
+        "Complete 3 distraction-free 20-minute study sprints with phone/tabs completely closed.",
+        "Keep your desk clear of everything except one book and one notebook before starting.",
+        "Learn Patanjali's Iyamam daily duty rhythm from Yogaviyal.",
+        "Finish homework before evening entertainment 5 days in a row."
+      ],
+      "missions_ta": [
+        "கைபேசி இன்றி 20 நிமிட ஒருமுகப் படிப்பு அமர்வுகளை 3 முறை செய்தல்.",
+        "படிக்கும் முன் மேசையில் தேவையான ஒரு நூலை மட்டும் ஒழுங்காக வைத்தல்.",
+        "யோகவியல் இயமம் அன்றாடக் கடமை ஒழுங்கைப் பயிலுதல்.",
+        "5 நாட்கள் தொடர்ந்து பொழுதுபோக்கிற்கு முன்பே பள்ளிப் பாடங்களை முடித்தல்."
+      ]
+    },
+    {
+      "id": "gratitude-over-entitlement",
+      "num": 8,
+      "category": "Respect & Family Harmony",
+      "category_ta": "நன்றி & நிறைவு",
+      "archetype_en": "The Affluent-Household Parent Fighting Material Entitlement",
+      "pain_en": "Kids demanding the newest gadgets/brands, complaining about meals, and rarely thanking anyone.",
+      "wish_en": "A heart-opening gratitude practice that turns 'I want more' into joyful appreciation and generosity.",
+      "title_en": "Gratitude Over Entitlement",
+      "title_ta": "நன்றி உணர்வும் நிறைவான உள்ளமும்",
+      "badge_en": "Grateful Heart Badge",
+      "badge_ta": "நன்றி உள்ளப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 6–16",
+      "books": ["1", "7", "8"],
+      "missions_en": [
+        "Say a 10-second food gratitude prayer honoring farmers and cooks before every meal for 7 days.",
+        "Write thank-you notes to 3 people who serve your life quietly (teacher, driver, parent).",
+        "Donate 2 gently used toys or books to someone in need.",
+        "Finish every plate with zero food waste for a full week."
+      ],
+      "missions_ta": [
+        "7 நாட்கள் உணவிற்கு முன் உழவர் & சமைத்தவருக்கு நன்றி கூறுதல்.",
+        "நம் வாழ்விற்கு உதவும் 3 நபர்களுக்கு நன்றி மடல் எழுதுதல்.",
+        "பயன்படுத்தாத 2 புத்தகங்கள் அல்லது விளையாட்டுப் பொருட்களைப் பகிர்ந்தளித்தல்.",
+        "ஒரு வாரம் முழுவதும் உணவு வீணாக்காமல் உண்ணுதல்."
+      ]
+    },
+    {
+      "id": "peer-pressure-courage",
+      "num": 9,
+      "category": "Teen Strength & Leadership",
+      "category_ta": "இளைஞர் மன உறுதி",
+      "archetype_en": "The Middle/High Schooler Navigating Toxic Peer Pressure",
+      "pain_en": "Fear of being mocked for saying no to unhealthy trends, gossip, vaping, or mocking teachers.",
+      "wish_en": "Unshakeable inner confidence so teens can stand tall with kindness and say no without awkwardness.",
+      "title_en": "Overcoming Peer Pressure & Standing for Dharma",
+      "title_ta": "சக நண்பர் அழுத்தத்தை வென்று அறம் காத்தல்",
+      "badge_en": "Inner Compass Crest",
+      "badge_ta": "அக திசைகாட்டிப் பதக்கம்",
+      "color": "#4338CA",
+      "tint": "#EEF2FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 11–18",
+      "books": ["10", "4", "16"],
+      "missions_en": [
+        "Study Meiyiyal on Viveka (discernment between popularity and truth).",
+        "Rehearse 3 calm, friendly ways to say 'no thanks' without judging others.",
+        "Refuse to join gossip or mocking of a classmate for 14 straight days.",
+        "Identify 1 true friend who brings out your best character."
+      ],
+      "missions_ta": [
+        "மெய்யியல் நூலில் விவேகம் (உண்மையும் விளம்பரமும் வேறுபடுத்தல்) கற்றல்.",
+        "மற்றவரைப் புண்படுத்தாமல் 'வேண்டாம்' என அமைதியாகக் கூறும் 3 வழிகளைப் பழகுதல்.",
+        "14 நாட்கள் புறங்கூறல் மற்றும் கேலியில் பங்கேற்காமல் இருத்தல்.",
+        "நல்லொழுக்கத்தை வளர்க்கும் உண்மையான நட்பைத் தேர்ந்தெடுத்தல்."
+      ]
+    },
+    {
+      "id": "diaspora-cultural-pride",
+      "num": 10,
+      "category": "Heritage & Identity",
+      "category_ta": "பண்பாட்டுப் பெருமிதம்",
+      "archetype_en": "The Global Indian / Tamil Diaspora Family (US, UK, EU, SG, ANZ)",
+      "pain_en": "Children feeling embarrassed by traditions at school or unable to explain why we light lamps or visit temples.",
+      "wish_en": "Clear, modern, proud explanations of Indian/Tamil wisdom so kids share their heritage with joy and confidence.",
+      "title_en": "Cultural Pride & Knowing Our Vedic Roots",
+      "title_ta": "பண்பாட்டுப் பெருமிதமும் வேத வேர்களும்",
+      "badge_en": "Heritage Torchbearer Badge",
+      "badge_ta": "மரபு ஒளிப் பதக்கம்",
+      "color": "#C2410C",
+      "tint": "#FFF7ED",
+      "duration": "30 Days · 4 Missions",
+      "ages": "Ages 6–18",
+      "books": ["5", "6", "15", "24"],
+      "missions_en": [
+        "Learn the deeper meaning behind lighting the evening brass lamp and Namaskaram.",
+        "Tell one story from Ramayanaviyal or Andaviyal in your own words at dinner.",
+        "Interview a grandparent about a favorite temple or childhood festival memory.",
+        "Explain one Tamil Thirukkural or Sanskrit wisdom verse in English to a friend."
+      ],
+      "missions_ta": [
+        "மாலை விளக்கேற்றுதல் மற்றும் வணக்கம் கூறுவதன் ஆழமான பொருளை அறிதல்.",
+        "இராமாயணவியல் அல்லது அண்டவியல் கதையைக் குடும்ப இரவு உணவில் பகிர்தல்.",
+        "தாத்தா–பாட்டியிடம் அவர்களின் கோயில் மற்றும் திருவிழா நினைவுகளைக் கேட்டறிதல்.",
+        "ஒரு திருக்குறள் அல்லது சுலோகத்தின் பொருளை நண்பருக்கு விளக்குதல்."
+      ]
+    },
+    {
+      "id": "karma-accountability",
+      "num": 11,
+      "category": "Core Character",
+      "category_ta": "பொறுப்புணர்வு",
+      "archetype_en": "The Blame-Shifting Student & Frustrated Parent",
+      "pain_en": "Always blaming teachers, siblings, or 'bad luck' for poor results or broken rules.",
+      "wish_en": "A clear, empowering grasp of Karma—teaching kids that every small choice builds their own future.",
+      "title_en": "Karma Accountability & Owning Your Choices",
+      "title_ta": "கன்மப் பொறுப்புணர்வும் சுய நேர்மையும்",
+      "badge_en": "Accountability Crest",
+      "badge_ta": "பொறுப்புணர்வுப் பதக்கம்",
+      "color": "#1D4ED8",
+      "tint": "#EFF6FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 8–17",
+      "books": ["3", "1"],
+      "missions_en": [
+        "Read Kanmaviyal Ch. 1 on Cause & Effect and keep a 5-day 'My Choice → Result' mini log.",
+        "Catch yourself before blaming someone else and say 'Here is what I can fix next time.'",
+        "Repair or clean up one mistake completely without hiding it.",
+        "Complete Kanmaviyal Ch. 1 Quiz with 80%+ score."
+      ],
+      "missions_ta": [
+        "கன்மவியல் இயல் 1 படித்து 5 நாட்கள் 'என் செயல் → அதன் விளைவு' குறிப்பு எழுதுதல்.",
+        "பிறரைக் குறை கூறுவதற்கு முன் 'இதை நான் எவ்வாறு சரிசெய்யலாம்' எனச் சிந்தித்தல்.",
+        "ஏற்பட்ட ஒரு தவறை மறைக்காமல் நேர்மையுடன் சரிசெய்தல்.",
+        "கன்மவியல் இயல் 1 தேர்வில் 80%+ மதிப்பெண் பெறுதல்."
+      ]
+    },
+    {
+      "id": "sleep-morning-acara",
+      "num": 12,
+      "category": "Health & Daily Rhythm",
+      "category_ta": "உடல் ஒழுக்கம்",
+      "archetype_en": "The Late-Night Scroller & Exhausted Morning Household",
+      "pain_en": "Staying up late, refusing to wake up for school, messy bedroom, and chaotic rushed mornings.",
+      "wish_en": "Simple, energizing Vedic morning & night routines (Niyamam) that bring calm back to family mornings.",
+      "title_en": "Restful Sleep, Morning Rhythm & Daily Acara",
+      "title_ta": "நல்ல உறக்கம், காலை ஒழுக்கம் & அன்றாட ஆசாரம்",
+      "badge_en": "Surya Rhythm Badge",
+      "badge_ta": "சூரிய ஒழுக்கப் பதக்கம்",
+      "color": "#EA580C",
+      "tint": "#FFF7ED",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 6–18",
+      "books": ["12", "22", "7"],
+      "missions_en": [
+        "Make your bed and drink warm water within 10 minutes of waking for 7 straight days.",
+        "Park all screens outside the bedroom 45 minutes before lights out.",
+        "Step into morning sunlight for 5 minutes with 3 deep breaths.",
+        "Organize school backpack and clothes the night before for 5 school nights."
+      ],
+      "missions_ta": [
+        "7 நாட்கள் எழுந்த 10 நிமிடத்தில் படுக்கையை ஒழுங்குபடுத்தி வெதுவெதுப்பான நீர் அருந்துதல்.",
+        "தூங்குவதற்கு 45 நிமிடம் முன்பு அனைத்துத் திரைகளையும் அறையை விட்டு வெளியே வைத்தல்.",
+        "காலை சூரிய ஒளியில் 5 நிமிடம் அமைதியாக மூச்சுப் பயிற்சி செய்தல்.",
+        "5 பள்ளி இரவுகளில் மறுநாள் புத்தகப்பையை முன்கூட்டியே தயார் செய்தல்."
+      ]
+    },
+    {
+      "id": "sibling-family-teamwork",
+      "num": 13,
+      "category": "Respect & Family Harmony",
+      "category_ta": "குடும்ப ஒற்றுமை",
+      "archetype_en": "The Constantly Fighting Siblings Household",
+      "pain_en": "Daily rivalry, tattling, keeping score over chores, and turning small disagreements into loud arguments.",
+      "wish_en": "Teamwork rituals inspired by Ramayana brotherhood so siblings protect and cheer for each other.",
+      "title_en": "Sibling Harmony & Family Teamwork",
+      "title_ta": "உடன்பிறப்பு ஒற்றுமையும் குடும்பக் கூட்டுறவும்",
+      "badge_en": "Family Pillar Crest",
+      "badge_ta": "குடும்ப ஒற்றுமைப் பதக்கம்",
+      "color": "#DB2777",
+      "tint": "#FDF2F8",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 5–15",
+      "books": ["4", "15", "7"],
+      "missions_en": [
+        "Read the brotherhood ideals of Rama, Lakshmana & Bharata in Ramayanaviyal.",
+        "Do one secret kind favor for a sibling or family member every day for 5 days.",
+        "Own one daily household chore cheerfully without reminders.",
+        "Celebrate a sibling's win sincerely without comparing yourself."
+      ],
+      "missions_ta": [
+        "இராமாயணவியலில் இராம–இலக்குமண–பரத சகோதர அன்பைப் படித்தல்.",
+        "5 நாட்கள் தொடர்ந்து உடன்பிறந்தோருக்குத் தெரியாமல் ஒரு அன்பு உதவி செய்தல்.",
+        "தினமும் ஒரு வீட்டுப் பணியை நினைவூட்டலின்றி மகிழ்ச்சியுடன் செய்தல்.",
+        "உடன்பிறந்தோரின் வெற்றியைப் பொறாமையின்றி மனமாரப் பாராட்டுதல்."
+      ]
+    },
+    {
+      "id": "overcome-exam-anxiety",
+      "num": 14,
+      "category": "Emotional Mastery",
+      "category_ta": "மனத் தெளிவு",
+      "archetype_en": "The High-Achieving Student Crushed by Exam & Grade Anxiety",
+      "pain_en": "Perfectionism, sleepless nights before tests, fear of disappointing parents, and harsh self-criticism.",
+      "wish_en": "Bhagavad Gita Nishkama Karma—giving 100% effort with joyful detachment from panic over results.",
+      "title_en": "Overcoming Academic & Performance Anxiety",
+      "title_ta": "தேர்வு பயம் நீக்கி மனத் தெளிவு பெறுதல்",
+      "badge_en": "Fearless Clarity Badge",
+      "badge_ta": "அச்சமற்ற தெளிவுப் பதக்கம்",
+      "color": "#0891B2",
+      "tint": "#ECFEFF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 10–18+",
+      "books": ["6", "11", "10"],
+      "missions_en": [
+        "Study Nishkama Karma in Bhakthiyiyal Ch. 3: separate effort (yours) from fear of outcome.",
+        "Practice a 3-minute calm breath & shloka reset before every test or quiz.",
+        "Replace 'What if I fail?' with 'What is my next calm 15-minute preparation step?'",
+        "Share one fear openly with a parent or mentor instead of bottling it up."
+      ],
+      "missions_ta": [
+        "பக்தியியல் இயல் 3-இல் நிஷ்காம கர்மம் — முயற்சியில் முழுமை, முடிவில் அமைதி கற்றல்.",
+        "ஒவ்வொரு தேர்விற்கும் முன் 3 நிமிட அமைதி மூச்சுப் பயிற்சி செய்தல்.",
+        "பயத்திற்குப் பதில் அடுத்த 15 நிமிட ஆக்கபூர்வமான படிப்பில் கவனம் செலுத்தல்.",
+        "மன அழுத்தத்தைப் பெற்றோர் அல்லது வழிகாட்டியிடம் வெளிப்படையாகப் பகிர்தல்."
+      ]
+    },
+    {
+      "id": "mindful-money-stewardship",
+      "num": 15,
+      "category": "Teen Strength & Leadership",
+      "category_ta": "அறவழிப் பொருளியல்",
+      "archetype_en": "The Teenager Obsessed with Brands, Influencers & Spending",
+      "pain_en": "Impulse buying, judging peers by clothes/gadgets, and zero appreciation for how wealth is ethically earned.",
+      "wish_en": "Dharmic wealth wisdom (Poruliyal) blending practical budgeting, hard work, and generous giving (Eegai).",
+      "title_en": "Mindful Money, Generosity & Ethical Ambition",
+      "title_ta": "அறவழிப் பொருள், சேமிப்பு & ஈகைப் பண்பு",
+      "badge_en": "Dharmic Steward Crest",
+      "badge_ta": "அறப் பொருளியல் பதக்கம்",
+      "color": "#15803D",
+      "tint": "#F0FDF4",
+      "duration": "30 Days · 4 Missions",
+      "ages": "Ages 12–18+",
+      "books": ["8", "7", "3"],
+      "missions_en": [
+        "Read Poruliyal Ch. 1–2 on Dharmic wealth vs greed and create a 3-jar Split (Save · Give · Spend).",
+        "Wait 72 hours before asking to buy any non-essential item.",
+        "Set aside 10% of pocket money or earnings for voluntary generosity.",
+        "Interview a parent about how they budget household needs responsibly."
+      ],
+      "missions_ta": [
+        "பொருளியல் இயல் 1–2 படித்து சேமிப்பு · ஈகை · செலவு என மூன்று பகுதித் திட்டம் அமைத்தல்.",
+        "அவசியமற்ற எந்தப் பொருளையும் வாங்க 72 மணி நேரம் காத்திருந்து முடிவெடுத்தல்.",
+        "சிறு சேமிப்பில் 10% பிறர் நல ஈகைக்காக ஒதுக்குதல்.",
+        "குடும்ப வரவு–செலவு மேலாண்மையைப் பெற்றோரிடம் கேட்டறிதல்."
+      ]
+    },
+    {
+      "id": "compassionate-speech-listening",
+      "num": 16,
+      "category": "Social & Physical Vitality",
+      "category_ta": "இன்சொல் & செவிச்செல்வம்",
+      "archetype_en": "The Sarcastic Communicator & Interrupter",
+      "pain_en": "Sarcastic put-downs, interrupting conversations, harsh group-chat messages, and poor listening.",
+      "wish_en": "The art of Insol (gentle, truthful speech) and deep listening that makes every child naturally admired.",
+      "title_en": "Compassionate Speech & Deep Listening (Insol)",
+      "title_ta": "இன்சொல் பேச்சும் ஆழ்ந்த செவிச்செல்வமும்",
+      "badge_en": "Insol Harmony Badge",
+      "badge_ta": "இன்சொல் பதக்கம்",
+      "color": "#9333EA",
+      "tint": "#FAF5FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 7–18",
+      "books": ["1", "17"],
+      "missions_en": [
+        "Read Panbiyal Ch. 6 (Insol Amaithi) and practice the 3-Gate Speech Filter: Is it true? Kind? Helpful?",
+        "Go 7 days with zero sarcastic put-downs—both in person and in text/chats.",
+        "Listen for 2 full minutes while someone speaks without interrupting once.",
+        "Give 1 genuine, specific compliment to a classmate or family member daily."
+      ],
+      "missions_ta": [
+        "பண்பியல் இயல் 6 (இன்சொல் அமைதி) படித்து உண்மை–இனிமை–பயன் எனும் முக்கதவுப் பேச்சைப் பழகுதல்.",
+        "7 நாட்கள் நேரிலும் இணையத்திலும் கேலிப் பேச்சை முழுமையாகத் தவிர்த்தல்.",
+        "பிறர் பேசும்போது 2 நிமிடங்கள் குறுக்கிடாமல் முழுமையாகக் கேட்டல்.",
+        "தினமும் ஒருவருக்கு உண்மையான, இனிமையான பாராட்டு கூறுதல்."
+      ]
+    },
+    {
+      "id": "cosmos-nature-wonder",
+      "num": 17,
+      "category": "Heritage & Identity",
+      "category_ta": "இயற்கை & பிரபஞ்ச வியப்பு",
+      "archetype_en": "The Easily Bored Child Who Needs Constant Entertainment",
+      "pain_en": "Saying 'I am bored' five minutes after screens turn off; disconnected from stars, plants, and living nature.",
+      "wish_en": "Re-awakening awe for the cosmos, Pancha Bhutas (5 elements), and natural observation without algorithms.",
+      "title_en": "Cosmic Wonder & Living Nature Stewardship",
+      "title_ta": "பிரபஞ்ச வியப்பும் இயற்கைப் பாதுகாப்பு உணர்வும்",
+      "badge_en": "Cosmic Seeker Crest",
+      "badge_ta": "அண்டவியல் அறிஞர் பதக்கம்",
+      "color": "#0369A1",
+      "tint": "#F0F9FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 6–15",
+      "books": ["5", "1", "22"],
+      "missions_en": [
+        "Study the Pancha Bhutas (Earth, Water, Fire, Air, Space) in Andaviyal.",
+        "Plant or care for one living herb/flower pot for 21 days and observe daily changes.",
+        "Spend 15 minutes watching sunrise, sunset, or night stars completely screen-free.",
+        "Audit your home for 3 ways to conserve water and electricity."
+      ],
+      "missions_ta": [
+        "அண்டவியலில் ஐம்பூதங்களின் (நிலம், நீர், தீ, காற்று, ஆகாயம்) சமநிலையைக் கற்றல்.",
+        "ஒரு செடியை 21 நாட்கள் அக்கறையுடன் வளர்த்து அதன் மாற்றங்களைக் கவனித்தல்.",
+        "15 நிமிடங்கள் சூரிய உதயம், அஸ்தமனம் அல்லது வானத்தை அமைதியாகப் பார்த்தல்.",
+        "வீட்டில் நீர் மற்றும் மின்சாரத்தைச் சேமிக்கும் 3 வழிகளைச் செயல்படுத்துதல்."
+      ]
+    },
+    {
+      "id": "guru-mentor-coachability",
+      "num": 18,
+      "category": "Respect & Family Harmony",
+      "category_ta": "கற்றல் பணிவு",
+      "archetype_en": "The 'I Already Know Everything' Defensive Learner",
+      "pain_en": "Becoming defensive when corrected by teachers or coaches, refusing feedback, and missing growth opportunities.",
+      "wish_en": "Cultivating Vinaya (humble receptivity) so the learner becomes highly coachable and accelerates in every field.",
+      "title_en": "Guru Reverence & Humble Coachability (Vinaya)",
+      "title_ta": "குரு பக்தியும் கற்றல் பணிவும் (விநயம்)",
+      "badge_en": "Humble Disciple Badge",
+      "badge_ta": "விநய மாணவர் பதக்கம்",
+      "color": "#6D28D9",
+      "tint": "#F5F3FF",
+      "duration": "21 Days · 4 Missions",
+      "ages": "Ages 9–18+",
+      "books": ["6", "11", "13"],
+      "missions_en": [
+        "Study Bhakthiyiyal Ch. 2 (Glory of the Guru) and the lamp-lighting-lamp principle.",
+        "When given feedback by a teacher or coach, respond with 'Thank you, I will practice that.'",
+        "Ask one thoughtful 'why' question in class or with the AI Teacher daily.",
+        "Thank one schoolteacher sincerely for something they taught you this week."
+      ],
+      "missions_ta": [
+        "பக்தியியல் இயல் 2 (குரு பக்தி) மற்றும் தீபத்திலிருந்து தீபம் தத்துவத்தைப் படித்தல்.",
+        "ஆசிரியர் அல்லது பயிற்சியாளர் திருத்தும்போது 'நன்றி, இதைத் திருத்திப் பழகுகிறேன்' எனக் கூறுதல்.",
+        "தினமும் ஒரு ஆழமான சிந்தனைக் கேள்வியை AI ஆசிரியரிடம் கேட்டல்.",
+        "வகுப்பு ஆசிரியர் ஒருவருக்கு இந்த வாரம் மனமார்ந்த நன்றி தெரிவித்தல்."
+      ]
+    },
+    {
+      "id": "teen-purpose-identity",
+      "num": 19,
+      "category": "Teen Strength & Leadership",
+      "category_ta": "வாழ்க்கை நோக்கம்",
+      "archetype_en": "The High-Schooler Feeling Aimless & Copying Influencers",
+      "pain_en": "Existential drift, low internal drive, chasing online likes instead of building real mastery and purpose.",
+      "wish_en": "Clarity of Swadharma—helping older teens understand who they are and why this birth matters.",
+      "title_en": "Purpose, Identity & Discovering Swadharma",
+      "title_ta": "வாழ்க்கை நோக்கமும் சுயதர்மத் தெளிவும்",
+      "badge_en": "Swadharma Compass Crest",
+      "badge_ta": "சுயதர்மத் தெளிவுப் பதக்கம்",
+      "color": "#1E1B4B",
+      "tint": "#EEF2FF",
+      "duration": "30 Days · 4 Missions",
+      "ages": "Ages 14–22",
+      "books": ["11", "16", "12", "10"],
+      "missions_en": [
+        "Study Gnanaviyal (Who Am I? — Upanishadic inquiry) and journal 3 core strengths.",
+        "Audit your weekly hours: shift 3 hours from passive scrolling to active craft or service.",
+        "Write a 1-page personal Dharma Charter (Duty · Discipline · Dignity for the next 1 year).",
+        "Discuss your Charter in a 1-on-1 Guru Guidance session or with your parents."
+      ],
+      "missions_ta": [
+        "ஞானவியல் ('நான் யார்?' உபநிடத விசாரணை) படித்து உங்களின் 3 உள்ளார்ந்த திறமைகளைக் குறித்தல்.",
+        "வாரத்தில் 3 மணி நேரப் பயனற்ற திரை நேரத்தை ஆக்கபூர்வமான திறமை/சேவைக்கு மாற்றுதல்.",
+        "அடுத்த 1 ஆண்டிற்கான கடமை–கட்டுப்பாடு–கண்ணியம் தனிப்பட்ட பட்டயம் எழுதுதல்.",
+        "அந்தப் பட்டயத்தைப் பெற்றோர் அல்லது குரு வழிகாட்டலுடன் பகிர்ந்து தெளிவு பெறுதல்."
+      ]
+    },
+    {
+      "id": "mindful-vedic-parenting",
+      "num": 20,
+      "category": "For Parents",
+      "category_ta": "பெற்றோருக்கான வழிகாட்டி",
+      "archetype_en": "The Loving Yet Overwhelmed Modern Parent Seeking Calm Leadership",
+      "pain_en": "Guilt over screen concessions, raising voice after long workdays, and wanting a gentle Dharmic home rhythm.",
+      "wish_en": "A practical, non-preachy playbook for modeling calm authority, joyful family rituals, and screen boundaries.",
+      "title_en": "Mindful Vedic Parenting & Calm Home Leadership",
+      "title_ta": "அமைதியான வேதப் பெற்றோரியல் & இல்லற வழிகாட்டல்",
+      "badge_en": "Dharmic Parent Crest",
+      "badge_ta": "நல்லறப் பெற்றோர் பதக்கம்",
+      "color": "#9F1239",
+      "tint": "#FFF1F2",
+      "duration": "21 Days · 4 Missions",
+      "ages": "For Parents & Guardians",
+      "books": ["4", "7", "6", "9"],
+      "missions_en": [
+        "Establish a 15-minute phone-free 'Family Lamp & Story Circle' 3 evenings a week.",
+        "Model the exact screen sunset rule you ask of your children for 7 consecutive nights.",
+        "Use the Parent Reflection box at the end of 1 child lesson to spark curiosity—never lecturing.",
+        "Review your child's AI Teacher questions in Parent Mode and praise their curiosity."
+      ],
+      "missions_ta": [
+        "வாரத்தில் 3 மாலைகளில் 15 நிமிடக் கைபேசியற்ற 'குடும்ப விளக்கு & கதை நேரம்' அமைத்தல்.",
+        "குழந்தைகளுக்குச் சொல்லும் திரைக் கட்டுப்பாட்டைப் பெற்றோரும் 7 நாட்கள் முன்மாதிரியாகப் பின்பற்றுதல்.",
+        "பாட முடிவில் உள்ள பெற்றோர் உரையாடல் குறிப்பை உபதேசமாக இல்லாமல் அன்பான கேள்வியாகப் பகிர்தல்.",
+        "பெற்றோர் பிரிவில் குழந்தையின் AI ஆசிரியர் கேள்விகளைப் பார்த்து அவர்களின் ஆர்வத்தைப் பாராட்டுதல்."
+      ]
+    }
+  ]
+}

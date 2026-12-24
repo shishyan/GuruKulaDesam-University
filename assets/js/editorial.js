@@ -33,6 +33,7 @@
       document.querySelectorAll("[data-placeholder-en]").forEach((el) => {
         el.placeholder = clean === "ta" ? (el.dataset.placeholderTa || el.dataset.placeholderEn) : el.dataset.placeholderEn;
       });
+      window.dispatchEvent(new CustomEvent("vwa:lang-changed", { detail: { lang: clean } }));
     };
 
     const params = new URLSearchParams(window.location.search);
@@ -543,6 +544,14 @@
       const lay = document.getElementById("wbLayout");
       if (lay) lay.classList.toggle("toc-collapsed");
     });
+    bind("vwaAiToggle", () => {
+      const sh = document.getElementById("vwaStudioShell");
+      const btn = document.getElementById("vwaAiToggle");
+      if (sh) {
+        const collapsed = sh.classList.toggle("ai-collapsed");
+        if (btn) btn.classList.toggle("active", !collapsed);
+      }
+    });
   }
 
   /* 9. Executive Child & Learner Diagnostic Assessment (/assessment/) */
@@ -551,18 +560,22 @@
     const out = document.getElementById("vwaAssessReport");
     if (!form || !out) return;
     const base = window.VWA_ROOT || "..";
-    let academy = null, catalog = null;
+    let academy = null, catalog = null, coursesData = null;
     try {
-      const [aRes, cRes] = await Promise.all([
-        fetch(`${base}/data/academy_levels.json?v=5.0`),
-        fetch(`${base}/data/catalog.json?v=5.0`),
+      const [aRes, cRes, chRes] = await Promise.all([
+        fetch(`${base}/data/academy_levels.json?v=6.0`),
+        fetch(`${base}/data/catalog.json?v=6.0`),
+        fetch(`${base}/data/character_courses.json?v=6.0`),
       ]);
       academy = await aRes.json();
       catalog = await cRes.json();
+      coursesData = await chRes.json();
     } catch { return; }
 
     const bookMap = {};
     (catalog.books || []).forEach((b) => { bookMap[String(b.key)] = b; });
+    const courseMap = {};
+    ((coursesData && coursesData.courses) || []).forEach((c) => { courseMap[c.id] = c; });
 
     form.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -604,6 +617,21 @@
       // Ensure at least 2 level-appropriate electives
       lvl.elective_books.map(String).forEach((k) => { if (elecSet.size < 3) addIfNew(k); });
       const recElecs = [...elecSet].slice(0, 4);
+
+      // Map goals & age to 4 matching Badge-Driven Character Courses
+      const recCourseIds = [];
+      const pushCourse = (id) => { if (courseMap[id] && !recCourseIds.includes(id)) recCourseIds.push(id); };
+      if (shortGoals.includes("focus")) { pushCourse("reduce-gaming-addiction"); pushCourse("deep-study-focus"); }
+      if (shortGoals.includes("respect")) { pushCourse("learn-and-earn-respect"); pushCourse("learn-golden-virtues"); }
+      if (shortGoals.includes("heroes")) { pushCourse("diaspora-cultural-pride"); pushCourse("peer-pressure-courage"); }
+      if (shortGoals.includes("bhakti")) { pushCourse("learn-sacred-mantras"); pushCourse("cosmic-wonder"); }
+      if (shortGoals.includes("leadership")) { pushCourse("karma-accountability"); pushCourse("mindful-money-habits"); }
+      if (shortGoals.includes("emotional")) { pushCourse("anger-emotional-reset"); pushCourse("exam-anxiety-calm"); }
+      if (age === "14-17" || age === "18+") pushCourse("teen-purpose-swadharma");
+      ["reduce-gaming-addiction", "increase-physical-social-interest", "learn-and-earn-respect", "learn-sacred-mantras"].forEach((id) => {
+        if (recCourseIds.length < 4) pushCourse(id);
+      });
+      const recCourses = recCourseIds.slice(0, 4).map((id) => courseMap[id]).filter(Boolean);
 
       // Tailored coaching strategy based on motivation + weekly time
       const strategyMap = {
@@ -700,10 +728,23 @@
             </div>
           </div>
 
+          ${recCourses.length ? `
+          <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);">
+            <div class="vwa-eyebrow" style="margin-bottom:10px;">${bi(`Recommended Badge-Driven Character Courses (${recCourses.length})`, `பரிந்துரைக்கப்படும் நற்பண்புப் பதக்கப் பாடங்கள் (${recCourses.length})`)}</div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
+              ${recCourses.map((c) => `
+                <a href="${base}/courses/" style="text-decoration:none;color:var(--ink);background:${c.tint};border:1px solid ${c.color};border-radius:10px;padding:14px;">
+                  <div style="font-size:0.72rem;font-weight:700;color:${c.color};text-transform:uppercase;margin-bottom:4px;">${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
+                  <div style="font-weight:700;font-size:0.92rem;margin-bottom:4px;">${bi(esc(c.title_en), esc(c.title_ta))}</div>
+                  <div style="font-size:0.8rem;color:var(--ink-2);">${esc(c.duration)}</div>
+                </a>`).join("")}
+            </div>
+          </div>` : ""}
+
           <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap;" class="no-print">
+            <a class="vwa-btn vwa-btn-crimson" href="${base}/student/">${bi("Launch Student Mode →", "மாணவர் பகுதியைத் திற →")}</a>
             <a class="vwa-btn vwa-btn-primary" href="${base}/levels/${esc(lvl.slug || "level-1-seeker")}/">${bi(`Explore Level ${lvl.level} Page →`, `நிலை ${lvl.level} பக்கம் →`)}</a>
-            <a class="vwa-btn vwa-btn-outline" href="${base}/enroll/?level=${lvl.level}">${bi("Enroll Free (Add Siblings)", "இலவசப் பதிவு")}</a>
-            <a class="vwa-btn vwa-btn-outline" href="${base}/my-learning/">${bi("Go to My Learning", "எனது கற்றல்")}</a>
+            <a class="vwa-btn vwa-btn-outline" href="${base}/courses/">${bi("All 20 Character Courses", "20 நற்பண்புப் பாடங்கள்")}</a>
           </div>
         </div>
       `;

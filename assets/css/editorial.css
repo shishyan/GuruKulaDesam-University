@@ -425,12 +425,12 @@ html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
 }
 .vwa-hero-meta {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 40px;
-  padding-top: 24px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+  padding-top: 22px;
   border-top: 1px solid var(--border);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--ink-muted);
 }
 .vwa-hero-meta strong {
@@ -1440,23 +1440,403 @@ body.vwa-workspace .gkd-parent-dialogue {
 /* Zen Focus Mode */
 body.vwa-zen .vwa-header,
 body.vwa-zen .vwa-footer,
-body.vwa-zen .gkd-wb-toc { display: none !important; }
+body.vwa-zen .gkd-wb-toc,
+body.vwa-zen .vwa-ai-panel { display: none !important; }
 body.vwa-zen .vwa-slim-bar { top: 0 !important; }
-body.vwa-zen .gkd-wb-layout { grid-template-columns: minmax(0, 1fr) !important; }
+body.vwa-zen .gkd-wb-layout,
+body.vwa-zen .vwa-studio-shell { grid-template-columns: minmax(0, 1fr) !important; }
+
+/* ==========================================================================
+   v6.0 ONLINE SCHOOL OS — 4-ROLE SWITCHER, MILDLY COLORFUL STUDENT HUB,
+   20 CHARACTER COURSES & 3-PANE AI TEACHER STUDY STUDIO
+   ========================================================================== */
+.vwa-role-bar {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+.vwa-role-link {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-2);
+  padding: 5px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.14s ease, color 0.14s ease;
+  white-space: nowrap;
+}
+.vwa-role-link:hover { color: var(--ink); background: rgba(15, 23, 42, 0.05); }
+.vwa-role-link.active { background: var(--ink); color: #FFFFFF; }
+
+/* Mildly Colorful Student Hero & Stat Tiles */
+.vwa-student-hero {
+  background: linear-gradient(135deg, #EEF2FF 0%, #FFFBEB 55%, #ECFDF5 100%);
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: center;
+}
+.vwa-student-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.vwa-stat-tile {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.vwa-stat-tile strong {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.vwa-stat-tile span {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.vwa-school-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+.vwa-kpi-pill {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vwa-kpi-lbl {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+}
+.vwa-kpi-pill strong {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+
+/* 20 Badge-Driven Character Courses Grid */
+.vwa-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.vwa-course-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+.vwa-course-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.vwa-badge-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+}
+.vwa-prog-track {
+  height: 7px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  overflow: hidden;
+  width: 100%;
+}
+.vwa-prog-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+.vwa-mission-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #FFFFFF;
+  cursor: pointer;
+}
+.vwa-mission-row:hover { border-color: var(--border-strong); background: var(--bg-soft); }
+.vwa-mission-row.done {
+  background: #F0FDF4;
+  border-color: #BBF7D0;
+  color: #166534;
+}
+.vwa-mission-row input { margin-top: 3px; accent-color: #059669; }
+
+/* 4-Role Portal Entry Cards (Homepage) */
+.vwa-two-col-wide {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+}
+.vwa-role-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.vwa-role-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 20px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-role-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); border-color: var(--ink); }
+
+/* Real Book Chapter Artwork Banner inside /reader/ */
+.vwa-chapter-art-banner {
+  width: 100%;
+  max-height: 290px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 18px;
+  border: 1px solid var(--border);
+  background: #F8FAFC;
+  box-shadow: var(--shadow-sm);
+}
+.vwa-chapter-art-banner img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: center 28%;
+  display: block;
+}
+
+/* 3-Pane Interactive Study Studio (/reader/ + Docked Right AI Teacher) */
+body.vwa-reader-page .vwa-studio-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 370px;
+  align-items: start;
+  width: 100%;
+  min-height: calc(100vh - 114px);
+}
+body.vwa-reader-page .vwa-studio-shell.ai-collapsed {
+  grid-template-columns: minmax(0, 1fr);
+}
+body.vwa-reader-page .vwa-studio-shell.ai-collapsed .vwa-ai-panel {
+  display: none;
+}
+body.vwa-reader-page .gkd-wb-layout {
+  grid-template-columns: 260px minmax(0, 1fr) !important;
+}
+body.vwa-reader-page .gkd-wb-main {
+  padding: 28px clamp(20px, 3.2vw, 48px) 64px !important;
+  max-width: 860px;
+}
+
+.vwa-ai-panel {
+  position: sticky;
+  top: 112px;
+  height: calc(100vh - 112px);
+  display: flex;
+  flex-direction: column;
+  background: #F8FAFC;
+  border-left: 1px solid var(--border);
+  overflow: hidden;
+}
+.vwa-ai-head {
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #EEF2FF 0%, #FFF1F2 100%);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.vwa-ai-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  padding: 2px;
+  background: #FFFFFF;
+  border: 2px solid #9F1239;
+  flex-shrink: 0;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.vwa-ai-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.vwa-ai-avatar.speaking {
+  box-shadow: 0 0 0 6px rgba(159, 18, 57, 0.22), 0 0 0 12px rgba(79, 70, 229, 0.14);
+  animation: vwaPulseVoice 1.2s ease-in-out infinite;
+}
+@keyframes vwaPulseVoice {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+.vwa-ai-modes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 10px 14px;
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border);
+}
+.vwa-ai-mode-btn {
+  padding: 7px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--ink-2);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.vwa-ai-mode-btn.active {
+  background: #4338CA;
+  color: #FFFFFF;
+  border-color: #4338CA;
+}
+
+.vwa-ai-chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  background: #FFFFFF;
+}
+.vwa-ai-chip {
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #C7D2FE;
+  background: #EEF2FF;
+  color: #3730A3;
+  cursor: pointer;
+}
+.vwa-ai-chip:hover { background: #E0E7FF; }
+
+.vwa-ai-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.vwa-ai-msg {
+  padding: 11px 13px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  line-height: 1.56;
+  max-width: 96%;
+}
+.vwa-ai-msg.bot {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  color: var(--ink);
+  align-self: flex-start;
+}
+.vwa-ai-msg.user {
+  background: #0F172A;
+  color: #FFFFFF;
+  align-self: flex-end;
+}
+.vwa-ai-visual-card {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+}
+.vwa-ai-speak-mini {
+  margin-top: 8px;
+  padding: 4px 9px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  border-radius: 999px;
+  border: 1px solid #CBD5E1;
+  background: #F8FAFC;
+  color: #334155;
+  cursor: pointer;
+}
+.vwa-ai-speak-mini:hover { background: #E2E8F0; }
+
+.vwa-ai-form {
+  padding: 10px 12px;
+  background: #FFFFFF;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.vwa-ai-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+}
 
 /* ==========================================================================
    RESPONSIVE & PRINT
    ========================================================================== */
+@media (max-width: 1240px) {
+  .vwa-courses-grid { grid-template-columns: repeat(2, 1fr); }
+  .vwa-role-cards-grid { grid-template-columns: repeat(2, 1fr); }
+  body.vwa-reader-page .vwa-studio-shell { grid-template-columns: minmax(0, 1fr) 320px; }
+}
 @media (max-width: 1120px) {
   .vwa-levels-strip { grid-template-columns: repeat(4, 1fr); }
   .vwa-book-grid { grid-template-columns: repeat(3, 1fr); }
   .vwa-footer-grid { grid-template-columns: 1fr 1fr; }
+  .vwa-role-bar { display: none; }
+}
+@media (max-width: 960px) {
+  body.vwa-reader-page .vwa-studio-shell { grid-template-columns: 1fr; }
+  .vwa-ai-panel { position: static; height: auto; max-height: 540px; border-left: 0; border-top: 2px solid var(--border); }
+  .vwa-student-hero { grid-template-columns: 1fr; }
 }
 @media (max-width: 900px) {
   .vwa-nav, .vwa-header-actions .vwa-nav-quiet, .vwa-header-actions .vwa-btn { display: none; }
   .vwa-menu-btn { display: inline-flex; }
-  .vwa-hero-grid, .vwa-class-grid, .vwa-book-detail-grid, .vwa-two-col { grid-template-columns: 1fr; gap: 32px; }
-  .vwa-pillars, .vwa-cert-grid { grid-template-columns: 1fr; }
+  .vwa-hero-grid, .vwa-class-grid, .vwa-book-detail-grid, .vwa-two-col, .vwa-two-col-wide { grid-template-columns: 1fr; gap: 24px; }
+  .vwa-hero-meta { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .vwa-pillars, .vwa-cert-grid, .vwa-courses-grid, .vwa-role-cards-grid { grid-template-columns: 1fr; }
   .vwa-book-grid { grid-template-columns: repeat(2, 1fr); }
   .vwa-levels-strip { grid-template-columns: repeat(2, 1fr); }
   .vwa-level-row { grid-template-columns: 1fr; gap: 14px; }
@@ -1467,6 +1847,12 @@ body.vwa-zen .gkd-wb-layout { grid-template-columns: minmax(0, 1fr) !important; 
   .vwa-hero-split { padding: 40px 0 48px; }
 }
 @media (max-width: 540px) {
+  .vwa-header-inner { gap: 8px; }
+  .vwa-brand { gap: 8px; min-width: 0; }
+  .vwa-brand-name { font-size: 0.88rem; }
+  .vwa-brand-sub { font-size: 0.68rem; }
+  .vwa-lang-btn { padding: 4px 8px; font-size: 0.72rem; }
+  .vwa-student-hero { padding: 20px 18px; }
   .vwa-book-grid { grid-template-columns: 1fr; }
   .vwa-levels-strip { grid-template-columns: 1fr; }
   .vwa-footer-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -1475,6 +1861,6 @@ body.vwa-zen .gkd-wb-layout { grid-template-columns: minmax(0, 1fr) !important; 
   .vwa-search { width: 100%; min-width: 0; }
 }
 @media print {
-  .no-print, .vwa-header, .vwa-footer, .vwa-btn, .vwa-slim-bar, .vwa-filter-bar { display: none !important; }
+  .no-print, .vwa-header, .vwa-footer, .vwa-btn, .vwa-slim-bar, .vwa-filter-bar, .vwa-ai-panel { display: none !important; }
   body.vwa-site { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt; }
 }
