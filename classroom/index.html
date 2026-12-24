@@ -1,268 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animated Classes, Weekly Live Q&amp;A &amp; 1-on-1 Mentoring | Vedic Wisdom Academy</title>
-  <meta name="description" content="Watch our approved v4 animated classroom led by Teacher Lotus (ஆசிரியை தாமரை) and Guru (குரு), plus Weekly Live Q&amp;A circles across global timezones.">
+  <title>Classes, Live Q&amp;A &amp; 1-on-1 Mentoring | Vedic Wisdom Academy</title>
+  <meta name="description" content="Animated classes, Weekly Live Q&amp;A circles, and 1-on-1 mentoring.">
   <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+      } catch(e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=4.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=5.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="../">
-        <img src="../assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
+        <img src="../assets/logo.png" alt="Vedic Wisdom Academy">
         <div>
-          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
-          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../levels/">Levels (7)</a>
-        <a href="../books/">Books (31)</a>
-        <a href="../study-plan/">Study Plan</a>
-        <a href="../classroom/" class="active">Classes</a>
-        <a href="../about/">About</a>
+        <a href="../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../books/"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
+        <a href="../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
+        <a href="../classroom/" class="active"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <a class="vwa-nav-quiet" href="../my-learning/">My Learning</a>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/">Enroll Free</a>
+        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
+          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        </div>
+        <a class="vwa-nav-quiet" href="../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
-      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../">Home</a>
-      <a href="../levels/">7-Level Progression</a>
-      <a href="../books/">31-Book Open Library</a>
-      <a href="../study-plan/">Custom Study Plan</a>
-      <a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a>
-      <a href="../about/">Mission &amp; Indian Authority</a>
-      <a href="../my-learning/">My Learning &amp; Quizzes</a>
-      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
+      <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
+      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
+      <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
+      <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-            <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
-              <div class="vwa-container">
-                <nav class="vwa-breadcrumb"><a href="../">Home</a> <span>/</span> <span>Classes &amp; Mentoring</span></nav>
-                <div class="vwa-invocation"><strong>ஓம் சஹ நாவவது</strong> <span>• Śravaṇa (Listening) → Manana (Inquiry) → Nididhyāsana (Lived Dharma)</span></div>
-                <div class="vwa-eyebrow">Distraction-Free Learning Studio</div>
-                <h1 class="vwa-h1">Pre-Recorded Classes, Live Q&amp;A &amp; 1-on-1 Guidance</h1>
-                <p class="vwa-lead">Crafted specifically for focused attention—never loud, never cluttered like social video. Watch at your family's pace, join Weekly Live Q&amp;A circles, or book on-demand 1-on-1 mentoring.</p>
-              </div>
-            </section>
-
-            <section class="vwa-section-sm" style="background:var(--surface);border-bottom:1px solid var(--border);">
-              <div class="vwa-container">
-                <div class="vwa-pillars">
-                  <div class="vwa-pillar">
-                    <div class="vwa-pillar-num">Step 1 • Śravaṇa (கேட்டல்)</div>
-                    <h3>Calm Animated Lessons</h3>
-                    <p>Watch 1–2 short 10-minute animated lessons per week at home with zero ads and zero distractions.</p>
-                  </div>
-                  <div class="vwa-pillar">
-                    <div class="vwa-pillar-num">Step 2 • Manana (சிந்தித்தல்)</div>
-                    <h3>Weekly Live Q&amp;A Circles</h3>
-                    <p>Bring your child's questions to our parent-visible weekend Live Q&amp;A circle in your timezone.</p>
-                  </div>
-                  <div class="vwa-pillar">
-                    <div class="vwa-pillar-num">Step 3 • Nididhyāsana (வாழ்தல்)</div>
-                    <h3>1-on-1 Guidance &amp; Daily Ācāra</h3>
-                    <p>Practice the lesson's 3D Duty–Discipline–Dignity habit at home and request 1-on-1 mentor check-ins anytime.</p>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="vwa-section vwa-section-dark">
-              <div class="vwa-container">
-                <div class="vwa-class-grid">
-                  <div>
-                    <div class="vwa-video-frame">
-                      <button type="button" class="vwa-video-poster" data-vwa-embed="https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview">
-                        <img src="../assets/img/sample-classroom-v4-poster.jpg" alt="Teacher Lotus Animated Class Sample">
-                        <span class="vwa-video-badge">Teacher Lotus • ஆசிரியை தாமரை</span>
-                        <span class="vwa-play-pill">▶ Watch Sample Class (6:35 • 1080p)</span>
-                      </button>
-                    </div>
-                  </div>
-                  <div>
-                    <div class="vwa-eyebrow vwa-eyebrow-dark">Featured Sample Lesson • Level 3 (Bhakthiyiyal)</div>
-                    <h2 class="vwa-h2" style="color:#FFF;">Bhakthiyiyal 2.1 — Glory of the Guru</h2>
-                    <p style="color:#D8D1C7;line-height:1.7;margin:0 0 22px;">
-                      Led by <strong style="color:#FDE68A;">Teacher Lotus (ஆசிரியை தாமரை)</strong> for Levels 1–4, and by <strong style="color:#FDE68A;">Guru (குரு)</strong> for Levels 5–7. Text-left, visual-right clarity designed for focused child &amp; family viewing.
-                    </p>
-                    <div style="display:flex;gap:12px;flex-wrap:wrap;">
-                      <a class="vwa-btn vwa-btn-light" href="../books/bhakthiyiyal/">Open Matching Book</a>
-                      <a class="vwa-btn vwa-btn-ghost-dark" href="../study-plan/">Open My Study Plan</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="vwa-section">
-              <div class="vwa-container">
-                <div class="vwa-section-head">
-                  <div>
-                    <div class="vwa-eyebrow">Parent-Visible, Moderated Circles</div>
-                    <h2 class="vwa-h2">Weekly Live Q&amp;A Schedule by Region</h2>
-                  </div>
-                  <a class="vwa-section-link" href="../enroll/">Join Free Live Q&amp;A Circle →</a>
-                </div>
-                <div class="vwa-book-grid">
-                  <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Americas</div>
-                    <h3 class="vwa-h3">USA &amp; Canada</h3>
-                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Saturdays • 9:30 AM EST / 6:30 AM PST</div>
-                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Calm weekend morning inquiry circle (45 mins) with bilingual Tamil–English Q&amp;A.</p>
-                  </div>
-                  <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Europe</div>
-                    <h3 class="vwa-h3">UK &amp; Europe</h3>
-                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Sundays • 10:00 AM GMT / 11:00 AM CET</div>
-                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Family-friendly Sunday circle bridging weekday school schedules and Dharmic reflection.</p>
-                  </div>
-                  <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Bharat &amp; Gulf</div>
-                    <h3 class="vwa-h3">India, Sri Lanka &amp; Gulf</h3>
-                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Saturdays • 6:30 PM IST / 5:00 PM GST</div>
-                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Evening sandhya reflection circle with Teacher Lotus &amp; Guru.</p>
-                  </div>
-                  <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Asia-Pacific</div>
-                    <h3 class="vwa-h3">Singapore, Malaysia &amp; ANZ</h3>
-                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Sundays • 10:00 AM SGT / 1:00 PM AEST</div>
-                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Interactive weekend circle welcoming young seekers and parents across APAC.</p>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <!-- 1-on-1 Mentoring Request + Closing Shanti Mantra -->
-            <section class="vwa-section vwa-section-tint">
-              <div class="vwa-container">
-                <div class="vwa-two-col">
-                  <div class="vwa-card">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">On-Demand Personal Support • Free &amp; Voluntary Guru-Dakshina</div>
-                    <h2 class="vwa-h3" style="font-size:1.4rem;margin-bottom:14px;">Request a 1-on-1 Mentor Guidance Session</h2>
-                    <form id="vwaMentorReqForm">
-                      <div class="vwa-field">
-                        <label for="vwaMName">Student or Parent Name</label>
-                        <input id="vwaMName" type="text" required placeholder="e.g., Meera / Aarav (Age 9)">
-                      </div>
-                      <div class="vwa-field">
-                        <label for="vwaMGuide">Preferred Guide</label>
-                        <select id="vwaMGuide">
-                          <option value="Teacher Lotus (Levels 1–4)">Teacher Lotus — ஆசிரியை தாமரை (Levels 1–4)</option>
-                          <option value="Guru (Levels 5–7 & Parents)">Guru — குரு (Levels 5–7 &amp; Senior Inquiry)</option>
-                        </select>
-                      </div>
-                      <div class="vwa-field">
-                        <label for="vwaMTz">Your Timezone</label>
-                        <select id="vwaMTz">
-                          <option value="Americas">Americas (EST / CST / PST)</option>
-                          <option value="Europe-UK">UK &amp; Europe (GMT / CET)</option>
-                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (IST / GST)</option>
-                          <option value="Asia-Pacific">Singapore, Malaysia &amp; ANZ</option>
-                        </select>
-                      </div>
-                      <div class="vwa-field">
-                        <label for="vwaMTopic">What would you like to discuss?</label>
-                        <textarea id="vwaMTopic" rows="3" placeholder="e.g., Daily focus habits, choosing electives for my 9-year-old, or a chapter question..."></textarea>
-                      </div>
-                      <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Prepare 1-on-1 Guidance Request</button>
-                    </form>
-                    <div id="vwaMentorResult" aria-live="polite"></div>
-                  </div>
-                  <div class="vwa-card" style="background:#FFFDF8;border-color:#F2DFB6;">
-                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Closing Śānti Mantra • சாந்தி மந்திரம்</div>
-                    <h3 class="vwa-h3">Every Class Closes in Stillness</h3>
-                    <p style="font-family:'Noto Serif Tamil',var(--font-serif);font-size:1.1rem;color:var(--crimson);line-height:1.7;margin:14px 0;">
-                      ஓம் பூர்ணமத: பூர்ணமிதம் பூர்ணாத் பூர்ணமுதச்யதே |<br>
-                      ஓம் சாந்தி: சாந்தி: சாந்தி: ||
-                    </p>
-                    <p style="color:var(--ink-2);font-size:0.92rem;line-height:1.7;margin:0 0 18px;">
-                      <em>"That Supreme is Whole; this creation is Whole. From Wholeness arises Wholeness. May peace abide in body, mind, and world."</em>
-                    </p>
-                    <p style="color:var(--ink-muted);font-size:0.86rem;margin:0;">
-                      Before closing the screen, families take 15 quiet seconds to note one small virtue from today's lesson to practice before sunset.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
-            
+    <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
+      <div class="vwa-container">
+        <nav class="vwa-breadcrumb"><a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a> <span>/</span> <span><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></span></nav>
+        <div class="vwa-invocation"><strong><span class="t-en">Sravana → Manana → Nididhyasana</span><span class="t-ta">கேட்டல் → சிந்தித்தல் → வாழ்தல்</span></strong></div>
+        <h1 class="vwa-h1"><span class="t-en">Animated Classes, Live Q&A & 1-on-1 Guidance</span><span class="t-ta">அனிமேஷன் வகுப்புகள், நேரலை Q&A & 1-க்கு-1 வழிகாட்டல்</span></h1>
+        <p class="vwa-lead"><span class="t-en">Watch distraction-free animated lessons at home, join parent-visible Weekly Live Q&A circles in your timezone, and request 1-on-1 mentoring anytime.</span><span class="t-ta">கவனச் சிதறலற்ற அனிமேஷன் பாடங்கள், வாராந்திர நேரலை கேள்வி–பதில் மற்றும் தேவைக்கேற்ப 1-க்கு-1 வழிகாட்டல்.</span></p>
+      </div>
+    </section>
+    <section class="vwa-section vwa-section-dark">
+      <div class="vwa-container">
+        <div class="vwa-class-grid">
+          <div class="vwa-video-frame"><button type="button" class="vwa-video-poster" data-vwa-embed="https://drive.google.com/file/d/1ZiD11vUSEdbjohTh8Ejz_OxSMvXq4s6b/preview"><img src="../assets/img/sample-classroom-v4-poster.jpg" alt="Sample Class"><span class="vwa-video-badge"><span class="t-en">Teacher Lotus · Levels 1–4</span><span class="t-ta">ஆசிரியை தாமரை · நிலைகள் 1–4</span></span><span class="vwa-play-pill"><span class="t-en">▶ Watch Sample Class (6:35)</span><span class="t-ta">▶ மாதிரி வகுப்பு (6:35)</span></span></button></div>
+          <div>
+            <div class="vwa-eyebrow vwa-eyebrow-dark"><span class="t-en">Featured Sample · Level 3</span><span class="t-ta">மாதிரி வகுப்பு · நிலை 3</span></div>
+            <h2 class="vwa-h2" style="color:#FFF;"><span class="t-en">Bhakthiyiyal 2.1 — Glory of the Guru</span><span class="t-ta">பக்தியியல் 2.1 — குருவின் மேன்மை</span></h2>
+            <p style="color:#CBD5E1;margin:0 0 24px;"><span class="t-en">Guided by Teacher Lotus (Levels 1–4) and Guru (Levels 5–7). Clean, calm pacing designed for international families.</span><span class="t-ta">ஆசிரியை தாமரை (நிலைகள் 1–4) மற்றும் குரு (நிலைகள் 5–7) வழங்கும் அமைதியான, ஆழமான கற்றல் அனுபவம்.</span></p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;"><a class="vwa-btn vwa-btn-light" href="../books/bhakthiyiyal/"><span class="t-en">Open Matching Book</span><span class="t-ta">நூலைத் திற</span></a><a class="vwa-btn vwa-btn-ghost-dark" href="../assessment/"><span class="t-en">Take Child Assessment</span><span class="t-ta">மாணவர் மதிப்பீடு</span></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="vwa-section">
+      <div class="vwa-container">
+        <div class="vwa-section-head"><div><div class="vwa-eyebrow"><span class="t-en">Global Weekly Schedule</span><span class="t-ta">உலகளாவிய வாராந்திர அட்டவணை</span></div><h2 class="vwa-h2"><span class="t-en">Weekly Live Interactive Q&A Circles</span><span class="t-ta">வாராந்திர நேரலை கேள்வி–பதில் வட்டங்கள்</span></h2></div></div>
+        <div class="vwa-book-grid">
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Americas</div><h3 class="vwa-h3">USA &amp; Canada</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sat · 9:30 AM EST / 6:30 AM PST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">45-minute parent-visible bilingual Q&amp;A circle.</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Europe</div><h3 class="vwa-h3">UK &amp; Europe</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sun · 10:00 AM GMT / 11:00 AM CET</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Sunday family reflection &amp; chapter discussion.</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Bharat &amp; Gulf</div><h3 class="vwa-h3">India, SL &amp; Gulf</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sat · 6:30 PM IST / 5:00 PM GST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Evening sandhya reflection circle with guides.</p></div>
+          <div class="vwa-card"><div class="vwa-eyebrow" style="margin-bottom:6px;">Asia-Pacific</div><h3 class="vwa-h3">SG, MY &amp; ANZ</h3><p style="font-weight:700;color:var(--crimson);margin:0 0 6px;font-size:0.88rem;">Sun · 10:00 AM SGT / 1:00 PM AEST</p><p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Weekend APAC circle with bilingual support.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="vwa-section vwa-section-tint">
+      <div class="vwa-container">
+        <div class="vwa-two-col">
+          <div class="vwa-card">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;"><span class="t-en">On-Demand Support</span><span class="t-ta">தனிப்பட்ட வழிகாட்டல்</span></div>
+            <h2 class="vwa-h3" style="margin-bottom:14px;"><span class="t-en">Request 1-on-1 Mentor Guidance</span><span class="t-ta">1-க்கு-1 வழிகாட்டல் கோரிக்கை</span></h2>
+            <form id="vwaMentorReqForm">
+              <div class="vwa-field"><label for="vwaMName"><span class="t-en">Student / Parent Name</span><span class="t-ta">மாணவர் / பெற்றோர் பெயர்</span></label><input id="vwaMName" type="text" required></div>
+              <div class="vwa-field"><label for="vwaMGuide"><span class="t-en">Guide</span><span class="t-ta">வழிகாட்டி</span></label><select id="vwaMGuide"><option value="Teacher Lotus">Teacher Lotus (Levels 1–4)</option><option value="Guru">Guru (Levels 5–7)</option></select></div>
+              <div class="vwa-field"><label for="vwaMTz"><span class="t-en">Timezone</span><span class="t-ta">நேர மண்டலம்</span></label><select id="vwaMTz"><option value="Americas">Americas</option><option value="Europe-UK">UK &amp; Europe</option><option value="India-Gulf">India &amp; Gulf</option><option value="Asia-Pacific">Asia-Pacific</option></select></div>
+              <div class="vwa-field"><label for="vwaMTopic"><span class="t-en">Topic / Question</span><span class="t-ta">தலைப்பு / கேள்வி</span></label><textarea id="vwaMTopic" rows="3"></textarea></div>
+              <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;"><span class="t-en">Prepare Request</span><span class="t-ta">கோரிக்கை உருவாக்கு</span></button>
+            </form>
+            <div id="vwaMentorResult" aria-live="polite"></div>
+          </div>
+          <div class="vwa-card">
+            <div class="vwa-eyebrow" style="margin-bottom:6px;"><span class="t-en">Closing Shanti Mantra</span><span class="t-ta">நிறைவு சாந்தி மந்திரம்</span></div>
+            <h3 class="vwa-h3"><span class="t-en">Closing Every Session in Stillness</span><span class="t-ta">அமைதியுடன் வகுப்பு நிறைவு</span></h3>
+            <p style="font-size:1.05rem;font-weight:600;color:var(--crimson);margin:14px 0;">ஓம் பூர்ணமத: பூர்ணமிதம் பூர்ணாத் பூர்ணமுதச்யதே |<br>ஓம் சாந்தி: சாந்தி: சாந்தி: ||</p>
+            <p style="color:var(--ink-2);font-size:0.9rem;margin:0;"><span class="t-en">That Supreme is Whole; this creation is Whole. May peace abide in body, mind, and world.</span><span class="t-ta">அந்தப் பரம்பொருள் முழுமையானது; இப்பிரபஞ்சமும் முழுமையானது. உடலிலும் மனதிலும் உலகிலும் அமைதி நிலவட்டும்.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
   </main>
-
+  
   <footer class="vwa-footer no-print">
     <div class="vwa-container">
       <div class="vwa-footer-grid">
         <div>
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+          <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
+            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
-              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+              <div style="font-family:var(--font-display);font-size:1.02rem;color:#FFF;font-weight:700;"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+              <div style="font-size:0.74rem;color:#94A3B8;"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
             </div>
           </div>
-          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
-            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
+          <p style="margin:0 0 14px;line-height:1.62;color:#94A3B8;max-width:38ch;">
+            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% open to browse; supported strictly by voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைத்தும் 100% இலவசம்; தன்னார்வக் குருதட்சணை மட்டுமே.</span>
           </p>
-          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
-            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
+          <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
+            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span>
           </p>
         </div>
         <div>
-          <h4>7-Level Path (24.5 Yrs)</h4>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span></h4>
+          <ul><li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span></a></li>
+<li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span></a></li>
+<li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Academy</span><span class="t-ta">கழகம்</span></h4>
           <ul>
-            <li><a href="../levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
-<li><a href="../levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
-<li><a href="../levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
-<li><a href="../levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
-<li><a href="../levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
-<li><a href="../levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
-<li><a href="../levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
+            <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
+            <li><a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
+            <li><a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a></li>
+            <li><a href="../reader/"><span class="t-en">Web Book Reader</span><span class="t-ta">வலை நூல் வாசிப்பகம்</span></a></li>
+            <li><a href="../pdf/"><span class="t-en">Full-Book PDF Study Room</span><span class="t-ta">முழு நூல் PDF வாசிப்பகம்</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>Academy</h4>
+          <h4><span class="t-en">Governance & Access</span><span class="t-ta">நெறிமுறை & சேர்க்கை</span></h4>
           <ul>
-            <li><a href="../books/">31-Book Open Library</a></li>
-            <li><a href="../study-plan/">Custom Study Plan Builder</a></li>
-            <li><a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
-            <li><a href="../reader/">Web Book Reader</a></li>
-            <li><a href="../pdf/">Full-Book PDF Study Room</a></li>
-            <li><a href="../my-learning/">My Learning &amp; Assessments</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Community &amp; Dharma</h4>
-          <ul>
-            <li><a href="../enroll/">Open Free Enrollment</a></li>
-            <li><a href="../enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
-            <li><a href="../about/">Mission &amp; Indian Authority</a></li>
+            <li><a href="../enroll/"><span class="t-en">Open Free Enrollment</span><span class="t-ta">இலவச மாணவர் பதிவு</span></a></li>
+            <li><a href="../enroll/#guru-dakshina"><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></a></li>
+            <li><a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a></li>
+            <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
             <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
-            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
           </ul>
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
-        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+        <span><span class="t-en">© Vedic Wisdom Academy by Guru Kula Desam</span><span class="t-ta">© வேத ஞானக் கழகம் — குரு குல தேசம்</span></span>
+        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=4.0"></script>
+  <script src="../assets/js/editorial.js?v=5.0"></script>
   
 </body>
 </html>

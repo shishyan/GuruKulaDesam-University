@@ -1,7 +1,8 @@
-/* Vedic Wisdom Academy — Lightweight Editorial Page Interactions (v4.1) */
+/* Vedic Wisdom Academy — v5.0 Executive Minimalism & Bilingual EN | தமிழ் Engine */
 (function () {
   "use strict";
 
+  const LANG_KEY = "vwa_lang_v5";
   const PLAN_KEY = "vwa_custom_plans_v4";
   const ENROLL_KEY = "vwa_enrollments_v4";
   const LMS_KEY = "gkd_univ_lms_v2";
@@ -14,23 +15,46 @@
       .replace(/"/g, "&quot;");
   }
 
+  function bi(en, ta) {
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span>`;
+  }
+
+  function getLang() {
+    return document.documentElement.dataset.lang === "ta" ? "ta" : "en";
+  }
+
+  /* 0. Instant Global EN | தமிழ் Language Switcher */
+  function initLangSwitch() {
+    const setLang = (lang) => {
+      const clean = lang === "ta" ? "ta" : "en";
+      document.documentElement.dataset.lang = clean;
+      document.documentElement.lang = clean;
+      try { localStorage.setItem(LANG_KEY, clean); } catch {}
+      document.querySelectorAll("[data-placeholder-en]").forEach((el) => {
+        el.placeholder = clean === "ta" ? (el.dataset.placeholderTa || el.dataset.placeholderEn) : el.dataset.placeholderEn;
+      });
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get("lang") || localStorage.getItem(LANG_KEY) || "en";
+    setLang(initial);
+
+    document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => setLang(btn.dataset.setLang));
+    });
+  }
+
   function loadPlanStore() {
     try {
       const raw = JSON.parse(localStorage.getItem(PLAN_KEY) || "{}");
       if (raw && typeof raw === "object" && !raw.byStudent) {
-        // Migrate legacy single-object plan cleanly
         const byStudent = {};
-        if (raw.level) {
-          byStudent["default"] = { [String(raw.level)]: raw };
-        }
+        if (raw.level) byStudent["default"] = { [String(raw.level)]: raw };
         return { byStudent };
       }
       return raw && raw.byStudent ? raw : { byStudent: {} };
-    } catch {
-      return { byStudent: {} };
-    }
+    } catch { return { byStudent: {} }; }
   }
-
   function savePlanStore(store) {
     try { localStorage.setItem(PLAN_KEY, JSON.stringify(store)); } catch {}
   }
@@ -41,30 +65,24 @@
       const list = Array.isArray(lms.students) ? lms.students : [];
       if (list.length) return { students: list, activeId: lms.activeStudentId || list[0].id };
     } catch {}
-    return {
-      students: [{ id: "default", name: "Primary Learner (Default)" }],
-      activeId: "default",
-    };
+    return { students: [{ id: "default", name: "Primary Learner" }], activeId: "default" };
   }
 
-  /* 1. Mobile Navigation Drawer (with Escape & Desktop Resize cleanup) */
+  /* 1. Mobile Navigation Drawer */
   function initMobileNav() {
     const btn = document.getElementById("vwaMenuBtn");
     const drawer = document.getElementById("vwaMobileDrawer");
     if (!btn || !drawer) return;
-    const close = () => {
-      drawer.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    };
+    const close = () => { drawer.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); };
     btn.addEventListener("click", () => {
       const open = drawer.classList.toggle("open");
       btn.setAttribute("aria-expanded", String(open));
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
-    window.addEventListener("resize", () => { if (window.innerWidth > 880) close(); });
+    window.addEventListener("resize", () => { if (window.innerWidth > 900) close(); });
   }
 
-  /* 1B. Interactive "Which Level Fits Your Child?" Placement Finder (/levels/) */
+  /* 2. Quick Placement Finder (/levels/) — Fully Bilingual */
   function initLevelFinder() {
     const box = document.getElementById("vwaLevelFinder");
     if (!box) return;
@@ -72,28 +90,32 @@
     const out = document.getElementById("vwaFinderOut");
     const map = {
       "5-8": {
-        lvl: 1,
-        slug: "level-1-seeker",
-        title: "Recommended: Level 1 — Vedic Wisdom Seeker (Brown • 6 Months • 1.5–2 hrs/wk)",
-        desc: "Starts with warm illustrated stories, daily gratitude habits, respect for parents, and gentle Tamil/English vocabulary—zero exam stress.",
+        lvl: 1, slug: "level-1-seeker",
+        title_en: "Recommended: Level 1 — Vedic Wisdom Seeker (Brown · 6 Months · 1.5–2 hrs/wk)",
+        title_ta: "பரிந்துரை: நிலை 1 — வேத ஞான ஆர்வலர் (பழுப்பு · 6 மாதங்கள் · வாரம் 1.5–2 மணி)",
+        desc_en: "Starts with illustrated stories, daily gratitude habits, respect for parents, and gentle vocabulary—zero exam stress.",
+        desc_ta: "வண்ணப் படக்கதைகள், நன்றிப் பண்பு, பெற்றோர் மரியாதை மற்றும் எளிய அறப் பயிற்சிகளுடன் இனிமையாகத் தொடங்குகிறது.",
       },
       "9-12": {
-        lvl: 2,
-        slug: "level-2-disciple",
-        title: "Recommended: Level 2 — Vedic Wisdom Disciple (Blue • 1 Year • 2 hrs/wk)",
-        desc: "Ideal for pre-teens ready for Karma accountability, understanding natural impulses (Gunaviyal), and choosing fun electives like Andaviyal or Bhakthiyiyal.",
+        lvl: 2, slug: "level-2-disciple",
+        title_en: "Recommended: Level 2 — Vedic Wisdom Disciple (Blue · 1 Year · 2 hrs/wk)",
+        title_ta: "பரிந்துரை: நிலை 2 — வேத ஞான மாணவர் (நீலம் · 1 ஆண்டு · வாரம் 2 மணி)",
+        desc_en: "Ideal for pre-teens ready for Karma accountability, understanding natural impulses (Gunaviyal), and electives like Andaviyal.",
+        desc_ta: "இயல்பான குணங்கள் (குணவியல்), கன்மப் பொறுப்புணர்வு (கன்மவியல்) மற்றும் விருப்பப் பாடங்களைப் பயில ஏற்ற நிலை.",
       },
       "13-17": {
-        lvl: 3,
-        slug: "level-3-apprentice",
-        title: "Recommended: Level 3 — Apprentice (Green • 2 Yrs) or Level 4 — Practitioner (Gold • 3 Yrs)",
-        desc: "Built for teens navigating digital distractions: Sanatana Dharma, Guru & Pathi Bhakti, ethical leadership (Poruliyal), and unshakeable discernment (Meiyiyal).",
+        lvl: 3, slug: "level-3-apprentice",
+        title_en: "Recommended: Level 3 — Apprentice (Green · 2 Yrs) or Level 4 — Practitioner (Gold · 3 Yrs)",
+        title_ta: "பரிந்துரை: நிலை 3 — பயிற்சியாளர் (பச்சை · 2 ஆண்டுகள்) அல்லது நிலை 4 — சாதகர் (பொன் · 3 ஆண்டுகள்)",
+        desc_en: "Built for teens navigating digital distractions: Sanatana Dharma, Guru & Pathi Bhakti, ethical leadership, and clear discernment.",
+        desc_ta: "திசைதிருப்பல்களை வென்று சனாதன தர்மம், குரு–பதி பக்தி, அறவழிப் பொருள் மற்றும் மெய் அறிவு பெற ஏற்ற நிலை.",
       },
       "adult": {
-        lvl: 5,
-        slug: "level-5-master",
-        title: "Recommended: Level 5 — Master (Indigo • 4 Yrs) or Self-Paced Start at Level 3",
-        desc: "Adults seeking deep scriptural rigor can enter Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, and Shastras directly.",
+        lvl: 5, slug: "level-5-master",
+        title_en: "Recommended: Level 5 — Master (Indigo · 4 Yrs) or Self-Paced Start at Level 3",
+        title_ta: "பரிந்துரை: நிலை 5 — ஆசாரிய மாணவர் (கருநீலம் · 4 ஆண்டுகள்) அல்லது நிலை 3",
+        desc_en: "Adults seeking scriptural rigor can enter Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, and Shastras.",
+        desc_ta: "உபநிடதங்கள், பதஞ்சலி இயமம்–நியமம் யோகம், முழு இதிகாசங்கள் மற்றும் சாத்திரங்களை ஆழமாகக் கற்கலாம்.",
       },
     };
     const show = (key) => {
@@ -102,12 +124,12 @@
       if (out) {
         out.innerHTML = `
           <div style="flex:1;min-width:240px;">
-            <strong style="display:block;color:var(--ink);margin-bottom:4px;">${esc(rec.title)}</strong>
-            <span style="font-size:0.88rem;color:var(--ink-2);">${esc(rec.desc)}</span>
+            <strong style="display:block;color:var(--ink);margin-bottom:4px;">${bi(esc(rec.title_en), esc(rec.title_ta))}</strong>
+            <span style="font-size:0.88rem;color:var(--ink-2);">${bi(esc(rec.desc_en), esc(rec.desc_ta))}</span>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/levels/${rec.slug}/">Open Level ${rec.lvl} →</a>
-            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/study-plan/?level=${rec.lvl}">Customize Plan</a>
+            <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/levels/${rec.slug}/">${bi(`Open Level ${rec.lvl} →`, `நிலை ${rec.lvl} திற →`)}</a>
+            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/study-plan/?level=${rec.lvl}">${bi("Customize Plan", "பாடத்திட்டம் அமை")}</a>
           </div>`;
       }
     };
@@ -115,20 +137,20 @@
     show("5-8");
   }
 
-  /* 2. Click-to-Play Classroom Video Poster */
+  /* 3. Click-to-Play Classroom Video Poster */
   function initVideoPosters() {
     document.querySelectorAll("[data-vwa-embed]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const url = btn.dataset.vwaEmbed;
         const box = btn.closest(".vwa-video-frame");
         if (box && url) {
-          box.innerHTML = `<iframe src="${esc(url)}" allow="autoplay; fullscreen" allowfullscreen title="Vedic Wisdom Academy Sample Classroom"></iframe>`;
+          box.innerHTML = `<iframe src="${esc(url)}" allow="autoplay; fullscreen" allowfullscreen title="Vedic Wisdom Academy Classroom"></iframe>`;
         }
       });
     });
   }
 
-  /* 3. Books Directory Two-Facet Combinable Filtering & Empty State (/books/) */
+  /* 4. Books Directory Combinable Filters (/books/) */
   function initBooksCatalog() {
     const grid = document.getElementById("vwaCatalogGrid");
     if (!grid) return;
@@ -140,23 +162,19 @@
     const emptyEl = document.getElementById("vwaCatalogEmpty");
     const resetBtn = document.getElementById("vwaCatalogResetBtn");
 
-    let activeTier = "all";
-    let activeLevel = "all";
-    let query = "";
-
+    let activeTier = "all", activeLevel = "all", query = "";
     function apply() {
       let shown = 0;
       cards.forEach((c) => {
         const tags = (c.dataset.filterTags || "").split(",");
         const text = (c.dataset.searchText || "").toLowerCase();
-        const okTier = activeTier === "all" || tags.includes(activeTier);
-        const okLevel = activeLevel === "all" || tags.includes(activeLevel);
-        const okQuery = !query || text.includes(query);
-        const ok = okTier && okLevel && okQuery;
+        const ok = (activeTier === "all" || tags.includes(activeTier))
+          && (activeLevel === "all" || tags.includes(activeLevel))
+          && (!query || text.includes(query));
         c.style.display = ok ? "" : "none";
         if (ok) shown++;
       });
-      if (countEl) countEl.textContent = `Showing ${shown} of ${cards.length} books`;
+      if (countEl) countEl.innerHTML = bi(`Showing ${shown} of ${cards.length} books`, `${cards.length} நூல்களில் ${shown} காண்பிக்கப்படுகின்றன`);
       if (emptyEl) emptyEl.style.display = shown === 0 ? "block" : "none";
     }
 
@@ -170,40 +188,24 @@
       levelSel.value = activeLevel;
     }
 
-    pills.forEach((p) => {
-      p.addEventListener("click", () => {
-        activeTier = p.dataset.bookFilter;
-        pills.forEach((x) => x.classList.toggle("active", x === p));
-        apply();
-      });
+    pills.forEach((p) => p.addEventListener("click", () => {
+      activeTier = p.dataset.bookFilter;
+      pills.forEach((x) => x.classList.toggle("active", x === p));
+      apply();
+    }));
+    if (levelSel) levelSel.addEventListener("change", () => { activeLevel = levelSel.value || "all"; apply(); });
+    if (search) search.addEventListener("input", () => { query = search.value.trim().toLowerCase(); apply(); });
+    if (resetBtn) resetBtn.addEventListener("click", () => {
+      activeTier = "all"; activeLevel = "all"; query = "";
+      pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
+      if (levelSel) levelSel.value = "all";
+      if (search) search.value = "";
+      apply();
     });
-    if (levelSel) {
-      levelSel.addEventListener("change", () => {
-        activeLevel = levelSel.value || "all";
-        apply();
-      });
-    }
-    if (search) {
-      search.addEventListener("input", () => {
-        query = search.value.trim().toLowerCase();
-        apply();
-      });
-    }
-    if (resetBtn) {
-      resetBtn.addEventListener("click", () => {
-        activeTier = "all";
-        activeLevel = "all";
-        query = "";
-        pills.forEach((p) => p.classList.toggle("active", p.dataset.bookFilter === "all"));
-        if (levelSel) levelSel.value = "all";
-        if (search) search.value = "";
-        apply();
-      });
-    }
     apply();
   }
 
-  /* 3B. Dedicated Book Page Controls: Add/Remove from Study Plan + Expand/Collapse Syllabus */
+  /* 5. Dedicated Book Page Controls */
   function initBookPageControls() {
     const toggleAllBtn = document.getElementById("vwaToggleSyllabusBtn");
     if (toggleAllBtn) {
@@ -211,7 +213,9 @@
         const items = Array.from(document.querySelectorAll(".vwa-syllabus details.vwa-ch-acc"));
         const anyClosed = items.some((d) => !d.open);
         items.forEach((d) => { d.open = anyClosed; });
-        toggleAllBtn.textContent = anyClosed ? "Collapse All Chapters" : "Expand All Chapters";
+        toggleAllBtn.innerHTML = anyClosed
+          ? bi("Collapse All Chapters", "அனைத்து இயல்களையும் சுருக்கு")
+          : bi("Expand All Chapters", "அனைத்து இயல்களையும் விரி");
       });
     }
 
@@ -220,7 +224,6 @@
       const key = String(addBtn.dataset.planBook || "");
       const lvl = String(addBtn.dataset.planLevel || "1");
       const { activeId } = getLmsStudents();
-
       const isSaved = () => {
         const st = loadPlanStore();
         const rec = st.byStudent[activeId] && st.byStudent[activeId][lvl];
@@ -228,11 +231,11 @@
       };
       const syncBtn = () => {
         if (isSaved()) {
-          addBtn.textContent = "✓ Saved in My Study Plan";
+          addBtn.innerHTML = bi("Saved in Study Plan", "பாடத்திட்டத்தில் சேமிக்கப்பட்டது");
           addBtn.style.borderColor = "var(--emerald)";
           addBtn.style.color = "var(--emerald)";
         } else {
-          addBtn.textContent = "+ Add to My Study Plan";
+          addBtn.innerHTML = bi("Add to Study Plan", "பாடத்திட்டத்தில் சேர்");
           addBtn.style.borderColor = "";
           addBtn.style.color = "";
         }
@@ -242,8 +245,7 @@
         st.byStudent[activeId] = st.byStudent[activeId] || {};
         const rec = st.byStudent[activeId][lvl] || { level: Number(lvl), electives: [], updatedAt: "" };
         const set = new Set((rec.electives || []).map(String));
-        if (set.has(key)) set.delete(key);
-        else set.add(key);
+        if (set.has(key)) set.delete(key); else set.add(key);
         rec.electives = [...set];
         rec.updatedAt = new Date().toISOString();
         st.byStudent[activeId][lvl] = rec;
@@ -254,28 +256,26 @@
     }
   }
 
-  /* 4. Multi-Child, Per-Level Custom Study Plan Builder with Adhikara Guardrails + Print/Share (/study-plan/) */
+  /* 6. Multi-Child Study Plan Builder (/study-plan/) — Bilingual */
   async function initStudyPlanner() {
     const root = document.getElementById("vwaStudyPlanApp");
     if (!root) return;
-
     const base = window.VWA_ROOT || "..";
     let academy = null, catalog = null;
     try {
       const [aRes, cRes] = await Promise.all([
-        fetch(`${base}/data/academy_levels.json?v=4.1`),
-        fetch(`${base}/data/catalog.json?v=4.1`),
+        fetch(`${base}/data/academy_levels.json?v=5.0`),
+        fetch(`${base}/data/catalog.json?v=5.0`),
       ]);
       academy = await aRes.json();
       catalog = await cRes.json();
     } catch {
-      root.innerHTML = `<div class="vwa-card">Unable to load curriculum data. Please refresh.</div>`;
+      root.innerHTML = `<div class="vwa-card">Unable to load curriculum data.</div>`;
       return;
     }
 
     const bookMap = {};
     (catalog.books || []).forEach((b) => { bookMap[String(b.key)] = b; });
-
     const lmsInfo = getLmsStudents();
     let currentStudentId = lmsInfo.activeId;
     const params = new URLSearchParams(window.location.search);
@@ -309,122 +309,109 @@
         return { books: allKeys.length, lessons, stretch };
       };
       const totals = countTotals([...chosenSet]);
-      const studentOpts = lmsInfo.students.map((s) =>
-        `<option value="${esc(s.id)}" ${s.id === currentStudentId ? "selected" : ""}>${esc(s.name)}</option>`
-      ).join("");
+      const studentOpts = lmsInfo.students.map((s) => `<option value="${esc(s.id)}" ${s.id === currentStudentId ? "selected" : ""}>${esc(s.name)}</option>`).join("");
 
-      const renderElectiveCheckbox = (k, isRec) => {
+      const renderElective = (k, isRec) => {
         const b = bookMap[String(k)];
         if (!b || mandatorySet.has(String(k))) return "";
         const checked = chosenSet.has(String(k));
         const bLvl = b.primary_level || 1;
         const isStretch = bLvl > lvl.level + 1;
+        const shortEn = (b.title_en || "").split("—")[0].trim();
         return `
           <label class="vwa-plan-item ${checked ? "checked" : ""}">
             <input type="checkbox" class="vwa-elec-input" value="${esc(k)}" ${checked ? "checked" : ""}>
             <div style="flex:1;">
               <div style="font-weight:700;font-size:0.93rem;">
-                ${esc(b.title_ta)}
+                ${bi(esc(shortEn), esc(b.title_ta))}
                 <span class="vwa-tag" style="background:var(--bg-soft);color:var(--ink-2);">L${bLvl}</span>
-                ${isRec ? `<span class="vwa-tag vwa-tag-rec">Recommended</span>` : ""}
-                ${isStretch ? `<span class="vwa-tag vwa-tag-stretch">Advanced</span>` : ""}
+                ${isRec ? `<span class="vwa-tag vwa-tag-rec">${bi("Recommended", "பரிந்துரை")}</span>` : ""}
+                ${isStretch ? `<span class="vwa-tag vwa-tag-stretch">${bi("Advanced", "மேல்நிலை")}</span>` : ""}
               </div>
-              <div style="font-size:0.81rem;color:var(--ink-2);margin-top:3px;">${esc((b.title_en || "").split("—")[0].trim())}</div>
+              <div style="font-size:0.81rem;color:var(--ink-2);margin-top:3px;">${bi(esc(b.title_ta), esc(shortEn))}</div>
               <div style="margin-top:6px;font-size:0.78rem;">
-                <a href="${base}/books/${esc(b.slug || "")}/" style="color:var(--crimson);font-weight:600;text-decoration:none;">Syllabus →</a>
+                <a href="${base}/books/${esc(b.slug || "")}/" style="color:var(--crimson);font-weight:600;text-decoration:none;">${bi("View Syllabus →", "பாடத்திட்டம் →")}</a>
               </div>
             </div>
           </label>`;
       };
 
-      const otherBooks = (catalog.books || [])
-        .map((b) => String(b.key))
-        .filter((k) => !mandatorySet.has(k) && !recSet.has(k));
+      const otherBooks = (catalog.books || []).map((b) => String(b.key)).filter((k) => !mandatorySet.has(k) && !recSet.has(k));
 
       root.innerHTML = `
         <div class="vwa-card" style="margin-bottom:28px;">
           <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;">
             <div>
-              <div class="vwa-eyebrow" style="margin-bottom:6px;">Step 1 • Select Learner &amp; Level</div>
-              <h2 class="vwa-h3" style="margin:0;">Level ${lvl.level}: ${esc(lvl.rank_en)} — ${esc(lvl.color_name)} (${esc(lvl.duration_en)})</h2>
-              <p style="margin:6px 0 0;color:var(--ink-2);font-size:0.9rem;">${esc(lvl.age_band || "")} • ${esc(lvl.weekly_hours || "")} • ${esc(lvl.kali_path || "")}</p>
+              <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Step 1 · Select Learner & Level", "படி 1 · மாணவர் & நிலை தேர்வு")}</div>
+              <h2 class="vwa-h3" style="margin:0;">${bi(`Level ${lvl.level}: ${esc(lvl.rank_en)} — ${esc(lvl.color_name)} (${esc(lvl.duration_en)})`, `நிலை ${lvl.level}: ${esc(lvl.rank_ta.split("(")[0].trim())} — ${esc(lvl.color_ta)} (${esc(lvl.duration_ta)})`)}</h2>
+              <p style="margin:6px 0 0;color:var(--ink-2);font-size:0.9rem;">${esc(lvl.age_band || "")} · ${esc(lvl.weekly_hours || "")} · ${esc(lvl.kali_path || "")}</p>
             </div>
             <div style="display:flex;gap:12px;flex-wrap:wrap;" class="no-print">
               <div style="min-width:190px;">
-                <label for="vwaPlanStudentSel" style="display:block;font-size:0.74rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:0.06em;">Learner Profile</label>
-                <select id="vwaPlanStudentSel" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg);font-family:inherit;font-size:0.88rem;">${studentOpts}</select>
+                <label for="vwaPlanStudentSel" style="display:block;font-size:0.72rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;text-transform:uppercase;">${bi("Learner", "மாணவர்")}</label>
+                <select id="vwaPlanStudentSel" class="vwa-filter-select" style="width:100%;">${studentOpts}</select>
               </div>
-              <div style="min-width:255px;">
-                <label for="vwaPlanLevelSel" style="display:block;font-size:0.74rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;text-transform:uppercase;letter-spacing:0.06em;">Target Level (1–7)</label>
-                <select id="vwaPlanLevelSel" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border-strong);background:var(--bg);font-family:inherit;font-size:0.88rem;">
-                  ${academy.levels.map((l) => `<option value="${l.level}" ${l.level === lvl.level ? "selected" : ""}>Level ${l.level}: ${esc(l.rank_en)} (${esc(l.color_name)} • ${esc(l.duration_en)})</option>`).join("")}
+              <div style="min-width:260px;">
+                <label for="vwaPlanLevelSel" style="display:block;font-size:0.72rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;text-transform:uppercase;">${bi("Target Level (1–7)", "நிலை (1–7)")}</label>
+                <select id="vwaPlanLevelSel" class="vwa-filter-select" style="width:100%;">
+                  ${academy.levels.map((l) => `<option value="${l.level}" ${l.level === lvl.level ? "selected" : ""}>Level ${l.level}: ${esc(l.rank_en)} (${esc(l.color_name)} · ${esc(l.duration_en)})</option>`).join("")}
                 </select>
               </div>
             </div>
           </div>
 
-          <div id="vwaPlanSummaryBar" style="margin-top:20px;padding:16px 20px;border-radius:12px;background:var(--bg);border:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
-            <div style="font-size:0.93rem;">
-              <strong>Custom Plan:</strong> ${lvl.mandatory_books.length} Mandatory Core + <span id="vwaElecCount">${chosenSet.size}</span> Electives = <strong id="vwaTotalBooks">${totals.books} Books</strong> (<span id="vwaTotalLessons">${totals.lessons}</span> lessons)
+          <div style="margin-top:20px;padding:16px 20px;border-radius:var(--radius-sm);background:var(--bg-soft);border:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+            <div style="font-size:0.92rem;">
+              <strong>${bi("Selected Plan:", "தேர்வு செய்த திட்டம்:")}</strong> ${lvl.mandatory_books.length} ${bi("Mandatory Core", "கட்டாய நூல்கள்")} + <span id="vwaElecCount">${chosenSet.size}</span> ${bi("Electives", "விருப்ப நூல்கள்")} = <strong id="vwaTotalBooks">${totals.books}</strong> (<span id="vwaTotalLessons">${totals.lessons}</span> ${bi("lessons", "பாடங்கள்")})
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">
-              <button type="button" id="vwaSaveCustomPlan" class="vwa-btn vwa-btn-primary vwa-btn-sm">Save Study Plan</button>
-              <button type="button" id="vwaCopyPlanLink" class="vwa-btn vwa-btn-outline vwa-btn-sm">Copy Share Link</button>
-              <button type="button" id="vwaPrintPlanBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm">Print Plan</button>
+              <button type="button" id="vwaSaveCustomPlan" class="vwa-btn vwa-btn-primary vwa-btn-sm">${bi("Save Plan", "சேமி")}</button>
+              <button type="button" id="vwaCopyPlanLink" class="vwa-btn vwa-btn-outline vwa-btn-sm">${bi("Copy Link", "இணைப்பு நகல்")}</button>
+              <button type="button" id="vwaPrintPlanBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm">${bi("Print", "அச்சிடு")}</button>
             </div>
           </div>
           <div id="vwaAdhikaraWarn" style="${totals.stretch.length ? "" : "display:none;"}">
-            <div class="vwa-adhikara-note">
-              <strong>Adhikāra Guidance (Gentle Prerequisite Note):</strong> You selected ${totals.stretch.length} book(s) from a higher tier (Levels ${lvl.level + 2}+). Young learners are welcome to explore them with parent or Guru guidance, while focusing first on Level ${lvl.level} Mandatory Core texts.
-            </div>
+            <div class="vwa-adhikara-note">${bi("<strong>Adhikara Guidance:</strong> You selected a book from a higher progression tier. Focus on your Level Mandatory Core first, and explore upper volumes with parent or Guru guidance.", "<strong>அதிகார வழிகாட்டல்:</strong> மேல்நிலை நூல் ஒன்றைத் தேர்ந்தெடுத்துள்ளீர்கள். தற்போதைய கட்டாய நூல்களை முடித்த பின் பெற்றோர் / குரு வழிகாட்டலுடன் இதனைப் பயிலவும்.")}</div>
           </div>
           <div id="vwaPlanSavedToast" aria-live="polite"></div>
         </div>
 
-        <div style="margin-bottom:36px;">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">Step 2 • Mandatory Core (Included Automatically)</div>
-          <h3 class="vwa-h3">Essential Books for Level ${lvl.level}</h3>
+        <div style="margin-bottom:32px;">
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Step 2 · Mandatory Core (Included)", "படி 2 · கட்டாய அடிப்படை நூல்கள்")}</div>
+          <h3 class="vwa-h3">${bi(`Required Core Books for Level ${lvl.level}`, `நிலை ${lvl.level} கட்டாய நூல்கள்`)}</h3>
           <div class="vwa-plan-grid">
             ${lvl.mandatory_books.map((k) => {
               const b = bookMap[String(k)];
               if (!b) return "";
+              const shortEn = (b.title_en || "").split("—")[0].trim();
               return `
                 <div class="vwa-plan-item mandatory">
                   <input type="checkbox" checked disabled>
                   <div>
-                    <div style="font-weight:700;font-size:0.94rem;">${esc(b.title_ta)} <span class="vwa-tag vwa-tag-core">Core</span></div>
-                    <div style="font-size:0.81rem;color:var(--ink-2);margin-top:3px;">${esc((b.title_en || "").split("—")[0].trim())}</div>
-                    <div style="margin-top:6px;font-size:0.79rem;">
-                      <a href="${base}/books/${esc(b.slug || "")}/" style="color:var(--crimson);font-weight:600;text-decoration:none;">Syllabus →</a>
-                    </div>
+                    <div style="font-weight:700;font-size:0.93rem;">${bi(esc(shortEn), esc(b.title_ta))} <span class="vwa-tag vwa-tag-core">${bi("Core", "கட்டாயம்")}</span></div>
+                    <div style="font-size:0.81rem;color:var(--ink-2);margin-top:3px;">${bi(esc(b.title_ta), esc(shortEn))}</div>
+                    <div style="margin-top:6px;font-size:0.78rem;"><a href="${base}/books/${esc(b.slug || "")}/" style="color:var(--crimson);font-weight:600;text-decoration:none;">${bi("View Syllabus →", "பாடத்திட்டம் →")}</a></div>
                   </div>
                 </div>`;
             }).join("")}
           </div>
         </div>
 
-        <div style="margin-bottom:28px;">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">Step 3 • Recommended Electives for Level ${lvl.level}</div>
-          <h3 class="vwa-h3">Curated Electives Matching This Stage</h3>
-          <div class="vwa-plan-grid">
-            ${lvl.elective_books.map((k) => renderElectiveCheckbox(k, true)).join("")}
-          </div>
+        <div style="margin-bottom:24px;">
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Step 3 · Parent-Chosen Electives", "படி 3 · பெற்றோர் தேர்ந்தெடுக்கும் விருப்ப நூல்கள்")}</div>
+          <h3 class="vwa-h3">${bi(`Recommended Electives for Level ${lvl.level}`, `நிலை ${lvl.level} பரிந்துரைக்கப்படும் விருப்ப நூல்கள்`)}</h3>
+          <div class="vwa-plan-grid">${lvl.elective_books.map((k) => renderElective(k, true)).join("")}</div>
         </div>
 
         <details class="vwa-ch-acc no-print">
           <summary>
             <div>
-              <span class="vwa-ch-num">Optional • Full Open Library (${otherBooks.length} Additional Books)</span>
-              <div class="vwa-ch-title">Explore Additional Books from Other Levels (Parent-Guided)</div>
+              <span class="vwa-ch-num">${bi(`Full Open Library (${otherBooks.length} Additional Books)`, `முழு நூலகம் (${otherBooks.length} கூடுதல் நூல்கள்)`)}</span>
+              <div class="vwa-ch-title">${bi("Browse Additional Books from Other Levels", "பிற நிலைகளின் நூல்களை விருப்பமாகச் சேர்க்க")}</div>
             </div>
-            <span style="font-size:0.82rem;color:var(--ink-muted);">Expand ▾</span>
+            <span style="font-size:0.8rem;color:var(--ink-muted);">▾</span>
           </summary>
-          <div class="vwa-ch-body">
-            <p class="vwa-ch-intro">Every book in Vedic Wisdom Academy is open to browse. Higher-level monographs are tagged with their primary level so families maintain proper progression (Adhikāra).</p>
-            <div class="vwa-plan-grid">
-              ${otherBooks.map((k) => renderElectiveCheckbox(k, false)).join("")}
-            </div>
-          </div>
+          <div class="vwa-ch-body"><div class="vwa-plan-grid">${otherBooks.map((k) => renderElective(k, false)).join("")}</div></div>
         </details>
       `;
 
@@ -433,68 +420,41 @@
         const st = loadPlanStore();
         st.byStudent[currentStudentId] = st.byStudent[currentStudentId] || {};
         st.byStudent[currentStudentId][String(lvl.level)] = {
-          level: lvl.level,
-          rank: lvl.rank_en,
-          color: lvl.color_name,
-          mandatory: lvl.mandatory_books,
-          electives: picked,
-          updatedAt: new Date().toISOString(),
+          level: lvl.level, rank: lvl.rank_en, color: lvl.color_name,
+          mandatory: lvl.mandatory_books, electives: picked, updatedAt: new Date().toISOString(),
         };
         savePlanStore(st);
         return picked;
       };
 
-      document.getElementById("vwaPlanLevelSel").addEventListener("change", (e) => {
-        persistCurrent();
-        levelNum = Number(e.target.value || 1);
-        render();
-      });
-      document.getElementById("vwaPlanStudentSel").addEventListener("change", (e) => {
-        persistCurrent();
-        currentStudentId = e.target.value || "default";
-        render();
-      });
-
-      const updateSummary = () => {
+      document.getElementById("vwaPlanLevelSel").addEventListener("change", (e) => { persistCurrent(); levelNum = Number(e.target.value || 1); render(); });
+      document.getElementById("vwaPlanStudentSel").addEventListener("change", (e) => { persistCurrent(); currentStudentId = e.target.value || "default"; render(); });
+      root.querySelectorAll(".vwa-elec-input").forEach((inp) => inp.addEventListener("change", () => {
+        inp.closest("label").classList.toggle("checked", inp.checked);
         const picked = Array.from(root.querySelectorAll(".vwa-elec-input:checked")).map((i) => i.value);
         const t = countTotals(picked);
         document.getElementById("vwaElecCount").textContent = picked.length;
-        document.getElementById("vwaTotalBooks").textContent = `${t.books} Books`;
+        document.getElementById("vwaTotalBooks").textContent = t.books;
         document.getElementById("vwaTotalLessons").textContent = t.lessons;
-        const warn = document.getElementById("vwaAdhikaraWarn");
-        if (warn) warn.style.display = t.stretch.length ? "" : "none";
-      };
-
-      root.querySelectorAll(".vwa-elec-input").forEach((inp) => {
-        inp.addEventListener("change", () => {
-          inp.closest("label").classList.toggle("checked", inp.checked);
-          updateSummary();
-        });
-      });
-
+        const w = document.getElementById("vwaAdhikaraWarn");
+        if (w) w.style.display = t.stretch.length ? "" : "none";
+      }));
       document.getElementById("vwaSaveCustomPlan").addEventListener("click", () => {
         const picked = persistCurrent();
-        document.getElementById("vwaPlanSavedToast").innerHTML =
-          `<div class="vwa-toast">✓ Saved Study Plan for Level ${lvl.level} (${esc(lvl.rank_en)}): ${lvl.mandatory_books.length} Mandatory Core + ${picked.length} Electives. <a href="${base}/enroll/?level=${lvl.level}" style="color:var(--crimson);margin-left:8px;">Open Free Enrollment →</a></div>`;
+        document.getElementById("vwaPlanSavedToast").innerHTML = `<div class="vwa-toast">${bi(`Saved Level ${lvl.level} Study Plan (${lvl.mandatory_books.length} Core + ${picked.length} Electives).`, `நிலை ${lvl.level} பாடத்திட்டம் சேமிக்கப்பட்டது (${lvl.mandatory_books.length} கட்டாய + ${picked.length} விருப்ப நூல்கள்).`)} <a href="${base}/my-learning/" style="color:var(--crimson);margin-left:8px;">${bi("Open My Learning →", "எனது கற்றல் →")}</a></div>`;
       });
-
       document.getElementById("vwaPrintPlanBtn").addEventListener("click", () => window.print());
-
       document.getElementById("vwaCopyPlanLink").addEventListener("click", () => {
         const picked = persistCurrent();
         const url = `${window.location.origin}${window.location.pathname}?level=${lvl.level}&elec=${encodeURIComponent(picked.join(","))}`;
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).catch(() => {});
-        }
-        document.getElementById("vwaPlanSavedToast").innerHTML =
-          `<div class="vwa-toast">🔗 Shareable Study Plan link copied! <code style="font-size:0.8em;word-break:break-all;">${esc(url)}</code></div>`;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).catch(() => {});
+        document.getElementById("vwaPlanSavedToast").innerHTML = `<div class="vwa-toast">${bi("Share link copied:", "பகிர்வு இணைப்பு நகலெடுக்கப்பட்டது:")} <code style="font-size:0.8em;word-break:break-all;">${esc(url)}</code></div>`;
       });
     }
-
     render();
   }
 
-  /* 5. Open Free Enrollment Form (/enroll/) — Syncs into Student LMS + Clear Next Steps */
+  /* 7. Enrollment & Mentor Forms */
   function initEnrollmentForm() {
     const form = document.getElementById("vwaFreeEnrollForm");
     if (!form) return;
@@ -502,10 +462,7 @@
     const params = new URLSearchParams(window.location.search);
     const lvlSel = document.getElementById("vwaEnrLevel");
     if (lvlSel && params.get("level")) lvlSel.value = params.get("level");
-    const levelSlugs = {
-      "1": "level-1-seeker", "2": "level-2-disciple", "3": "level-3-apprentice",
-      "4": "level-4-practitioner", "5": "level-5-master", "6": "level-6-scholar", "7": "level-7-fellow",
-    };
+    const levelSlugs = { "1": "level-1-seeker", "2": "level-2-disciple", "3": "level-3-apprentice", "4": "level-4-practitioner", "5": "level-5-master", "6": "level-6-scholar", "7": "level-7-fellow" };
 
     form.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -520,50 +477,31 @@
         const list = JSON.parse(localStorage.getItem(ENROLL_KEY) || "[]");
         list.push({ name, email, level, lang, tz, enrolledAt: new Date().toISOString() });
         localStorage.setItem(ENROLL_KEY, JSON.stringify(list));
-      } catch {}
-
-      try {
         const lms = JSON.parse(localStorage.getItem(LMS_KEY) || '{"students":[]}');
         if (!Array.isArray(lms.students)) lms.students = [];
         const newId = "VWA-" + new Date().getFullYear() + "-" + String(1001 + lms.students.length);
-        lms.students.push({
-          id: newId,
-          name: name || "Seeker",
-          grade: lvlText,
-          completed: {},
-          assessments: [],
-          notes: {},
-          createdAt: new Date().toISOString().slice(0, 10),
-        });
+        lms.students.push({ id: newId, name: name || "Seeker", grade: lvlText, completed: {}, assessments: [], notes: {}, createdAt: new Date().toISOString().slice(0, 10) });
         lms.activeStudentId = newId;
         localStorage.setItem(LMS_KEY, JSON.stringify(lms));
       } catch {}
 
       const slug = levelSlugs[String(level)] || "level-1-seeker";
-      const mailSubj = encodeURIComponent(`Vedic Wisdom Academy — Free Live Q&A Circle Request (${name || "Family"})`);
-      const mailBody = encodeURIComponent(
-        `Namaskaram Guru Kula Desam Team,\n\nPlease include our family in the Weekly Live Interactive Q&A Circle:\n- Student Name: ${name}\n- Starting Level: ${lvlText}\n- Language Track: ${lang}\n- Preferred Timezone: ${tz}\n- Parent Email: ${email || "(replied from this address)"}\n`
-      );
+      const mailSubj = encodeURIComponent(`Vedic Wisdom Academy — Live Q&A Request (${name || "Family"})`);
+      const mailBody = encodeURIComponent(`Namaskaram,\n\nStudent: ${name}\nLevel: ${lvlText}\nLanguage: ${lang}\nTimezone: ${tz}\nEmail: ${email}\n`);
       const toast = document.getElementById("vwaEnrollResult");
       if (toast) {
-        toast.innerHTML = `
-          <div class="vwa-toast" role="status">
-            <div style="margin-bottom:10px;">
-              🙏 Welcome, <strong>${esc(name || "Seeker")}</strong>! Your local learner profile is now active at <strong>Level ${esc(level)}</strong> (${esc(lang)} • ${esc(tz)}). You can add another sibling above anytime, or begin studying right now:
-            </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
-              <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/levels/${slug}/">Open Level ${esc(level)} →</a>
-              <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/study-plan/?level=${esc(level)}">Customize Study Plan</a>
-              <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/my-learning/">Go to My Learning</a>
-              <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="mailto:gurukuladesam@gmail.com?subject=${mailSubj}&body=${mailBody}">✉ Email Live Q&amp;A Request</a>
-            </div>
-          </div>`;
+        toast.innerHTML = `<div class="vwa-toast" role="status">
+          <div style="margin-bottom:10px;">${bi(`Welcome, <strong>${esc(name)}</strong>. Your profile is active at Level ${esc(level)}.`, `வரவேற்கிறோம், <strong>${esc(name)}</strong>. நிலை ${esc(level)} கணக்கு உருவாக்கப்பட்டது.`)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/levels/${slug}/">${bi(`Open Level ${esc(level)} →`, `நிலை ${esc(level)} திற →`)}</a>
+            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/study-plan/?level=${esc(level)}">${bi("Customize Study Plan", "பாடத்திட்டம் அமை")}</a>
+            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="mailto:gurukuladesam@gmail.com?subject=${mailSubj}&body=${mailBody}">${bi("Email Live Q&A Request", "நேரலை Q&A மின்னஞ்சல்")}</a>
+          </div></div>`;
       }
       document.getElementById("vwaEnrName").value = "";
     });
   }
 
-  /* 6. Classroom 1-on-1 Mentor Request Form (/classroom/) */
   function initMentorRequestForm() {
     const form = document.getElementById("vwaMentorReqForm");
     if (!form) return;
@@ -573,18 +511,16 @@
       const guide = (document.getElementById("vwaMGuide").value || "Teacher Lotus");
       const tz = (document.getElementById("vwaMTz").value || "Americas");
       const topic = (document.getElementById("vwaMTopic").value || "").trim();
-      const subj = encodeURIComponent(`1-on-1 Mentor Guidance Request — ${name} (${guide})`);
-      const body = encodeURIComponent(
-        `Namaskaram,\n\nWe would like to request a 1-on-1 Guidance session:\n- Student / Parent: ${name}\n- Guide Requested: ${guide}\n- Timezone: ${tz}\n- Topic / Question: ${topic || "General habit & study guidance"}\n`
-      );
+      const subj = encodeURIComponent(`1-on-1 Guidance Request — ${name} (${guide})`);
+      const body = encodeURIComponent(`Namaskaram,\n\nStudent/Parent: ${name}\nGuide: ${guide}\nTimezone: ${tz}\nTopic: ${topic}\n`);
       const out = document.getElementById("vwaMentorResult");
       if (out) {
-        out.innerHTML = `<div class="vwa-toast" role="status">🙏 Request prepared for <strong>${esc(name)}</strong> with <strong>${esc(guide)}</strong> (${esc(tz)}). <a class="vwa-btn vwa-btn-primary vwa-btn-sm" style="margin-left:8px;" href="mailto:gurukuladesam@gmail.com?subject=${subj}&body=${body}">✉ Send 1-on-1 Request Email</a></div>`;
+        out.innerHTML = `<div class="vwa-toast" role="status">${bi("Request ready.", "கோரிக்கை தயார்.")} <a class="vwa-btn vwa-btn-primary vwa-btn-sm" style="margin-left:8px;" href="mailto:gurukuladesam@gmail.com?subject=${subj}&body=${body}">${bi("Send Request Email", "மின்னஞ்சல் அனுப்பு")}</a></div>`;
       }
     });
   }
 
-  /* 7. Reader Font-Size (A- / A / A+) & Zen Focus Mode Controls (/reader/) */
+  /* 8. Slim Reader Utility Bar Wiring (/reader/) */
   function initReaderErgonomics() {
     if (!document.body.classList.contains("vwa-workspace")) return;
     const SCALE_KEY = "vwa_reader_scale";
@@ -597,16 +533,186 @@
     applyScale();
     const bind = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener("click", fn); };
     bind("vwaFontDec", () => { scale -= 0.1; applyScale(); });
-    bind("vwaFontReset", () => { scale = 1.0; applyScale(); });
     bind("vwaFontInc", () => { scale += 0.1; applyScale(); });
     bind("vwaZenToggle", () => {
       const on = document.body.classList.toggle("vwa-zen");
-      const btn = document.getElementById("vwaZenToggle");
-      if (btn) btn.textContent = on ? "✕ Exit Focus Mode" : "🧘 Focus Mode";
+      const b = document.getElementById("vwaZenToggle");
+      if (b) b.classList.toggle("active", on);
+    });
+    bind("vwaTocToggle", () => {
+      const lay = document.getElementById("wbLayout");
+      if (lay) lay.classList.toggle("toc-collapsed");
+    });
+  }
+
+  /* 9. Executive Child & Learner Diagnostic Assessment (/assessment/) */
+  async function initChildAssessment() {
+    const form = document.getElementById("vwaAssessForm");
+    const out = document.getElementById("vwaAssessReport");
+    if (!form || !out) return;
+    const base = window.VWA_ROOT || "..";
+    let academy = null, catalog = null;
+    try {
+      const [aRes, cRes] = await Promise.all([
+        fetch(`${base}/data/academy_levels.json?v=5.0`),
+        fetch(`${base}/data/catalog.json?v=5.0`),
+      ]);
+      academy = await aRes.json();
+      catalog = await cRes.json();
+    } catch { return; }
+
+    const bookMap = {};
+    (catalog.books || []).forEach((b) => { bookMap[String(b.key)] = b; });
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const childName = (document.getElementById("vaName").value || "").trim() || (getLang() === "ta" ? "மாணவர்" : "Your Learner");
+      const age = document.getElementById("vaAge").value;
+      const understanding = Number(document.getElementById("vaUnderstanding").value || 1);
+      const motivation = document.getElementById("vaMotivation").value;
+      const longTerm = document.getElementById("vaLongTerm").value;
+      const weeklyTime = document.getElementById("vaTime").value;
+      const shortGoals = Array.from(form.querySelectorAll('input[name="vaShort"]:checked')).map((c) => c.value);
+
+      // Compute tailored starting level (1..7)
+      let baseLvl = 1;
+      if (age === "5-7") baseLvl = 1;
+      else if (age === "8-10") baseLvl = understanding >= 3 ? 2 : 1;
+      else if (age === "11-13") baseLvl = understanding >= 3 ? 3 : 2;
+      else if (age === "14-17") baseLvl = understanding >= 4 ? 4 : (understanding >= 2 ? 3 : 2);
+      else if (age === "18+") baseLvl = understanding >= 4 ? 6 : (understanding >= 3 ? 5 : 4);
+
+      if (motivation === "gentle" && baseLvl > 1 && age !== "18+") baseLvl = Math.max(1, baseLvl - 1);
+      if (longTerm === "fellowship" && age === "18+" && understanding >= 4) baseLvl = Math.min(7, baseLvl + 1);
+
+      const lvl = academy.levels.find((l) => l.level === baseLvl) || academy.levels[0];
+      const coreKeys = lvl.mandatory_books.map(String);
+
+      // Map goals to tailored Elective books
+      const elecSet = new Set();
+      const addIfNew = (k) => { if (bookMap[k] && !coreKeys.includes(k)) elecSet.add(k); };
+      if (shortGoals.includes("focus")) { addIfNew("2"); addIfNew(baseLvl >= 4 ? "12" : "5"); }
+      if (shortGoals.includes("respect")) { addIfNew("1"); addIfNew("4"); }
+      if (shortGoals.includes("heroes")) { addIfNew(baseLvl >= 3 ? "15" : "2"); addIfNew(baseLvl >= 4 ? "16" : "3"); }
+      if (shortGoals.includes("bhakti")) { addIfNew("6"); }
+      if (shortGoals.includes("leadership")) { addIfNew("7"); addIfNew("8"); }
+      if (shortGoals.includes("emotional")) { addIfNew("9"); addIfNew("10"); }
+      if (longTerm === "yoga") { addIfNew("12"); addIfNew("11"); }
+      if (longTerm === "bhakti") { addIfNew("6"); addIfNew("15"); }
+      if (longTerm === "vedanta") { addIfNew("10"); addIfNew("11"); addIfNew("13"); }
+      if (longTerm === "fellowship") { addIfNew("18"); addIfNew("21"); addIfNew("24"); }
+      // Ensure at least 2 level-appropriate electives
+      lvl.elective_books.map(String).forEach((k) => { if (elecSet.size < 3) addIfNew(k); });
+      const recElecs = [...elecSet].slice(0, 4);
+
+      // Tailored coaching strategy based on motivation + weekly time
+      const strategyMap = {
+        gentle: {
+          en: "Start with zero homework pressure: 15-minute visual stories twice a week alongside a parent, celebrating one small real-life habit each Sunday.",
+          ta: "தேர்வு அழுத்தமின்றி வாரம் இருமுறை 15 நிமிடப் படக்கதைகளாகப் பெற்றோருடன் இணைந்து கற்று, ஞாயிறு தோறும் ஒரு சிறிய நற்பழக்கத்தைப் பாராட்டுங்கள்.",
+        },
+        curious: {
+          en: "Combine 2 animated lessons per week with the 7-question Self-Inquiry discussion at the dinner table and weekend Live Q&A circles.",
+          ta: "வாரம் 2 அனிமேஷன் பாடங்களுடன் 7 சுய விசாரணைக் கேள்விகளைக் குடும்பமாக உரையாடி, வார இறுதி நேரலை Q&A வகுப்பில் பங்கேற்கவும்.",
+        },
+        driven: {
+          en: "Follow a steady 3-session weekly rhythm: chapter reading, chapter reflection quiz, and monthly 1-on-1 mentor guidance to deepen clarity.",
+          ta: "வாரம் 3 முறை இயல் வாசிப்பு, இயல் மதிப்பீட்டுத் தேர்வு மற்றும் மாதந்தோறும் 1-க்கு-1 வழிகாட்டலுடன் ஆழமாகப் பயிலலாம்.",
+        },
+      };
+      const strat = strategyMap[motivation] || strategyMap.curious;
+      const paceMap = {
+        "light": { en: "1–1.5 hrs / week (1 lesson + family reflection)", ta: "வாரம் 1–1.5 மணி (1 பாடம் + குடும்ப உரையாடல்)" },
+        "steady": { en: "2–3 hrs / week (2 lessons + Live Q&A circle)", ta: "வாரம் 2–3 மணி (2 பாடங்கள் + நேரலை Q&A)" },
+        "deep": { en: "4+ hrs / week (3+ lessons + chapter quiz & mentorship)", ta: "வாரம் 4+ மணி (3+ பாடங்கள் + தேர்வு & வழிகாட்டல்)" },
+      };
+      const pace = paceMap[weeklyTime] || paceMap.steady;
+
+      const renderRecRow = (k, badgeEn, badgeTa) => {
+        const b = bookMap[k];
+        if (!b) return "";
+        const shortEn = (b.title_en || "").split("—")[0].trim();
+        return `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-xs);background:#FFFFFF;flex-wrap:wrap;">
+          <div>
+            <div style="font-weight:700;font-size:0.93rem;">${bi(esc(shortEn), esc(b.title_ta))} <span class="vwa-tag vwa-tag-rec">${bi(badgeEn, badgeTa)}</span></div>
+            <div style="font-size:0.8rem;color:var(--ink-2);">${bi(esc(b.title_ta), esc(shortEn))} · ${b.chapters || 7} ${bi("chapters", "இயல்கள்")} · ${b.lessons || 49} ${bi("lessons", "பாடங்கள்")}</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${base}/books/${esc(b.slug || "")}/">${bi("Syllabus", "பாடத்திட்டம்")}</a>
+            <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="${base}/reader/?book=${esc(k)}&ch=1">${bi("Read", "படி")}</a>
+          </div>
+        </div>`;
+      };
+
+      // Save recommendation immediately to Study Plan store
+      try {
+        const { activeId } = getLmsStudents();
+        const st = loadPlanStore();
+        st.byStudent[activeId] = st.byStudent[activeId] || {};
+        st.byStudent[activeId][String(lvl.level)] = {
+          level: lvl.level, rank: lvl.rank_en, color: lvl.color_name,
+          mandatory: coreKeys, electives: recElecs, updatedAt: new Date().toISOString(),
+        };
+        savePlanStore(st);
+      } catch {}
+
+      out.style.display = "block";
+      out.innerHTML = `
+        <div class="vwa-card" style="border-color:var(--ink);border-width:1.5px;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--border);">
+            <div>
+              <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi(`Personalized Curriculum Recommendation · ${esc(childName)}`, `தனிப்பயன் பாடப் பரிந்துரை · ${esc(childName)}`)}</div>
+              <h2 class="vwa-h2" style="margin:0 0 6px;">${bi(`Level ${lvl.level}: ${esc(lvl.rank_en)} (${esc(lvl.color_name)} · ${esc(lvl.duration_en)})`, `நிலை ${lvl.level}: ${esc(lvl.rank_ta.split("(")[0].trim())} (${esc(lvl.color_ta)} · ${esc(lvl.duration_ta)})`)}</h2>
+              <p style="margin:0;color:var(--ink-2);max-width:66ch;">${esc(lvl.meaning_en)}</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">
+              <a class="vwa-btn vwa-btn-crimson vwa-btn-sm" href="${base}/study-plan/?level=${lvl.level}&elec=${encodeURIComponent(recElecs.join(","))}">${bi("Open in Study Plan →", "பாடத்திட்டத்தில் திற →")}</a>
+              <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" onclick="window.print()">${bi("Print Report", "அச்சிடு")}</button>
+            </div>
+          </div>
+
+          <div class="vwa-pillars" style="margin:24px 0;">
+            <div class="vwa-pillar" style="border-top-color:var(--border-strong);">
+              <div class="vwa-pillar-num">${bi("Recommended Pace", "பரிந்துரைக்கப்படும் வேகம்")}</div>
+              <h3>${bi(pace.en, pace.ta)}</h3>
+              <p>${bi("Designed to fit comfortably alongside regular school with zero exam pressure.", "வழக்கமான பள்ளிப் படிப்போடு எவ்வித அழுத்தமுமின்றி இணைந்து பயில ஏற்றது.")}</p>
+            </div>
+            <div class="vwa-pillar" style="border-top-color:var(--border-strong);">
+              <div class="vwa-pillar-num">${bi("Motivation Strategy", "ஆர்வ வளர்ப்பு முறை")}</div>
+              <h3>${bi("Tailored Weekly Approach", "வாராந்திர அணுகுமுறை")}</h3>
+              <p>${bi(strat.en, strat.ta)}</p>
+            </div>
+            <div class="vwa-pillar" style="border-top-color:var(--border-strong);">
+              <div class="vwa-pillar-num">${bi("Primary Guide", "முதன்மை வழிகாட்டி")}</div>
+              <h3>${lvl.level <= 4 ? bi("Teacher Lotus (Foundational & Advanced)", "ஆசிரியை தாமரை (அடிப்படை & மேம்பாடு)") : bi("Guru (Mastery & Research)", "குரு (நிறைவு & ஆய்வு)")}</h3>
+              <p>${bi("Pre-recorded animated classes + Weekly Live Q&A + On-demand 1-on-1 mentoring.", "அனிமேஷன் வகுப்புகள் + வாராந்திர நேரலை Q&A + 1-க்கு-1 வழிகாட்டல்.")}</p>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;" class="vwa-two-col">
+            <div>
+              <div class="vwa-eyebrow" style="margin-bottom:8px;">${bi(`Mandatory Core (${coreKeys.length} Books)`, `கட்டாய அடிப்படை நூல்கள் (${coreKeys.length})`)}</div>
+              <div style="display:grid;gap:8px;">${coreKeys.map((k) => renderRecRow(k, "Core", "கட்டாயம்")).join("")}</div>
+            </div>
+            <div>
+              <div class="vwa-eyebrow" style="margin-bottom:8px;">${bi(`Goal-Matched Electives (${recElecs.length} Books)`, `இலக்கு சார்ந்த விருப்ப நூல்கள் (${recElecs.length})`)}</div>
+              <div style="display:grid;gap:8px;">${recElecs.map((k) => renderRecRow(k, "Goal Match", "பொருத்தம்")).join("")}</div>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap;" class="no-print">
+            <a class="vwa-btn vwa-btn-primary" href="${base}/levels/${esc(lvl.slug || "level-1-seeker")}/">${bi(`Explore Level ${lvl.level} Page →`, `நிலை ${lvl.level} பக்கம் →`)}</a>
+            <a class="vwa-btn vwa-btn-outline" href="${base}/enroll/?level=${lvl.level}">${bi("Enroll Free (Add Siblings)", "இலவசப் பதிவு")}</a>
+            <a class="vwa-btn vwa-btn-outline" href="${base}/my-learning/">${bi("Go to My Learning", "எனது கற்றல்")}</a>
+          </div>
+        </div>
+      `;
+      out.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    initLangSwitch();
     initMobileNav();
     initLevelFinder();
     initVideoPosters();
@@ -616,5 +722,6 @@
     initEnrollmentForm();
     initMentorRequestForm();
     initReaderErgonomics();
+    initChildAssessment();
   });
 })();

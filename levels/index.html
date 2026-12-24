@@ -1,337 +1,311 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>7-Level Progression (24.5 Years) | Vedic Wisdom Academy</title>
-  <meta name="description" content="Explore all 7 levels of Vedic Wisdom Academy by Guru Kula Desam—from Level 1 Seeker (Brown, 6 Months) to Level 7 Fellow (Pure White, 8 Years).">
+  <title>7-Level Progression | Vedic Wisdom Academy</title>
+  <meta name="description" content="Explore all 7 levels of Vedic Wisdom Academy.">
   <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+      } catch(e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=4.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=5.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="../">
-        <img src="../assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
+        <img src="../assets/logo.png" alt="Vedic Wisdom Academy">
         <div>
-          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
-          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../levels/" class="active">Levels (7)</a>
-        <a href="../books/">Books (31)</a>
-        <a href="../study-plan/">Study Plan</a>
-        <a href="../classroom/">Classes</a>
-        <a href="../about/">About</a>
+        <a href="../levels/" class="active"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../books/"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
+        <a href="../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
+        <a href="../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <a class="vwa-nav-quiet" href="../my-learning/">My Learning</a>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/">Enroll Free</a>
+        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
+          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        </div>
+        <a class="vwa-nav-quiet" href="../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
-      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../">Home</a>
-      <a href="../levels/">7-Level Progression</a>
-      <a href="../books/">31-Book Open Library</a>
-      <a href="../study-plan/">Custom Study Plan</a>
-      <a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a>
-      <a href="../about/">Mission &amp; Indian Authority</a>
-      <a href="../my-learning/">My Learning &amp; Quizzes</a>
-      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
+      <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
+      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
+      <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
+      <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
-          <div class="vwa-container">
-            <nav class="vwa-breadcrumb"><a href="../">Home</a> <span>/</span> <span>7-Level Progression</span></nav>
-            <div class="vwa-eyebrow">24.5-Year Lifelong Maturation</div>
-            <h1 class="vwa-h1">The Seven Levels of Vedic Wisdom</h1>
-            <p class="vwa-lead">True character and scriptural depth are never rushed in a weekend. Each level carries its own color crest, duration, Mandatory Core texts, and parent-chosen Electives.</p>
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
+          <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
+            <div>
+              <nav class="vwa-breadcrumb"><a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a> <span>/</span> <span><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></span></nav>
+              <div class="vwa-eyebrow"><span class="t-en">24.5-Year Lifelong Maturation</span><span class="t-ta">24.5 ஆண்டு வளர்ச்சிப் பாதை</span></div>
+              <h1 class="vwa-h1"><span class="t-en">The Seven Levels of Vedic Wisdom</span><span class="t-ta">வேத ஞானத்தின் ஏழு நிலைகள்</span></h1>
+              <p class="vwa-lead"><span class="t-en">From grounded Brown roots to Pure White fellowship—each level carries its own crest, duration, Mandatory Core texts, and Parent-Chosen Electives.</span><span class="t-ta">பழுப்பு நிற அடித்தளம் முதல் தூய வெண்மை நிறைவு வரை—ஒவ்வொரு நிலைக்கும் தனித்தனி கட்டாய மற்றும் விருப்ப நூல்கள்.</span></p>
+            </div>
+            <a class="vwa-btn vwa-btn-crimson" href="../assessment/"><span class="t-en">Take Child Assessment →</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு →</span></a>
           </div>
         </section>
-        <section class="vwa-section">
+
+        <section class="vwa-section-sm">
           <div class="vwa-container">
             <div class="vwa-finder-box" id="vwaLevelFinder">
               <div id="placement-finder" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;">
                 <div>
-                  <div class="vwa-eyebrow" style="margin-bottom:4px;">Quick Placement Finder</div>
-                  <h2 class="vwa-h3" style="margin:0;">Which Level Fits Your Child or Family?</h2>
+                  <div class="vwa-eyebrow" style="margin-bottom:4px;"><span class="t-en">Quick Placement</span><span class="t-ta">விரைவு நிலைத் தேர்வு</span></div>
+                  <h2 class="vwa-h3" style="margin:0;"><span class="t-en">Which Level Fits Your Child?</span><span class="t-ta">உங்கள் குழந்தைக்கு எந்த நிலை பொருந்தும்?</span></h2>
                 </div>
                 <div class="vwa-pills">
-                  <button type="button" class="vwa-pill active" data-age-pick="5-8">Ages 5–8</button>
-                  <button type="button" class="vwa-pill" data-age-pick="9-12">Ages 9–12</button>
-                  <button type="button" class="vwa-pill" data-age-pick="13-17">Ages 13–17</button>
-                  <button type="button" class="vwa-pill" data-age-pick="adult">Adults &amp; Parents</button>
+                  <button type="button" class="vwa-pill active" data-age-pick="5-8"><span class="t-en">Ages 5–8</span><span class="t-ta">வயது 5–8</span></button>
+                  <button type="button" class="vwa-pill" data-age-pick="9-12"><span class="t-en">Ages 9–12</span><span class="t-ta">வயது 9–12</span></button>
+                  <button type="button" class="vwa-pill" data-age-pick="13-17"><span class="t-en">Ages 13–17</span><span class="t-ta">வயது 13–17</span></button>
+                  <button type="button" class="vwa-pill" data-age-pick="adult"><span class="t-en">Adults</span><span class="t-ta">பெரியவர்கள்</span></button>
                 </div>
               </div>
               <div id="vwaFinderOut" class="vwa-finder-result" aria-live="polite"></div>
             </div>
-
-            <div style="margin-bottom:52px;">
-              <div style="margin-bottom:20px;">
+            <div style="margin-bottom:48px;">
+              <div style="margin-bottom:18px;">
                 <div class="vwa-eyebrow" style="margin-bottom:6px;">1.5 Years (Level 1: 6 Months + Level 2: 1 Year)</div>
-                <h2 class="vwa-h2" style="margin-bottom:4px;">Vedic Wisdom Foundation <span style="font-size:0.65em;color:var(--crimson);font-family:var(--font-sans);">• வேத ஞான அடிப்படைச் சான்றிதழ்</span></h2>
-                <p style="margin:0;color:var(--ink-2);max-width:68ch;">Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions.</p>
+                <h2 class="vwa-h2" style="margin-bottom:4px;"><span class="t-en">Vedic Wisdom Foundation</span><span class="t-ta">வேத ஞான அடிப்படைச் சான்றிதழ்</span></h2>
+                <p style="margin:0;color:var(--ink-2);max-width:72ch;">Reinforce foundational good habits, respect for parents and teachers, truthfulness, daily discipline, and freedom from constant digital distractions.</p>
               </div>
-              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-1-seeker/" style="border-left:6px solid #7C4A21;">
+              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-1-seeker/" style="border-left:5px solid #7C4A21;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;width:12px;height:12px;"></span>
-                      Level 1 • Brown
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>
+                      <span class="t-en">Level 1 · Brown</span><span class="t-ta">நிலை 1 · பழுப்பு</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">6 Months</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">6 Months</span><span class="t-ta">6 மாதங்கள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 5–10 (or any beginner)</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">1.5–2 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Seeker <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான ஆர்வலர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> பண்பியல் (Panbiyal), அன்பியல் (Anbiyal), எழுத்தியல் (Ezhuthiyal), எண்ணியல் (Enniyal) • <strong style="color:var(--ink);">Path:</strong> Daily Virtues &amp; Foundation
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Seeker</span><span class="t-ta">வேத ஞான ஆர்வலர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (4):</span><span class="t-ta">கட்டாய நூல்கள் (4):</span></strong> <span class="t-en">Panbiyal, Anbiyal, Ezhuthiyal, Enniyal</span><span class="t-ta">பண்பியல், அன்பியல், எழுத்தியல், எண்ணியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 1 →</span>
-                  </div>
-                </a><a class="vwa-level-row" href="../levels/level-2-disciple/" style="border-left:6px solid #1D4ED8;">
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 1 →</span><span class="t-ta">நிலை 1 →</span></span>
+                </a><a class="vwa-level-row" href="../levels/level-2-disciple/" style="border-left:5px solid #1D4ED8;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#1D4ED8;border:1px solid #1D4ED8;width:12px;height:12px;"></span>
-                      Level 2 • Blue
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#1D4ED8;border:1px solid #1D4ED8;"></span>
+                      <span class="t-en">Level 2 · Blue</span><span class="t-ta">நிலை 2 · நீலம்</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">1 Year</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">1 Year</span><span class="t-ta">1 ஆண்டு</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 8–12</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">2 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Disciple <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான மாணவர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Understanding natural tendencies, personal accountability (Karma), and attentive listening.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> குணவியல் (Gunaviyal), கன்மவியல் (Kanmaviyal) • <strong style="color:var(--ink);">Path:</strong> Karma &amp; Mindful Living
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Disciple</span><span class="t-ta">வேத ஞான மாணவர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Understanding natural tendencies, personal accountability (Karma), and attentive listening.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (2):</span><span class="t-ta">கட்டாய நூல்கள் (2):</span></strong> <span class="t-en">Gunaviyal, Kanmaviyal</span><span class="t-ta">குணவியல், கன்மவியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 2 →</span>
-                  </div>
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 2 →</span><span class="t-ta">நிலை 2 →</span></span>
                 </a></div>
-            </div><div style="margin-bottom:52px;">
-              <div style="margin-bottom:20px;">
+            </div><div style="margin-bottom:48px;">
+              <div style="margin-bottom:18px;">
                 <div class="vwa-eyebrow" style="margin-bottom:6px;">5 Years (Level 3: 2 Years + Level 4: 3 Years)</div>
-                <h2 class="vwa-h2" style="margin-bottom:4px;">Vedic Wisdom Advanced <span style="font-size:0.65em;color:var(--crimson);font-family:var(--font-sans);">• வேத ஞான மேம்பாட்டுச் சான்றிதழ்</span></h2>
-                <p style="margin:0;color:var(--ink-2);max-width:68ch;">Deepen Sanatana Dharma, cosmic harmony, Guru &amp; Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry.</p>
+                <h2 class="vwa-h2" style="margin-bottom:4px;"><span class="t-en">Vedic Wisdom Advanced</span><span class="t-ta">வேத ஞான மேம்பாட்டுச் சான்றிதழ்</span></h2>
+                <p style="margin:0;color:var(--ink-2);max-width:72ch;">Deepen Sanatana Dharma, cosmic harmony, Guru &amp; Pathi Bhakti, ethical wealth, emotional steadiness, and discerning truth inquiry.</p>
               </div>
-              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-3-apprentice/" style="border-left:6px solid #047857;">
+              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-3-apprentice/" style="border-left:5px solid #047857;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#047857;border:1px solid #047857;width:12px;height:12px;"></span>
-                      Level 3 • Green
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span>
+                      <span class="t-en">Level 3 · Green</span><span class="t-ta">நிலை 3 · பச்சை</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">2 Years</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">2 Years</span><span class="t-ta">2 ஆண்டுகள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 11–15</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">2.5 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Apprentice <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞானப் பயிற்சியாளர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Living Sanatana Dharma, cosmic interconnectedness, Guru Bhakti, Pathi Bhakti, and sacred chants.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> தன்மவியல் (Thanmaviyal), அண்டவியல் (Andaviyal), பக்தியியல் (Bhakthiyiyal) • <strong style="color:var(--ink);">Path:</strong> Bhakti &amp; Sanatana Dharma
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Apprentice</span><span class="t-ta">வேத ஞானப் பயிற்சியாளர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Living Sanatana Dharma, cosmic interconnectedness, Guru Bhakti, Pathi Bhakti, and sacred chants.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (3):</span><span class="t-ta">கட்டாய நூல்கள் (3):</span></strong> <span class="t-en">Thanmaviyal, Andaviyal, Bhakthiyiyal</span><span class="t-ta">தன்மவியல், அண்டவியல், பக்தியியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 3 →</span>
-                  </div>
-                </a><a class="vwa-level-row" href="../levels/level-4-practitioner/" style="border-left:6px solid #B45309;">
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 3 →</span><span class="t-ta">நிலை 3 →</span></span>
+                </a><a class="vwa-level-row" href="../levels/level-4-practitioner/" style="border-left:5px solid #B45309;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#B45309;border:1px solid #B45309;width:12px;height:12px;"></span>
-                      Level 4 • Gold
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#B45309;border:1px solid #B45309;"></span>
+                      <span class="t-en">Level 4 · Gold</span><span class="t-ta">நிலை 4 · பொன்</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">3 Years</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">3 Years</span><span class="t-ta">3 ஆண்டுகள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 14–18+</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">3 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Practitioner <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான சாதகர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Applying civic wisdom, ethical wealth, emotional mastery, and clear discernment in daily life.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> வாழ்வியல் (Vazhviyal), பொருளியல் (Poruliyal), இன்பவியல் (Inbaviyal), மெய்யியல் (Meiyiyal) • <strong style="color:var(--ink);">Path:</strong> Illara Dharma &amp; Discernment
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Practitioner</span><span class="t-ta">வேத ஞான சாதகர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Applying civic wisdom, ethical wealth, emotional mastery, and clear discernment in daily life.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (4):</span><span class="t-ta">கட்டாய நூல்கள் (4):</span></strong> <span class="t-en">Vazhviyal, Poruliyal, Inbaviyal, Meiyiyal</span><span class="t-ta">வாழ்வியல், பொருளியல், இன்பவியல், மெய்யியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 4 →</span>
-                  </div>
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 4 →</span><span class="t-ta">நிலை 4 →</span></span>
                 </a></div>
-            </div><div style="margin-bottom:52px;">
-              <div style="margin-bottom:20px;">
+            </div><div style="margin-bottom:48px;">
+              <div style="margin-bottom:18px;">
                 <div class="vwa-eyebrow" style="margin-bottom:6px;">18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)</div>
-                <h2 class="vwa-h2" style="margin-bottom:4px;">Vedic Wisdom Mastery <span style="font-size:0.65em;color:var(--crimson);font-family:var(--font-sans);">• வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</span></h2>
-                <p style="margin:0;color:var(--ink-2);max-width:68ch;">Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.</p>
+                <h2 class="vwa-h2" style="margin-bottom:4px;"><span class="t-en">Vedic Wisdom Mastery</span><span class="t-ta">வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</span></h2>
+                <p style="margin:0;color:var(--ink-2);max-width:72ch;">Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.</p>
               </div>
-              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-5-master/" style="border-left:6px solid #3730A3;">
+              <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-5-master/" style="border-left:5px solid #3730A3;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;width:12px;height:12px;"></span>
-                      Level 5 • Indigo
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>
+                      <span class="t-en">Level 5 · Indigo</span><span class="t-ta">நிலை 5 · கருநீலம்</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">4 Years</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">4 Years</span><span class="t-ta">4 ஆண்டுகள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 17+ / Young Adults</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">3.5–4 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Master <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான ஆசாரிய மாணவர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Principal Upanishads, Patanjali Iyamam &amp; Niyamam, Six Darshana Sutras, and guiding junior seekers.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> ஞானவியல் (Gnanaviyal), யோகவியல் (Yogaviyal), சூத்திரவியல் (Sutraviyal) • <strong style="color:var(--ink);">Path:</strong> Yoga (Iyamam–Niyamam) &amp; Upanishads
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Master</span><span class="t-ta">வேத ஞான ஆசாரிய மாணவர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Principal Upanishads, Patanjali Iyamam &amp; Niyamam, Six Darshana Sutras, and guiding junior seekers.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (3):</span><span class="t-ta">கட்டாய நூல்கள் (3):</span></strong> <span class="t-en">Gnanaviyal, Yogaviyal, Sutraviyal</span><span class="t-ta">ஞானவியல், யோகவியல், சூத்திரவியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 5 →</span>
-                  </div>
-                </a><a class="vwa-level-row" href="../levels/level-6-scholar/" style="border-left:6px solid #6D28D9;">
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 5 →</span><span class="t-ta">நிலை 5 →</span></span>
+                </a><a class="vwa-level-row" href="../levels/level-6-scholar/" style="border-left:5px solid #6D28D9;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;width:12px;height:12px;"></span>
-                      Level 6 • Violet
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>
+                      <span class="t-en">Level 6 · Violet</span><span class="t-ta">நிலை 6 · ஊதா</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">6 Years</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">6 Years</span><span class="t-ta">6 ஆண்டுகள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Adults &amp; Senior Seekers</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">4–5 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Scholar <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான அறிஞர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> இராமாயணவியல் (Ramayanaviyal), பாரதவியல் (Bharataviyal), சாத்திரவியல் (Shastraviyal), வேதமந்திரவியல் (Veda-Mantraviyal) • <strong style="color:var(--ink);">Path:</strong> Itihasa, Veda &amp; Shastra Study
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Scholar</span><span class="t-ta">வேத ஞான அறிஞர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (4):</span><span class="t-ta">கட்டாய நூல்கள் (4):</span></strong> <span class="t-en">Ramayanaviyal, Bharataviyal, Shastraviyal, Veda-Mantraviyal</span><span class="t-ta">இராமாயணவியல், பாரதவியல், சாத்திரவியல், வேதமந்திரவியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 6 →</span>
-                  </div>
-                </a><a class="vwa-level-row" href="../levels/level-7-fellow/" style="border-left:6px solid #94A3B8;">
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 6 →</span><span class="t-ta">நிலை 6 →</span></span>
+                </a><a class="vwa-level-row" href="../levels/level-7-fellow/" style="border-left:5px solid #94A3B8;">
                   <div class="vwa-level-badge-block">
-                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
-                      <span class="vwa-dot" style="background:#F8FAFC;border:1px solid #94A3B8;width:12px;height:12px;"></span>
-                      Level 7 • White
+                    <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
+                      <span class="vwa-dot" style="background:#FFFFFF;border:1px solid #94A3B8;"></span>
+                      <span class="t-en">Level 7 · White</span><span class="t-ta">நிலை 7 · தூய வெண்மை</span>
                     </span>
-                    <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">8 Years</strong>
+                    <strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">8 Years</span><span class="t-ta">8 ஆண்டுகள்</span></strong>
                     <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Lifelong Scholars &amp; Mentors</span>
                     <span style="font-size:0.78rem;color:var(--ink-muted);">5+ hrs / week (Self-Paced)</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Fellow <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான வித்வான் / சாத்திர சாதகர்</span></h3>
-                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham &amp; Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
-                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> பாடியவியல் (Bhashyaviyal), மடாலய-மரபியல் (Madalaya-Marabiyal) • <strong style="color:var(--ink);">Path:</strong> Gnana, Bhashyas &amp; Matham Lineage
+                    <h3 class="vwa-h3" style="margin-bottom:6px;"><span class="t-en">Vedic Wisdom Fellow</span><span class="t-ta">வேத ஞான வித்வான் / சாத்திர சாதகர்</span></h3>
+                    <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.92rem;">Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham &amp; Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.</p>
+                    <div style="font-size:0.81rem;color:var(--ink-muted);">
+                      <strong style="color:var(--ink);"><span class="t-en">Mandatory Core (2):</span><span class="t-ta">கட்டாய நூல்கள் (2):</span></strong> <span class="t-en">Bhashyaviyal, Madalaya-Marabiyal</span><span class="t-ta">பாடியவியல், மடாலய-மரபியல்</span>
                     </div>
                   </div>
-                  <div>
-                    <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 7 →</span>
-                  </div>
+                  <span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open Level 7 →</span><span class="t-ta">நிலை 7 →</span></span>
                 </a></div>
-            </div>
-
-            <!-- 4 Kali Yuga Paths Mapping -->
-            <div class="vwa-card" style="margin-top:24px;background:var(--bg-soft);">
-              <div class="vwa-eyebrow">Sādhana-Krama • Four Practical Paths in Kali Yuga</div>
-              <h2 class="vwa-h2" style="margin-bottom:10px;">How the 4 Paths Unfold Across Levels 1–7</h2>
-              <p style="margin:0 0 22px;color:var(--ink-2);max-width:68ch;">Every level weaves together the four living paths suited to our age—moving naturally from daily household virtue toward deep inner stillness.</p>
-              <div class="vwa-book-grid">
-                <div class="vwa-card" style="padding:20px;">
-                  <div class="vwa-eyebrow" style="margin-bottom:6px;">01 • Illara Dharma</div>
-                  <h3 class="vwa-h3" style="font-size:1.1rem;">Household &amp; Civic Duty</h3>
-                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 1–4: Panbiyal, Kanmaviyal, Thanmaviyal, Vazhviyal &amp; Poruliyal—respect, ethical livelihood, and family harmony.</p>
-                </div>
-                <div class="vwa-card" style="padding:20px;">
-                  <div class="vwa-eyebrow" style="margin-bottom:6px;">02 • Bhakti Path</div>
-                  <h3 class="vwa-h3" style="font-size:1.1rem;">Devotion &amp; Surrender</h3>
-                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 3–6: Bhakthiyiyal (Guru Bhakti, Pathi Bhakti, Saranagathi), Stotras, Pathigams, and complete Itihasas.</p>
-                </div>
-                <div class="vwa-card" style="padding:20px;">
-                  <div class="vwa-eyebrow" style="margin-bottom:6px;">03 • Yoga Path</div>
-                  <h3 class="vwa-h3" style="font-size:1.1rem;">Iyamam &amp; Niyamam</h3>
-                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 4–5: Yogaviyal—daily disciplined duties (Iyamam), Nithya Karmas (Niyamam), and elevated return to the Source.</p>
-                </div>
-                <div class="vwa-card" style="padding:20px;">
-                  <div class="vwa-eyebrow" style="margin-bottom:6px;">04 • Gnana Path</div>
-                  <h3 class="vwa-h3" style="font-size:1.1rem;">Truth &amp; Vedanta Inquiry</h3>
-                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 5–7: Meiyiyal, Gnanaviyal (Principal Upanishads), Bhashyas, Veda-Mantras, and Pan-Indian Matham lineages.</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
         
   </main>
-
+  
   <footer class="vwa-footer no-print">
     <div class="vwa-container">
       <div class="vwa-footer-grid">
         <div>
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+          <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
+            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
-              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+              <div style="font-family:var(--font-display);font-size:1.02rem;color:#FFF;font-weight:700;"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+              <div style="font-size:0.74rem;color:#94A3B8;"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
             </div>
           </div>
-          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
-            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
+          <p style="margin:0 0 14px;line-height:1.62;color:#94A3B8;max-width:38ch;">
+            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% open to browse; supported strictly by voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைத்தும் 100% இலவசம்; தன்னார்வக் குருதட்சணை மட்டுமே.</span>
           </p>
-          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
-            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
+          <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
+            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span>
           </p>
         </div>
         <div>
-          <h4>7-Level Path (24.5 Yrs)</h4>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span></h4>
+          <ul><li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span></a></li>
+<li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span></a></li>
+<li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Academy</span><span class="t-ta">கழகம்</span></h4>
           <ul>
-            <li><a href="../levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
-<li><a href="../levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
-<li><a href="../levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
-<li><a href="../levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
-<li><a href="../levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
-<li><a href="../levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
-<li><a href="../levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
+            <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
+            <li><a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
+            <li><a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a></li>
+            <li><a href="../reader/"><span class="t-en">Web Book Reader</span><span class="t-ta">வலை நூல் வாசிப்பகம்</span></a></li>
+            <li><a href="../pdf/"><span class="t-en">Full-Book PDF Study Room</span><span class="t-ta">முழு நூல் PDF வாசிப்பகம்</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>Academy</h4>
+          <h4><span class="t-en">Governance & Access</span><span class="t-ta">நெறிமுறை & சேர்க்கை</span></h4>
           <ul>
-            <li><a href="../books/">31-Book Open Library</a></li>
-            <li><a href="../study-plan/">Custom Study Plan Builder</a></li>
-            <li><a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
-            <li><a href="../reader/">Web Book Reader</a></li>
-            <li><a href="../pdf/">Full-Book PDF Study Room</a></li>
-            <li><a href="../my-learning/">My Learning &amp; Assessments</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Community &amp; Dharma</h4>
-          <ul>
-            <li><a href="../enroll/">Open Free Enrollment</a></li>
-            <li><a href="../enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
-            <li><a href="../about/">Mission &amp; Indian Authority</a></li>
+            <li><a href="../enroll/"><span class="t-en">Open Free Enrollment</span><span class="t-ta">இலவச மாணவர் பதிவு</span></a></li>
+            <li><a href="../enroll/#guru-dakshina"><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></a></li>
+            <li><a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a></li>
+            <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
             <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
-            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
           </ul>
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
-        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+        <span><span class="t-en">© Vedic Wisdom Academy by Guru Kula Desam</span><span class="t-ta">© வேத ஞானக் கழகம் — குரு குல தேசம்</span></span>
+        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=4.0"></script>
+  <script src="../assets/js/editorial.js?v=5.0"></script>
   
 </body>
 </html>

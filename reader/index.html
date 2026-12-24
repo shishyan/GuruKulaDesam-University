@@ -1,198 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Web Book Reader | Vedic Wisdom Academy</title>
-  <meta name="description" content="Read any of our 31 open books chapter by chapter or lesson by lesson—with Sanskrit/Tamil verses, stories, and 7-question Self-Inquiry.">
+  <meta name="description" content="Distraction-free full-width Web Book Reader.">
   <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+      } catch(e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/univ.css?v=4.0">
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=4.0">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/univ.css?v=5.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=5.0">
 </head>
-<body class="vwa-site vwa-workspace">
+<body class="vwa-site vwa-workspace vwa-reader-page">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="../">
-        <img src="../assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
+        <img src="../assets/logo.png" alt="Vedic Wisdom Academy">
         <div>
-          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
-          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../levels/">Levels (7)</a>
-        <a href="../books/" class="active">Books (31)</a>
-        <a href="../study-plan/">Study Plan</a>
-        <a href="../classroom/">Classes</a>
-        <a href="../about/">About</a>
+        <a href="../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../books/" class="active"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
+        <a href="../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
+        <a href="../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <a class="vwa-nav-quiet" href="../my-learning/">My Learning</a>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/">Enroll Free</a>
+        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
+          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        </div>
+        <a class="vwa-nav-quiet" href="../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
-      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../">Home</a>
-      <a href="../levels/">7-Level Progression</a>
-      <a href="../books/">31-Book Open Library</a>
-      <a href="../study-plan/">Custom Study Plan</a>
-      <a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a>
-      <a href="../about/">Mission &amp; Indian Authority</a>
-      <a href="../my-learning/">My Learning &amp; Quizzes</a>
-      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
+      <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
+      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
+      <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
+      <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-        <section class="vwa-section-sm vwa-workspace-head" style="padding:26px 0 18px;border-bottom:1px solid var(--border);">
-          <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;">
-            <div>
-              <nav class="vwa-breadcrumb" style="margin-bottom:8px;"><a href="../">Home</a> <span>/</span> <span>Web Book Reader</span></nav>
-              <h1 class="vwa-h2" style="margin:0;">Web Book Reader</h1>
-              <p style="margin:4px 0 0;color:var(--ink-2);font-size:0.92rem;">Read any of our 31 open books chapter by chapter or lesson by lesson—with Sanskrit/Tamil verses, stories, and 7-question Self-Inquiry.</p>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-              <div class="vwa-reader-controls" role="group" aria-label="Reading Ergonomics"><button type="button" id="vwaFontDec" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Smaller text">A−</button><button type="button" id="vwaFontReset" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Default text">A</button><button type="button" id="vwaFontInc" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Larger text">A+</button><button type="button" id="vwaZenToggle" class="vwa-btn vwa-btn-outline vwa-btn-sm">🧘 Focus Mode</button></div>
-              <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../books/">← All 31 Books</a>
-              <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../study-plan/">Study Plan</a>
-            </div>
-          </div>
-        </section>
-
-        <div class="gkd-u-wrap">
-          <div id="activeStudentStrip" class="gkd-student-strip no-print" style="margin-bottom:18px;"></div>
-
-          <div class="gkd-u-tabs no-print" role="tablist" style="display:none;">
-            <button class="gkd-u-tab " data-tab="paneProgress">Student Progress &amp; Roster</button>
-            <button class="gkd-u-tab " data-tab="paneAssess">Interactive Chapter Quizzes</button>
-            <button class="gkd-u-tab active" data-tab="paneReader">Web Book Reader</button>
-            <button class="gkd-u-tab " data-tab="panePdfViewer">Full-Book PDF Viewer</button>
-            <button class="gkd-u-tab" data-tab="paneShelf" style="display:none;">Shelf</button>
-          </div>
-
-          <section class="gkd-u-pane" id="paneShelf" style="display:none;">
-            <div id="booksShelfGrid"></div>
-            <div id="booksShelfPager"></div>
-          </section>
-
-          <section class="gkd-u-pane active" id="paneReader">
-            <div class="gkd-reader-bar" style="margin-bottom:16px;">
-              <select id="selBook" class="gkd-select" aria-label="Select Book"></select>
-              <select id="selChapter" class="gkd-select" aria-label="Select Chapter"></select>
-              <select id="selLesson" class="gkd-select" aria-label="Select Lesson"></select>
-            </div>
-            <div id="readerContent"><div class="gkd-card-block">Loading Web Book Reader…</div></div>
-          </section>
-
-          <section class="gkd-u-pane " id="panePdfViewer">
-            <div id="pdfViewerBody"><div class="gkd-card-block">Loading Full-Book PDF Study Room…</div></div>
-          </section>
-
-          <section class="gkd-u-pane " id="paneAssess">
-            <div class="gkd-reader-bar" style="margin-bottom:16px;">
-              <select id="quizBookSelect" class="gkd-select" aria-label="Select Book for Quiz"></select>
-              <select id="quizChapterSelect" class="gkd-select" aria-label="Select Chapter for Quiz"></select>
-              <button class="gkd-btn gkd-btn-indigo" id="btnRebuildQuiz">🔄 New Quiz Paper</button>
-            </div>
-            <div id="assessContent"><div class="gkd-card-block">Select a book and chapter above to start your interactive quiz.</div></div>
-          </section>
-
-          <section class="gkd-u-pane " id="paneProgress">
-            <div id="progressPaneBody"><div class="gkd-card-block">Loading your student progress…</div></div>
-          </section>
-        </div>
-        
-  </main>
-
-  <footer class="vwa-footer no-print">
-    <div class="vwa-container">
-      <div class="vwa-footer-grid">
-        <div>
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
-            <div>
-              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
-              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
-            </div>
-          </div>
-          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
-            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
-          </p>
-          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
-            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
-          </p>
-        </div>
-        <div>
-          <h4>7-Level Path (24.5 Yrs)</h4>
-          <ul>
-            <li><a href="../levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
-<li><a href="../levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
-<li><a href="../levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
-<li><a href="../levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
-<li><a href="../levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
-<li><a href="../levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
-<li><a href="../levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Academy</h4>
-          <ul>
-            <li><a href="../books/">31-Book Open Library</a></li>
-            <li><a href="../study-plan/">Custom Study Plan Builder</a></li>
-            <li><a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
-            <li><a href="../reader/">Web Book Reader</a></li>
-            <li><a href="../pdf/">Full-Book PDF Study Room</a></li>
-            <li><a href="../my-learning/">My Learning &amp; Assessments</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Community &amp; Dharma</h4>
-          <ul>
-            <li><a href="../enroll/">Open Free Enrollment</a></li>
-            <li><a href="../enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
-            <li><a href="../about/">Mission &amp; Indian Authority</a></li>
-            <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
-            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
-          </ul>
-        </div>
+    <div class="vwa-slim-bar no-print">
+      <div class="vwa-slim-group">
+        <button type="button" id="vwaTocToggle" class="vwa-slim-btn" title="Toggle Chapters Sidebar"><span class="t-en">Chapters</span><span class="t-ta">இயல்கள்</span></button>
+        <select id="selBook" aria-label="Select Book"></select>
+        <select id="selChapter" aria-label="Select Chapter"></select>
+        <select id="selLesson" aria-label="Select Lesson" style="display:none;"></select>
       </div>
-      <div class="vwa-footer-bottom">
-        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
-        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+      <div class="vwa-slim-group">
+        <button type="button" id="vwaFontDec" class="vwa-slim-btn" title="Smaller text">A−</button>
+        <button type="button" id="vwaFontInc" class="vwa-slim-btn" title="Larger text">A+</button>
+        <button type="button" id="vwaZenToggle" class="vwa-slim-btn"><span class="t-en">Focus</span><span class="t-ta">கவனம்</span></button>
+        <a id="vwaSlimPdfLink" class="vwa-slim-btn" href="../pdf/"><span class="t-en">PDF</span><span class="t-ta">PDF</span></a>
+        <a id="vwaSlimQuizLink" class="vwa-slim-btn" href="../my-learning/"><span class="t-en">Quiz</span><span class="t-ta">தேர்வு</span></a>
+        <a id="vwaSlimSylLink" class="vwa-slim-btn" href="../books/"><span class="t-en">Syllabus</span><span class="t-ta">பாடத்திட்டம்</span></a>
       </div>
     </div>
-  </footer>
+
+    <div class="gkd-u-wrap">
+      <div id="activeStudentStrip" style="display:none;"></div>
+      <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
+      <section class="gkd-u-pane active" id="paneReader">
+        <div id="readerContent"><div style="padding:48px;text-align:center;color:var(--ink-muted);"><span class="t-en">Loading book…</span><span class="t-ta">நூல் ஏற்றப்படுகிறது…</span></div></div>
+      </section>
+      <section class="gkd-u-pane" id="panePdfViewer" style="display:none;"><div id="pdfViewerBody"></div></section>
+      <section class="gkd-u-pane" id="paneAssess" style="display:none;"><div id="assessContent"></div></section>
+      <section class="gkd-u-pane" id="paneProgress" style="display:none;"><div id="progressPaneBody"></div></section>
+    </div>
+    
+  </main>
+  
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=4.0"></script>
+  <script src="../assets/js/editorial.js?v=5.0"></script>
   
-        <script>
-          window.GKD_PORTAL_MODE = "all";
-          window.GKD_PORTAL_BASE = "..";
-          window.GKD_DATA_BASE = "../data";
-        </script>
-        <script src="../assets/js/univ-portal.js?v=4.0"></script>
-        <script>
-          window.addEventListener("gkd:portal-ready", function () {
-            var api = window.GKD_PORTAL_API;
-            if (!api) return;
-            var p = new URLSearchParams(window.location.search);
-            if (p.get("pdf") || p.get("quiz") || p.get("book")) return;
-            if ("paneReader" === "paneReader") {
-              api.openBookInReader("1", 0, 0, "chapter");
-            } else if ("paneReader" === "panePdfViewer") {
-              api.openPdfViewer("1", "color");
-            } else if ("paneReader" === "paneProgress") {
-              api.switchMainTab("paneProgress");
-              if (api.renderProgressPane) api.renderProgressPane();
-            }
-          });
-        </script>
-        
+    <script>
+      window.GKD_PORTAL_MODE = "all";
+      window.GKD_PORTAL_BASE = "..";
+      window.GKD_DATA_BASE = "../data";
+    </script>
+    <script src="../assets/js/univ-portal.js?v=5.0"></script>
+    <script>
+      window.addEventListener("gkd:portal-ready", function () {
+        var api = window.GKD_PORTAL_API;
+        if (!api) return;
+        var p = new URLSearchParams(window.location.search);
+        var bk = p.get("book") || "1";
+        var ch = p.get("ch") ? Math.max(0, Number(p.get("ch")) - 1) : 0;
+        if (!p.get("book")) api.openBookInReader("1", 0, 0, "chapter");
+        var syncLinks = function () {
+          var selB = document.getElementById("selBook");
+          var selC = document.getElementById("selChapter");
+          var curB = (selB && selB.value) || bk;
+          var curC = selC ? (Number(selC.value || 0) + 1) : (ch + 1);
+          var cat = api.getCatalog && api.getCatalog();
+          var meta = cat && cat.books ? cat.books.find(function(x){ return String(x.key) === String(curB); }) : null;
+          var pdfA = document.getElementById("vwaSlimPdfLink");
+          var quizA = document.getElementById("vwaSlimQuizLink");
+          var sylA = document.getElementById("vwaSlimSylLink");
+          if (pdfA) pdfA.href = "../pdf/?pdf=" + encodeURIComponent(curB) + "&edition=color";
+          if (quizA) quizA.href = "../my-learning/?quiz=" + encodeURIComponent(curB) + "&ch=" + curC;
+          if (sylA && meta && meta.slug) sylA.href = "../books/" + meta.slug + "/";
+        };
+        setTimeout(syncLinks, 350);
+        document.addEventListener("change", function(ev){
+          if (ev.target && (ev.target.id === "selBook" || ev.target.id === "selChapter")) setTimeout(syncLinks, 250);
+        });
+      });
+    </script>
+    
 </body>
 </html>

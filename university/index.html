@@ -1,362 +1,318 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vedic Wisdom Mastery | Vedic Wisdom Academy by Guru Kula Desam</title>
+  <title>Vedic Wisdom Mastery | Vedic Wisdom Academy</title>
   <meta name="description" content="Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.">
   <link rel="icon" type="image/png" href="../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+      } catch(e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=4.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=5.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="../">
-        <img src="../assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
+        <img src="../assets/logo.png" alt="Vedic Wisdom Academy">
         <div>
-          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
-          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../levels/" class="active">Levels (7)</a>
-        <a href="../books/">Books (31)</a>
-        <a href="../study-plan/">Study Plan</a>
-        <a href="../classroom/">Classes</a>
-        <a href="../about/">About</a>
+        <a href="../levels/" class="active"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../books/"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
+        <a href="../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
+        <a href="../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <a class="vwa-nav-quiet" href="../my-learning/">My Learning</a>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/">Enroll Free</a>
+        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
+          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        </div>
+        <a class="vwa-nav-quiet" href="../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
-      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../">Home</a>
-      <a href="../levels/">7-Level Progression</a>
-      <a href="../books/">31-Book Open Library</a>
-      <a href="../study-plan/">Custom Study Plan</a>
-      <a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a>
-      <a href="../about/">Mission &amp; Indian Authority</a>
-      <a href="../my-learning/">My Learning &amp; Quizzes</a>
-      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
+      <a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
+      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
+      <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
+      <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
-          <div class="vwa-container">
-            <nav class="vwa-breadcrumb"><a href="../">Home</a> <span>/</span> <a href="../levels/">Levels</a> <span>/</span> <span>Vedic Wisdom Mastery</span></nav>
-            <div class="vwa-eyebrow">18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)</div>
-            <h1 class="vwa-h1">Vedic Wisdom Mastery</h1>
-            <p class="vwa-ta-sub">வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</p>
-            <p class="vwa-lead">Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.</p>
-            <div class="vwa-hero-cta">
-              <a class="vwa-btn vwa-btn-primary" href="../study-plan/?level=5">Customize Mastery Study Plan</a>
-              <a class="vwa-btn vwa-btn-outline" href="../books/?filter=mastery">Browse Mastery Books</a>
-            </div>
-          </div>
-        </section>
-        <section class="vwa-section-sm">
-          <div class="vwa-container">
-            <h2 class="vwa-h2" style="margin-bottom:20px;">Levels Included in Vedic Wisdom Mastery</h2>
-            <div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-5-master/" style="border-left:6px solid #3730A3;">
-              <div class="vwa-level-badge-block">
-                <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;color:var(--ink-muted);">Level 5 • Indigo</span>
-                <strong style="font-family:var(--font-serif);font-size:1.3rem;">4 Years</strong>
-              </div>
-              <div>
-                <h3 class="vwa-h3">Vedic Wisdom Master — <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.88rem;">வேத ஞான ஆசாரிய மாணவர்</span></h3>
-                <p style="margin:0;color:var(--ink-2);font-size:0.93rem;">Principal Upanishads, Patanjali Iyamam &amp; Niyamam, Six Darshana Sutras, and guiding junior seekers.</p>
-              </div>
-              <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 5 →</span>
-            </a><a class="vwa-level-row" href="../levels/level-6-scholar/" style="border-left:6px solid #6D28D9;">
-              <div class="vwa-level-badge-block">
-                <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;color:var(--ink-muted);">Level 6 • Violet</span>
-                <strong style="font-family:var(--font-serif);font-size:1.3rem;">6 Years</strong>
-              </div>
-              <div>
-                <h3 class="vwa-h3">Vedic Wisdom Scholar — <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.88rem;">வேத ஞான அறிஞர்</span></h3>
-                <p style="margin:0;color:var(--ink-2);font-size:0.93rem;">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p>
-              </div>
-              <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 6 →</span>
-            </a><a class="vwa-level-row" href="../levels/level-7-fellow/" style="border-left:6px solid #94A3B8;">
-              <div class="vwa-level-badge-block">
-                <span style="font-size:0.78rem;font-weight:700;text-transform:uppercase;color:var(--ink-muted);">Level 7 • White</span>
-                <strong style="font-family:var(--font-serif);font-size:1.3rem;">8 Years</strong>
-              </div>
-              <div>
-                <h3 class="vwa-h3">Vedic Wisdom Fellow — <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.88rem;">வேத ஞான வித்வான் / சாத்திர சாதகர்</span></h3>
-                <p style="margin:0;color:var(--ink-2);font-size:0.93rem;">Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham &amp; Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.</p>
-              </div>
-              <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 7 →</span>
-            </a></div>
-          </div>
-        </section>
-        <section class="vwa-section vwa-section-tint">
-          <div class="vwa-container">
-            <div class="vwa-section-head">
-              <div>
-                <div class="vwa-eyebrow">Core Texts</div>
-                <h2 class="vwa-h2">Mandatory Core Books for Mastery</h2>
-              </div>
-              <a class="vwa-section-link" href="../books/">All 31 Open Books →</a>
-            </div>
-            <div class="vwa-book-grid"><a class="vwa-book-card" href="../books/gnanaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="ஞானவியல் Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom School Vedic Wisdom Master Indigo book 11">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade11.jpg" alt="ஞானவியல் — Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom" loading="lazy"></div>
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);"><div class="vwa-container"><nav class="vwa-breadcrumb"><a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a> <span>/</span> <span><span class="t-en">Vedic Wisdom Mastery</span><span class="t-ta">வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</span></span></nav><div class="vwa-eyebrow">18 Years (Level 5: 4 Yrs + Level 6: 6 Yrs + Level 7: 8 Yrs)</div><h1 class="vwa-h1"><span class="t-en">Vedic Wisdom Mastery</span><span class="t-ta">வேத ஞான நிறைவுப் பட்டயம் &amp; ஆய்வு</span></h1><p class="vwa-lead">Lifelong maturation across Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Shastras, Vedangas, Agamas, Bhashyas, and living Indian Matham lineages.</p></div></section>
+        <section class="vwa-section-sm"><div class="vwa-container"><div class="vwa-level-row-list"><a class="vwa-level-row" href="../levels/level-5-master/" style="border-left:5px solid #3730A3;"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);"><span class="t-en">Level 5 · Indigo</span><span class="t-ta">நிலை 5</span></span><strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">4 Years</span><span class="t-ta">4 ஆண்டுகள்</span></strong></div><div><h3 class="vwa-h3"><span class="t-en">Vedic Wisdom Master</span><span class="t-ta">வேத ஞான ஆசாரிய மாணவர்</span></h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">Principal Upanishads, Patanjali Iyamam &amp; Niyamam, Six Darshana Sutras, and guiding junior seekers.</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open →</span><span class="t-ta">திற →</span></span></a><a class="vwa-level-row" href="../levels/level-6-scholar/" style="border-left:5px solid #6D28D9;"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);"><span class="t-en">Level 6 · Violet</span><span class="t-ta">நிலை 6</span></span><strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">6 Years</span><span class="t-ta">6 ஆண்டுகள்</span></strong></div><div><h3 class="vwa-h3"><span class="t-en">Vedic Wisdom Scholar</span><span class="t-ta">வேத ஞான அறிஞர்</span></h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open →</span><span class="t-ta">திற →</span></span></a><a class="vwa-level-row" href="../levels/level-7-fellow/" style="border-left:5px solid #94A3B8;"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);"><span class="t-en">Level 7 · White</span><span class="t-ta">நிலை 7</span></span><strong style="font-family:var(--font-display);font-size:1.25rem;"><span class="t-en">8 Years</span><span class="t-ta">8 ஆண்டுகள்</span></strong></div><div><h3 class="vwa-h3"><span class="t-en">Vedic Wisdom Fellow</span><span class="t-ta">வேத ஞான வித்வான் / சாத்திர சாதகர்</span></h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham &amp; Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm"><span class="t-en">Open →</span><span class="t-ta">திற →</span></span></a></div></div></section>
+        <section class="vwa-section vwa-section-tint"><div class="vwa-container"><h2 class="vwa-h2" style="margin-bottom:24px;"><span class="t-en">Mandatory Core Books</span><span class="t-ta">கட்டாய அடிப்படை நூல்கள்</span></h2><div class="vwa-book-grid"><a class="vwa-book-card" href="../books/gnanaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="ஞானவியல் Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom School Vedic Wisdom Master Indigo book 11">
+      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade11.jpg" alt="Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom — ஞானவியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 11 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>L5 Indigo</span>
+          <span><span class="t-en">Book 11</span><span class="t-ta">நூல் 11</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span><span class="t-en">L5 Indigo</span><span class="t-ta">நிலை 5</span></span>
         </div>
-        <div class="vwa-book-title-ta">ஞானவியல்</div>
-        <div class="vwa-book-title-en">Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom</div>
+        <div class="vwa-book-title"><span class="t-en">Gnanaviyal</span><span class="t-ta">ஞானவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Principal Upanishads, Darshanas &amp; Supreme Wisdom</span><span class="t-ta">Gnanaviyal · Principal Upanishads, Darshanas &amp; Supreme Wisdom</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/yogaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="யோகவியல் Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source School Vedic Wisdom Master Indigo book 12">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade12.jpg" alt="யோகவியல் — Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade12.jpg" alt="Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source — யோகவியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 12 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>L5 Indigo</span>
+          <span><span class="t-en">Book 12</span><span class="t-ta">நூல் 12</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span><span class="t-en">L5 Indigo</span><span class="t-ta">நிலை 5</span></span>
         </div>
-        <div class="vwa-book-title-ta">யோகவியல்</div>
-        <div class="vwa-book-title-en">Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source</div>
+        <div class="vwa-book-title"><span class="t-en">Yogaviyal</span><span class="t-ta">யோகவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source</span><span class="t-ta">Yogaviyal · Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sutraviyal/" data-filter-tags="UG,mastery,level-5" data-search-text="சூத்திரவியல் Sutraviyal — Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras UG Vedic Wisdom Master Indigo book 13">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #1E293B 0%, #312E81 100%);">
-      <div class="vwa-mono-tier">Classical Volume • Book 13</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #0F172A 0%, #1E293B 100%);">
+      <div class="vwa-mono-tier">Classical Volume · Book 13</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">சூத்திரவியல்</div>
-        <div class="vwa-mono-en">Sutraviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Sutraviyal</span><span class="t-ta">சூத்திரவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">சூத்திரவியல்</span><span class="t-ta">Sutraviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 13 • UG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span>L5 Indigo</span>
+          <span><span class="t-en">Book 13</span><span class="t-ta">நூல் 13</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#3730A3;border:1px solid #3730A3;"></span><span class="t-en">L5 Indigo</span><span class="t-ta">நிலை 5</span></span>
         </div>
-        <div class="vwa-book-title-ta">சூத்திரவியல்</div>
-        <div class="vwa-book-title-en">Sutraviyal — Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras</div>
+        <div class="vwa-book-title"><span class="t-en">Sutraviyal</span><span class="t-ta">சூத்திரவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras</span><span class="t-ta">Sutraviyal · Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ramayanaviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="இராமாயணவியல் Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas) UG Vedic Wisdom Scholar Violet book 15">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #1E293B 0%, #312E81 100%);">
-      <div class="vwa-mono-tier">Classical Volume • Book 15</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #0F172A 0%, #1E293B 100%);">
+      <div class="vwa-mono-tier">Classical Volume · Book 15</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">இராமாயணவியல்</div>
-        <div class="vwa-mono-en">Ramayanaviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Ramayanaviyal</span><span class="t-ta">இராமாயணவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">இராமாயணவியல்</span><span class="t-ta">Ramayanaviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 15 • UG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</span>
+          <span><span class="t-en">Book 15</span><span class="t-ta">நூல் 15</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span><span class="t-en">L6 Violet</span><span class="t-ta">நிலை 6</span></span>
         </div>
-        <div class="vwa-book-title-ta">இராமாயணவியல்</div>
-        <div class="vwa-book-title-en">Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas)</div>
+        <div class="vwa-book-title"><span class="t-en">Ramayanaviyal</span><span class="t-ta">இராமாயணவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas)</span><span class="t-ta">Ramayanaviyal · Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas)</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/bharataviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="பாரதவியல் Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam UG Vedic Wisdom Scholar Violet book 16">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #1E293B 0%, #312E81 100%);">
-      <div class="vwa-mono-tier">Classical Volume • Book 16</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #0F172A 0%, #1E293B 100%);">
+      <div class="vwa-mono-tier">Classical Volume · Book 16</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">பாரதவியல்</div>
-        <div class="vwa-mono-en">Bharataviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Bharataviyal</span><span class="t-ta">பாரதவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">பாரதவியல்</span><span class="t-ta">Bharataviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 16 • UG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</span>
+          <span><span class="t-en">Book 16</span><span class="t-ta">நூல் 16</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span><span class="t-en">L6 Violet</span><span class="t-ta">நிலை 6</span></span>
         </div>
-        <div class="vwa-book-title-ta">பாரதவியல்</div>
-        <div class="vwa-book-title-en">Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam</div>
+        <div class="vwa-book-title"><span class="t-en">Bharataviyal</span><span class="t-ta">பாரதவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam</span><span class="t-ta">Bharataviyal · Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/shastraviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="சாத்திரவியல் Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti UG Vedic Wisdom Scholar Violet book 18">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #1E293B 0%, #312E81 100%);">
-      <div class="vwa-mono-tier">Classical Volume • Book 18</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #0F172A 0%, #1E293B 100%);">
+      <div class="vwa-mono-tier">Classical Volume · Book 18</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">சாத்திரவியல்</div>
-        <div class="vwa-mono-en">Shastraviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Shastraviyal</span><span class="t-ta">சாத்திரவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">சாத்திரவியல்</span><span class="t-ta">Shastraviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 18 • UG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</span>
+          <span><span class="t-en">Book 18</span><span class="t-ta">நூல் 18</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span><span class="t-en">L6 Violet</span><span class="t-ta">நிலை 6</span></span>
         </div>
-        <div class="vwa-book-title-ta">சாத்திரவியல்</div>
-        <div class="vwa-book-title-en">Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti</div>
+        <div class="vwa-book-title"><span class="t-en">Shastraviyal</span><span class="t-ta">சாத்திரவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti</span><span class="t-ta">Shastraviyal · All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/veda-mantraviyal/" data-filter-tags="PG,mastery,level-6" data-search-text="வேதமந்திரவியல் Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas PG Vedic Wisdom Scholar Violet book 19">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #3B0764 0%, #581C87 100%);">
-      <div class="vwa-mono-tier">Acharya Monograph • Book 19</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #1E1B4B 0%, #312E81 100%);">
+      <div class="vwa-mono-tier">Acharya Monograph · Book 19</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">வேதமந்திரவியல்</div>
-        <div class="vwa-mono-en">Veda-Mantraviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Veda-Mantraviyal</span><span class="t-ta">வேதமந்திரவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">வேதமந்திரவியல்</span><span class="t-ta">Veda-Mantraviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 19 • PG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span>L6 Violet</span>
+          <span><span class="t-en">Book 19</span><span class="t-ta">நூல் 19</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#6D28D9;border:1px solid #6D28D9;"></span><span class="t-en">L6 Violet</span><span class="t-ta">நிலை 6</span></span>
         </div>
-        <div class="vwa-book-title-ta">வேதமந்திரவியல்</div>
-        <div class="vwa-book-title-en">Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas</div>
+        <div class="vwa-book-title"><span class="t-en">Veda-Mantraviyal</span><span class="t-ta">வேதமந்திரவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas</span><span class="t-ta">Veda-Mantraviyal · Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/bhashyaviyal/" data-filter-tags="PG,mastery,level-7" data-search-text="பாடியவியல் Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta) PG Vedic Wisdom Fellow White book 21">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #3B0764 0%, #581C87 100%);">
-      <div class="vwa-mono-tier">Acharya Monograph • Book 21</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #1E1B4B 0%, #312E81 100%);">
+      <div class="vwa-mono-tier">Acharya Monograph · Book 21</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">பாடியவியல்</div>
-        <div class="vwa-mono-en">Bhashyaviyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Bhashyaviyal</span><span class="t-ta">பாடியவியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">பாடியவியல்</span><span class="t-ta">Bhashyaviyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 21 • PG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#F8FAFC;border:1px solid #94A3B8;"></span>L7 White</span>
+          <span><span class="t-en">Book 21</span><span class="t-ta">நூல் 21</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#FFFFFF;border:1px solid #94A3B8;"></span><span class="t-en">L7 White</span><span class="t-ta">நிலை 7</span></span>
         </div>
-        <div class="vwa-book-title-ta">பாடியவியல்</div>
-        <div class="vwa-book-title-en">Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta)</div>
+        <div class="vwa-book-title"><span class="t-en">Bhashyaviyal</span><span class="t-ta">பாடியவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta)</span><span class="t-ta">Bhashyaviyal · Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta)</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../books/madalaya-marabiyal/" data-filter-tags="PG,mastery,level-7" data-search-text="மடாலய-மரபியல் Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas PG Vedic Wisdom Fellow White book 24">
-      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(160deg, #3B0764 0%, #581C87 100%);">
-      <div class="vwa-mono-tier">Acharya Monograph • Book 24</div>
+      <div class="vwa-book-cover-wrap"><div class="vwa-monograph-plate" style="background:linear-gradient(155deg, #1E1B4B 0%, #312E81 100%);">
+      <div class="vwa-mono-tier">Acharya Monograph · Book 24</div>
       <div class="vwa-mono-center">
-        <div class="vwa-mono-ta" style="font-size:1.14rem;">மடாலய-மரபியல்</div>
-        <div class="vwa-mono-en">Madalaya-Marabiyal</div>
+        <div class="vwa-mono-ta" style="font-size:1.12rem;"><span class="t-en">Madalaya-Marabiyal</span><span class="t-ta">மடாலய-மரபியல்</span></div>
+        <div class="vwa-mono-en"><span class="t-en">மடாலய-மரபியல்</span><span class="t-ta">Madalaya-Marabiyal</span></div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
+      <div class="vwa-mono-foot">Vedic Wisdom Academy</div>
     </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 24 • PG</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#F8FAFC;border:1px solid #94A3B8;"></span>L7 White</span>
+          <span><span class="t-en">Book 24</span><span class="t-ta">நூல் 24</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#FFFFFF;border:1px solid #94A3B8;"></span><span class="t-en">L7 White</span><span class="t-ta">நிலை 7</span></span>
         </div>
-        <div class="vwa-book-title-ta">மடாலய-மரபியல்</div>
-        <div class="vwa-book-title-en">Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas</div>
+        <div class="vwa-book-title"><span class="t-en">Madalaya-Marabiyal</span><span class="t-ta">மடாலய-மரபியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas</span><span class="t-ta">Madalaya-Marabiyal · All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
-    </a></div>
-          </div>
-        </section>
+    </a></div></div></section>
         
   </main>
-
+  
   <footer class="vwa-footer no-print">
     <div class="vwa-container">
       <div class="vwa-footer-grid">
         <div>
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+          <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
+            <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
-              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+              <div style="font-family:var(--font-display);font-size:1.02rem;color:#FFF;font-weight:700;"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+              <div style="font-size:0.74rem;color:#94A3B8;"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
             </div>
           </div>
-          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
-            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
+          <p style="margin:0 0 14px;line-height:1.62;color:#94A3B8;max-width:38ch;">
+            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% open to browse; supported strictly by voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைத்தும் 100% இலவசம்; தன்னார்வக் குருதட்சணை மட்டுமே.</span>
           </p>
-          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
-            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
+          <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
+            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span>
           </p>
         </div>
         <div>
-          <h4>7-Level Path (24.5 Yrs)</h4>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span></h4>
+          <ul><li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span></a></li>
+<li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span></a></li>
+<li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span></a></li>
+<li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Academy</span><span class="t-ta">கழகம்</span></h4>
           <ul>
-            <li><a href="../levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
-<li><a href="../levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
-<li><a href="../levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
-<li><a href="../levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
-<li><a href="../levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
-<li><a href="../levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
-<li><a href="../levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
+            <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
+            <li><a href="../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
+            <li><a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a></li>
+            <li><a href="../reader/"><span class="t-en">Web Book Reader</span><span class="t-ta">வலை நூல் வாசிப்பகம்</span></a></li>
+            <li><a href="../pdf/"><span class="t-en">Full-Book PDF Study Room</span><span class="t-ta">முழு நூல் PDF வாசிப்பகம்</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>Academy</h4>
+          <h4><span class="t-en">Governance & Access</span><span class="t-ta">நெறிமுறை & சேர்க்கை</span></h4>
           <ul>
-            <li><a href="../books/">31-Book Open Library</a></li>
-            <li><a href="../study-plan/">Custom Study Plan Builder</a></li>
-            <li><a href="../classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
-            <li><a href="../reader/">Web Book Reader</a></li>
-            <li><a href="../pdf/">Full-Book PDF Study Room</a></li>
-            <li><a href="../my-learning/">My Learning &amp; Assessments</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Community &amp; Dharma</h4>
-          <ul>
-            <li><a href="../enroll/">Open Free Enrollment</a></li>
-            <li><a href="../enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
-            <li><a href="../about/">Mission &amp; Indian Authority</a></li>
+            <li><a href="../enroll/"><span class="t-en">Open Free Enrollment</span><span class="t-ta">இலவச மாணவர் பதிவு</span></a></li>
+            <li><a href="../enroll/#guru-dakshina"><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></a></li>
+            <li><a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a></li>
+            <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
             <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
-            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
           </ul>
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
-        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+        <span><span class="t-en">© Vedic Wisdom Academy by Guru Kula Desam</span><span class="t-ta">© வேத ஞானக் கழகம் — குரு குல தேசம்</span></span>
+        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=4.0"></script>
+  <script src="../assets/js/editorial.js?v=5.0"></script>
   
 </body>
 </html>

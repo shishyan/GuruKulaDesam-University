@@ -1,310 +1,293 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Level 1: Vedic Wisdom Seeker (Brown • 6 Months) | Vedic Wisdom Academy</title>
-  <meta name="description" content="Vedic Wisdom Seeker — 6 Months (Brown Crest). Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.">
+  <title>Level 1: Vedic Wisdom Seeker | Vedic Wisdom Academy</title>
+  <meta name="description" content="Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.">
   <link rel="icon" type="image/png" href="../../assets/logo.png">
+  <script>
+    (function(){
+      try {
+        var p = new URLSearchParams(location.search).get("lang");
+        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        document.documentElement.dataset.lang = l;
+        document.documentElement.lang = l;
+      } catch(e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../../assets/css/editorial.css?v=4.0">
+  <link rel="stylesheet" href="../../assets/css/editorial.css?v=5.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="../../">
-        <img src="../../assets/logo.png" alt="Vedic Wisdom Academy by Guru Kula Desam">
+        <img src="../../assets/logo.png" alt="Vedic Wisdom Academy">
         <div>
-          <div class="vwa-brand-name">Vedic Wisdom Academy</div>
-          <div class="vwa-brand-sub">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+          <div class="vwa-brand-name"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../../levels/" class="active">Levels (7)</a>
-        <a href="../../books/">Books (31)</a>
-        <a href="../../study-plan/">Study Plan</a>
-        <a href="../../classroom/">Classes</a>
-        <a href="../../about/">About</a>
+        <a href="../../levels/" class="active"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
+        <a href="../../books/"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
+        <a href="../../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
+        <a href="../../study-plan/"><span class="t-en">Study Plan</span><span class="t-ta">பாடத்திட்டம்</span></a>
+        <a href="../../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../../about/"><span class="t-en">About</span><span class="t-ta">எங்களைப் பற்றி</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <a class="vwa-nav-quiet" href="../../my-learning/">My Learning</a>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../../enroll/">Enroll Free</a>
+        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
+          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        </div>
+        <a class="vwa-nav-quiet" href="../../my-learning/"><span class="t-en">My Learning</span><span class="t-ta">எனது கற்றல்</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../../enroll/"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
       </div>
-      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../../">Home</a>
-      <a href="../../levels/">7-Level Progression</a>
-      <a href="../../books/">31-Book Open Library</a>
-      <a href="../../study-plan/">Custom Study Plan</a>
-      <a href="../../classroom/">Animated Classes &amp; Live Q&amp;A</a>
-      <a href="../../about/">Mission &amp; Indian Authority</a>
-      <a href="../../my-learning/">My Learning &amp; Quizzes</a>
-      <a class="vwa-btn vwa-btn-primary" href="../../enroll/" style="width:100%;">Enroll Free (Voluntary Guru-Dakshina)</a>
+      <a href="../../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a>
+      <a href="../../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
+      <a href="../../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a>
+      <a href="../../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a>
+      <a href="../../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../../about/"><span class="t-en">About & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a>
+      <a href="../../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
 
   <main style="flex:1;">
     
-        <section class="vwa-section-sm" style="background:#FBF4EC;border-bottom:1px solid #D6B89C;">
+        <section class="vwa-section-sm" style="background:#FBF6F1;border-bottom:1px solid #E3CEB9;">
           <div class="vwa-container">
-            <nav class="vwa-breadcrumb"><a href="../../">Home</a> <span>/</span> <a href="../../levels/">Levels</a> <span>/</span> <span>Level 1</span></nav>
-            <div style="display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #D6B89C;margin-bottom:16px;font-size:0.8rem;font-weight:700;color:var(--ink);">
-              <span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;width:12px;height:12px;"></span>
-              Level 1 of 7 • Brown Crest (பழுப்பு (மண் / அடித்தளம்)) • 6 Months
+            <nav class="vwa-breadcrumb"><a href="../../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a> <span>/</span> <a href="../../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a> <span>/</span> <span><span class="t-en">Level 1</span><span class="t-ta">நிலை 1</span></span></nav>
+            <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;background:#FFFFFF;border:1px solid #E3CEB9;margin-bottom:16px;font-size:0.78rem;font-weight:700;">
+              <span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>
+              <span class="t-en">Level 1 of 7 · Brown Crest · 6 Months</span><span class="t-ta">நிலை 1 / 7 · பழுப்பு (மண் / அடித்தளம்) · 6 மாதங்கள்</span>
             </div>
-            <h1 class="vwa-h1">Vedic Wisdom Seeker</h1>
-            <p class="vwa-ta-sub">வேத ஞான ஆர்வலர் (Seeker) • Vedic Wisdom Foundation</p>
+            <h1 class="vwa-h1"><span class="t-en">Vedic Wisdom Seeker</span><span class="t-ta">வேத ஞான ஆர்வலர்</span></h1>
             <p class="vwa-lead">Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.</p>
             <div class="vwa-hero-cta">
-              <a class="vwa-btn vwa-btn-primary" href="../../study-plan/?level=1">Customize Level 1 Study Plan</a>
-              <a class="vwa-btn vwa-btn-outline" href="../../enroll/?level=1">Enroll Free at Level 1</a>
+              <a class="vwa-btn vwa-btn-crimson" href="../../study-plan/?level=1"><span class="t-en">Customize Level 1 Study Plan</span><span class="t-ta">நிலை 1 பாடத்திட்டம் அமை</span></a>
+              <a class="vwa-btn vwa-btn-outline" href="../../assessment/"><span class="t-en">Run Child Assessment</span><span class="t-ta">மாணவர் மதிப்பீடு</span></a>
             </div>
           </div>
         </section>
 
-        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--surface);">
+        <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
           <div class="vwa-container">
             <div class="vwa-pillars">
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">Duration &amp; Suggested Age</div>
-                <h3>6 Months • Ages 5–10 (or any beginner)</h3>
-                <p>Part of the <strong>Vedic Wisdom Foundation</strong> tier. Suggested weekly pace: <strong>1.5–2 hrs / week</strong>.</p>
-              </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">4-Path Focus (Sādhana-Krama)</div>
-                <h3>Daily Virtues &amp; Foundation</h3>
-                <p>Guided by <strong>Teacher Lotus (ஆசிரியை தாமரை)</strong> through Śravaṇa (classes), Manana (Live Q&amp;A), and Nididhyāsana (lived habit).</p>
-              </div>
-              <div class="vwa-pillar">
-                <div class="vwa-pillar-num">Suggested Rhythm</div>
-                <h3>Unrushed Consistency</h3>
-                <p>2–3 calm lessons per week + Weekly Live Q&amp;A circle. Zero exam stress—100% free open access.</p>
-              </div>
+              <div class="vwa-pillar"><div class="vwa-pillar-num"><span class="t-en">Duration & Age Fit</span><span class="t-ta">காலம் & வயது</span></div><h3><span class="t-en">6 Months</span><span class="t-ta">6 மாதங்கள்</span> · Ages 5–10 (or any beginner)</h3><p><span class="t-en">Weekly pace: <strong>1.5–2 hrs / week</strong> within Vedic Wisdom Foundation.</span><span class="t-ta">வாராந்திர நேரம்: <strong>1.5–2 hrs / week</strong>.</span></p></div>
+              <div class="vwa-pillar"><div class="vwa-pillar-num"><span class="t-en">4-Path Focus</span><span class="t-ta">நெறிமுறை</span></div><h3>Daily Virtues &amp; Foundation</h3><p><span class="t-en">Grounded in Sravana (classes), Manana (Live Q&A), and Nididhyasana (daily habit).</span><span class="t-ta">கேட்டல், சிந்தித்தல், வாழ்தல் ஆகிய முப்பெரும் குருகுலப் பயிற்சி.</span></p></div>
+              <div class="vwa-pillar"><div class="vwa-pillar-num"><span class="t-en">Primary Guide</span><span class="t-ta">முதன்மை வழிகாட்டி</span></div><h3><span class="t-en">Teacher Lotus</span><span class="t-ta">ஆசிரியை தாமரை</span></h3><p><span class="t-en">Animated classes, Weekly Live Q&A circles, and on-demand 1-on-1 mentoring.</span><span class="t-ta">அனிமேஷன் வகுப்புகள், வாராந்திர நேரலை Q&A மற்றும் 1-க்கு-1 வழிகாட்டல்.</span></p></div>
             </div>
           </div>
         </section>
 
         <section class="vwa-section">
           <div class="vwa-container">
-            <div class="vwa-section-head">
-              <div>
-                <div class="vwa-eyebrow">Required Foundation for Level 1</div>
-                <h2 class="vwa-h2">Mandatory Core Books (4)</h2>
-                <p class="vwa-lead" style="font-size:0.95rem;">Every student at Level 1 studies these core books. Click any book to open its complete syllabus, Web Reader, and PDFs.</p>
-              </div>
-            </div>
-            <div class="vwa-book-grid">
-              <a class="vwa-book-card" href="../../books/panbiyal/" data-filter-tags="School,foundation,level-1" data-search-text="பண்பியல் Panbiyal — Virtues &amp; Foundations of a Golden Heart School Vedic Wisdom Seeker Brown book 1">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade1.jpg" alt="பண்பியல் — Panbiyal — Virtues &amp; Foundations of a Golden Heart" loading="lazy"></div>
+            <div class="vwa-section-head"><div><div class="vwa-eyebrow"><span class="t-en">Mandatory Core</span><span class="t-ta">கட்டாய அடிப்படை</span></div><h2 class="vwa-h2"><span class="t-en">Core Books for Level 1 (4)</span><span class="t-ta">நிலை 1 கட்டாய நூல்கள் (4)</span></h2></div></div>
+            <div class="vwa-book-grid"><a class="vwa-book-card" href="../../books/panbiyal/" data-filter-tags="School,foundation,level-1" data-search-text="பண்பியல் Panbiyal — Virtues &amp; Foundations of a Golden Heart School Vedic Wisdom Seeker Brown book 1">
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade1.jpg" alt="Panbiyal — Virtues &amp; Foundations of a Golden Heart — பண்பியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 1 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</span>
+          <span><span class="t-en">Book 1</span><span class="t-ta">நூல் 1</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span><span class="t-en">L1 Brown</span><span class="t-ta">நிலை 1</span></span>
         </div>
-        <div class="vwa-book-title-ta">பண்பியல்</div>
-        <div class="vwa-book-title-en">Panbiyal — Virtues &amp; Foundations of a Golden Heart</div>
+        <div class="vwa-book-title"><span class="t-en">Panbiyal</span><span class="t-ta">பண்பியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Virtues &amp; Foundations of a Golden Heart</span><span class="t-ta">Panbiyal · Virtues &amp; Foundations of a Golden Heart</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/anbiyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="அன்பியல் Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book Pre-School Vedic Wisdom Seeker Brown book A">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeA.jpg" alt="அன்பியல் — Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeA.jpg" alt="Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book — அன்பியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book A • Pre-School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</span>
+          <span><span class="t-en">Book A</span><span class="t-ta">நூல் A</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span><span class="t-en">L1 Brown</span><span class="t-ta">நிலை 1</span></span>
         </div>
-        <div class="vwa-book-title-ta">அன்பியல்</div>
-        <div class="vwa-book-title-en">Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book</div>
+        <div class="vwa-book-title"><span class="t-en">Anbiyal</span><span class="t-ta">அன்பியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Humantics A–Z &amp; Tamil Uyir Virtues Picture Book</span><span class="t-ta">Anbiyal · Humantics A–Z &amp; Tamil Uyir Virtues Picture Book</span></div>
         <div class="vwa-book-foot">
-          <span>6 Chapters • 39 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">6 Ch · 39 Lessons</span><span class="t-ta">6 இயல் · 39 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/ezhuthiyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="எழுத்தியல் Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues Pre-School Vedic Wisdom Seeker Brown book B">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeB.jpg" alt="எழுத்தியல் — Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeB.jpg" alt="Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues — எழுத்தியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book B • Pre-School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</span>
+          <span><span class="t-en">Book B</span><span class="t-ta">நூல் B</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span><span class="t-en">L1 Brown</span><span class="t-ta">நிலை 1</span></span>
         </div>
-        <div class="vwa-book-title-ta">எழுத்தியல்</div>
-        <div class="vwa-book-title-en">Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues</div>
+        <div class="vwa-book-title"><span class="t-en">Ezhuthiyal</span><span class="t-ta">எழுத்தியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Tamil Mei &amp; Aathichoodi Uyirmei Virtues</span><span class="t-ta">Ezhuthiyal · Tamil Mei &amp; Aathichoodi Uyirmei Virtues</span></div>
         <div class="vwa-book-foot">
-          <span>6 Chapters • 36 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">6 Ch · 36 Lessons</span><span class="t-ta">6 இயல் · 36 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/enniyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="எண்ணியல் Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10 Pre-School Vedic Wisdom Seeker Brown book C">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeC.jpg" alt="எண்ணியல் — Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_gradeC.jpg" alt="Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10 — எண்ணியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book C • Pre-School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span>L1 Brown</span>
+          <span><span class="t-en">Book C</span><span class="t-ta">நூல் C</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#7C4A21;border:1px solid #7C4A21;"></span><span class="t-en">L1 Brown</span><span class="t-ta">நிலை 1</span></span>
         </div>
-        <div class="vwa-book-title-ta">எண்ணியல்</div>
-        <div class="vwa-book-title-en">Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10</div>
+        <div class="vwa-book-title"><span class="t-en">Enniyal</span><span class="t-ta">எண்ணியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Kondrai Vendhan &amp; Sacred Numbers 1–10</span><span class="t-ta">Enniyal · Kondrai Vendhan &amp; Sacred Numbers 1–10</span></div>
         <div class="vwa-book-foot">
-          <span>5 Chapters • 34 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">5 Ch · 34 Lessons</span><span class="t-ta">5 இயல் · 34 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
-    </a>
-            </div>
+    </a></div>
           </div>
         </section>
 
         <section class="vwa-section vwa-section-tint">
           <div class="vwa-container">
             <div class="vwa-section-head">
-              <div>
-                <div class="vwa-eyebrow">Parent &amp; Student Choice</div>
-                <h2 class="vwa-h2">Recommended Elective Books (4)</h2>
-                <p class="vwa-lead" style="font-size:0.95rem;">Choose the electives that best fit your family's interests—or add any book from the full 31-book library in the Study Plan Builder.</p>
-              </div>
-              <a class="vwa-section-link" href="../../study-plan/?level=1">Pick Electives in Study Plan →</a>
+              <div><div class="vwa-eyebrow"><span class="t-en">Parent-Chosen Electives</span><span class="t-ta">விருப்ப நூல்கள்</span></div><h2 class="vwa-h2"><span class="t-en">Recommended Electives (4)</span><span class="t-ta">பரிந்துரைக்கப்படும் விருப்ப நூல்கள் (4)</span></h2></div>
+              <a class="vwa-section-link" href="../../study-plan/?level=1"><span class="t-en">Choose Electives in Study Plan →</span><span class="t-ta">பாடத்திட்டத்தில் தேர்ந்தெடுக்க →</span></a>
             </div>
-            <div class="vwa-book-grid">
-              <a class="vwa-book-card" href="../../books/gunaviyal/" data-filter-tags="School,foundation,level-2" data-search-text="குணவியல் Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits School Vedic Wisdom Disciple Blue book 2">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade2.jpg" alt="குணவியல் — Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits" loading="lazy"></div>
+            <div class="vwa-book-grid"><a class="vwa-book-card" href="../../books/gunaviyal/" data-filter-tags="School,foundation,level-2" data-search-text="குணவியல் Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits School Vedic Wisdom Disciple Blue book 2">
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade2.jpg" alt="Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits — குணவியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 2 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#1D4ED8;border:1px solid #1D4ED8;"></span>L2 Blue</span>
+          <span><span class="t-en">Book 2</span><span class="t-ta">நூல் 2</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#1D4ED8;border:1px solid #1D4ED8;"></span><span class="t-en">L2 Blue</span><span class="t-ta">நிலை 2</span></span>
         </div>
-        <div class="vwa-book-title-ta">குணவியல்</div>
-        <div class="vwa-book-title-en">Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits</div>
+        <div class="vwa-book-title"><span class="t-en">Gunaviyal</span><span class="t-ta">குணவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Innate Nature, Trigunas &amp; Channeling Natural Traits</span><span class="t-ta">Gunaviyal · Innate Nature, Trigunas &amp; Channeling Natural Traits</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/andaviyal/" data-filter-tags="School,advanced,level-3" data-search-text="அண்டவியல் Andaviyal — Vedic Universe &amp; Cosmic Harmony School Vedic Wisdom Apprentice Green book 5">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade5.jpg" alt="அண்டவியல் — Andaviyal — Vedic Universe &amp; Cosmic Harmony" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade5.jpg" alt="Andaviyal — Vedic Universe &amp; Cosmic Harmony — அண்டவியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 5 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span>L3 Green</span>
+          <span><span class="t-en">Book 5</span><span class="t-ta">நூல் 5</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span><span class="t-en">L3 Green</span><span class="t-ta">நிலை 3</span></span>
         </div>
-        <div class="vwa-book-title-ta">அண்டவியல்</div>
-        <div class="vwa-book-title-en">Andaviyal — Vedic Universe &amp; Cosmic Harmony</div>
+        <div class="vwa-book-title"><span class="t-en">Andaviyal</span><span class="t-ta">அண்டவியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Vedic Universe &amp; Cosmic Harmony</span><span class="t-ta">Andaviyal · Vedic Universe &amp; Cosmic Harmony</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/bhakthiyiyal/" data-filter-tags="School,advanced,level-3" data-search-text="பக்தியியல் Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras School Vedic Wisdom Apprentice Green book 6">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade6.jpg" alt="பக்தியியல் — Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras — பக்தியியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 6 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span>L3 Green</span>
+          <span><span class="t-en">Book 6</span><span class="t-ta">நூல் 6</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#047857;border:1px solid #047857;"></span><span class="t-en">L3 Green</span><span class="t-ta">நிலை 3</span></span>
         </div>
-        <div class="vwa-book-title-ta">பக்தியியல்</div>
-        <div class="vwa-book-title-en">Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras</div>
+        <div class="vwa-book-title"><span class="t-en">Bhakthiyiyal</span><span class="t-ta">பக்தியியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras</span><span class="t-ta">Bhakthiyiyal · Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras</span></div>
         <div class="vwa-book-foot">
-          <span>8 Chapters • 56 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">8 Ch · 56 Lessons</span><span class="t-ta">8 இயல் · 56 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
     </a>
 <a class="vwa-book-card" href="../../books/vazhviyal/" data-filter-tags="School,advanced,level-4" data-search-text="வாழ்வியல் Vazhviyal — Art of Daily Living &amp; Civic Wisdom School Vedic Wisdom Practitioner Gold book 7">
-      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade7.jpg" alt="வாழ்வியல் — Vazhviyal — Art of Daily Living &amp; Civic Wisdom" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><img src="../../assets/covers/cover_grade7.jpg" alt="Vazhviyal — Art of Daily Living &amp; Civic Wisdom — வாழ்வியல்" loading="lazy"></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
-          <span>Book 7 • School</span>
-          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#B45309;border:1px solid #B45309;"></span>L4 Gold</span>
+          <span><span class="t-en">Book 7</span><span class="t-ta">நூல் 7</span></span>
+          <span style="display:inline-flex;align-items:center;gap:5px;"><span class="vwa-dot" style="background:#B45309;border:1px solid #B45309;"></span><span class="t-en">L4 Gold</span><span class="t-ta">நிலை 4</span></span>
         </div>
-        <div class="vwa-book-title-ta">வாழ்வியல்</div>
-        <div class="vwa-book-title-en">Vazhviyal — Art of Daily Living &amp; Civic Wisdom</div>
+        <div class="vwa-book-title"><span class="t-en">Vazhviyal</span><span class="t-ta">வாழ்வியல்</span></div>
+        <div class="vwa-book-sub"><span class="t-en">Art of Daily Living &amp; Civic Wisdom</span><span class="t-ta">Vazhviyal · Art of Daily Living &amp; Civic Wisdom</span></div>
         <div class="vwa-book-foot">
-          <span>7 Chapters • 49 Lessons</span>
-          <span class="vwa-open-arrow">View Book →</span>
+          <span><span class="t-en">7 Ch · 49 Lessons</span><span class="t-ta">7 இயல் · 49 பாடம்</span></span>
+          <span class="vwa-open-arrow"><span class="t-en">View →</span><span class="t-ta">திற →</span></span>
         </div>
       </div>
-    </a>
-            </div>
-            <div class="vwa-pager-bar">
-              <a class="vwa-btn vwa-btn-outline" href="../../levels/">← All 7 Levels</a>
-              <a class="vwa-section-link" href="../../levels/">All 7 Levels</a>
-              <a class="vwa-btn vwa-btn-primary" href="../../levels/level-2-disciple/">Level 2: Disciple →</a>
-            </div>
+    </a></div>
+            <div class="vwa-pager-bar"><a class="vwa-btn vwa-btn-outline" href="../../levels/">← <span class="t-en">All 7 Levels</span><span class="t-ta">அனைத்து 7 நிலைகள்</span></a><a class="vwa-section-link" href="../../levels/"><span class="t-en">All 7 Levels</span><span class="t-ta">அனைத்து 7 நிலைகள்</span></a><a class="vwa-btn vwa-btn-primary" href="../../levels/level-2-disciple/"><span class="t-en">Level 2</span><span class="t-ta">நிலை 2</span> →</a></div>
           </div>
         </section>
         
   </main>
-
+  
   <footer class="vwa-footer no-print">
     <div class="vwa-container">
       <div class="vwa-footer-grid">
         <div>
-          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-            <img src="../../assets/logo.png" alt="Guru Kula Desam" style="width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
+          <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
+            <img src="../../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-serif);font-size:1.15rem;color:#FFF;font-weight:600;">Vedic Wisdom Academy</div>
-              <div style="font-size:0.75rem;color:#A89F92;">by Guru Kula Desam • வேத ஞானக் கழகம்</div>
+              <div style="font-family:var(--font-display);font-size:1.02rem;color:#FFF;font-weight:700;"><span class="t-en">Vedic Wisdom Academy</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+              <div style="font-size:0.74rem;color:#94A3B8;"><span class="t-en">by Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
             </div>
           </div>
-          <p style="margin:0 0 14px;line-height:1.65;color:#B8B0A4;max-width:36ch;">
-            Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% free to browse; supported strictly by voluntary Guru-Dakshina.
+          <p style="margin:0 0 14px;line-height:1.62;color:#94A3B8;max-width:38ch;">
+            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. 100% open to browse; supported strictly by voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைத்தும் 100% இலவசம்; தன்னார்வக் குருதட்சணை மட்டுமே.</span>
           </p>
-          <p style="margin:0;font-size:0.79rem;color:#FDE68A;">
-            🇮🇳 Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.
+          <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
+            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span>
           </p>
         </div>
         <div>
-          <h4>7-Level Path (24.5 Yrs)</h4>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span></h4>
+          <ul><li><a href="../../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span></a></li>
+<li><a href="../../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span></a></li>
+<li><a href="../../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span></a></li>
+<li><a href="../../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span></a></li>
+<li><a href="../../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span></a></li>
+<li><a href="../../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span></a></li>
+<li><a href="../../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
+        </div>
+        <div>
+          <h4><span class="t-en">Academy</span><span class="t-ta">கழகம்</span></h4>
           <ul>
-            <li><a href="../../levels/level-1-seeker/">Level 1: Seeker (Brown • 6 Months)</a></li>
-<li><a href="../../levels/level-2-disciple/">Level 2: Disciple (Blue • 1 Year)</a></li>
-<li><a href="../../levels/level-3-apprentice/">Level 3: Apprentice (Green • 2 Years)</a></li>
-<li><a href="../../levels/level-4-practitioner/">Level 4: Practitioner (Gold • 3 Years)</a></li>
-<li><a href="../../levels/level-5-master/">Level 5: Master (Indigo • 4 Years)</a></li>
-<li><a href="../../levels/level-6-scholar/">Level 6: Scholar (Violet • 6 Years)</a></li>
-<li><a href="../../levels/level-7-fellow/">Level 7: Fellow (White • 8 Years)</a></li>
+            <li><a href="../../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
+            <li><a href="../../books/"><span class="t-en">31-Book Open Library</span><span class="t-ta">31 நூல் திறந்த நூலகம்</span></a></li>
+            <li><a href="../../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
+            <li><a href="../../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a></li>
+            <li><a href="../../reader/"><span class="t-en">Web Book Reader</span><span class="t-ta">வலை நூல் வாசிப்பகம்</span></a></li>
+            <li><a href="../../pdf/"><span class="t-en">Full-Book PDF Study Room</span><span class="t-ta">முழு நூல் PDF வாசிப்பகம்</span></a></li>
           </ul>
         </div>
         <div>
-          <h4>Academy</h4>
+          <h4><span class="t-en">Governance & Access</span><span class="t-ta">நெறிமுறை & சேர்க்கை</span></h4>
           <ul>
-            <li><a href="../../books/">31-Book Open Library</a></li>
-            <li><a href="../../study-plan/">Custom Study Plan Builder</a></li>
-            <li><a href="../../classroom/">Animated Classes &amp; Live Q&amp;A</a></li>
-            <li><a href="../../reader/">Web Book Reader</a></li>
-            <li><a href="../../pdf/">Full-Book PDF Study Room</a></li>
-            <li><a href="../../my-learning/">My Learning &amp; Assessments</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Community &amp; Dharma</h4>
-          <ul>
-            <li><a href="../../enroll/">Open Free Enrollment</a></li>
-            <li><a href="../../enroll/#guru-dakshina">Voluntary Guru-Dakshina</a></li>
-            <li><a href="../../about/">Mission &amp; Indian Authority</a></li>
+            <li><a href="../../enroll/"><span class="t-en">Open Free Enrollment</span><span class="t-ta">இலவச மாணவர் பதிவு</span></a></li>
+            <li><a href="../../enroll/#guru-dakshina"><span class="t-en">Voluntary Guru-Dakshina</span><span class="t-ta">தன்னார்வக் குருதட்சணை</span></a></li>
+            <li><a href="../../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span></a></li>
+            <li><a href="../../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
             <li><a href="https://www.gurukuladesam.com/" target="_blank" rel="noopener">gurukuladesam.com ↗</a></li>
-            <li><a href="https://www.youtube.com/@guru-kula-desam" target="_blank" rel="noopener">YouTube (@guru-kula-desam) ↗</a></li>
           </ul>
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span>© Vedic Wisdom Academy by Guru Kula Desam • Open Dharmic Education</span>
-        <span>4-Language Roadmap: Tamil (Live) • English • Telugu • Hindi</span>
+        <span><span class="t-en">© Vedic Wisdom Academy by Guru Kula Desam</span><span class="t-ta">© வேத ஞானக் கழகம் — குரு குல தேசம்</span></span>
+        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "../..";</script>
-  <script src="../../assets/js/editorial.js?v=4.0"></script>
+  <script src="../../assets/js/editorial.js?v=5.0"></script>
   
 </body>
 </html>
