@@ -1,0 +1,516 @@
+/* Vedic Wisdom Academy by Guru Kula Desam — Sanctuary Design System (v3.0)
+ * Harmonized with our Royal Violet + Warm Temple Crimson + 24K Gold v4 Classroom Standard
+ * 7-Level Maturation Colors: Brown -> Blue -> Green -> Gold -> Indigo -> Violet -> Pure White
+ */
+:root {
+  --vwa-bg: #0b0714;
+  --vwa-crimson: #e11d48;
+  --vwa-crimson-soft: rgba(225, 29, 72, 0.2);
+  --vwa-violet: #7c3aed;
+  --vwa-violet-soft: rgba(124, 58, 237, 0.22);
+  --vwa-gold: #f59e0b;
+  --vwa-gold-bright: #fde68a;
+  --vwa-card: rgba(22, 13, 38, 0.88);
+  --vwa-card-alt: rgba(36, 14, 34, 0.84);
+  --vwa-border: rgba(251, 191, 36, 0.22);
+  --vwa-border-soft: rgba(255, 255, 255, 0.11);
+}
+
+html, body.gkd-unified-page {
+  background-color: #0b0714 !important;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(124, 58, 237, 0.24) 0%, rgba(14, 8, 26, 0.94) 46%, #090511 100%),
+    radial-gradient(circle at 88% 92%, rgba(225, 29, 72, 0.16) 0%, rgba(9, 5, 17, 0) 54%) !important;
+}
+
+.gkd-u-nav {
+  background: rgba(14, 8, 26, 0.94) !important;
+  border-bottom: 1.5px solid rgba(244, 63, 94, 0.34) !important;
+}
+
+.gkd-u-hero.vwa-hero {
+  background: linear-gradient(135deg, rgba(36, 15, 58, 0.92) 0%, rgba(58, 14, 36, 0.88) 55%, rgba(20, 12, 34, 0.94) 100%) !important;
+  border: 1.5px solid rgba(251, 113, 133, 0.36) !important;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45), 0 0 36px rgba(124, 58, 237, 0.16);
+  padding: 24px 26px !important;
+}
+
+.vwa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffe4e6;
+  background: rgba(225, 29, 72, 0.24);
+  border: 1px solid rgba(251, 113, 133, 0.52);
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.vwa-hero-sub {
+  color: #fde68a !important;
+  font-weight: 700;
+  font-size: 0.95rem !important;
+  margin-bottom: 6px !important;
+}
+
+.vwa-hero-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.vwa-btn-primary {
+  background: linear-gradient(135deg, #be123c 0%, #e11d48 52%, #f59e0b 100%);
+  color: #fffdf7 !important;
+  border: 1px solid #fde68a;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.86rem;
+  cursor: pointer;
+  font-family: inherit;
+  box-shadow: 0 6px 20px rgba(225, 29, 72, 0.35);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.vwa-btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(225, 29, 72, 0.5); }
+
+.vwa-btn-ghost {
+  background: rgba(124, 58, 237, 0.2);
+  color: #ede9fe !important;
+  border: 1px solid rgba(167, 139, 250, 0.52);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.16s ease;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.vwa-btn-ghost:hover { background: rgba(124, 58, 237, 0.34); border-color: #c4b5fd; }
+
+.vwa-btn-gold {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fde68a !important;
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.83rem;
+  cursor: pointer;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none !important;
+}
+.vwa-btn-gold:hover { background: rgba(245, 158, 11, 0.3); }
+
+/* Active Tabs Harmonized */
+.gkd-u-tab.active {
+  background: linear-gradient(135deg, rgba(190, 18, 60, 0.42), rgba(124, 58, 237, 0.34)) !important;
+  border-color: #fb7185 !important;
+  color: #fffdf7 !important;
+}
+
+/* Open Access + Indian Authority Strip */
+.vwa-pledge-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.vwa-pledge-item {
+  background: var(--vwa-card);
+  border: 1px solid var(--vwa-border-soft);
+  border-left: 4px solid var(--vwa-gold);
+  border-radius: 14px;
+  padding: 13px 16px;
+  font-size: 0.84rem;
+}
+.vwa-pledge-item strong { color: var(--vwa-gold-bright); display: block; margin-bottom: 3px; font-size: 0.88rem; }
+.vwa-pledge-item p { margin: 0; color: #cbd5e1; line-height: 1.5; }
+
+/* 3 Core Certification Cards */
+.vwa-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 22px 0 12px;
+}
+.vwa-section-head h2 {
+  margin: 0;
+  font-size: 1.24rem;
+  color: #fff;
+}
+.vwa-section-head span {
+  font-size: 0.82rem;
+  color: #fda4af;
+  font-weight: 700;
+}
+
+.vwa-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.vwa-cert-card {
+  background: linear-gradient(155deg, rgba(28, 15, 48, 0.92), rgba(42, 13, 30, 0.86));
+  border: 1.5px solid rgba(167, 139, 250, 0.34);
+  border-radius: 18px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.vwa-cert-card h3 { margin: 4px 0 4px; color: #fff; font-size: 1.08rem; }
+.vwa-cert-meta { font-size: 0.78rem; font-weight: 800; color: #fde68a; letter-spacing: 0.04em; }
+.vwa-cert-ta { font-size: 0.84rem; color: #c4b5fd; font-weight: 700; }
+.vwa-cert-card p { margin: 0; font-size: 0.86rem; color: #e2e8f0; line-height: 1.55; }
+
+/* 7-Level 24.5-Year Frequency Ladder (Brown -> Blue -> Green -> Gold -> Indigo -> Violet -> White) */
+.vwa-ladder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(158px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.vwa-level-tile {
+  position: relative;
+  border-radius: 16px;
+  padding: 14px 13px;
+  background: rgba(18, 11, 32, 0.9);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+  text-align: left;
+  font-family: inherit;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.vwa-level-tile:hover { transform: translateY(-2px); }
+.vwa-level-tile.active {
+  box-shadow: 0 0 0 2px #fde68a, 0 12px 28px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+.vwa-belt-bar {
+  height: 7px;
+  width: 100%;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+.vwa-level-num {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.vwa-level-rank {
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.vwa-level-dur {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fde68a;
+}
+.vwa-level-col {
+  font-size: 0.73rem;
+  opacity: 0.88;
+}
+
+/* Selected Level Inspector Panel */
+.vwa-level-detail {
+  background: linear-gradient(145deg, rgba(24, 14, 42, 0.94), rgba(38, 12, 28, 0.9));
+  border: 1.5px solid rgba(251, 191, 36, 0.35);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+.vwa-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 14px;
+}
+@media (max-width: 780px) {
+  .vwa-detail-grid { grid-template-columns: 1fr; }
+}
+.vwa-book-list-box {
+  background: rgba(11, 7, 20, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.vwa-book-list-box h4 {
+  margin: 0 0 10px;
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.vwa-book-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  margin-bottom: 7px;
+  font-size: 0.84rem;
+}
+.vwa-book-row:last-child { margin-bottom: 0; }
+.vwa-mini-btns { display: flex; gap: 6px; flex-shrink: 0; }
+.vwa-mini-btn {
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(251, 191, 36, 0.38);
+  background: rgba(251, 191, 36, 0.12);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.vwa-mini-btn:hover { background: rgba(251, 191, 36, 0.25); }
+
+/* Sample Animated Classroom Showcase */
+.vwa-video-showcase {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 18px;
+  background: var(--vwa-card);
+  border: 1.5px solid rgba(251, 113, 133, 0.34);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+@media (max-width: 860px) {
+  .vwa-video-showcase { grid-template-columns: 1fr; }
+}
+.vwa-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  border: 1.5px solid rgba(251, 191, 36, 0.45);
+  background: #090511;
+  overflow: hidden;
+}
+.vwa-video-frame iframe { width: 100%; height: 100%; border: 0; }
+.vwa-video-poster {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #090511;
+  cursor: pointer;
+  display: block;
+  overflow: hidden;
+}
+.vwa-video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+.vwa-video-poster:hover img { transform: scale(1.03); filter: brightness(1.08); }
+.vwa-video-poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 7, 20, 0.24) 0%, rgba(11, 7, 20, 0.14) 45%, rgba(11, 7, 20, 0.56) 100%);
+  pointer-events: none;
+}
+.vwa-play-pill {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(190, 18, 60, 0.94), rgba(124, 58, 237, 0.92));
+  border: 2px solid #fde68a;
+  color: #fffdf7;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 800;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 24px rgba(245, 158, 11, 0.38);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.vwa-video-poster:hover .vwa-play-pill {
+  transform: translate(-50%, -50%) scale(1.05);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.7), 0 0 32px rgba(251, 191, 36, 0.55);
+}
+.vwa-video-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(14, 8, 26, 0.92);
+  border: 1px solid rgba(251, 191, 36, 0.58);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.vwa-modes-list { display: flex; flex-direction: column; gap: 10px; }
+.vwa-mode-pill {
+  background: rgba(124, 58, 237, 0.14);
+  border: 1px solid rgba(167, 139, 250, 0.34);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 0.84rem;
+}
+.vwa-mode-pill b { color: #fde68a; display: block; margin-bottom: 2px; }
+
+/* Custom Study Plan Builder (Core + Electives) */
+.vwa-planner-wrap {
+  background: var(--vwa-card);
+  border: 1.5px solid rgba(167, 139, 250, 0.36);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+.vwa-elective-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.vwa-elective-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  font-size: 0.84rem;
+  transition: all 0.15s ease;
+}
+.vwa-elective-check.checked {
+  background: rgba(124, 58, 237, 0.22);
+  border-color: #a78bfa;
+}
+.vwa-elective-check.mandatory {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(251, 191, 36, 0.5);
+  cursor: default;
+}
+.vwa-elective-check input { margin-top: 3px; accent-color: #e11d48; transform: scale(1.15); }
+.vwa-tag-core {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #16140d;
+  background: #fde68a;
+  padding: 1px 7px;
+  border-radius: 999px;
+  margin-left: 5px;
+}
+.vwa-tag-elec {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #ede9fe;
+  background: rgba(124, 58, 237, 0.45);
+  padding: 1px 7px;
+  border-radius: 999px;
+  margin-left: 5px;
+}
+
+/* Voluntary Guru-Dakshina & Free Enrollment */
+.vwa-dakshina-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 18px;
+}
+@media (max-width: 820px) {
+  .vwa-dakshina-grid { grid-template-columns: 1fr; }
+}
+.vwa-form-card {
+  background: var(--vwa-card);
+  border: 1.5px solid rgba(251, 113, 133, 0.35);
+  border-radius: 18px;
+  padding: 20px 22px;
+}
+.vwa-field { margin-bottom: 12px; }
+.vwa-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fde68a;
+  margin-bottom: 5px;
+}
+.vwa-field input, .vwa-field select, .vwa-field textarea {
+  width: 100%;
+  background: rgba(9, 5, 18, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 9px 12px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.86rem;
+}
+.vwa-dakshina-box {
+  background: linear-gradient(155deg, rgba(46, 16, 56, 0.92), rgba(52, 16, 26, 0.9));
+  border: 1.5px solid rgba(251, 191, 36, 0.48);
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.vwa-authority-box {
+  background: rgba(11, 7, 20, 0.72);
+  border: 1px dashed rgba(251, 191, 36, 0.45);
+  border-radius: 12px;
+  padding: 13px 15px;
+  font-size: 0.83rem;
+  color: #e2e8f0;
+}
+.vwa-toast {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  color: #d1fae5;
+  font-size: 0.84rem;
+  font-weight: 700;
+}

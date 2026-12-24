@@ -2492,6 +2492,21 @@
       const scrollId = (modeParam === "chapter" && params.get("lesson") != null) ? `wbLessonCard-${lesIdx}` : null;
       openBookInReader(params.get("book"), chIdx, lesIdx, modeParam, scrollId);
     }
+    // Expose clean bridge API for Vedic Wisdom Academy v3 companion module
+    window.GKD_PORTAL_API = {
+      switchMainTab,
+      openBookInReader,
+      openPdfViewer,
+      openChapterQuiz,
+      getCatalog: () => CATALOG,
+      getActiveStudent: () => getActiveStudent(),
+      loadLmsState: () => loadLmsState(),
+      saveLmsState: (s) => saveLmsState(s),
+      mutateActiveStudent: (fn) => mutateActiveStudent(fn),
+      renderActiveStudentStrip: () => renderActiveStudentStrip(),
+      renderProgressPane: () => renderProgressPane(),
+    };
+    window.dispatchEvent(new CustomEvent("gkd:portal-ready", { detail: { catalog: CATALOG } }));
   }
 
   document.addEventListener("DOMContentLoaded", init);
