@@ -61,6 +61,50 @@ body.vwa-site {
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 
+:is(.vwa-btn, .vwa-level-card, .vwa-book-card, .vwa-video-poster, .vwa-menu-btn, .vwa-pill, .vwa-crest-pill, .vwa-lesson-link):focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 3px;
+}
+
+.vwa-invocation {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 14px;
+  margin-bottom: 18px;
+}
+.vwa-invocation strong {
+  color: var(--crimson);
+  font-family: "Noto Serif Tamil", var(--font-serif);
+  font-weight: 700;
+}
+
+.vwa-finder-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: 42px;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-finder-result {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border-radius: var(--radius);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 /* Container & Vertical Rhythm */
 .vwa-container {
   width: 100%;
@@ -422,8 +466,20 @@ a { color: inherit; }
 }
 .vwa-cover-trio img {
   width: 100%;
-  aspect-ratio: 3 / 4.2;
+  aspect-ratio: 3 / 4.1;
   object-fit: cover;
+  object-position: center 22%;
+  transform: scale(1.09);
+}
+.vwa-cover-trio figcaption {
+  position: relative;
+  z-index: 2;
+  background: rgba(25, 22, 19, 0.84);
+  color: #FAF8F4;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  text-align: center;
 }
 
 /* ==========================================================================
@@ -665,9 +721,11 @@ a { color: inherit; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
+  transform: scale(1.09);
   transition: transform 0.35s ease;
 }
-.vwa-book-card:hover .vwa-book-cover-wrap img { transform: scale(1.03); }
+.vwa-book-card:hover .vwa-book-cover-wrap img { transform: scale(1.13); }
 
 /* Oxford / Penguin Clothbound Monograph Plate (for Books 13–28) */
 .vwa-monograph-plate {
@@ -774,7 +832,9 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 0.78rem;
+  gap: 8px;
+  flex-wrap: nowrap;
+  font-size: 0.77rem;
   color: var(--ink-muted);
   border-top: 1px solid var(--bg-soft);
 }
@@ -813,6 +873,8 @@ a { color: inherit; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
+  transform: scale(1.09);
 }
 .vwa-action-card {
   background: var(--surface);
@@ -1223,15 +1285,17 @@ a { color: inherit; }
 
 /* ==========================================================================
    LIGHT EDITORIAL OVERRIDES FOR WORKSPACE PAGES (/reader/, /pdf/, /my-learning/)
+   Ensures WCAG AA (>= 4.5:1) legibility across all Reader, PDF, Quiz & Progress cards
    ========================================================================== */
 body.vwa-workspace {
+  --vwa-reader-scale: 1;
   background: var(--bg) !important;
   color: var(--ink) !important;
 }
 body.vwa-workspace .gkd-u-wrap {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: 28px 28px 64px;
+  padding: 24px 28px 64px;
 }
 body.vwa-workspace .gkd-card-block,
 body.vwa-workspace .gkd-wb-toc,
@@ -1240,20 +1304,113 @@ body.vwa-workspace .gkd-wb-chapter-hero,
 body.vwa-workspace .gkd-wb-endcap,
 body.vwa-workspace .gkd-wb-topbar,
 body.vwa-workspace .gkd-wb-breadcrumb,
+body.vwa-workspace .gkd-wb-nav-strip,
+body.vwa-workspace .gkd-reader-bar,
 body.vwa-workspace .gkd-pdf-shell,
+body.vwa-workspace .gkd-pdf-toolbar,
 body.vwa-workspace .gkd-pdf-notes-panel,
 body.vwa-workspace .gkd-student-strip,
-body.vwa-workspace .gkd-dash-card {
+body.vwa-workspace .gkd-dash-card,
+body.vwa-workspace .gkd-quiz-shell,
+body.vwa-workspace .gkd-quiz-head,
+body.vwa-workspace .gkd-mcq-card,
+body.vwa-workspace .gkd-reflect-card,
+body.vwa-workspace .gkd-kpi-card,
+body.vwa-workspace .gkd-roster-card,
+body.vwa-workspace .gkd-mastery-card,
+body.vwa-workspace .gkd-report-card,
+body.vwa-workspace .gkd-bm-chip {
   background: var(--surface) !important;
   border-color: var(--border) !important;
   color: var(--ink) !important;
   box-shadow: var(--shadow-xs);
 }
+body.vwa-workspace .gkd-wb-progress-pill,
+body.vwa-workspace .gkd-book-badge,
+body.vwa-workspace .gkd-seg-group {
+  background: var(--bg-soft) !important;
+  color: var(--ink) !important;
+  border-color: var(--border-strong) !important;
+}
+body.vwa-workspace .gkd-student-id-tag,
+body.vwa-workspace .gkd-status-pill {
+  background: #ECFDF5 !important;
+  color: #065F46 !important;
+  border: 1px solid #A7F3D0 !important;
+}
+body.vwa-workspace .gkd-seg-btn {
+  color: var(--ink-2) !important;
+  background: transparent !important;
+}
+body.vwa-workspace .gkd-seg-btn.active {
+  background: var(--crimson) !important;
+  color: #FFFFFF !important;
+}
+body.vwa-workspace .gkd-wb-lesson-article {
+  font-size: calc(1rem * var(--vwa-reader-scale));
+  line-height: 1.74;
+}
 body.vwa-workspace .gkd-wb-lesson-article h3,
 body.vwa-workspace .gkd-wb-chapter-hero h2,
+body.vwa-workspace .gkd-wb-toc-head h3,
+body.vwa-workspace .gkd-lesson-head h2,
+body.vwa-workspace .gkd-quiz-section-title h3,
 body.vwa-workspace .gkd-card-block h4,
-body.vwa-workspace .gkd-wb-toc-ch-title {
+body.vwa-workspace .gkd-wb-toc-ch-title,
+body.vwa-workspace .gkd-quiz-head h2,
+body.vwa-workspace .gkd-quiz-head h3,
+body.vwa-workspace .gkd-quiz-sec-title,
+body.vwa-workspace .gkd-mcq-q,
+body.vwa-workspace .gkd-kpi-val,
+body.vwa-workspace .gkd-roster-name {
   color: var(--ink) !important;
+}
+body.vwa-workspace .gkd-quiz-section-title,
+body.vwa-workspace .gkd-quiz-sec-title {
+  border-color: var(--border-strong) !important;
+}
+body.vwa-workspace .gkd-mcq-stem,
+body.vwa-workspace .gkd-mcq-quote {
+  background: #FFFBEB !important;
+  color: var(--ink) !important;
+  border-left: 3px solid #D97706 !important;
+}
+/* Override dark-theme pastel inline colors cleanly for WCAG AA contrast on ivory/white */
+body.vwa-workspace [style*="color:#fff"],
+body.vwa-workspace [style*="color:#ffffff"],
+body.vwa-workspace [style*="color: #fff"] {
+  color: var(--ink) !important;
+}
+body.vwa-workspace [style*="color:#e2e8f0"],
+body.vwa-workspace [style*="color:#cbd5e1"],
+body.vwa-workspace [style*="color:#f1f5f9"] {
+  color: var(--ink-2) !important;
+}
+body.vwa-workspace [style*="color:#94a3b8"] {
+  color: var(--ink-muted) !important;
+}
+body.vwa-workspace [style*="color:#fde68a"],
+body.vwa-workspace [style*="color:#fbbf24"] {
+  color: #92400E !important;
+}
+body.vwa-workspace [style*="color:#5eead4"],
+body.vwa-workspace [style*="color:#99f6e4"],
+body.vwa-workspace [style*="color:#2dd4bf"] {
+  color: #0F766E !important;
+}
+body.vwa-workspace [style*="color:#c7d2fe"],
+body.vwa-workspace [style*="color:#a5b4fc"],
+body.vwa-workspace [style*="color:#818cf8"] {
+  color: #3730A3 !important;
+}
+/* Preserve white ink on filled primary/indigo/active buttons */
+body.vwa-workspace .gkd-btn-primary,
+body.vwa-workspace .gkd-btn-primary *,
+body.vwa-workspace .gkd-btn-indigo,
+body.vwa-workspace .gkd-btn-indigo *,
+body.vwa-workspace .gkd-u-tab.active,
+body.vwa-workspace .vwa-btn-primary {
+  color: #FFFFFF !important;
 }
 body.vwa-workspace .gkd-wb-toc-item,
 body.vwa-workspace .gkd-wb-toc-subbtn,
@@ -1261,10 +1418,18 @@ body.vwa-workspace .gkd-wb-lesson-pill,
 body.vwa-workspace .gkd-select,
 body.vwa-workspace .gkd-input,
 body.vwa-workspace .gkd-textarea,
-body.vwa-workspace .gkd-btn {
+body.vwa-workspace .gkd-btn,
+body.vwa-workspace .gkd-mcq-opt {
   background: var(--bg) !important;
   color: var(--ink) !important;
   border-color: var(--border-strong) !important;
+}
+body.vwa-workspace .gkd-wb-toc-item.active,
+body.vwa-workspace .gkd-wb-toc-subbtn.active,
+body.vwa-workspace .gkd-wb-lesson-pill.active {
+  background: var(--crimson-soft) !important;
+  border-color: var(--crimson) !important;
+  color: var(--crimson) !important;
 }
 body.vwa-workspace .gkd-btn-primary {
   background: var(--crimson) !important;
@@ -1273,8 +1438,8 @@ body.vwa-workspace .gkd-btn-primary {
 }
 body.vwa-workspace .gkd-btn-gold {
   background: #FEF3C7 !important;
-  color: #92400E !important;
-  border-color: #F59E0B !important;
+  color: #78350F !important;
+  border-color: #D97706 !important;
 }
 body.vwa-workspace .gkd-btn-indigo {
   background: var(--indigo) !important;
@@ -1283,7 +1448,7 @@ body.vwa-workspace .gkd-btn-indigo {
 }
 body.vwa-workspace .gkd-verse-box {
   background: #FFFBEB !important;
-  border-color: #F59E0B !important;
+  border-color: #D97706 !important;
   color: var(--ink) !important;
 }
 body.vwa-workspace .gkd-verse-ta { color: #78350F !important; }
@@ -1309,6 +1474,35 @@ body.vwa-workspace .gkd-u-tab.active {
   background: var(--crimson) !important;
   color: #FFFFFF !important;
   border-color: var(--crimson) !important;
+}
+body.vwa-workspace .gkd-parent-dialogue {
+  margin-top: 10px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #F5F3FF;
+  border-left: 3px solid #6D28D9;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+/* Zen Focus Mode for Distraction-Free Reading */
+body.vwa-zen .vwa-header,
+body.vwa-zen .vwa-footer,
+body.vwa-zen .vwa-workspace-head,
+body.vwa-zen #activeStudentStrip,
+body.vwa-zen .gkd-reader-bar,
+body.vwa-zen .gkd-wb-toc {
+  display: none !important;
+}
+body.vwa-zen .gkd-wb-layout {
+  grid-template-columns: 1fr !important;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.vwa-reader-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 
 /* ==========================================================================
@@ -1341,5 +1535,56 @@ body.vwa-workspace .gkd-u-tab.active {
   .vwa-levels-strip { grid-template-columns: 1fr; }
   .vwa-footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .vwa-cover-trio { gap: 10px; }
+  .vwa-cover-trio a:nth-child(2), .vwa-cover-trio a:nth-child(2):hover { transform: none; }
   .vwa-search { width: 100%; min-width: 0; }
+}
+
+.vwa-filter-select {
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+.vwa-adhikara-note {
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: #FFFBEB;
+  border: 1px solid #F59E0B;
+  color: #92400E;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.vwa-empty-state {
+  text-align: center;
+  padding: 52px 24px;
+  background: var(--surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--ink-2);
+}
+.vwa-tag-stretch {
+  background: #FFF1F2;
+  color: #9F1239;
+}
+
+@media print {
+  .no-print, .vwa-header, .vwa-footer, .vwa-btn, .vwa-hero-cta, .vwa-pager-bar, .vwa-filter-bar {
+    display: none !important;
+  }
+  body.vwa-site {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+  .vwa-card, .vwa-plan-item {
+    box-shadow: none !important;
+    border-color: #CCCCCC !important;
+    break-inside: avoid;
+  }
+  .vwa-section, .vwa-section-sm { padding: 14px 0 !important; }
 }

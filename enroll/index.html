@@ -62,15 +62,16 @@
               <div class="vwa-container">
                 <div class="vwa-two-col">
                   <div class="vwa-card">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">100% Free • No Credit Card</div>
-                    <h2 class="vwa-h3" style="font-size:1.45rem;margin-bottom:18px;">Student / Family Enrollment</h2>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">100% Free • No Credit Card • Add Multiple Siblings</div>
+                    <h2 class="vwa-h3" style="font-size:1.45rem;margin-bottom:10px;">Student / Family Enrollment</h2>
+                    <p style="margin:0 0 18px;font-size:0.87rem;color:var(--ink-muted);">Creates an instant local learner profile on this device (add each child separately) and gives you a 1-click Live Q&amp;A circle email request.</p>
                     <form id="vwaFreeEnrollForm">
                       <div class="vwa-field">
                         <label for="vwaEnrName">Student Name (மாணவர் பெயர்)</label>
                         <input id="vwaEnrName" type="text" required placeholder="e.g., Ananya Krishnan / ஆரவ்">
                       </div>
                       <div class="vwa-field">
-                        <label for="vwaEnrEmail">Parent / Learner Email (optional, for Live Q&amp;A invites)</label>
+                        <label for="vwaEnrEmail">Parent / Learner Email (optional, included in Q&amp;A invite request)</label>
                         <input id="vwaEnrEmail" type="email" placeholder="family@example.com">
                       </div>
                       <div class="vwa-field">
@@ -86,8 +87,8 @@
                       <div class="vwa-field">
                         <label for="vwaEnrLang">Preferred Language Track</label>
                         <select id="vwaEnrLang">
-                          <option value="Tamil">Tamil (தமிழ் — Live Now)</option>
-                          <option value="English">English (Global Portal Live / Lectures Next)</option>
+                          <option value="Tamil">Tamil (தமிழ் — All 31 Books Live Today)</option>
+                          <option value="English">English (Bilingual Titles Live / Full Lectures Next)</option>
                           <option value="Telugu">Telugu (4-Language Roadmap)</option>
                           <option value="Hindi">Hindi (4-Language Roadmap)</option>
                         </select>
@@ -95,23 +96,23 @@
                       <div class="vwa-field">
                         <label for="vwaEnrTz">Weekly Live Q&amp;A Timezone</label>
                         <select id="vwaEnrTz">
-                          <option value="Americas">Americas (USA / Canada — EST / CST / PST)</option>
-                          <option value="Europe-UK">UK &amp; Europe (GMT / CET)</option>
-                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (IST / GST)</option>
-                          <option value="Asia-Pacific">Singapore, Malaysia, Australia &amp; NZ</option>
+                          <option value="Americas">Americas (USA / Canada — Sat/Sun Morning EST/PST)</option>
+                          <option value="Europe-UK">UK &amp; Europe (Sat/Sun GMT/CET)</option>
+                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (Evening IST/GST)</option>
+                          <option value="Asia-Pacific">Singapore, Malaysia, Australia &amp; NZ (Weekend SGT/AEST)</option>
                         </select>
                       </div>
                       <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Complete Free Enrollment</button>
                     </form>
-                    <div id="vwaEnrollResult"></div>
+                    <div id="vwaEnrollResult" aria-live="polite"></div>
                   </div>
 
                   <div style="display:flex;flex-direction:column;gap:22px;">
                     <div class="vwa-card" id="guru-dakshina" style="background:#FFFDF8;border-color:#F2DFB6;">
                       <div class="vwa-eyebrow" style="margin-bottom:6px;">Gurukulam Dharma • 100% Optional</div>
                       <h2 class="vwa-h3" style="font-size:1.45rem;">Voluntary Guru-Dakshina (குருதட்சணை)</h2>
-                      <p style="color:var(--ink-2);line-height:1.7;margin:10px 0;">All 31 books (Web &amp; PDF), pre-recorded animated sessions, assessments, and course materials are 100% free to browse and study—with zero upfront payment gates. Enrollment is open to every sincere seeker worldwide. Course support is strictly voluntary Guru-Dakshina (optional donation), offered freely out of gratitude.</p>
-                      <p style="color:var(--crimson);font-size:0.9rem;line-height:1.65;margin:10px 0 16px;">அனைத்து 31 நூல்கள் (வலை &amp; PDF), பதிவு செய்யப்பட்ட வகுப்புகள் மற்றும் மதிப்பீடுகள் அனைவருக்கும் 100% இலவசமாகத் திறந்துள்ளன. முன் கட்டணம் ஏதுமில்லை; குருதட்சணை (நன்கொடை) முழுமையாகத் தன்னார்வமானது.</p>
+                      <p style="color:var(--ink-2);line-height:1.7;margin:10px 0;">All 31 books (Web &amp; PDF), pre-recorded animated sessions, assessments, and course materials are 100% free to browse and study—with zero upfront payment gates. Enrollment is open to every sincere seeker worldwide. Course support is strictly voluntary Guru-Dakshina—offered freely out of gratitude (kritajnata), never mandatory.</p>
+                      <p style="color:var(--crimson);font-size:0.9rem;line-height:1.65;margin:10px 0 16px;">அனைத்து 31 நூல்கள் (வலை &amp; PDF), பதிவு செய்யப்பட்ட வகுப்புகள் மற்றும் மதிப்பீடுகள் அனைவருக்கும் 100% இலவசமாகத் திறந்துள்ளன. முன் கட்டணம் ஏதுமில்லை; குருதட்சணை (குரு–கல்வி நன்றிக்கடன்) முழுமையாகத் தன்னார்வமானது.</p>
                       <ul style="margin:0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.7;">
                         <li>Keeps all 31+ Web &amp; PDF books free worldwide across Tamil, English, Telugu &amp; Hindi</li>
                         <li>Supports animated classroom production &amp; Weekly Live Q&amp;A circles</li>

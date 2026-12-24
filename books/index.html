@@ -60,18 +60,25 @@
         <section class="vwa-section-sm">
           <div class="vwa-container">
             <div class="vwa-filter-bar">
-              <div class="vwa-pills">
-                <button type="button" class="vwa-pill active" data-book-filter="all">All Books (31)</button>
+              <div class="vwa-pills" role="group" aria-label="Filter by Certification Tier">
+                <button type="button" class="vwa-pill active" data-book-filter="all">All 31 Books</button>
                 <button type="button" class="vwa-pill" data-book-filter="foundation">Foundation (L1–2)</button>
                 <button type="button" class="vwa-pill" data-book-filter="advanced">Advanced (L3–4)</button>
                 <button type="button" class="vwa-pill" data-book-filter="mastery">Mastery (L5–7)</button>
-                <button type="button" class="vwa-pill" data-book-filter="Pre-School">Early (3)</button>
-                <button type="button" class="vwa-pill" data-book-filter="School">Grades 1–12 (12)</button>
-                <button type="button" class="vwa-pill" data-book-filter="UG">Classical UG (6)</button>
-                <button type="button" class="vwa-pill" data-book-filter="PG">Acharya PG (6)</button>
-                <button type="button" class="vwa-pill" data-book-filter="PhD">Doctoral PhD (4)</button>
               </div>
-              <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title, scripture, or level...">
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Level 1 to 7">
+                  <option value="all">All Levels (L1–L7)</option>
+                  <option value="level-1">Level 1: Seeker (Brown)</option>
+                  <option value="level-2">Level 2: Disciple (Blue)</option>
+                  <option value="level-3">Level 3: Apprentice (Green)</option>
+                  <option value="level-4">Level 4: Practitioner (Gold)</option>
+                  <option value="level-5">Level 5: Master (Indigo)</option>
+                  <option value="level-6">Level 6: Scholar (Violet)</option>
+                  <option value="level-7">Level 7: Fellow (White)</option>
+                </select>
+                <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title, scripture, or topic...">
+              </div>
             </div>
             <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:20px;">Showing 31 of 31 books</div>
             <div id="vwaCatalogGrid" class="vwa-book-grid">
@@ -652,6 +659,11 @@
         </div>
       </div>
     </a>
+            </div>
+            <div id="vwaCatalogEmpty" class="vwa-empty-state" style="display:none;margin-top:16px;">
+              <h3 class="vwa-h3" style="margin-bottom:6px;">No matching books found</h3>
+              <p style="margin:0 0 16px;">Try clearing your search term or switching back to All Levels.</p>
+              <button type="button" id="vwaCatalogResetBtn" class="vwa-btn vwa-btn-primary vwa-btn-sm">Reset All Filters</button>
             </div>
           </div>
         </section>

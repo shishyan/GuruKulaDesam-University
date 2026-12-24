@@ -59,6 +59,22 @@
         </section>
         <section class="vwa-section">
           <div class="vwa-container">
+            <div class="vwa-finder-box" id="vwaLevelFinder">
+              <div id="placement-finder" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;">
+                <div>
+                  <div class="vwa-eyebrow" style="margin-bottom:4px;">Quick Placement Finder</div>
+                  <h2 class="vwa-h3" style="margin:0;">Which Level Fits Your Child or Family?</h2>
+                </div>
+                <div class="vwa-pills">
+                  <button type="button" class="vwa-pill active" data-age-pick="5-8">Ages 5–8</button>
+                  <button type="button" class="vwa-pill" data-age-pick="9-12">Ages 9–12</button>
+                  <button type="button" class="vwa-pill" data-age-pick="13-17">Ages 13–17</button>
+                  <button type="button" class="vwa-pill" data-age-pick="adult">Adults &amp; Parents</button>
+                </div>
+              </div>
+              <div id="vwaFinderOut" class="vwa-finder-result" aria-live="polite"></div>
+            </div>
+
             <div style="margin-bottom:52px;">
               <div style="margin-bottom:20px;">
                 <div class="vwa-eyebrow" style="margin-bottom:6px;">1.5 Years (Level 1: 6 Months + Level 2: 1 Year)</div>
@@ -72,13 +88,14 @@
                       Level 1 • Brown
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">6 Months</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">6 மாதங்கள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 5–10 (or any beginner)</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">1.5–2 hrs / week</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Seeker <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான ஆர்வலர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Rooted humility, grounding daily habits, gratitude, and quietening everyday distractions.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> பண்பியல், அன்பியல், எழுத்தியல், எண்ணியல் • +4 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> பண்பியல் (Panbiyal), அன்பியல் (Anbiyal), எழுத்தியல் (Ezhuthiyal), எண்ணியல் (Enniyal) • <strong style="color:var(--ink);">Path:</strong> Daily Virtues &amp; Foundation
                     </div>
                   </div>
                   <div>
@@ -91,13 +108,14 @@
                       Level 2 • Blue
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">1 Year</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">1 ஆண்டு</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 8–12</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">2 hrs / week</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Disciple <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான மாணவர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Understanding natural tendencies, personal accountability (Karma), and attentive listening.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> குணவியல், கன்மவியல் • +4 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> குணவியல் (Gunaviyal), கன்மவியல் (Kanmaviyal) • <strong style="color:var(--ink);">Path:</strong> Karma &amp; Mindful Living
                     </div>
                   </div>
                   <div>
@@ -117,13 +135,14 @@
                       Level 3 • Green
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">2 Years</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">2 ஆண்டுகள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 11–15</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">2.5 hrs / week</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Apprentice <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞானப் பயிற்சியாளர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Living Sanatana Dharma, cosmic interconnectedness, Guru Bhakti, Pathi Bhakti, and sacred chants.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> தன்மவியல், அண்டவியல், பக்தியியல் • +4 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> தன்மவியல் (Thanmaviyal), அண்டவியல் (Andaviyal), பக்தியியல் (Bhakthiyiyal) • <strong style="color:var(--ink);">Path:</strong> Bhakti &amp; Sanatana Dharma
                     </div>
                   </div>
                   <div>
@@ -136,13 +155,14 @@
                       Level 4 • Gold
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">3 Years</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">3 ஆண்டுகள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 14–18+</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">3 hrs / week</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Practitioner <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான சாதகர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Applying civic wisdom, ethical wealth, emotional mastery, and clear discernment in daily life.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> வாழ்வியல், பொருளியல், இன்பவியல், மெய்யியல் • +4 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> வாழ்வியல் (Vazhviyal), பொருளியல் (Poruliyal), இன்பவியல் (Inbaviyal), மெய்யியல் (Meiyiyal) • <strong style="color:var(--ink);">Path:</strong> Illara Dharma &amp; Discernment
                     </div>
                   </div>
                   <div>
@@ -162,13 +182,14 @@
                       Level 5 • Indigo
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">4 Years</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">4 ஆண்டுகள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Ages 17+ / Young Adults</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">3.5–4 hrs / week</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Master <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான ஆசாரியர்</span></h3>
+                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Master <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான ஆசாரிய மாணவர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Principal Upanishads, Patanjali Iyamam &amp; Niyamam, Six Darshana Sutras, and guiding junior seekers.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> ஞானவியல், யோகவியல், சூத்திரவியல் • +4 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (3 Books):</strong> ஞானவியல் (Gnanaviyal), யோகவியல் (Yogaviyal), சூத்திரவியல் (Sutraviyal) • <strong style="color:var(--ink);">Path:</strong> Yoga (Iyamam–Niyamam) &amp; Upanishads
                     </div>
                   </div>
                   <div>
@@ -181,13 +202,14 @@
                       Level 6 • Violet
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">6 Years</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">6 ஆண்டுகள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Adults &amp; Senior Seekers</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">4–5 hrs / week</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Scholar <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான அறிஞர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> இராமாயணவியல், பாரதவியல், சாத்திரவியல், வேதமந்திரவியல் • +5 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (4 Books):</strong> இராமாயணவியல் (Ramayanaviyal), பாரதவியல் (Bharataviyal), சாத்திரவியல் (Shastraviyal), வேதமந்திரவியல் (Veda-Mantraviyal) • <strong style="color:var(--ink);">Path:</strong> Itihasa, Veda &amp; Shastra Study
                     </div>
                   </div>
                   <div>
@@ -200,19 +222,49 @@
                       Level 7 • White
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">8 Years</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">8 ஆண்டுகள்</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">Lifelong Scholars &amp; Mentors</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">5+ hrs / week (Self-Paced)</span>
                   </div>
                   <div>
-                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Fellow <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான மகா ஞானி</span></h3>
+                    <h3 class="vwa-h3" style="margin-bottom:4px;">Vedic Wisdom Fellow <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— வேத ஞான வித்வான் / சாத்திர சாதகர்</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">Highest lifelong fellowship: Comparative Prasthana Traya Bhashyas, living Indian Matham &amp; Aadheenam traditions, Vada-Shastra, Palm-Leaf Manuscriptology, and selfless teaching.</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> பாடியவியல், மடாலய-மரபியல் • +6 Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core (2 Books):</strong> பாடியவியல் (Bhashyaviyal), மடாலய-மரபியல் (Madalaya-Marabiyal) • <strong style="color:var(--ink);">Path:</strong> Gnana, Bhashyas &amp; Matham Lineage
                     </div>
                   </div>
                   <div>
                     <span class="vwa-btn vwa-btn-outline vwa-btn-sm">Open Level 7 →</span>
                   </div>
                 </a></div>
+            </div>
+
+            <!-- 4 Kali Yuga Paths Mapping -->
+            <div class="vwa-card" style="margin-top:24px;background:var(--bg-soft);">
+              <div class="vwa-eyebrow">Sādhana-Krama • Four Practical Paths in Kali Yuga</div>
+              <h2 class="vwa-h2" style="margin-bottom:10px;">How the 4 Paths Unfold Across Levels 1–7</h2>
+              <p style="margin:0 0 22px;color:var(--ink-2);max-width:68ch;">Every level weaves together the four living paths suited to our age—moving naturally from daily household virtue toward deep inner stillness.</p>
+              <div class="vwa-book-grid">
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">01 • Illara Dharma</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Household &amp; Civic Duty</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 1–4: Panbiyal, Kanmaviyal, Thanmaviyal, Vazhviyal &amp; Poruliyal—respect, ethical livelihood, and family harmony.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">02 • Bhakti Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Devotion &amp; Surrender</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 3–6: Bhakthiyiyal (Guru Bhakti, Pathi Bhakti, Saranagathi), Stotras, Pathigams, and complete Itihasas.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">03 • Yoga Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Iyamam &amp; Niyamam</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 4–5: Yogaviyal—daily disciplined duties (Iyamam), Nithya Karmas (Niyamam), and elevated return to the Source.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">04 • Gnana Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Truth &amp; Vedanta Inquiry</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 5–7: Meiyiyal, Gnanaviyal (Principal Upanishads), Bhashyas, Veda-Mantras, and Pan-Indian Matham lineages.</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>

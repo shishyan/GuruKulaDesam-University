@@ -430,7 +430,7 @@
     } catch {}
   }
 
-  function switchMainTab(tabId) {
+  function switchMainTab(tabId, skipAutoLoad) {
     document.querySelectorAll(".gkd-u-tab").forEach((el) => {
       el.classList.toggle("active", el.dataset.tab === tabId);
     });
@@ -446,7 +446,7 @@
       }
       renderPdfViewerPane();
     }
-    if (tabId === "paneAssess") {
+    if (!skipAutoLoad && tabId === "paneAssess") {
       if (!quizBookKey && CATALOG) {
         const firstReadable = CATALOG.books.find((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE))
           || CATALOG.books.find((b) => b.has_json);
@@ -459,7 +459,7 @@
         return;
       }
     }
-    if (tabId === "paneReader" && curBookKey && !curBookData) {
+    if (!skipAutoLoad && tabId === "paneReader" && curBookKey && !curBookData) {
       openBookInReader(curBookKey, curChIdx, curLesIdx);
     }
   }
@@ -557,7 +557,7 @@
      TAB 2: CHAPTER-BY-CHAPTER WEB BOOK READER (#paneReader — வலை நூல் வாசிப்பகம்)
      ===================================================================== */
   async function openBookInReader(bookKey, chIdx, lesIdx, modeOpt, scrollTargetId) {
-    switchMainTab("paneReader");
+    switchMainTab("paneReader", true);
     const box = document.getElementById("readerContent");
     if (box) box.innerHTML = `<div class="gkd-card-block">📖 வலை நூல் ஏற்றப்படுகிறது...</div>`;
 
@@ -762,7 +762,7 @@
           <div class="gkd-card-block" style="margin-bottom:0;">
             ${les.activity ? `<div style="margin-bottom:6px;"><b style="color:#5eead4;">🎯 செயல்வடிவப் பயிற்சி:</b> ${esc(les.activity)}</div>` : ""}
             ${les.key_takeaway ? `<div style="margin-bottom:6px;color:#fde68a;font-weight:700;">★ மையக் கருத்து: ${esc(les.key_takeaway)}</div>` : ""}
-            ${les.parent_note ? `<div style="font-size:0.82rem;color:#94a3b8;">💡 ஆசிரியர் / பெற்றோர் குறிப்பு: ${esc(les.parent_note)}</div>` : ""}
+            ${les.parent_note ? `<div class="gkd-parent-dialogue"><strong>💡 ஆசிரியர் / பெற்றோர் உரையாடல் (Guru &amp; Parent Reflection):</strong> ${esc(les.parent_note)}</div>` : ""}
           </div>` : ""}
       </article>`;
   }
@@ -907,6 +907,7 @@
           </div>
         </div>
         <div class="gkd-wb-topbar-group">
+          ${catMeta.slug ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/books/${esc(catMeta.slug)}/">📑 Book Syllabus</a>` : ""}
           ${hasPdf ? `<button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-wb-open-pdf="color">📄 முழு நூல் PDF (Full-Book Review)</button>` : ""}
           ${catMeta.pdf_bw ? `<button class="gkd-btn gkd-btn-sm" data-wb-open-pdf="bw">🖨️ அச்சு B&amp;W PDF</button>` : ""}
           <button class="gkd-btn gkd-btn-sm gkd-btn-indigo" id="btnTopbarQuiz">📝 இயல் தேர்வு</button>
@@ -996,7 +997,16 @@
     }
 
     const bCrumb = document.getElementById("btnCrumbShelf");
-    if (bCrumb) bCrumb.onclick = () => switchMainTab("paneShelf");
+    if (bCrumb) {
+      bCrumb.onclick = () => {
+        const shelfEl = document.getElementById("paneShelf");
+        if (!shelfEl || window.getComputedStyle(shelfEl).display === "none") {
+          window.location.href = `${BASE}/books/`;
+        } else {
+          switchMainTab("paneShelf");
+        }
+      };
+    }
 
     box.querySelectorAll("[data-toc-ch]").forEach((btn) => {
       btn.onclick = () => {
@@ -1560,7 +1570,7 @@
   }
 
   async function openChapterQuiz(bookKey, chIdx) {
-    switchMainTab("paneAssess");
+    switchMainTab("paneAssess", true);
     const box = document.getElementById("assessContent");
     if (box) box.innerHTML = `<div class="gkd-card-block">இயல் வினாத்தாள் உருவாக்கப்படுகிறது...</div>`;
 
@@ -2027,6 +2037,50 @@
     const recentAssessments = (stu.assessments || []).slice(-6).reverse();
 
     el.innerHTML = `
+      <!-- 0. Active Saved Study Plan — 1-Click Continue Reading -->
+      ${(() => {
+        try {
+          const raw = JSON.parse(localStorage.getItem("vwa_custom_plans_v4") || "{}");
+          const byStu = (raw && raw.byStudent) || {};
+          const stuPlans = byStu[stu.id] || byStu["default"] || {};
+          const planEntries = Object.values(stuPlans).sort((a, b) => String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")));
+          if (!planEntries.length) {
+            return `<div class="gkd-card-block no-print" style="margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+              <div><h4 style="margin:0 0 4px;">🧭 Your Custom Study Plan</h4><div style="font-size:0.86rem;color:var(--ink-2,#64748b);">No custom study plan saved for ${esc(stu.name)} yet. Pick a Level (1–7) and choose Mandatory Core + Electives.</div></div>
+              <a class="gkd-btn gkd-btn-primary gkd-btn-sm" href="${BASE}/study-plan/">Build Custom Study Plan →</a>
+            </div>`;
+          }
+          const plan = planEntries[0];
+          const allKeys = [...new Set([...(plan.mandatory || []).map(String), ...(plan.electives || []).map(String)])];
+          const cards = allKeys.map((k) => {
+            const b = CATALOG.books.find((x) => String(x.key) === k);
+            if (!b) return "";
+            const done = Object.keys(stu.completed || {}).filter((ck) => ck.startsWith(`b${k}:`)).length;
+            const total = b.lessons || 49;
+            return `<div style="padding:12px 14px;border-radius:10px;border:1px solid var(--border);background:var(--bg,#faf8f4);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+              <div>
+                <div style="font-weight:700;font-size:0.93rem;">${esc(b.title_ta)} <span style="font-size:0.78rem;font-weight:500;color:var(--ink-muted,#64748b);">(${done}/${total} lessons)</span></div>
+                <div style="font-size:0.78rem;color:var(--ink-2,#64748b);">${esc((b.title_en || "").split("—")[0].trim())}</div>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <a class="gkd-btn gkd-btn-sm gkd-btn-primary" href="${BASE}/reader/?book=${esc(k)}&ch=1">Continue Reading →</a>
+                ${b.slug ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/books/${esc(b.slug)}/">Syllabus</a>` : ""}
+              </div>
+            </div>`;
+          }).join("");
+          return `<div class="gkd-card-block no-print" style="margin-bottom:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+              <div>
+                <h4 style="margin:0;">🧭 Saved Study Plan — Level ${esc(plan.level)}: ${esc(plan.rank || "")} (${esc(plan.color || "")})</h4>
+                <div style="font-size:0.82rem;color:var(--ink-2,#64748b);">Quick resume for ${esc(stu.name)} • ${allKeys.length} planned books</div>
+              </div>
+              <a class="gkd-btn gkd-btn-sm" href="${BASE}/study-plan/?level=${esc(plan.level)}">Edit Study Plan</a>
+            </div>
+            <div style="display:grid;gap:8px;">${cards}</div>
+          </div>`;
+        } catch { return ""; }
+      })()}
+
       <!-- 1. Multi-Student Classroom Roster Manager -->
       <div class="gkd-card-block no-print">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
@@ -2037,7 +2091,7 @@
           ${dashToastMsg ? `<span class="gkd-toast">${esc(dashToastMsg)}</span>` : ""}
         </div>
 
-        <div class="gkd-form-row" style="background:rgba(15,31,52,0.7);padding:10px 12px;border-radius:11px;border:1px solid var(--border);margin-bottom:10px;">
+        <div class="gkd-form-row" style="background:var(--bg-soft,rgba(15,31,52,0.7));padding:10px 12px;border-radius:11px;border:1px solid var(--border);margin-bottom:10px;">
           <input id="inpNewStuName" class="gkd-input" style="min-width:190px;flex:1;" placeholder="புதிய மாணவர் பெயர் (எ.கா. கார்த்திக்)">
           <select id="selNewStuGrade" class="gkd-select" style="max-width:260px;">
             ${GRADE_OPTIONS.map((g) => `<option value="${esc(g)}">${esc(g)}</option>`).join("")}

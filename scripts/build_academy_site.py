@@ -130,20 +130,11 @@ def render_cover_visual(book: dict, r: str, large: bool = False) -> str:
     sub_en = (book.get("title_en") or "").split("—")[1].strip() if "—" in (book.get("title_en") or "") else ""
     tier_lbl = {"UG": "Classical Volume", "PG": "Acharya Monograph", "PhD": "Doctoral Research"}.get(tier, "Academy Volume")
     font_ta = "1.55rem" if large else "1.14rem"
-    sub_clean = ""
-    if large and sub_en:
-        words = sub_en.split()
-        buf = []
-        for w in words:
-            if len(" ".join(buf + [w])) > 56:
-                break
-            buf.append(w)
-        sub_clean = " ".join(buf).rstrip("&,-–— ")
     return f'''<div class="vwa-monograph-plate" style="background:{bg};">
       <div class="vwa-mono-tier">{e(tier_lbl)} • Book {e(key)}</div>
       <div class="vwa-mono-center">
         <div class="vwa-mono-ta" style="font-size:{font_ta};">{e(book["title_ta"])}</div>
-        <div class="vwa-mono-en">{e(short_en)}{("<br><span style='font-size:0.78em;opacity:0.82;'>" + e(sub_clean) + "</span>") if sub_clean else ""}</div>
+        <div class="vwa-mono-en">{e(short_en)}</div>
       </div>
       <div class="vwa-mono-foot">Vedic Wisdom Academy • Guru Kula Desam</div>
     </div>'''
@@ -402,26 +393,30 @@ def main():
           <div class="vwa-container">
             <div class="vwa-hero-grid">
               <div>
+                <div class="vwa-invocation"><strong>ஓம் சஹ நாவவது</strong> <span>• Om Saha Nāvavatu — May teacher &amp; student be illumined together</span></div>
                 <div class="vwa-eyebrow">Vedic Wisdom Academy • by Guru Kula Desam</div>
                 <h1 class="vwa-h1">Timeless Vedic wisdom for focused, dignified living.</h1>
                 <p class="vwa-ta-sub">வேத ஞானக் கழகம் — நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு &amp; தெளிவான வாழ்க்கை</p>
                 <p class="vwa-lead">
                   We do not compete with conventional schooling—we fill what is truly missing: daily good habits, respect for parents and teachers, inner steadiness, and freedom from constant distraction. Open worldwide across a 7-level, 24.5-year lifelong path.
                 </p>
+                <p style="margin:12px 0 0;font-size:0.86rem;color:var(--ink-muted);max-width:60ch;">
+                  <strong style="color:var(--ink);">Language Readiness:</strong> All 31 books are live in Tamil today with English titles &amp; bilingual parent guidance. Full English, Telugu, and Hindi editions roll out right after Tamil core finalization.
+                </p>
                 <div class="vwa-hero-cta">
-                  <a class="vwa-btn vwa-btn-primary" href="{r}/levels/">Explore the 7 Levels</a>
+                  <a class="vwa-btn vwa-btn-primary" href="{r}/levels/#placement-finder">Find Your Child's Level</a>
                   <a class="vwa-btn vwa-btn-outline" href="{r}/books/">Browse All 31 Books Free</a>
                 </div>
                 <div class="vwa-hero-meta">
                   <div><strong>7 Levels</strong>24.5-Year Lifelong Path</div>
                   <div><strong>31 Books</strong>1,488+ Open Lessons</div>
-                  <div><strong>100% Free</strong>Voluntary Guru-Dakshina</div>
+                  <div><strong>1.5–3 hrs/wk</strong>Calm, Exam-Free Pace</div>
                 </div>
               </div>
               <div class="vwa-cover-trio" aria-label="Featured Textbooks">
-                <a href="{r}/books/panbiyal/" title="Panbiyal — Level 1"><img src="{r}/assets/covers/cover_grade1.jpg" alt="Panbiyal Book Cover"></a>
-                <a href="{r}/books/bhakthiyiyal/" title="Bhakthiyiyal — Level 3"><img src="{r}/assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal Book Cover"></a>
-                <a href="{r}/books/gnanaviyal/" title="Gnanaviyal — Level 5"><img src="{r}/assets/covers/cover_grade11.jpg" alt="Gnanaviyal Book Cover"></a>
+                <a href="{r}/books/panbiyal/" title="Panbiyal — Level 1"><img src="{r}/assets/covers/cover_grade1.jpg" alt="Panbiyal Book Cover"><figcaption>L1 • Panbiyal</figcaption></a>
+                <a href="{r}/books/bhakthiyiyal/" title="Bhakthiyiyal — Level 3"><img src="{r}/assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal Book Cover"><figcaption>L3 • Bhakthiyiyal</figcaption></a>
+                <a href="{r}/books/gnanaviyal/" title="Gnanaviyal — Level 5"><img src="{r}/assets/covers/cover_grade11.jpg" alt="Gnanaviyal Book Cover"><figcaption>L5 • Gnanaviyal</figcaption></a>
               </div>
             </div>
           </div>
@@ -502,20 +497,20 @@ def main():
                 </div>
               </div>
               <div>
-                <div class="vwa-eyebrow vwa-eyebrow-dark">Calm, Distraction-Free Pedagogy</div>
+                <div class="vwa-eyebrow vwa-eyebrow-dark">Vedic Gurukulam Pedagogy • Śravaṇa · Manana · Nididhyāsana</div>
                 <h2 class="vwa-h2" style="color:#FFFFFF;">How Students Learn</h2>
                 <div class="vwa-mode-stack" style="margin-top:22px;">
                   <div class="vwa-mode-item">
-                    <h3>1. Pre-Recorded Animated Classes</h3>
+                    <h3>1. Śravaṇa (கேட்டல்) — Pre-Recorded Animated Classes</h3>
                     <p>Calm, broadcast-quality lessons guided by Teacher Lotus (ஆசிரியை தாமரை) for foundational levels and Guru (குரு) for mastery.</p>
                   </div>
                   <div class="vwa-mode-item">
-                    <h3>2. Weekly Live Interactive Q&amp;A</h3>
-                    <p>Live question circles across Americas, UK/Europe, India/Gulf, and Asia-Pacific timezones so diaspora families can participate comfortably.</p>
+                    <h3>2. Manana (சிந்தித்தல்) — Weekly Live Interactive Q&amp;A</h3>
+                    <p>Parent-visible live inquiry circles across Americas, UK/Europe, India/Gulf, and Asia-Pacific timezones so diaspora families reflect together.</p>
                   </div>
                   <div class="vwa-mode-item">
-                    <h3>3. On-Demand 1-on-1 Mentor Guidance</h3>
-                    <p>Personal guidance whenever a student or parent needs deeper clarity on habits, focus, or scripture.</p>
+                    <h3>3. Nididhyāsana (வாழ்தல்) — 1-on-1 Mentoring &amp; Daily Ācāra</h3>
+                    <p>Personal guidance and daily 3D Dharma practice (Duty, Discipline, Dignity) turning scripture into lived character.</p>
                   </div>
                 </div>
                 <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
@@ -585,7 +580,10 @@ def main():
                 l = levels_map[ln]
                 pal = LEVEL_LIGHT_PALETTE[ln]
                 dot_border = pal["dot_border"]
-                core_names = ", ".join(book_map[str(k)]["title_ta"] for k in l["mandatory_books"] if str(k) in book_map)
+                core_names = ", ".join(
+                    f'{book_map[str(k)]["title_ta"]} ({book_map[str(k)]["title_en"].split("—")[0].strip()})'
+                    for k in l["mandatory_books"] if str(k) in book_map
+                )
                 rows.append(f'''<a class="vwa-level-row" href="{r}/levels/{l["slug"]}/" style="border-left:6px solid {pal["ribbon"] if ln != 7 else "#94A3B8"};">
                   <div class="vwa-level-badge-block">
                     <span style="display:inline-flex;align-items:center;gap:8px;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--ink-muted);">
@@ -593,13 +591,14 @@ def main():
                       Level {ln} • {e(l["color_name"])}
                     </span>
                     <strong style="font-family:var(--font-serif);font-size:1.3rem;color:var(--ink);">{e(l["duration_en"])}</strong>
-                    <span style="font-size:0.8rem;color:var(--ink-muted);">{e(l["duration_ta"])}</span>
+                    <span style="font-size:0.8rem;color:var(--crimson);font-weight:600;">{e(l.get("age_band",""))}</span>
+                    <span style="font-size:0.78rem;color:var(--ink-muted);">{e(l.get("weekly_hours",""))}</span>
                   </div>
                   <div>
                     <h3 class="vwa-h3" style="margin-bottom:4px;">{e(l["rank_en"])} <span style="color:var(--crimson);font-family:var(--font-sans);font-size:0.9rem;font-weight:600;">— {e(l["rank_ta"].split("(")[0].strip())}</span></h3>
                     <p style="margin:0 0 10px;color:var(--ink-2);font-size:0.93rem;">{e(l["meaning_en"])}</p>
-                    <div style="font-size:0.82rem;color:var(--ink-muted);">
-                      <strong style="color:var(--ink);">Mandatory Core ({len(l["mandatory_books"])} Books):</strong> {e(core_names)} • +{len(l["elective_books"])} Recommended Electives
+                    <div style="font-size:0.82rem;color:var(--ink-muted);line-height:1.55;">
+                      <strong style="color:var(--ink);">Mandatory Core ({len(l["mandatory_books"])} Books):</strong> {e(core_names)} • <strong style="color:var(--ink);">Path:</strong> {e(l.get("kali_path",""))}
                     </div>
                   </div>
                   <div>
@@ -626,7 +625,52 @@ def main():
         </section>
         <section class="vwa-section">
           <div class="vwa-container">
+            <div class="vwa-finder-box" id="vwaLevelFinder">
+              <div id="placement-finder" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;">
+                <div>
+                  <div class="vwa-eyebrow" style="margin-bottom:4px;">Quick Placement Finder</div>
+                  <h2 class="vwa-h3" style="margin:0;">Which Level Fits Your Child or Family?</h2>
+                </div>
+                <div class="vwa-pills">
+                  <button type="button" class="vwa-pill active" data-age-pick="5-8">Ages 5–8</button>
+                  <button type="button" class="vwa-pill" data-age-pick="9-12">Ages 9–12</button>
+                  <button type="button" class="vwa-pill" data-age-pick="13-17">Ages 13–17</button>
+                  <button type="button" class="vwa-pill" data-age-pick="adult">Adults &amp; Parents</button>
+                </div>
+              </div>
+              <div id="vwaFinderOut" class="vwa-finder-result" aria-live="polite"></div>
+            </div>
+
             {''.join(sections)}
+
+            <!-- 4 Kali Yuga Paths Mapping -->
+            <div class="vwa-card" style="margin-top:24px;background:var(--bg-soft);">
+              <div class="vwa-eyebrow">Sādhana-Krama • Four Practical Paths in Kali Yuga</div>
+              <h2 class="vwa-h2" style="margin-bottom:10px;">How the 4 Paths Unfold Across Levels 1–7</h2>
+              <p style="margin:0 0 22px;color:var(--ink-2);max-width:68ch;">Every level weaves together the four living paths suited to our age—moving naturally from daily household virtue toward deep inner stillness.</p>
+              <div class="vwa-book-grid">
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">01 • Illara Dharma</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Household &amp; Civic Duty</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 1–4: Panbiyal, Kanmaviyal, Thanmaviyal, Vazhviyal &amp; Poruliyal—respect, ethical livelihood, and family harmony.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">02 • Bhakti Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Devotion &amp; Surrender</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 3–6: Bhakthiyiyal (Guru Bhakti, Pathi Bhakti, Saranagathi), Stotras, Pathigams, and complete Itihasas.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">03 • Yoga Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Iyamam &amp; Niyamam</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 4–5: Yogaviyal—daily disciplined duties (Iyamam), Nithya Karmas (Niyamam), and elevated return to the Source.</p>
+                </div>
+                <div class="vwa-card" style="padding:20px;">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">04 • Gnana Path</div>
+                  <h3 class="vwa-h3" style="font-size:1.1rem;">Truth &amp; Vedanta Inquiry</h3>
+                  <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Levels 5–7: Meiyiyal, Gnanaviyal (Principal Upanishads), Bhashyas, Veda-Mantras, and Pan-Indian Matham lineages.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
         '''
@@ -691,19 +735,19 @@ def main():
           <div class="vwa-container">
             <div class="vwa-pillars">
               <div class="vwa-pillar">
-                <div class="vwa-pillar-num">Duration</div>
-                <h3>{e(l["duration_en"])} ({e(l["duration_ta"])})</h3>
-                <p>Part of the <strong>{e(l["cert_name"])}</strong> tier within our 24.5-year lifelong maturation journey.</p>
+                <div class="vwa-pillar-num">Duration &amp; Suggested Age</div>
+                <h3>{e(l["duration_en"])} • {e(l.get("age_band",""))}</h3>
+                <p>Part of the <strong>{e(l["cert_name"])}</strong> tier. Suggested weekly pace: <strong>{e(l.get("weekly_hours","2 hrs / week"))}</strong>.</p>
               </div>
               <div class="vwa-pillar">
-                <div class="vwa-pillar-num">Primary Guide</div>
-                <h3>{e(mentor)}</h3>
-                <p>Pre-recorded animated classes paired with Weekly Live Q&amp;A circles and on-demand 1-on-1 mentoring.</p>
+                <div class="vwa-pillar-num">4-Path Focus (Sādhana-Krama)</div>
+                <h3>{e(l.get("kali_path","Vedic Foundation"))}</h3>
+                <p>Guided by <strong>{e(mentor)}</strong> through Śravaṇa (classes), Manana (Live Q&amp;A), and Nididhyāsana (lived habit).</p>
               </div>
               <div class="vwa-pillar">
                 <div class="vwa-pillar-num">Suggested Rhythm</div>
                 <h3>Unrushed Consistency</h3>
-                <p>{e(rhythm)}. Zero exams pressure—100% free open access.</p>
+                <p>{e(rhythm)}. Zero exam stress—100% free open access.</p>
               </div>
             </div>
           </div>
@@ -777,22 +821,34 @@ def main():
         <section class="vwa-section-sm">
           <div class="vwa-container">
             <div class="vwa-filter-bar">
-              <div class="vwa-pills">
-                <button type="button" class="vwa-pill active" data-book-filter="all">All Books (31)</button>
+              <div class="vwa-pills" role="group" aria-label="Filter by Certification Tier">
+                <button type="button" class="vwa-pill active" data-book-filter="all">All 31 Books</button>
                 <button type="button" class="vwa-pill" data-book-filter="foundation">Foundation (L1–2)</button>
                 <button type="button" class="vwa-pill" data-book-filter="advanced">Advanced (L3–4)</button>
                 <button type="button" class="vwa-pill" data-book-filter="mastery">Mastery (L5–7)</button>
-                <button type="button" class="vwa-pill" data-book-filter="Pre-School">Early (3)</button>
-                <button type="button" class="vwa-pill" data-book-filter="School">Grades 1–12 (12)</button>
-                <button type="button" class="vwa-pill" data-book-filter="UG">Classical UG (6)</button>
-                <button type="button" class="vwa-pill" data-book-filter="PG">Acharya PG (6)</button>
-                <button type="button" class="vwa-pill" data-book-filter="PhD">Doctoral PhD (4)</button>
               </div>
-              <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title, scripture, or level...">
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Level 1 to 7">
+                  <option value="all">All Levels (L1–L7)</option>
+                  <option value="level-1">Level 1: Seeker (Brown)</option>
+                  <option value="level-2">Level 2: Disciple (Blue)</option>
+                  <option value="level-3">Level 3: Apprentice (Green)</option>
+                  <option value="level-4">Level 4: Practitioner (Gold)</option>
+                  <option value="level-5">Level 5: Master (Indigo)</option>
+                  <option value="level-6">Level 6: Scholar (Violet)</option>
+                  <option value="level-7">Level 7: Fellow (White)</option>
+                </select>
+                <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title, scripture, or topic...">
+              </div>
             </div>
             <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:20px;">Showing 31 of 31 books</div>
             <div id="vwaCatalogGrid" class="vwa-book-grid">
               {all_cards}
+            </div>
+            <div id="vwaCatalogEmpty" class="vwa-empty-state" style="display:none;margin-top:16px;">
+              <h3 class="vwa-h3" style="margin-bottom:6px;">No matching books found</h3>
+              <p style="margin:0 0 16px;">Try clearing your search term or switching back to All Levels.</p>
+              <button type="button" id="vwaCatalogResetBtn" class="vwa-btn vwa-btn-primary vwa-btn-sm">Reset All Filters</button>
             </div>
           </div>
         </section>
@@ -841,16 +897,27 @@ def main():
                     f'<span style="font-size:0.8rem;color:var(--crimson);font-weight:600;white-space:nowrap;">Read →</span></a></li>'
                 )
             ch_intro = f'<p class="vwa-ch-intro">{e(ch.get("intro",""))}</p>' if ch.get("intro") else ""
+            ch_en = f'<div style="font-size:0.83rem;color:var(--ink-muted);margin-top:2px;">{e(ch.get("title_en",""))}</div>' if ch.get("title_en") else ""
+            ch_outcomes = ch.get("learning_outcomes") or []
+            out_html = (
+                '<div style="margin:8px 0 14px;padding:10px 14px;border-radius:8px;background:var(--bg-soft);font-size:0.84rem;color:var(--ink-2);">'
+                '<strong style="color:var(--ink);display:block;margin-bottom:4px;">Chapter Outcomes:</strong>'
+                + "<ul style='margin:0;padding-left:18px;'>"
+                + "".join(f"<li>{e(o)}</li>" for o in ch_outcomes[:3])
+                + "</ul></div>"
+            ) if ch_outcomes else ""
             syllabus_blocks.append(f'''<details class="vwa-ch-acc" {"open" if ci == 0 else ""}>
               <summary>
                 <div>
                   <span class="vwa-ch-num">Chapter {ci+1} • இயல் {ci+1} ({len(ch_lessons)} Lessons)</span>
                   <div class="vwa-ch-title">{e(ch.get("title_ta", f"Chapter {ci+1}"))}</div>
+                  {ch_en}
                 </div>
                 <span style="font-size:0.82rem;color:var(--ink-muted);white-space:nowrap;">{len(ch_lessons)} lessons ▾</span>
               </summary>
               <div class="vwa-ch-body">
                 {ch_intro}
+                {out_html}
                 <ul class="vwa-lesson-list">{''.join(les_items)}</ul>
                 <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
                   <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/reader/?book={e(key)}&ch={ci+1}">Read Full Chapter {ci+1}</a>
@@ -866,6 +933,11 @@ def main():
 
         bw_btn = f'<a class="vwa-btn vwa-btn-outline" href="{r}/pdf/?pdf={e(key)}&edition=bw">Clean B&amp;W Print PDF</a>' if b.get("pdf_bw") else ""
         color_btn = f'<a class="vwa-btn vwa-btn-outline" href="{r}/pdf/?pdf={e(key)}&edition=color">Open Full Color PDF</a>' if b.get("pdf_color") else ""
+        prereq_note = (
+            f'Recommended prior grounding: <a href="{r}/levels/{levels_map[lvl_num - 1]["slug"]}/" style="color:var(--crimson);font-weight:600;text-decoration:none;">Level {lvl_num - 1} ({e(levels_map[lvl_num - 1]["rank_en"])})</a> or parent/Guru guidance.'
+            if lvl_num >= 4 else "Open entry—no prior Sanskrit or scriptural background required."
+        )
+        stage_focus = (detail.get("curriculum_profile") or {}).get("stage_focus") or lvl["meaning_en"]
 
         body = f'''
         <section class="vwa-section-sm">
@@ -884,16 +956,17 @@ def main():
                 </div>
                 <div class="vwa-action-card">
                   <a class="vwa-btn vwa-btn-primary" href="{r}/reader/?book={e(key)}&ch=1">Start Reading Chapter 1</a>
+                  <button type="button" id="vwaBookPlanBtn" class="vwa-btn vwa-btn-outline" data-plan-book="{e(key)}" data-plan-level="{lvl_num}">+ Add to My Study Plan</button>
                   {color_btn}
                   {bw_btn}
                   <a class="vwa-btn vwa-btn-outline" href="{r}/my-learning/?quiz={e(key)}&ch=1">Take Chapter Quiz</a>
                   <div class="vwa-meta-list">
                     <div class="vwa-meta-row"><span>Access</span><strong style="color:var(--emerald);">100% Free Open Book</strong></div>
-                    <div class="vwa-meta-row"><span>Book Code</span><strong>Book {e(key)} ({e(b.get("tier",""))})</strong></div>
+                    <div class="vwa-meta-row"><span>Suggested Age</span><strong>{e(lvl.get("age_band","Open"))}</strong></div>
+                    <div class="vwa-meta-row"><span>Weekly Pace</span><strong>{e(lvl.get("weekly_hours","2 hrs / week"))}</strong></div>
                     <div class="vwa-meta-row"><span>Chapters</span><strong>{len(chapters) or b.get("chapters", 7)} Chapters</strong></div>
                     <div class="vwa-meta-row"><span>Lessons</span><strong>{b.get("lessons", 49)} Lessons</strong></div>
                     <div class="vwa-meta-row"><span>Primary Level</span><strong><a href="{r}/levels/{lvl["slug"]}/" style="color:var(--crimson);text-decoration:none;">Level {lvl_num} ({e(lvl["color_name"])})</a></strong></div>
-                    <div class="vwa-meta-row"><span>Edition</span><strong>Tamil (EN/TE/HI Roadmap)</strong></div>
                   </div>
                 </div>
               </aside>
@@ -906,14 +979,27 @@ def main():
                 </a>
                 <h1 class="vwa-h1" style="font-family:'Noto Serif Tamil',var(--font-serif);margin-bottom:8px;">{e(b["title_ta"])}</h1>
                 <p style="font-family:var(--font-serif);font-size:1.32rem;color:var(--ink-2);margin:0 0 18px;line-height:1.4;">{e(b.get("title_en",""))}</p>
-                {f'<p style="font-size:0.9rem;color:var(--ink-muted);margin:0 0 24px;padding:14px 18px;background:var(--bg-soft);border-radius:10px;border-left:3px solid var(--gold);"><strong style="color:var(--ink);">Traditional Sources:</strong> {e(sources_line)}</p>' if sources_line else ''}
 
-                <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;margin-top:28px;">
+                <div class="vwa-card" style="padding:20px 22px;margin-bottom:20px;background:var(--surface-tint);">
+                  <div class="vwa-eyebrow" style="margin-bottom:6px;">What Your Family Will Learn &amp; Readiness</div>
+                  <p style="margin:0 0 10px;font-size:0.93rem;color:var(--ink-2);line-height:1.66;">{e(stage_focus)}</p>
+                  <div style="font-size:0.84rem;color:var(--ink-muted);display:flex;flex-direction:column;gap:4px;">
+                    <span><strong style="color:var(--ink);">Adhikāra / Readiness:</strong> {prereq_note}</span>
+                    <span><strong style="color:var(--ink);">4-Path Pillar:</strong> {e(lvl.get("kali_path",""))} • <strong style="color:var(--ink);">Language:</strong> Tamil text live today with English titles &amp; summaries (EN/TE/HI editions next).</span>
+                  </div>
+                </div>
+
+                {f'<p style="font-size:0.89rem;color:var(--ink-muted);margin:0 0 24px;padding:13px 17px;background:var(--bg-soft);border-radius:10px;border-left:3px solid var(--gold);"><strong style="color:var(--ink);">Traditional Sources:</strong> {e(sources_line)}</p>' if sources_line else ''}
+
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-top:26px;">
                   <div>
                     <div class="vwa-eyebrow" style="margin-bottom:4px;">Complete Book Syllabus</div>
                     <h2 class="vwa-h2" style="margin:0;">Table of Contents ({len(chapters)} Chapters)</h2>
                   </div>
-                  <a class="vwa-section-link" href="{r}/study-plan/?level={lvl_num}">Include in Study Plan →</a>
+                  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                    <button type="button" id="vwaToggleSyllabusBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm">Expand All Chapters</button>
+                    <a class="vwa-section-link" href="{r}/study-plan/?level={lvl_num}&addBook={e(key)}">Open in Study Plan →</a>
+                  </div>
                 </div>
 
                 <div class="vwa-syllabus">
@@ -991,9 +1077,32 @@ def main():
             <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
               <div class="vwa-container">
                 <nav class="vwa-breadcrumb"><a href="{cl_r}/">Home</a> <span>/</span> <span>Classes &amp; Mentoring</span></nav>
+                <div class="vwa-invocation"><strong>ஓம் சஹ நாவவது</strong> <span>• Śravaṇa (Listening) → Manana (Inquiry) → Nididhyāsana (Lived Dharma)</span></div>
                 <div class="vwa-eyebrow">Distraction-Free Learning Studio</div>
                 <h1 class="vwa-h1">Pre-Recorded Classes, Live Q&amp;A &amp; 1-on-1 Guidance</h1>
-                <p class="vwa-lead">Crafted specifically for focused attention—never loud, never cluttered like social video. Watch at your family's pace, then join Weekly Live Q&amp;A circles.</p>
+                <p class="vwa-lead">Crafted specifically for focused attention—never loud, never cluttered like social video. Watch at your family's pace, join Weekly Live Q&amp;A circles, or book on-demand 1-on-1 mentoring.</p>
+              </div>
+            </section>
+
+            <section class="vwa-section-sm" style="background:var(--surface);border-bottom:1px solid var(--border);">
+              <div class="vwa-container">
+                <div class="vwa-pillars">
+                  <div class="vwa-pillar">
+                    <div class="vwa-pillar-num">Step 1 • Śravaṇa (கேட்டல்)</div>
+                    <h3>Calm Animated Lessons</h3>
+                    <p>Watch 1–2 short 10-minute animated lessons per week at home with zero ads and zero distractions.</p>
+                  </div>
+                  <div class="vwa-pillar">
+                    <div class="vwa-pillar-num">Step 2 • Manana (சிந்தித்தல்)</div>
+                    <h3>Weekly Live Q&amp;A Circles</h3>
+                    <p>Bring your child's questions to our parent-visible weekend Live Q&amp;A circle in your timezone.</p>
+                  </div>
+                  <div class="vwa-pillar">
+                    <div class="vwa-pillar-num">Step 3 • Nididhyāsana (வாழ்தல்)</div>
+                    <h3>1-on-1 Guidance &amp; Daily Ācāra</h3>
+                    <p>Practice the lesson's 3D Duty–Discipline–Dignity habit at home and request 1-on-1 mentor check-ins anytime.</p>
+                  </div>
+                </div>
               </div>
             </section>
 
@@ -1010,14 +1119,14 @@ def main():
                     </div>
                   </div>
                   <div>
-                    <div class="vwa-eyebrow vwa-eyebrow-dark">Featured Sample Lesson</div>
+                    <div class="vwa-eyebrow vwa-eyebrow-dark">Featured Sample Lesson • Level 3 (Bhakthiyiyal)</div>
                     <h2 class="vwa-h2" style="color:#FFF;">Bhakthiyiyal 2.1 — Glory of the Guru</h2>
                     <p style="color:#D8D1C7;line-height:1.7;margin:0 0 22px;">
-                      Led by <strong style="color:#FDE68A;">Teacher Lotus (ஆசிரியை தாமரை)</strong> for foundational and advanced levels (Levels 1–4), and by <strong style="color:#FDE68A;">Guru (குரு)</strong> for senior Mastery levels (Levels 5–7). Clean text-left, illustration-right layouts with calm focus cues.
+                      Led by <strong style="color:#FDE68A;">Teacher Lotus (ஆசிரியை தாமரை)</strong> for Levels 1–4, and by <strong style="color:#FDE68A;">Guru (குரு)</strong> for Levels 5–7. Text-left, visual-right clarity designed for focused child &amp; family viewing.
                     </p>
                     <div style="display:flex;gap:12px;flex-wrap:wrap;">
                       <a class="vwa-btn vwa-btn-light" href="{cl_r}/books/bhakthiyiyal/">Open Matching Book</a>
-                      <a class="vwa-btn vwa-btn-ghost-dark" href="{e(sample.get('drive_view_url','#'))}" target="_blank" rel="noopener">Open Full HD Video ↗</a>
+                      <a class="vwa-btn vwa-btn-ghost-dark" href="{cl_r}/study-plan/">Open My Study Plan</a>
                     </div>
                   </div>
                 </div>
@@ -1028,31 +1137,89 @@ def main():
               <div class="vwa-container">
                 <div class="vwa-section-head">
                   <div>
-                    <div class="vwa-eyebrow">Built for Global Diaspora &amp; Indian Families</div>
-                    <h2 class="vwa-h2">Weekly Live Interactive Q&amp;A Circles</h2>
+                    <div class="vwa-eyebrow">Parent-Visible, Moderated Circles</div>
+                    <h2 class="vwa-h2">Weekly Live Q&amp;A Schedule by Region</h2>
                   </div>
-                  <a class="vwa-section-link" href="{cl_r}/enroll/">Reserve Your Free Live Q&amp;A Circle →</a>
+                  <a class="vwa-section-link" href="{cl_r}/enroll/">Join Free Live Q&amp;A Circle →</a>
                 </div>
                 <div class="vwa-book-grid">
                   <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Americas</div>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Americas</div>
                     <h3 class="vwa-h3">USA &amp; Canada</h3>
-                    <p style="margin:0;font-size:0.9rem;color:var(--ink-2);">Weekend morning circles scheduled for EST, CST &amp; PST families so children join calmly before weekend activities.</p>
+                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Saturdays • 9:30 AM EST / 6:30 AM PST</div>
+                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Calm weekend morning inquiry circle (45 mins) with bilingual Tamil–English Q&amp;A.</p>
                   </div>
                   <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Europe</div>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Europe</div>
                     <h3 class="vwa-h3">UK &amp; Europe</h3>
-                    <p style="margin:0;font-size:0.9rem;color:var(--ink-2);">Dedicated GMT &amp; CET family circles bridging weekday school schedules and weekend reflection.</p>
+                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Sundays • 10:00 AM GMT / 11:00 AM CET</div>
+                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Family-friendly Sunday circle bridging weekday school schedules and Dharmic reflection.</p>
                   </div>
                   <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Bharat &amp; Gulf</div>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Bharat &amp; Gulf</div>
                     <h3 class="vwa-h3">India, Sri Lanka &amp; Gulf</h3>
-                    <p style="margin:0;font-size:0.9rem;color:var(--ink-2);">Evening IST &amp; GST Q&amp;A circles following traditional sandhya calmness and family dialogue.</p>
+                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Saturdays • 6:30 PM IST / 5:00 PM GST</div>
+                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Evening sandhya reflection circle with Teacher Lotus &amp; Guru.</p>
                   </div>
                   <div class="vwa-card" style="padding:24px;">
-                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Asia-Pacific</div>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">Asia-Pacific</div>
                     <h3 class="vwa-h3">Singapore, Malaysia &amp; ANZ</h3>
-                    <p style="margin:0;font-size:0.9rem;color:var(--ink-2);">SGT, MYT &amp; AEST weekend interactive circles with bilingual Tamil–English support.</p>
+                    <div style="font-weight:700;color:var(--crimson);font-size:0.88rem;margin-bottom:8px;">Sundays • 10:00 AM SGT / 1:00 PM AEST</div>
+                    <p style="margin:0;font-size:0.88rem;color:var(--ink-2);">Interactive weekend circle welcoming young seekers and parents across APAC.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 1-on-1 Mentoring Request + Closing Shanti Mantra -->
+            <section class="vwa-section vwa-section-tint">
+              <div class="vwa-container">
+                <div class="vwa-two-col">
+                  <div class="vwa-card">
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">On-Demand Personal Support • Free &amp; Voluntary Guru-Dakshina</div>
+                    <h2 class="vwa-h3" style="font-size:1.4rem;margin-bottom:14px;">Request a 1-on-1 Mentor Guidance Session</h2>
+                    <form id="vwaMentorReqForm">
+                      <div class="vwa-field">
+                        <label for="vwaMName">Student or Parent Name</label>
+                        <input id="vwaMName" type="text" required placeholder="e.g., Meera / Aarav (Age 9)">
+                      </div>
+                      <div class="vwa-field">
+                        <label for="vwaMGuide">Preferred Guide</label>
+                        <select id="vwaMGuide">
+                          <option value="Teacher Lotus (Levels 1–4)">Teacher Lotus — ஆசிரியை தாமரை (Levels 1–4)</option>
+                          <option value="Guru (Levels 5–7 & Parents)">Guru — குரு (Levels 5–7 &amp; Senior Inquiry)</option>
+                        </select>
+                      </div>
+                      <div class="vwa-field">
+                        <label for="vwaMTz">Your Timezone</label>
+                        <select id="vwaMTz">
+                          <option value="Americas">Americas (EST / CST / PST)</option>
+                          <option value="Europe-UK">UK &amp; Europe (GMT / CET)</option>
+                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (IST / GST)</option>
+                          <option value="Asia-Pacific">Singapore, Malaysia &amp; ANZ</option>
+                        </select>
+                      </div>
+                      <div class="vwa-field">
+                        <label for="vwaMTopic">What would you like to discuss?</label>
+                        <textarea id="vwaMTopic" rows="3" placeholder="e.g., Daily focus habits, choosing electives for my 9-year-old, or a chapter question..."></textarea>
+                      </div>
+                      <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Prepare 1-on-1 Guidance Request</button>
+                    </form>
+                    <div id="vwaMentorResult" aria-live="polite"></div>
+                  </div>
+                  <div class="vwa-card" style="background:#FFFDF8;border-color:#F2DFB6;">
+                    <div class="vwa-eyebrow" style="margin-bottom:8px;">Closing Śānti Mantra • சாந்தி மந்திரம்</div>
+                    <h3 class="vwa-h3">Every Class Closes in Stillness</h3>
+                    <p style="font-family:'Noto Serif Tamil',var(--font-serif);font-size:1.1rem;color:var(--crimson);line-height:1.7;margin:14px 0;">
+                      ஓம் பூர்ணமத: பூர்ணமிதம் பூர்ணாத் பூர்ணமுதச்யதே |<br>
+                      ஓம் சாந்தி: சாந்தி: சாந்தி: ||
+                    </p>
+                    <p style="color:var(--ink-2);font-size:0.92rem;line-height:1.7;margin:0 0 18px;">
+                      <em>"That Supreme is Whole; this creation is Whole. From Wholeness arises Wholeness. May peace abide in body, mind, and world."</em>
+                    </p>
+                    <p style="color:var(--ink-muted);font-size:0.86rem;margin:0;">
+                      Before closing the screen, families take 15 quiet seconds to note one small virtue from today's lesson to practice before sunset.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -1091,15 +1258,16 @@ def main():
               <div class="vwa-container">
                 <div class="vwa-two-col">
                   <div class="vwa-card">
-                    <div class="vwa-eyebrow" style="margin-bottom:6px;">100% Free • No Credit Card</div>
-                    <h2 class="vwa-h3" style="font-size:1.45rem;margin-bottom:18px;">Student / Family Enrollment</h2>
+                    <div class="vwa-eyebrow" style="margin-bottom:6px;">100% Free • No Credit Card • Add Multiple Siblings</div>
+                    <h2 class="vwa-h3" style="font-size:1.45rem;margin-bottom:10px;">Student / Family Enrollment</h2>
+                    <p style="margin:0 0 18px;font-size:0.87rem;color:var(--ink-muted);">Creates an instant local learner profile on this device (add each child separately) and gives you a 1-click Live Q&amp;A circle email request.</p>
                     <form id="vwaFreeEnrollForm">
                       <div class="vwa-field">
                         <label for="vwaEnrName">Student Name (மாணவர் பெயர்)</label>
                         <input id="vwaEnrName" type="text" required placeholder="e.g., Ananya Krishnan / ஆரவ்">
                       </div>
                       <div class="vwa-field">
-                        <label for="vwaEnrEmail">Parent / Learner Email (optional, for Live Q&amp;A invites)</label>
+                        <label for="vwaEnrEmail">Parent / Learner Email (optional, included in Q&amp;A invite request)</label>
                         <input id="vwaEnrEmail" type="email" placeholder="family@example.com">
                       </div>
                       <div class="vwa-field">
@@ -1109,8 +1277,8 @@ def main():
                       <div class="vwa-field">
                         <label for="vwaEnrLang">Preferred Language Track</label>
                         <select id="vwaEnrLang">
-                          <option value="Tamil">Tamil (தமிழ் — Live Now)</option>
-                          <option value="English">English (Global Portal Live / Lectures Next)</option>
+                          <option value="Tamil">Tamil (தமிழ் — All 31 Books Live Today)</option>
+                          <option value="English">English (Bilingual Titles Live / Full Lectures Next)</option>
                           <option value="Telugu">Telugu (4-Language Roadmap)</option>
                           <option value="Hindi">Hindi (4-Language Roadmap)</option>
                         </select>
@@ -1118,15 +1286,15 @@ def main():
                       <div class="vwa-field">
                         <label for="vwaEnrTz">Weekly Live Q&amp;A Timezone</label>
                         <select id="vwaEnrTz">
-                          <option value="Americas">Americas (USA / Canada — EST / CST / PST)</option>
-                          <option value="Europe-UK">UK &amp; Europe (GMT / CET)</option>
-                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (IST / GST)</option>
-                          <option value="Asia-Pacific">Singapore, Malaysia, Australia &amp; NZ</option>
+                          <option value="Americas">Americas (USA / Canada — Sat/Sun Morning EST/PST)</option>
+                          <option value="Europe-UK">UK &amp; Europe (Sat/Sun GMT/CET)</option>
+                          <option value="India-Gulf">India, Sri Lanka &amp; Gulf (Evening IST/GST)</option>
+                          <option value="Asia-Pacific">Singapore, Malaysia, Australia &amp; NZ (Weekend SGT/AEST)</option>
                         </select>
                       </div>
                       <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Complete Free Enrollment</button>
                     </form>
-                    <div id="vwaEnrollResult"></div>
+                    <div id="vwaEnrollResult" aria-live="polite"></div>
                   </div>
 
                   <div style="display:flex;flex-direction:column;gap:22px;">
@@ -1171,8 +1339,9 @@ def main():
             "about",
             f'''
             <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);">
-              <div class="vwa-container" style="max-width:820px;">
+              <div class="vwa-container" style="max-width:860px;">
                 <nav class="vwa-breadcrumb"><a href="{ab_r}/">Home</a> <span>/</span> <span>About the Academy</span></nav>
+                <div class="vwa-invocation"><strong>ஓம் சஹ நாவவது</strong> <span>• Om Saha Nāvavatu — Taittirīya Upaniṣad Śānti Mantra</span></div>
                 <div class="vwa-eyebrow">Our Purpose &amp; Lineage</div>
                 <h1 class="vwa-h1">Helping every soul stay true to what they came here to do.</h1>
                 <p class="vwa-lead">We do not try to replace conventional schooling. Modern schools teach exams; we address the deeper human gap—ethics, reverence, emotional steadiness, self-discipline, and freedom from constant distraction.</p>
@@ -1180,24 +1349,56 @@ def main():
             </section>
 
             <section class="vwa-section">
-              <div class="vwa-container" style="max-width:820px;display:flex;flex-direction:column;gap:34px;">
+              <div class="vwa-container" style="max-width:860px;display:flex;flex-direction:column;gap:36px;">
                 <div>
-                  <h2 class="vwa-h2">1. Why 24.5 Years Across Seven Levels?</h2>
-                  <p style="color:var(--ink-2);line-height:1.78;">Vedic wisdom is not a weekend seminar—it matures alongside life itself. A 6-month <strong>Seeker (Brown)</strong> builds grounding daily habits and gratitude; a <strong>Disciple (Blue)</strong> and <strong>Apprentice (Green)</strong> cultivate Karma awareness, Dharma, and Bhakti; a <strong>Practitioner (Gold)</strong> applies ethical wealth and discernment; while <strong>Master (Indigo)</strong>, <strong>Scholar (Violet)</strong>, and <strong>Fellow (White)</strong> enter the Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Veda Samhitas, Agamas, and living Indian Matham lineages.</p>
+                  <h2 class="vwa-h2">1. Meet Your Guides</h2>
+                  <div class="vwa-two-col" style="margin-top:16px;">
+                    <div class="vwa-card" style="padding:24px;">
+                      <div class="vwa-eyebrow" style="margin-bottom:6px;">Levels 1–4 • Foundation &amp; Advanced</div>
+                      <h3 class="vwa-h3">Teacher Lotus (ஆசிரியை தாமரை)</h3>
+                      <p style="margin:0;color:var(--ink-2);font-size:0.92rem;line-height:1.68;">Guides children and families through virtues, Purana stories, Karma clarity, Sanatana Dharma, and Bhakti with warmth, patience, and calm clarity—helping young learners build daily habits without pressure.</p>
+                    </div>
+                    <div class="vwa-card" style="padding:24px;">
+                      <div class="vwa-eyebrow" style="margin-bottom:6px;">Levels 5–7 • Mastery &amp; Fellowship</div>
+                      <h3 class="vwa-h3">Guru (குரு — Guru Kula Desam)</h3>
+                      <p style="margin:0;color:var(--ink-2);font-size:0.92rem;line-height:1.68;">Leads senior students and adult seekers through Principal Upanishads, Patanjali Iyamam–Niyamam Yoga, complete Itihasas, Six Darshanas, comparative Bhashyas, and Pan-Indian Matham traditions.</p>
+                    </div>
+                  </div>
                 </div>
+
                 <div style="border-top:1px solid var(--border);padding-top:30px;">
                   <h2 class="vwa-h2">2. Sovereign Indian Dharmic Authority</h2>
-                  <p style="color:var(--ink-2);line-height:1.78;">{e(academy["authority_statement_en"])}</p>
+                  <p style="color:var(--ink-2);line-height:1.78;">{e(academy["authority_statement_en"])} Our curriculum honors living Indian *Maṭham* and Tamil *Ādhīnam* lineages (Sringeri, Kanchi, Ahobila, Thiruvavaduthurai, Dharmapuram), traditional Veda Pathashalas, and Indian statutory traditional scholarly bodies (such as Maharshi Sandipani Rashtriya Vedavidya Pratishthan and Indian Sanskrit/Tamil universities).</p>
                   <p style="color:var(--crimson);font-size:0.94rem;line-height:1.7;">{e(academy["authority_statement_ta"])}</p>
                 </div>
+
                 <div style="border-top:1px solid var(--border);padding-top:30px;">
-                  <h2 class="vwa-h2">3. Open Access &amp; Voluntary Guru-Dakshina</h2>
-                  <p style="color:var(--ink-2);line-height:1.78;">{e(academy["guru_dakshina_policy_en"])}</p>
+                  <h2 class="vwa-h2">3. Family &amp; Child Safety Standard</h2>
+                  <p style="color:var(--ink-2);line-height:1.78;">Zero advertisements, zero algorithmic feeds, zero private student-to-student DMs, and zero personal data selling. All Weekly Live Q&amp;A circles are moderated and parent-visible—designed so diaspora and Indian families can learn side by side in complete peace of mind.</p>
                 </div>
+
                 <div style="border-top:1px solid var(--border);padding-top:30px;">
-                  <h2 class="vwa-h2">4. Four-Language Global Roadmap</h2>
-                  <p style="color:var(--ink-2);line-height:1.78;">Once the foundational Tamil editions are finalized, all books (Web &amp; PDF), animated classrooms, and Live Q&amp;A circles expand seamlessly across <strong>Tamil, English, Telugu, and Hindi</strong> to serve diaspora and global families everywhere.</p>
+                  <h2 class="vwa-h2">4. Frequently Asked Questions for Parents</h2>
+                  <div class="vwa-syllabus" style="margin-top:14px;">
+                    <details class="vwa-ch-acc" open>
+                      <summary><div class="vwa-ch-title">My child does not read Tamil fluently yet—can they still join?</div><span>▾</span></summary>
+                      <div class="vwa-ch-body"><p class="vwa-ch-intro">Yes. Today, every book carries English titles, English summaries, and bilingual parent notes, while Weekly Live Q&amp;A circles welcome questions in English and Tamil. Full standalone English, Telugu, and Hindi editions of every book and animated class will roll out right after Tamil core finalization.</p></div>
+                    </details>
+                    <details class="vwa-ch-acc">
+                      <summary><div class="vwa-ch-title">How much weekly time does this require alongside regular school?</div><span>▾</span></summary>
+                      <div class="vwa-ch-body"><p class="vwa-ch-intro">Just 1.5 to 2.5 hours per week for Foundation &amp; Advanced levels—two short 20-minute stories or lessons plus an optional weekend Live Q&amp;A circle. There is zero exam pressure or rigid deadline.</p></div>
+                    </details>
+                    <details class="vwa-ch-acc">
+                      <summary><div class="vwa-ch-title">Where should a 10-year-old or 14-year-old start?</div><span>▾</span></summary>
+                      <div class="vwa-ch-body"><p class="vwa-ch-intro">Use our <a href="{ab_r}/levels/#placement-finder" style="color:var(--crimson);font-weight:600;">Quick Placement Finder</a>: ages 5–8 start gently at Level 1 (Brown); ages 9–12 can start at Level 1 or Level 2 (Blue); teens ages 13–17 can enter directly at Level 3 (Green) or Level 4 (Gold) while picking any electives they love.</p></div>
+                    </details>
+                    <details class="vwa-ch-acc">
+                      <summary><div class="vwa-ch-title">Is there ever a hidden fee or forced subscription?</div><span>▾</span></summary>
+                      <div class="vwa-ch-body"><p class="vwa-ch-intro">Never. All 31 Web &amp; PDF books, animated classes, and quizzes are 100% open to browse and study. Following traditional Gurukulam dharma, Guru-Dakshina is strictly voluntary and offered only out of gratitude.</p></div>
+                    </details>
+                  </div>
                 </div>
+
                 <div style="display:flex;gap:14px;flex-wrap:wrap;padding-top:10px;">
                   <a class="vwa-btn vwa-btn-primary" href="{ab_r}/levels/">Explore the 7 Levels</a>
                   <a class="vwa-btn vwa-btn-outline" href="{ab_r}/books/">Browse 31 Open Books</a>
@@ -1217,14 +1418,15 @@ def main():
     def build_workspace_page(rel_path: str, page_title: str, active_nav: str, default_pane: str, heading: str, sub: str):
         r = rel_root(rel_path)
         body = f'''
-        <section class="vwa-section-sm" style="padding:28px 0 18px;border-bottom:1px solid var(--border);">
+        <section class="vwa-section-sm vwa-workspace-head" style="padding:26px 0 18px;border-bottom:1px solid var(--border);">
           <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;">
             <div>
               <nav class="vwa-breadcrumb" style="margin-bottom:8px;"><a href="{r}/">Home</a> <span>/</span> <span>{e(heading)}</span></nav>
               <h1 class="vwa-h2" style="margin:0;">{e(heading)}</h1>
               <p style="margin:4px 0 0;color:var(--ink-2);font-size:0.92rem;">{e(sub)}</p>
             </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              {('<div class="vwa-reader-controls" role="group" aria-label="Reading Ergonomics"><button type="button" id="vwaFontDec" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Smaller text">A−</button><button type="button" id="vwaFontReset" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Default text">A</button><button type="button" id="vwaFontInc" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Larger text">A+</button><button type="button" id="vwaZenToggle" class="vwa-btn vwa-btn-outline vwa-btn-sm">🧘 Focus Mode</button></div>') if default_pane == 'paneReader' else ''}
               <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/books/">← All 31 Books</a>
               <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/study-plan/">Study Plan</a>
             </div>
@@ -1232,7 +1434,7 @@ def main():
         </section>
 
         <div class="gkd-u-wrap">
-          <div id="activeStudentStrip" class="gkd-student-strip no-print" style="margin-bottom:18px;{'display:none;' if default_pane in ('paneReader','panePdfViewer') else ''}"></div>
+          <div id="activeStudentStrip" class="gkd-student-strip no-print" style="margin-bottom:18px;"></div>
 
           <div class="gkd-u-tabs no-print" role="tablist" style="{'margin-bottom:18px;' if default_pane == 'paneProgress' else 'display:none;'}">
             <button class="gkd-u-tab {'active' if default_pane == 'paneProgress' else ''}" data-tab="paneProgress">Student Progress &amp; Roster</button>

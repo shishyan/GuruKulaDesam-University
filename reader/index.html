@@ -49,14 +49,15 @@
 
   <main style="flex:1;">
     
-        <section class="vwa-section-sm" style="padding:28px 0 18px;border-bottom:1px solid var(--border);">
+        <section class="vwa-section-sm vwa-workspace-head" style="padding:26px 0 18px;border-bottom:1px solid var(--border);">
           <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;">
             <div>
               <nav class="vwa-breadcrumb" style="margin-bottom:8px;"><a href="../">Home</a> <span>/</span> <span>Web Book Reader</span></nav>
               <h1 class="vwa-h2" style="margin:0;">Web Book Reader</h1>
               <p style="margin:4px 0 0;color:var(--ink-2);font-size:0.92rem;">Read any of our 31 open books chapter by chapter or lesson by lesson—with Sanskrit/Tamil verses, stories, and 7-question Self-Inquiry.</p>
             </div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <div class="vwa-reader-controls" role="group" aria-label="Reading Ergonomics"><button type="button" id="vwaFontDec" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Smaller text">A−</button><button type="button" id="vwaFontReset" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Default text">A</button><button type="button" id="vwaFontInc" class="vwa-btn vwa-btn-outline vwa-btn-sm" title="Larger text">A+</button><button type="button" id="vwaZenToggle" class="vwa-btn vwa-btn-outline vwa-btn-sm">🧘 Focus Mode</button></div>
               <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../books/">← All 31 Books</a>
               <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../study-plan/">Study Plan</a>
             </div>
@@ -64,7 +65,7 @@
         </section>
 
         <div class="gkd-u-wrap">
-          <div id="activeStudentStrip" class="gkd-student-strip no-print" style="margin-bottom:18px;display:none;"></div>
+          <div id="activeStudentStrip" class="gkd-student-strip no-print" style="margin-bottom:18px;"></div>
 
           <div class="gkd-u-tabs no-print" role="tablist" style="display:none;">
             <button class="gkd-u-tab " data-tab="paneProgress">Student Progress &amp; Roster</button>
