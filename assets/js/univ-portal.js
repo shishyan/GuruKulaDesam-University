@@ -1,13 +1,18 @@
-/* Guru Kula Desam Open School, College & University — Complete Online School LMS (v2.0)
- * 1. Embedded In-Page PDF Viewer (Drive Preview iframe + Color/B&W toggle + 31-Book Switcher + Notes & Bookmarks + Fullscreen)
- * 2. Interactive Chapter Assessment & Quiz Engine (Part A: 5 Auto-Graded MCQs = 10m; Part B: 2 Written Reflections = 10m; Official Score Storage)
- * 3. Multi-Student & Classroom Management Dashboard (Roster, Visual Mastery Bars, GPA/Grade, Teacher Remarks, JSON Export/Import, Printable Report Card)
+/* Guru Kula Desam Open School, College & University — Unified SSOT Web Book + Online LMS (v2.1)
+ * 0. Single Live Backend Endpoint (https://shishyan.github.io/GuruKulaDesam-University/data/) with offline fallback
+ * 1. Chapter-by-Chapter Web Textbook Reader (#paneReader — Dual Chapter/Lesson Modes, Collapsible TOC, Deep Links)
+ * 2. Embedded In-Page Full-Book PDF Viewer (#panePdfViewer — Drive Preview iframe + Color/B&W toggle + 31-Book Switcher + Notes & Bookmarks)
+ * 3. Interactive Chapter Assessment & Quiz Engine (#paneAssess — 5 MCQs + 2 Reflections)
+ * 4. Multi-Student & Classroom Management Dashboard (#paneProgress — Roster, Mastery, Report Card)
  */
 (function () {
   "use strict";
 
   const BASE = window.GKD_PORTAL_BASE || ".";
   const PORTAL_MODE = window.GKD_PORTAL_MODE || "all"; // 'school' | 'college' | 'university' | 'all'
+  const UNIFIED_DATA_BASE = (window.GKD_DATA_BASE || "https://shishyan.github.io/GuruKulaDesam-University/data").replace(/\/+$/, "");
+  const LOCAL_DATA_BASE = `${BASE}/data`;
+  let ACTIVE_DATA_SOURCE = UNIFIED_DATA_BASE;
   const LEGACY_STORAGE_KEY = "gkd_univ_progress_v1";
   const STORAGE_KEY = "gkd_univ_lms_v2";
 
@@ -40,13 +45,13 @@
   let shelfPage = 1;
   const CARDS_PER_PAGE = 6;
 
-  // Reader state
+  // Web Book Reader state
   let curBookKey = null;
   let curBookData = null;
   let curChIdx = 0;
   let curLesIdx = 0;
-  let curStep = 1;
-  let curSchPage = 0;
+  let curReaderMode = "chapter"; // 'chapter' (default) | 'lesson'
+  let readerTocOpen = true;
 
   // PDF Viewer state
   let pdfBookKey = null;
@@ -335,15 +340,94 @@
   }
 
   /* =====================================================================
-     BOOK JSON LOADER & TAB SWITCHER
+     UNIFIED SINGLE-SOURCE-OF-TRUTH (SSOT) DATA LOADER & TAB SWITCHER
      ===================================================================== */
+  async function fetchUnifiedJson(relPath, querySuffix, noCache) {
+    const cleanRel = String(relPath || "").replace(/^\/+/, "");
+    const qs = querySuffix || "";
+    const opts = noCache ? { cache: "no-cache" } : {};
+    const primaryUrl = `${UNIFIED_DATA_BASE}/${cleanRel}${qs}`;
+    try {
+      const resp = await fetch(primaryUrl, opts);
+      if (resp.ok) {
+        ACTIVE_DATA_SOURCE = UNIFIED_DATA_BASE;
+        return await resp.json();
+      }
+    } catch {}
+    const fallbackUrl = `${LOCAL_DATA_BASE}/${cleanRel}${qs}`;
+    try {
+      const fbResp = await fetch(fallbackUrl, opts);
+      if (fbResp.ok) {
+        ACTIVE_DATA_SOURCE = LOCAL_DATA_BASE;
+        return await fbResp.json();
+      }
+    } catch {}
+    return null;
+  }
+
+  function renderRevisionBadge() {
+    const rev = (CATALOG && CATALOG.revision) || (CATALOG && CATALOG.generated) || "";
+    if (!rev) return;
+    const isRemote = ACTIVE_DATA_SOURCE === UNIFIED_DATA_BASE;
+    const text = `SSOT Rev ${rev}${isRemote ? " • Unified Cloud" : " • Local Fallback"}`;
+    let badge = document.getElementById("gkdRevisionBadge");
+    if (!badge) {
+      const footer = document.querySelector(".gkd-u-footer");
+      if (footer) {
+        badge = document.createElement("span");
+        badge.id = "gkdRevisionBadge";
+        badge.className = "gkd-rev-badge";
+        footer.appendChild(badge);
+      }
+    }
+    if (badge) {
+      badge.textContent = text;
+      badge.title = `Unified Backend: ${ACTIVE_DATA_SOURCE} | Updated: ${(CATALOG && CATALOG.updated_at) || rev}`;
+    }
+  }
+
   async function ensureBookJson(bookKey) {
     const k = String(bookKey);
     if (BOOK_CACHE[k]) return BOOK_CACHE[k];
-    const resp = await fetch(`${BASE}/data/books/book${k}.json`);
-    if (!resp.ok) return null;
-    BOOK_CACHE[k] = await resp.json();
-    return BOOK_CACHE[k];
+    const meta = CATALOG && CATALOG.books ? CATALOG.books.find((b) => String(b.key) === k) : null;
+    const relPath = (meta && meta.web_json) || `books/book${k}.json`;
+    const revTag = encodeURIComponent((CATALOG && CATALOG.revision) || (meta && meta.revision) || Date.now());
+    const data = await fetchUnifiedJson(relPath, `?v=${revTag}`, false);
+    if (!data) return null;
+    BOOK_CACHE[k] = data;
+    return data;
+  }
+
+  function syncReaderUrl() {
+    if (!curBookKey || !window.history || !window.history.replaceState) return;
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("pdf");
+      url.searchParams.delete("edition");
+      url.searchParams.delete("quiz");
+      url.searchParams.delete("les");
+      url.searchParams.set("book", String(curBookKey));
+      url.searchParams.set("ch", String(curChIdx + 1));
+      url.searchParams.set("lesson", String(curLesIdx + 1));
+      url.searchParams.set("mode", curReaderMode);
+      window.history.replaceState(null, "", url.toString());
+    } catch {}
+  }
+
+  function syncPdfUrl() {
+    if (!pdfBookKey || !window.history || !window.history.replaceState) return;
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("book");
+      url.searchParams.delete("ch");
+      url.searchParams.delete("lesson");
+      url.searchParams.delete("les");
+      url.searchParams.delete("mode");
+      url.searchParams.delete("quiz");
+      url.searchParams.set("pdf", String(pdfBookKey));
+      url.searchParams.set("edition", pdfEdition || "color");
+      window.history.replaceState(null, "", url.toString());
+    } catch {}
   }
 
   function switchMainTab(tabId) {
@@ -435,8 +519,8 @@
             ${assessedCount > 0 ? `<span style="color:#c7d2fe;">📝 ${assessedCount}/${b.chapters} தேர்வு</span>` : ""}
           </div>
           <div class="gkd-book-actions">
-            ${b.has_json ? `<button class="gkd-btn gkd-btn-primary" data-open-book="${esc(b.key)}">வகுப்பறை →</button>` : ""}
-            ${b.pdf_color ? `<button class="gkd-btn ${b.has_json ? "gkd-btn-gold" : "gkd-btn-primary"}" data-open-pdf="${esc(b.key)}" data-pdf-ed="color">📖 வண்ண PDF</button>` : ""}
+            ${b.has_json ? `<button class="gkd-btn gkd-btn-primary" data-open-book="${esc(b.key)}">📖 வலை நூல் →</button>` : ""}
+            ${b.pdf_color ? `<button class="gkd-btn ${b.has_json ? "gkd-btn-gold" : "gkd-btn-primary"}" data-open-pdf="${esc(b.key)}" data-pdf-ed="color">📄 முழு PDF</button>` : ""}
             ${b.pdf_bw ? `<button class="gkd-btn" data-open-pdf="${esc(b.key)}" data-pdf-ed="bw">🖨️ அச்சு B&amp;W</button>` : ""}
             ${b.has_json ? `<button class="gkd-btn gkd-btn-indigo" data-open-quiz="${esc(b.key)}">📝 தேர்வு</button>` : ""}
           </div>
@@ -470,201 +554,535 @@
   }
 
   /* =====================================================================
-     TAB 2: INTERACTIVE CLASSROOM READER
+     TAB 2: CHAPTER-BY-CHAPTER WEB BOOK READER (#paneReader — வலை நூல் வாசிப்பகம்)
      ===================================================================== */
-  async function openBookInReader(bookKey, chIdx, lesIdx) {
+  async function openBookInReader(bookKey, chIdx, lesIdx, modeOpt, scrollTargetId) {
     switchMainTab("paneReader");
     const box = document.getElementById("readerContent");
-    if (box) box.innerHTML = `<div class="gkd-card-block">நூல் ஏற்றப்படுகிறது...</div>`;
+    if (box) box.innerHTML = `<div class="gkd-card-block">📖 வலை நூல் ஏற்றப்படுகிறது...</div>`;
 
     curBookKey = String(bookKey);
-    curChIdx = chIdx || 0;
-    curLesIdx = lesIdx || 0;
-    curStep = 1;
-    curSchPage = 0;
+    if (modeOpt === "chapter" || modeOpt === "lesson") {
+      curReaderMode = modeOpt;
+    }
 
     const data = await ensureBookJson(curBookKey);
-    if (!data) {
-      if (box) box.innerHTML = `<div class="gkd-card-block">நூலை ஏற்ற இயலவில்லை.</div>`;
+    if (!data || !Array.isArray(data.chapters) || !data.chapters.length) {
+      if (box) box.innerHTML = `<div class="gkd-card-block">நூலை ஏற்ற இயலவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</div>`;
       return;
     }
     curBookData = data;
+    curChIdx = Math.max(0, Math.min(Number(chIdx) || 0, curBookData.chapters.length - 1));
+    const maxLes = Math.max(0, ((curBookData.chapters[curChIdx] || {}).lessons || []).length - 1);
+    curLesIdx = Math.max(0, Math.min(Number(lesIdx) || 0, maxLes));
+
     populateReaderSelectors();
     renderLesson();
+    syncReaderUrl();
+
+    if (scrollTargetId) {
+      setTimeout(() => {
+        const tgt = document.getElementById(scrollTargetId);
+        if (tgt) tgt.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 60);
+    } else {
+      const pane = document.getElementById("paneReader");
+      if (pane) pane.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function populateReaderSelectors() {
     const selBook = document.getElementById("selBook");
     const selCh = document.getElementById("selChapter");
     const selLes = document.getElementById("selLesson");
-    if (!selBook || !selCh || !selLes || !CATALOG) return;
+    if (!selBook || !CATALOG) return;
 
+    const tiers = [
+      ["Pre-School", "பாலர் நிலை (Pre-KG • LKG • UKG)"],
+      ["School", "பள்ளிப் பாடநூல்கள் (தரம் 1–12)"],
+      ["UG", "கல்லூரி — இளங்கலை (UG)"],
+      ["PG", "பல்கலைக்கழகம் — முதுகலை (PG)"],
+      ["PhD", "முனைவர் ஆய்வு (PhD)"],
+    ];
     const readable = CATALOG.books.filter((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
     const list = readable.some((b) => String(b.key) === curBookKey) ? readable : CATALOG.books.filter((b) => b.has_json);
-    selBook.innerHTML = list.map((b) => `<option value="${esc(b.key)}" ${String(b.key) === curBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`).join("");
-    selBook.onchange = () => openBookInReader(selBook.value, 0, 0);
+
+    selBook.innerHTML = tiers.map(([tKey, tLbl]) => {
+      const grp = list.filter((b) => b.tier === tKey);
+      if (!grp.length) return "";
+      return `<optgroup label="${esc(tLbl)}">${grp.map((b) =>
+        `<option value="${esc(b.key)}" ${String(b.key) === curBookKey ? "selected" : ""}>${esc(b.tier_ta)} — ${esc(b.title_ta)}</option>`
+      ).join("")}</optgroup>`;
+    }).join("");
+    selBook.onchange = () => openBookInReader(selBook.value, 0, 0, curReaderMode);
 
     if (!curBookData) return;
-    selCh.innerHTML = curBookData.chapters.map((c, i) => `<option value="${i}" ${i === curChIdx ? "selected" : ""}>இயல் ${i + 1}: ${esc(c.title_ta)}</option>`).join("");
-    selCh.onchange = () => { curChIdx = Number(selCh.value); curLesIdx = 0; curStep = 1; curSchPage = 0; populateReaderSelectors(); renderLesson(); };
+    if (selCh) {
+      selCh.innerHTML = curBookData.chapters.map((c, i) => `<option value="${i}" ${i === curChIdx ? "selected" : ""}>இயல் ${i + 1}: ${esc(c.title_ta)}</option>`).join("");
+      selCh.onchange = () => {
+        curChIdx = Number(selCh.value);
+        curLesIdx = 0;
+        populateReaderSelectors();
+        renderLesson();
+        syncReaderUrl();
+      };
+    }
 
-    const lessons = (curBookData.chapters[curChIdx] || {}).lessons || [];
-    selLes.innerHTML = lessons.map((l, i) => `<option value="${i}" ${i === curLesIdx ? "selected" : ""}>${esc(l.code)} — ${esc(l.title_ta)}</option>`).join("");
-    selLes.onchange = () => { curLesIdx = Number(selLes.value); curStep = 1; curSchPage = 0; renderLesson(); };
+    if (selLes) {
+      const lessons = (curBookData.chapters[curChIdx] || {}).lessons || [];
+      selLes.innerHTML = lessons.map((l, i) => `<option value="${i}" ${i === curLesIdx ? "selected" : ""}>${esc(l.code)} — ${esc(l.title_ta)}</option>`).join("");
+      selLes.onchange = () => {
+        curLesIdx = Number(selLes.value);
+        renderLesson();
+        syncReaderUrl();
+        if (curReaderMode === "chapter") {
+          const tgt = document.getElementById(`wbLessonCard-${curLesIdx}`);
+          if (tgt) tgt.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      };
+    }
+  }
+
+  function renderLessonArticleHtml(les, lesIdx, stu) {
+    const lesId = `b${curBookKey}:${les.code}`;
+    const isDone = Boolean(stu.completed && stu.completed[lesId]);
+    const sts = les.sacred_text_study || {};
+    const verseTa = sts.stanzas_ta || les.verse_ta || "";
+    const verseEn = sts.stanzas_en || les.translit || "";
+    const verseTrad = sts.tradition_ta || les.source || "";
+    const wordList = Array.isArray(sts.word_by_word) ? sts.word_by_word : [];
+    const expoParas = Array.isArray(les.exposition_paragraphs) ? les.exposition_paragraphs : [];
+    const schSections = Array.isArray(les.scholarly_reading) ? les.scholarly_reading : [];
+    const storyParas = Array.isArray(les.story_paragraphs) ? les.story_paragraphs : [];
+    const qOrder = [
+      ["what", "01 • என்ன? (What)"],
+      ["how", "02 • எப்படி? (How)"],
+      ["who", "03 • யார்? (Who)"],
+      ["when", "04 • எப்போது? (When)"],
+      ["where", "05 • எங்கே? (Where)"],
+      ["why", "06 • ஏன்? ★ (Why)"],
+      ["while", "07 • எப்பொழுது? (While)"],
+    ];
+    const qs = les.questions || {};
+    const ans = les.question_answers || {};
+    const hasAnyQa = qOrder.some(([k]) => qs[k] || ans[k]);
+    const d3 = les.duty_3ds || {};
+    const has3d = Boolean(d3.kadamai || d3.kattuppadu || d3.kanniyam);
+
+    return `
+      <article class="gkd-wb-lesson-article ${isDone ? "is-done" : ""}" id="wbLessonCard-${lesIdx}">
+        <div class="gkd-wb-article-head">
+          <div>
+            <div style="font-size:0.75rem;color:#5eead4;font-weight:800;">பாடம் ${esc(les.code)} (${lesIdx + 1})</div>
+            <h3>${esc(les.title_ta)}</h3>
+            ${les.title_en ? `<div style="font-size:0.82rem;color:#94a3b8;">${esc(les.title_en)}</div>` : ""}
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            <button class="gkd-btn gkd-btn-sm ${isDone ? "gkd-btn-gold" : "gkd-btn-primary"}" data-toggle-done="${esc(lesId)}">
+              ${isDone ? "✅ நிறைவு பெற்றது" : "☐ நிறைவு எனக் குறி"}
+            </button>
+          </div>
+        </div>
+
+        ${verseTa ? `
+          <div class="gkd-verse-box">
+            ${verseTrad ? `<div style="font-size:0.76rem;color:#fde68a;font-weight:700;margin-bottom:5px;">✦ ${esc(verseTrad)}</div>` : ""}
+            <div class="gkd-verse-ta">${esc(verseTa)}</div>
+            ${verseEn ? `<div class="gkd-verse-en">${esc(verseEn)}</div>` : ""}
+          </div>` : ""}
+
+        ${les.meaning ? `
+          <div class="gkd-card-block">
+            <h4>திருவாக்கின் பொருள் (Meaning)</h4>
+            <div>${esc(les.meaning)}</div>
+          </div>` : ""}
+
+        ${(les.padavurai || wordList.length) ? `
+          <div class="gkd-card-block">
+            <h4>சொல் வளம் &amp; பதவுரை (Word Glossary)</h4>
+            ${les.padavurai ? `<div style="margin-bottom:${wordList.length ? "8px" : "0"};">${esc(les.padavurai)}</div>` : ""}
+            ${wordList.length ? `<ul style="margin:0;padding-left:18px;color:#cbd5e1;font-size:0.88rem;">${wordList.map((w) => `<li style="margin-bottom:3px;">${esc(w)}</li>`).join("")}</ul>` : ""}
+          </div>` : ""}
+
+        ${expoParas.length ? `
+          <div class="gkd-card-block">
+            <h4>விரிவுரை &amp; தத்துவ விளக்கம் (Exposition)</h4>
+            ${expoParas.map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("")}
+            ${sts.deep_commentary ? `<div style="margin-top:8px;padding:10px 12px;border-left:3px solid #818cf8;background:rgba(129,140,248,0.10);border-radius:8px;font-size:0.88rem;">${esc(sts.deep_commentary)}</div>` : ""}
+          </div>` : ""}
+
+        ${schSections.length ? `
+          <div class="gkd-card-block">
+            <h4>ஆழமான ஆய்வுக் கட்டுரைகள் (${schSections.length} பகுதிகள்)</h4>
+            ${schSections.map((sec, si) => `
+              <details class="gkd-wb-scholar-details" ${si === 0 ? "open" : ""}>
+                <summary>${String(si + 1).padStart(2, "0")}. ${esc(sec.heading_ta || "ஆழமான வாசிப்பு")}</summary>
+                <div class="gkd-qa-answer">
+                  ${(sec.paragraphs || []).map((p) => `<p style="margin:0 0 9px;">${esc(p)}</p>`).join("")}
+                  ${sec.callout_ta ? `<div style="border-left:3px solid #fbbf24;padding:7px 11px;background:rgba(251,191,36,0.10);border-radius:8px;font-weight:700;color:#fde68a;">✦ ${esc(sec.callout_ta)}</div>` : ""}
+                </div>
+              </details>`).join("")}
+          </div>` : ""}
+
+        ${storyParas.length ? `
+          <div class="gkd-wb-story-box">
+            <div class="gkd-wb-section-lbl">📚 ${esc(les.story_title || "கதை நேரம் & மரபு வரலாறு")}</div>
+            ${les.story_source ? `<div style="font-size:0.76rem;color:#94a3b8;margin-bottom:8px;">மூலம்: ${esc(les.story_source)}</div>` : ""}
+            ${storyParas.map((p) => `<p style="margin:0 0 9px;font-size:0.92rem;">${esc(p)}</p>`).join("")}
+            ${les.story_moral ? `<div style="margin-top:8px;color:#5eead4;font-weight:700;font-size:0.9rem;">★ நீதி: ${esc(les.story_moral)}</div>` : ""}
+          </div>` : ""}
+
+        ${hasAnyQa ? `
+          <div class="gkd-card-block" data-qa-group="${lesIdx}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <h4 style="margin:0;">🔍 சுய விசாரணை — 7 அறிவு வினாக்கள் (Self-Inquiry Q&amp;A)</h4>
+              <button class="gkd-btn gkd-btn-sm" data-toggle-all-qa="${lesIdx}">அனைத்து விடைகளையும் காட்டு</button>
+            </div>
+            ${qOrder.map(([k, lbl]) => {
+              if (!qs[k] && !ans[k]) return "";
+              return `
+                <details class="gkd-qa-accordion">
+                  <summary><span><span style="color:#5eead4;margin-right:6px;">${lbl}:</span>${esc(qs[k] || "இப்பாடத்தின் சிந்தனை வினா")}</span></summary>
+                  <div class="gkd-qa-answer">${esc(ans[k] || les.meaning || "")}</div>
+                </details>`;
+            }).join("")}
+          </div>` : ""}
+
+        ${has3d ? `
+          <div class="gkd-card-block" style="padding:12px 14px;">
+            <h4 style="margin-bottom:10px;">✦ 3D அறவாழ்வுப் பட்டயம் (கடமை • கட்டுப்பாடு • கண்ணியம்)</h4>
+            <div class="gkd-3d-grid">
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #2dd4bf;"><h4>01 • கடமை (Duty)</h4><div style="font-size:0.86rem;">${esc(d3.kadamai || "")}</div></div>
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #818cf8;"><h4>02 • கட்டுப்பாடு (Discipline)</h4><div style="font-size:0.86rem;">${esc(d3.kattuppadu || "")}</div></div>
+              <div class="gkd-card-block" style="margin:0;border-top:3px solid #fbbf24;"><h4>03 • கண்ணியம் (Dignity)</h4><div style="font-size:0.86rem;">${esc(d3.kanniyam || "")}</div></div>
+            </div>
+          </div>` : ""}
+
+        ${(les.activity || les.key_takeaway || les.parent_note) ? `
+          <div class="gkd-card-block" style="margin-bottom:0;">
+            ${les.activity ? `<div style="margin-bottom:6px;"><b style="color:#5eead4;">🎯 செயல்வடிவப் பயிற்சி:</b> ${esc(les.activity)}</div>` : ""}
+            ${les.key_takeaway ? `<div style="margin-bottom:6px;color:#fde68a;font-weight:700;">★ மையக் கருத்து: ${esc(les.key_takeaway)}</div>` : ""}
+            ${les.parent_note ? `<div style="font-size:0.82rem;color:#94a3b8;">💡 ஆசிரியர் / பெற்றோர் குறிப்பு: ${esc(les.parent_note)}</div>` : ""}
+          </div>` : ""}
+      </article>`;
   }
 
   function renderLesson() {
     const box = document.getElementById("readerContent");
-    if (!box || !curBookData) return;
-    const ch = curBookData.chapters[curChIdx];
-    const les = ch && ch.lessons[curLesIdx];
-    if (!les) return;
+    if (!box || !curBookData || !CATALOG) return;
+    const chapters = curBookData.chapters || [];
+    const ch = chapters[curChIdx];
+    if (!ch) return;
+    const lessons = ch.lessons || [];
+    if (curLesIdx >= lessons.length) curLesIdx = 0;
+    const activeLes = lessons[curLesIdx];
 
     const stu = getActiveStudent();
-    const lesId = `b${curBookKey}:${les.code}`;
-    const isDone = Boolean(stu.completed && stu.completed[lesId]);
     const catMeta = CATALOG.books.find((b) => String(b.key) === curBookKey) || {};
+    const bestAssess = getBookBestAssessments(stu, curBookKey);
+    const hasPdf = Boolean(catMeta.pdf_color || catMeta.pdf_bw);
+    const totalChapters = chapters.length;
 
-    const stepLabels = [
-      [1, "1. திருவாக்கு & மூலபாடம்"],
-      [2, "2. விரிவுரை & ஆழாய்வு"],
-      [3, "3. சுய விசாரணை (7 வினாக்கள்)"],
-      [4, "4. 3D அறவாழ்வு & பயிற்சி"],
-      [5, "5. துணைக் கதை & PDF"],
-    ];
+    const chDoneCount = lessons.filter((l) => stu.completed && stu.completed[`b${curBookKey}:${l.code}`]).length;
+    const isPrevCh = curChIdx > 0;
+    const isNextCh = curChIdx < totalChapters - 1;
+    const isPrevLes = curLesIdx > 0 || curChIdx > 0;
+    const isNextLes = curLesIdx < lessons.length - 1 || curChIdx < totalChapters - 1;
 
-    let stepHtml = "";
-    if (curStep === 1) {
-      const sts = les.sacred_text_study || {};
-      const stTa = sts.stanzas_ta || les.verse_ta || "";
-      const stEn = sts.stanzas_en || les.translit || "";
-      stepHtml = `
-        <div class="gkd-verse-box">
-          <div style="font-size:0.78rem;color:#fde68a;font-weight:700;margin-bottom:6px;">${esc(sts.tradition_ta || les.source || "")}</div>
-          <div class="gkd-verse-ta">${esc(stTa)}</div>
-          ${stEn ? `<div class="gkd-verse-en">${esc(stEn)}</div>` : ""}
-        </div>
-        ${les.padavurai ? `<div class="gkd-card-block"><h4>பதவுரை</h4><div>${esc(les.padavurai)}</div></div>` : ""}
-        ${(sts.word_by_word && sts.word_by_word.length) ? `<div class="gkd-card-block"><h4>சொல் விளக்கம்</h4><ul style="margin:0;padding-left:18px;">${sts.word_by_word.map((w) => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
-        <div class="gkd-card-block"><h4>திருவாக்கின் பொருள்</h4><div>${esc(les.meaning || "")}</div></div>`;
-    } else if (curStep === 2) {
-      const expo = (les.exposition_paragraphs || []).map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("");
-      const sch = les.scholarly_reading || [];
-      let schHtml = "";
-      if (sch.length) {
-        if (curSchPage >= sch.length) curSchPage = 0;
-        const sec = sch[curSchPage];
-        schHtml = `
-          <div class="gkd-card-block">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-              <h4 style="margin:0;">${String(curSchPage + 1).padStart(2, "0")}. ${esc(sec.heading_ta || "ஆழமான வாசிப்பு")}</h4>
-              <div style="display:flex;gap:6px;">
-                <button class="gkd-btn" id="schPrev" ${curSchPage <= 0 ? "disabled" : ""}>← முந்தைய பகுதி</button>
-                <span style="font-size:0.78rem;color:#cbd5e1;align-self:center;">${curSchPage + 1} / ${sch.length}</span>
-                <button class="gkd-btn" id="schNext" ${curSchPage >= sch.length - 1 ? "disabled" : ""}>அடுத்த பகுதி →</button>
-              </div>
+    // Collapsible Left Chapter TOC HTML
+    const tocItemsHtml = chapters.map((c, ci) => {
+      const cLes = c.lessons || [];
+      const doneN = cLes.filter((l) => stu.completed && stu.completed[`b${curBookKey}:${l.code}`]).length;
+      const isAllDone = cLes.length > 0 && doneN === cLes.length;
+      const bestQ = bestAssess[String(ci)];
+      const isActiveCh = ci === curChIdx;
+      return `
+        <div>
+          <button class="gkd-wb-toc-item ${isActiveCh ? "active" : ""}" data-toc-ch="${ci}">
+            <div class="gkd-wb-toc-ch-num">
+              <span>இயல் ${ci + 1}</span>
+              <span>${isAllDone ? "✅ நிறைவு" : `${doneN}/${cLes.length}`}</span>
             </div>
-            ${(sec.paragraphs || []).map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("")}
-            ${sec.callout_ta ? `<div style="border-left:3px solid #fbbf24;padding:8px 12px;background:rgba(251,191,36,0.10);border-radius:8px;font-weight:700;color:#fde68a;">✦ ${esc(sec.callout_ta)}</div>` : ""}
-          </div>`;
-      }
-      stepHtml = `<div class="gkd-card-block"><h4>தத்துவ விளக்கம்</h4>${expo}</div>${schHtml}`;
-    } else if (curStep === 3) {
-      const qOrder = [["what", "01 • என்ன?"], ["how", "02 • எப்படி?"], ["who", "03 • யார்?"], ["when", "04 • எப்போது?"], ["where", "05 • எங்கே?"], ["why", "06 • ஏன்? ★"], ["while", "07 • எப்பொழுது?"]];
-      const qs = les.questions || {};
-      const ans = les.question_answers || {};
-      stepHtml = `<div class="gkd-qa-grid">${qOrder.map(([k, lbl]) => `
-        <div class="gkd-card-block" style="margin:0;">
-          <h4>${lbl}</h4>
-          <p style="margin:0 0 8px;font-weight:700;color:#fff;">${esc(qs[k] || "இப்பாடத்தின் சிந்தனை வினா")}</p>
-          <p style="margin:0;color:#cbd5e1;font-size:0.88rem;">${esc(ans[k] || les.meaning || "")}</p>
-        </div>`).join("")}</div>`;
-    } else if (curStep === 4) {
-      const d3 = les.duty_3ds || {};
-      stepHtml = `
-        <div class="gkd-3d-grid" style="margin-bottom:12px;">
-          <div class="gkd-card-block" style="margin:0;border-top:3px solid #2dd4bf;"><h4>01 • கடமை (Duty)</h4><div>${esc(d3.kadamai || "")}</div></div>
-          <div class="gkd-card-block" style="margin:0;border-top:3px solid #818cf8;"><h4>02 • கட்டுப்பாடு (Discipline)</h4><div>${esc(d3.kattuppadu || "")}</div></div>
-          <div class="gkd-card-block" style="margin:0;border-top:3px solid #fbbf24;"><h4>03 • கண்ணியம் (Integrity)</h4><div>${esc(d3.kanniyam || "")}</div></div>
-        </div>
-        ${les.activity ? `<div class="gkd-card-block"><h4>செயல்வடிவப் பயிற்சி / ஆய்வுப் பணி</h4><div>${esc(les.activity)}</div></div>` : ""}
-        ${les.key_takeaway ? `<div class="gkd-card-block"><h4>★ மையக் கருத்து</h4><div style="color:#fde68a;font-weight:700;">${esc(les.key_takeaway)}</div></div>` : ""}
-        <div class="gkd-card-block" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
-          <span>இயல் ${curChIdx + 1} பாடங்களைப் பயின்றீர்களா? உடனே இயல் தேர்வை எழுதி மதிப்பெண் பெறுங்கள்!</span>
-          <button class="gkd-btn gkd-btn-indigo" id="btnStep4Quiz">📝 இப்பகுதித் தேர்வு எழுதுக (20 மதிப்.) →</button>
+            <div class="gkd-wb-toc-ch-title">${esc(c.title_ta)}</div>
+            <div class="gkd-wb-toc-ch-meta">
+              <span>📖 ${cLes.length} பாடங்கள்</span>
+              ${bestQ ? `<span style="color:#c7d2fe;">📝 ${bestQ.percentage}% (${esc(bestQ.grade)})</span>` : ""}
+            </div>
+          </button>
+          ${isActiveCh ? `
+            <div class="gkd-wb-toc-sublist">
+              ${cLes.map((l, li) => {
+                const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
+                return `
+                  <button class="gkd-wb-toc-subbtn ${curReaderMode === "lesson" && li === curLesIdx ? "active" : ""}" data-toc-les="${li}">
+                    <span>${esc(l.code)} ${esc(truncate(l.title_ta, 28))}</span>
+                    <span>${lDone ? "✅" : ""}</span>
+                  </button>`;
+              }).join("")}
+            </div>` : ""}
         </div>`;
-    } else {
-      const stParas = (les.story_paragraphs || []).map((p) => `<p style="margin:0 0 10px;">${esc(p)}</p>`).join("");
-      stepHtml = `
-        <div class="gkd-card-block">
-          <h4>${esc(les.story_title || "துணைக் கதை & மரபு வரலாறு")}</h4>
-          ${les.story_source ? `<div style="font-size:0.78rem;color:#fde68a;margin-bottom:8px;">மூலம்: ${esc(les.story_source)}</div>` : ""}
-          ${stParas || "<p>இப்பாடத்தின் முழு நூல் வடிவத்தை கீழே உள்ள உட்பொதிக்கப்பட்ட PDF வாசிப்பியில் காணலாம்.</p>"}
-          ${les.story_moral ? `<div style="margin-top:8px;color:#5eead4;font-weight:700;">★ நீதி: ${esc(les.story_moral)}</div>` : ""}
-        </div>
-        <div class="gkd-card-block" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;">
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            <span style="font-weight:700;">இந்நூலை இத்தளத்திலேயே PDF வடிவில் படிக்க:</span>
-            ${catMeta.pdf_color ? `<button class="gkd-btn gkd-btn-gold" id="btnStep5PdfColor">📖 வண்ணப் பதிப்பு (Color PDF)</button>` : ""}
-            ${catMeta.pdf_bw ? `<button class="gkd-btn" id="btnStep5PdfBw">🖨️ அச்சுப் பதிப்பு (B&amp;W PDF)</button>` : ""}
-          </div>
-          <button class="gkd-btn gkd-btn-indigo" id="btnStep5Quiz">📝 இப்பகுதித் தேர்வு எழுதுக</button>
-        </div>`;
-    }
+    }).join("");
 
-    box.innerHTML = `
-      <div class="gkd-lesson-shell">
-        <div class="gkd-lesson-head">
+    // Chapter Overview & Optional Pedagogy Blocks
+    const outcomesHtml = (ch.learning_outcomes && ch.learning_outcomes.length)
+      ? `<details class="gkd-wb-scholar-details" style="margin-top:10px;">
+           <summary>🎯 இவ்வியலின் கற்றல் விளைவுகள் (${ch.learning_outcomes.length})</summary>
+           <ul style="margin:8px 0 0;padding-left:18px;font-size:0.86rem;color:#e2e8f0;">
+             ${ch.learning_outcomes.map((o) => `<li style="margin-bottom:4px;">${esc(o)}</li>`).join("")}
+           </ul>
+         </details>`
+      : "";
+
+    const compTableHtml = (ch.comparison_table && ch.comparison_table.length)
+      ? `<details class="gkd-wb-scholar-details" style="margin-top:8px;">
+           <summary>⚖ ஒப்பீட்டு அட்டவணை (Comparison Guide)</summary>
+           <div style="overflow-x:auto;margin-top:8px;">
+             <table class="gkd-cert-table">
+               ${ch.table_headers ? `<thead><tr>${ch.table_headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : ""}
+               <tbody>${ch.comparison_table.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("")}</tbody>
+             </table>
+           </div>
+         </details>`
+      : "";
+
+    // Top Navigation Bar (mode-aware)
+    const topNavHtml = curReaderMode === "chapter"
+      ? `
+        <div class="gkd-wb-nav-strip">
+          <button class="gkd-btn" id="btnTopPrevCh" ${isPrevCh ? "" : "disabled"}>← முந்தைய இயல்</button>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="gkd-wb-progress-pill">📖 இயல் ${curChIdx + 1} / ${totalChapters} • ${chDoneCount}/${lessons.length} நிறைவு</span>
+            ${hasPdf ? `<button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-wb-open-pdf="color">📄 முழு நூல் PDF</button>` : ""}
+          </div>
+          <button class="gkd-btn gkd-btn-primary" id="btnTopNextCh" ${isNextCh ? "" : "disabled"}>அடுத்த இயல் →</button>
+        </div>`
+      : `
+        <div class="gkd-wb-nav-strip">
+          <button class="gkd-btn" id="btnTopPrevLes" ${isPrevLes ? "" : "disabled"}>← முந்தைய பாடம்</button>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="gkd-wb-progress-pill">📄 பாடம் ${curLesIdx + 1} / ${lessons.length} (இயல் ${curChIdx + 1})</span>
+            <span style="font-size:0.74rem;color:#94a3b8;">⌨ ← / → விசைகள்</span>
+          </div>
+          <button class="gkd-btn gkd-btn-primary" id="btnTopNextLes" ${isNextLes ? "" : "disabled"}>அடுத்த பாடம் →</button>
+        </div>`;
+
+    // Main Reading Body
+    const mainArticlesHtml = curReaderMode === "chapter"
+      ? lessons.map((les, li) => renderLessonArticleHtml(les, li, stu)).join("")
+      : (activeLes ? renderLessonArticleHtml(activeLes, curLesIdx, stu) : "");
+
+    // Bottom Navigation & End-of-Chapter Quiz CTA
+    const bottomNavHtml = `
+      <div class="gkd-wb-endcap">
+        <div class="gkd-wb-endcap-row">
           <div>
-            <div style="font-size:0.78rem;color:#5eead4;font-weight:700;">${esc(curBookData.title_ta)} • இயல் ${curChIdx + 1}: ${esc(ch.title_ta)} • பாடம் ${esc(les.code)}</div>
-            <h2>${esc(les.title_ta)}</h2>
-            <div style="font-size:0.84rem;color:#94a3b8;">${esc(les.title_en || "")}</div>
+            <div style="font-size:0.78rem;color:#c7d2fe;font-weight:700;">இயல் ${curChIdx + 1} நிறைவு &amp; மதிப்பீடு</div>
+            <div style="font-size:0.95rem;font-weight:800;color:#fff;">${esc(ch.title_ta)} — தேர்வு எழுதி மதிப்பெண் பெறுங்கள்!</div>
           </div>
-          <div style="display:flex;gap:7px;flex-wrap:wrap;">
-            <button class="gkd-btn ${isDone ? "gkd-btn-gold" : "gkd-btn-primary"}" id="btnToggleDone">${isDone ? "✅ நிறைவு பெற்றது" : "☐ நிறைவு எனக் குறி"}</button>
-            <button class="gkd-btn gkd-btn-indigo" id="btnTakeChapterQuiz">📝 இப்பகுதித் தேர்வு எழுதுக</button>
-            ${catMeta.pdf_color ? `<button class="gkd-btn" id="btnHeadPdf">📄 PDF நூல்</button>` : ""}
-            <button class="gkd-btn" id="btnPrevLes">← முந்தைய</button>
-            <button class="gkd-btn" id="btnNextLes">அடுத்த →</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="gkd-btn gkd-btn-indigo" id="btnEndChapterQuiz">📝 இந்த இயலின் தேர்வு எழுதுக (Take Chapter Quiz)</button>
+            ${hasPdf ? `<button class="gkd-btn gkd-btn-gold" data-wb-open-pdf="color">📄 முழு நூல் PDF (Full-Book Review)</button>` : ""}
           </div>
         </div>
-        <div class="gkd-step-tabs">
-          ${stepLabels.map(([n, lbl]) => `<button class="gkd-step-btn ${curStep === n ? "active" : ""}" data-step="${n}">${lbl}</button>`).join("")}
+        <div class="gkd-wb-endcap-row" style="border-top:1px solid rgba(255,255,255,0.12);padding-top:12px;">
+          ${curReaderMode === "chapter"
+            ? `<button class="gkd-btn" id="btnBotPrevCh" ${isPrevCh ? "" : "disabled"}>← முந்தைய இயல் (Previous Chapter)</button>
+               <span style="font-size:0.8rem;color:#cbd5e1;">இயல் ${curChIdx + 1} / ${totalChapters}</span>
+               <button class="gkd-btn gkd-btn-primary" id="btnBotNextCh" ${isNextCh ? "" : "disabled"}>அடுத்த இயல் (Next Chapter) →</button>`
+            : `<button class="gkd-btn" id="btnBotPrevLes" ${isPrevLes ? "" : "disabled"}>← முந்தைய பாடம்</button>
+               <span style="font-size:0.8rem;color:#cbd5e1;">பாடம் ${curLesIdx + 1} / ${lessons.length} • இயல் ${curChIdx + 1} / ${totalChapters}</span>
+               <button class="gkd-btn gkd-btn-primary" id="btnBotNextLes" ${isNextLes ? "" : "disabled"}>அடுத்த பாடம் →</button>`}
         </div>
-        <div>${stepHtml}</div>
       </div>`;
 
-    box.querySelectorAll("[data-step]").forEach((b) => {
-      b.onclick = () => { curStep = Number(b.dataset.step); renderLesson(); };
+    box.innerHTML = `
+      <div class="gkd-wb-topbar">
+        <div class="gkd-wb-topbar-group">
+          <button class="gkd-btn gkd-btn-sm ${readerTocOpen ? "gkd-btn-gold" : ""}" id="btnToggleToc">
+            ${readerTocOpen ? "☰ இயல் பட்டியல் மறை" : "☰ இயல் பட்டியல் காட்டு"}
+          </button>
+          <div class="gkd-seg-group" role="group" aria-label="வாசிப்பு முறை தேர்வு">
+            <button class="gkd-seg-btn ${curReaderMode === "chapter" ? "active" : ""}" id="btnModeChapter">📖 இயல் வாரியாக (Chapter View)</button>
+            <button class="gkd-seg-btn ${curReaderMode === "lesson" ? "active" : ""}" id="btnModeLesson">📄 பாடம் வாரியாக (Lesson-by-Lesson)</button>
+          </div>
+        </div>
+        <div class="gkd-wb-topbar-group">
+          ${hasPdf ? `<button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-wb-open-pdf="color">📄 முழு நூல் PDF (Full-Book Review)</button>` : ""}
+          ${catMeta.pdf_bw ? `<button class="gkd-btn gkd-btn-sm" data-wb-open-pdf="bw">🖨️ அச்சு B&amp;W PDF</button>` : ""}
+          <button class="gkd-btn gkd-btn-sm gkd-btn-indigo" id="btnTopbarQuiz">📝 இயல் தேர்வு</button>
+        </div>
+      </div>
+
+      <nav class="gkd-wb-breadcrumb" aria-label="நூல் பாதை">
+        <div class="gkd-wb-crumb-trail">
+          <button class="gkd-wb-crumb-link" id="btnCrumbShelf">நூலகம்</button>
+          <span>›</span>
+          <span style="color:#fde68a;font-weight:700;">${esc(catMeta.tier_ta || curBookData.stage_ta || "")}</span>
+          <span>›</span>
+          <strong style="color:#fff;">${esc(curBookData.title_ta)}</strong>
+          <span>›</span>
+          <span style="color:#99f6e4;">இயல் ${curChIdx + 1}: ${esc(ch.title_ta)}</span>
+          ${curReaderMode === "lesson" && activeLes ? `<span>›</span><span>பாடம் ${esc(activeLes.code)}</span>` : ""}
+        </div>
+        <span style="font-size:0.72rem;color:#94a3b8;font-family:'Inter',monospace;">Rev ${esc((CATALOG && CATALOG.revision) || "")}</span>
+      </nav>
+
+      <div class="gkd-wb-layout ${readerTocOpen ? "" : "toc-collapsed"}" id="wbLayout">
+        <aside class="gkd-wb-toc" aria-label="இயல்கள் அட்டவணை">
+          <div class="gkd-wb-toc-head">
+            <h3>📑 இயல்கள் (${totalChapters})</h3>
+            <span style="font-size:0.72rem;color:#94a3b8;">${esc(curBookData.title_ta)}</span>
+          </div>
+          <div class="gkd-wb-toc-list">${tocItemsHtml}</div>
+        </aside>
+
+        <div class="gkd-wb-main">
+          ${topNavHtml}
+
+          <section class="gkd-wb-chapter-hero">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+              <span class="gkd-book-badge">${esc(ch.neri_badge || `இயல் ${curChIdx + 1}`)}</span>
+              <span style="font-size:0.78rem;color:#cbd5e1;">${lessons.length} பாடங்கள் • ${chDoneCount} நிறைவு</span>
+            </div>
+            <h2>இயல் ${curChIdx + 1}: ${esc(ch.title_ta)}</h2>
+            ${ch.title_en ? `<div style="font-size:0.86rem;color:#cbd5e1;margin-bottom:8px;">${esc(ch.title_en)}</div>` : ""}
+            ${ch.intro ? `<p style="margin:8px 0 0;font-size:0.92rem;color:#e2e8f0;">${esc(ch.intro)}</p>` : ""}
+            ${outcomesHtml}
+            ${compTableHtml}
+            <div class="gkd-wb-lesson-pills">
+              ${lessons.map((l, li) => {
+                const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
+                const isAct = curReaderMode === "lesson" && li === curLesIdx;
+                return `<button class="gkd-wb-lesson-pill ${isAct ? "active" : ""} ${lDone ? "done" : ""}" data-jump-les="${li}">${lDone ? "✅ " : ""}${esc(l.code)} • ${esc(truncate(l.title_ta, 24))}</button>`;
+              }).join("")}
+            </div>
+          </section>
+
+          ${mainArticlesHtml}
+
+          ${bottomNavHtml}
+        </div>
+      </div>`;
+
+    // Bind Web Book Reader controls
+    const bToc = document.getElementById("btnToggleToc");
+    if (bToc) {
+      bToc.onclick = () => {
+        readerTocOpen = !readerTocOpen;
+        const lay = document.getElementById("wbLayout");
+        if (lay) lay.classList.toggle("toc-collapsed", !readerTocOpen);
+        bToc.textContent = readerTocOpen ? "☰ இயல் பட்டியல் மறை" : "☰ இயல் பட்டியல் காட்டு";
+        bToc.classList.toggle("gkd-btn-gold", readerTocOpen);
+      };
+    }
+
+    const bModeCh = document.getElementById("btnModeChapter");
+    if (bModeCh) {
+      bModeCh.onclick = () => {
+        if (curReaderMode === "chapter") return;
+        curReaderMode = "chapter";
+        renderLesson();
+        syncReaderUrl();
+      };
+    }
+    const bModeLes = document.getElementById("btnModeLesson");
+    if (bModeLes) {
+      bModeLes.onclick = () => {
+        if (curReaderMode === "lesson") return;
+        curReaderMode = "lesson";
+        renderLesson();
+        syncReaderUrl();
+      };
+    }
+
+    const bCrumb = document.getElementById("btnCrumbShelf");
+    if (bCrumb) bCrumb.onclick = () => switchMainTab("paneShelf");
+
+    box.querySelectorAll("[data-toc-ch]").forEach((btn) => {
+      btn.onclick = () => {
+        curChIdx = Number(btn.dataset.tocCh);
+        curLesIdx = 0;
+        populateReaderSelectors();
+        renderLesson();
+        syncReaderUrl();
+        const pane = document.getElementById("paneReader");
+        if (pane) pane.scrollIntoView({ behavior: "smooth", block: "start" });
+      };
     });
-    const sp = document.getElementById("schPrev");
-    const sn = document.getElementById("schNext");
-    if (sp) sp.onclick = () => { curSchPage = Math.max(0, curSchPage - 1); renderLesson(); };
-    if (sn) sn.onclick = () => { curSchPage += 1; renderLesson(); };
 
-    document.getElementById("btnToggleDone").onclick = () => {
-      mutateActiveStudent((s) => {
-        if (!s.completed) s.completed = {};
-        if (s.completed[lesId]) delete s.completed[lesId];
-        else s.completed[lesId] = todayIso();
-      });
-      renderLesson();
-      renderShelf();
+    const jumpToLesson = (li) => {
+      curLesIdx = Number(li);
+      populateReaderSelectors();
+      if (curReaderMode === "lesson") {
+        renderLesson();
+        syncReaderUrl();
+        const pane = document.getElementById("paneReader");
+        if (pane) pane.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        syncReaderUrl();
+        const tgt = document.getElementById(`wbLessonCard-${curLesIdx}`);
+        if (tgt) tgt.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     };
-    document.getElementById("btnPrevLes").onclick = () => stepLesson(-1);
-    document.getElementById("btnNextLes").onclick = () => stepLesson(1);
-    document.getElementById("btnTakeChapterQuiz").onclick = () => openChapterQuiz(curBookKey, curChIdx);
 
-    const bHeadPdf = document.getElementById("btnHeadPdf");
-    if (bHeadPdf) bHeadPdf.onclick = () => openPdfViewer(curBookKey, "color");
-    const bS4Q = document.getElementById("btnStep4Quiz");
-    if (bS4Q) bS4Q.onclick = () => openChapterQuiz(curBookKey, curChIdx);
-    const bS5Q = document.getElementById("btnStep5Quiz");
-    if (bS5Q) bS5Q.onclick = () => openChapterQuiz(curBookKey, curChIdx);
-    const bS5C = document.getElementById("btnStep5PdfColor");
-    if (bS5C) bS5C.onclick = () => openPdfViewer(curBookKey, "color");
-    const bS5B = document.getElementById("btnStep5PdfBw");
-    if (bS5B) bS5B.onclick = () => openPdfViewer(curBookKey, "bw");
+    box.querySelectorAll("[data-toc-les]").forEach((btn) => {
+      btn.onclick = () => jumpToLesson(btn.dataset.tocLes);
+    });
+    box.querySelectorAll("[data-jump-les]").forEach((btn) => {
+      btn.onclick = () => jumpToLesson(btn.dataset.jumpLes);
+    });
+
+    const stepChapter = (delta) => {
+      const next = curChIdx + delta;
+      if (next < 0 || next >= totalChapters) return;
+      curChIdx = next;
+      curLesIdx = 0;
+      populateReaderSelectors();
+      renderLesson();
+      syncReaderUrl();
+      const pane = document.getElementById("paneReader");
+      if (pane) pane.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+
+    const bindClick = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
+    bindClick("btnTopPrevCh", () => stepChapter(-1));
+    bindClick("btnTopNextCh", () => stepChapter(1));
+    bindClick("btnBotPrevCh", () => stepChapter(-1));
+    bindClick("btnBotNextCh", () => stepChapter(1));
+    bindClick("btnTopPrevLes", () => stepLesson(-1));
+    bindClick("btnTopNextLes", () => stepLesson(1));
+    bindClick("btnBotPrevLes", () => stepLesson(-1));
+    bindClick("btnBotNextLes", () => stepLesson(1));
+    bindClick("btnTopbarQuiz", () => openChapterQuiz(curBookKey, curChIdx));
+    bindClick("btnEndChapterQuiz", () => openChapterQuiz(curBookKey, curChIdx));
+
+    box.querySelectorAll("[data-wb-open-pdf]").forEach((btn) => {
+      btn.onclick = () => openPdfViewer(curBookKey, btn.dataset.wbOpenPdf || "color");
+    });
+
+    box.querySelectorAll("[data-toggle-done]").forEach((btn) => {
+      btn.onclick = () => {
+        const lid = btn.dataset.toggleDone;
+        mutateActiveStudent((s) => {
+          if (!s.completed) s.completed = {};
+          if (s.completed[lid]) delete s.completed[lid];
+          else s.completed[lid] = todayIso();
+        });
+        renderLesson();
+        renderShelf();
+      };
+    });
+
+    box.querySelectorAll("[data-toggle-all-qa]").forEach((btn) => {
+      btn.onclick = () => {
+        const grp = box.querySelector(`[data-qa-group="${btn.dataset.toggleAllQa}"]`);
+        if (!grp) return;
+        const items = Array.from(grp.querySelectorAll("details.gkd-qa-accordion"));
+        const anyClosed = items.some((d) => !d.open);
+        items.forEach((d) => { d.open = anyClosed; });
+        btn.textContent = anyClosed ? "அனைத்து விடைகளையும் மறை" : "அனைத்து விடைகளையும் காட்டு";
+      };
+    });
   }
 
   function stepLesson(delta) {
@@ -675,9 +1093,13 @@
     } else if (l >= curBookData.chapters[c].lessons.length) {
       if (c < curBookData.chapters.length - 1) { c++; l = 0; } else return;
     }
-    curChIdx = c; curLesIdx = l; curStep = 1; curSchPage = 0;
+    curChIdx = c;
+    curLesIdx = l;
     populateReaderSelectors();
     renderLesson();
+    syncReaderUrl();
+    const pane = document.getElementById("paneReader");
+    if (pane) pane.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   /* =====================================================================
@@ -695,6 +1117,7 @@
     }
     switchMainTab("panePdfViewer");
     renderPdfViewerPane();
+    syncPdfUrl();
   }
 
   function renderPdfViewerPane() {
@@ -743,7 +1166,7 @@
             </div>
           </div>
           <div class="gkd-pdf-toolbar-group">
-            ${book.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnPdfToReader">வகுப்பறை →</button>` : ""}
+            ${book.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnPdfToReader">← வலை நூலுக்குத் திரும்புக (Web Chapters)</button>` : ""}
             <button class="gkd-btn gkd-btn-sm ${pdfNotesOpen ? "gkd-btn-gold" : ""}" id="btnTogglePdfNotes">${pdfNotesOpen ? "📝 குறிப்புகள் மறை" : "📝 குறிப்புகள் & பக்கம்"}</button>
             <button class="gkd-btn gkd-btn-sm" id="btnPdfFullscreen">${pdfExpanded ? "✕ முழுத்திரை மூடு" : "⛶ முழுத்திரை"}</button>
             ${downloadUrl ? `<a class="gkd-link-subtle" href="${esc(downloadUrl)}" target="_blank" rel="noopener" title="இரண்டாம் நிலைப் பதிவிறக்க இணைப்பு">⬇ பதிவிறக்கம்</a>` : ""}
@@ -796,12 +1219,18 @@
     if (sel) sel.onchange = () => openPdfViewer(sel.value, pdfEdition);
 
     const bCol = document.getElementById("btnPdfColor");
-    if (bCol) bCol.onclick = () => { if (book.pdf_color) { pdfEdition = "color"; renderPdfViewerPane(); } };
+    if (bCol) bCol.onclick = () => { if (book.pdf_color) { pdfEdition = "color"; renderPdfViewerPane(); syncPdfUrl(); } };
     const bBw = document.getElementById("btnPdfBw");
-    if (bBw) bBw.onclick = () => { if (book.pdf_bw) { pdfEdition = "bw"; renderPdfViewerPane(); } };
+    if (bBw) bBw.onclick = () => { if (book.pdf_bw) { pdfEdition = "bw"; renderPdfViewerPane(); syncPdfUrl(); } };
 
     const bReader = document.getElementById("btnPdfToReader");
-    if (bReader) bReader.onclick = () => openBookInReader(book.key, 0, 0);
+    if (bReader) {
+      bReader.onclick = () => {
+        const targetCh = String(curBookKey) === String(book.key) ? curChIdx : 0;
+        const targetLes = String(curBookKey) === String(book.key) ? curLesIdx : 0;
+        openBookInReader(book.key, targetCh, targetLes, curReaderMode);
+      };
+    }
 
     const bNotes = document.getElementById("btnTogglePdfNotes");
     if (bNotes) {
@@ -951,7 +1380,9 @@
     const ch = bookData.chapters[chIdx];
     const lessons = (ch && ch.lessons) ? ch.lessons : [];
     const allBookLessons = bookData.chapters.reduce((acc, c) => acc.concat(c.lessons || []), []);
-    const baseSeed = (Number(bookData.grade || bookData.book_num || 1) * 31) + (chIdx * 17) + (seedOffset * 53);
+    const rawGrade = bookData.grade || bookData.book_num || 1;
+    const gradeNumSeed = Number.isFinite(Number(rawGrade)) ? Number(rawGrade) : String(rawGrade).charCodeAt(0);
+    const baseSeed = (gradeNumSeed * 31) + (chIdx * 17) + (seedOffset * 53);
 
     const ordered = seededShuffle(lessons, baseSeed);
     const pickLes = (i) => ordered[i % ordered.length];
@@ -1986,6 +2417,25 @@
       if (ev.key === "Escape" && pdfExpanded) {
         pdfExpanded = false;
         renderPdfViewerPane();
+        return;
+      }
+      // Keyboard Left/Right navigation in Web Book Reader (when not typing in a form field)
+      const tag = ev.target && ev.target.tagName ? ev.target.tagName.toUpperCase() : "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      const readerPane = document.getElementById("paneReader");
+      if (!readerPane || !readerPane.classList.contains("active") || !curBookData) return;
+      if (ev.key === "ArrowLeft") {
+        if (curReaderMode === "lesson") {
+          stepLesson(-1);
+        } else if (curChIdx > 0) {
+          curChIdx -= 1; curLesIdx = 0; populateReaderSelectors(); renderLesson(); syncReaderUrl();
+        }
+      } else if (ev.key === "ArrowRight") {
+        if (curReaderMode === "lesson") {
+          stepLesson(1);
+        } else if (curChIdx < curBookData.chapters.length - 1) {
+          curChIdx += 1; curLesIdx = 0; populateReaderSelectors(); renderLesson(); syncReaderUrl();
+        }
       }
     });
     document.addEventListener("fullscreenchange", () => {
@@ -1996,13 +2446,16 @@
       }
     });
 
-    const [catResp, certResp] = await Promise.all([
-      fetch(`${BASE}/data/catalog.json`),
-      fetch(`${BASE}/data/certification_tracks.json`),
-    ]);
-    CATALOG = await catResp.json();
-    CERT_TRACKS = await certResp.json();
+    CATALOG = await fetchUnifiedJson("catalog.json", `?v=${Date.now()}`, true);
+    const certRev = encodeURIComponent((CATALOG && CATALOG.revision) || Date.now());
+    CERT_TRACKS = await fetchUnifiedJson("certification_tracks.json", `?v=${certRev}`, false);
+    if (!CATALOG) {
+      const grid = document.getElementById("booksShelfGrid");
+      if (grid) grid.innerHTML = `<div class="gkd-card-block">நூலகப் பட்டியலை ஏற்ற இயலவில்லை. பக்கத்தைப் புதுப்பிக்கவும்.</div>`;
+      return;
+    }
 
+    renderRevisionBadge();
     renderActiveStudentStrip();
     renderShelf();
 
@@ -2019,14 +2472,25 @@
       pdfBookKey = String(firstScoped.key);
     }
 
-    // Deep-link URL query parameters support
+    // Deep-link URL query parameters support (?book=6&ch=2&lesson=1&mode=chapter|lesson)
     const params = new URLSearchParams(window.location.search);
     if (params.get("pdf")) {
       openPdfViewer(params.get("pdf"), params.get("edition") || "color");
     } else if (params.get("quiz")) {
-      openChapterQuiz(params.get("quiz"), Number(params.get("ch") || 0));
+      const qChRaw = Number(params.get("ch") || 1);
+      openChapterQuiz(params.get("quiz"), qChRaw > 0 ? qChRaw - 1 : 0);
     } else if (params.get("book")) {
-      openBookInReader(params.get("book"), Number(params.get("ch") || 0), Number(params.get("les") || 0));
+      const chParam = params.get("ch");
+      const chIdx = chParam != null ? Math.max(0, Number(chParam) - 1) : 0;
+      let lesIdx = 0;
+      if (params.get("lesson") != null) {
+        lesIdx = Math.max(0, Number(params.get("lesson")) - 1);
+      } else if (params.get("les") != null) {
+        lesIdx = Math.max(0, Number(params.get("les")));
+      }
+      const modeParam = params.get("mode") === "lesson" ? "lesson" : "chapter";
+      const scrollId = (modeParam === "chapter" && params.get("lesson") != null) ? `wbLessonCard-${lesIdx}` : null;
+      openBookInReader(params.get("book"), chIdx, lesIdx, modeParam, scrollId);
     }
   }
 
