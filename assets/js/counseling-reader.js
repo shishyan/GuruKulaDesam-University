@@ -375,7 +375,7 @@
           <img src="${base}/assets/chapters/${esc(activeBook.hero_image)}" alt="${esc(activeBook.book_title_en)}" onerror="this.parentElement.style.display='none'">
         </div>
         <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;">
-          <img class="vwa-badge-medallion vwa-badge-medallion-lg ${unlocked ? "earned" : ""}" src="${base}/assets/badges/${esc(activeBook.id)}.svg" alt="${esc(activeBook.badge_en)}">
+          <img class="vwa-badge-medallion vwa-badge-medallion-lg ${unlocked ? "earned" : ""}" src="${base}/assets/badges/${esc(activeBook.id)}.png?v=7.0" alt="${esc(activeBook.badge_en)}" title="${esc(activeBook.badge_en)}">
           <div style="flex:1;min-width:240px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;">
               <span style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c};">

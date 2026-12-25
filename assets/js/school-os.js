@@ -169,7 +169,7 @@
             return `
               <article class="vwa-course-card" style="border-top:4px solid ${c.color};">
                 <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
-                  <img class="vwa-badge-medallion ${earned ? "earned" : ""}" src="${base}/assets/badges/${esc(c.id)}.svg" alt="${esc(c.badge_en)}" loading="lazy">
+                  <img class="vwa-badge-medallion ${earned ? "earned" : ""}" src="${base}/assets/badges/${esc(c.id)}.png?v=7.0" alt="${esc(c.badge_en)}" title="${esc(c.badge_en)}" loading="lazy">
                   <div style="flex:1;min-width:0;">
                     <div style="font-size:0.71rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:${c.color};margin-bottom:4px;">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</div>
                     <span class="vwa-badge-chip" style="background:${earned ? c.color : c.tint};color:${earned ? "#FFFFFF" : c.color};border-color:${c.color};">
@@ -359,9 +359,8 @@
             <div class="vwa-badge-trophy-grid">
               ${coursesData.courses.slice(0, 6).map((c) => {
                 const isDone = (badges[c.id] || []).length >= c.missions_en.length;
-                return `<a href="${base}/courses/${esc(c.id)}/" class="vwa-badge-trophy-item">
-                  <img class="vwa-badge-medallion ${isDone ? "earned" : ""}" style="width:62px;height:62px;" src="${base}/assets/badges/${esc(c.id)}.svg" alt="${esc(c.badge_en)}">
-                  <span>${bi(esc(c.badge_en), esc(c.badge_ta))}</span>
+                return `<a href="${base}/courses/${esc(c.id)}/" class="vwa-badge-trophy-item" title="${esc(c.badge_en)}">
+                  <img class="vwa-badge-medallion ${isDone ? "earned" : ""}" style="width:78px;height:78px;" src="${base}/assets/badges/${esc(c.id)}.png?v=7.0" alt="${esc(c.badge_en)}">
                 </a>`;
               }).join("")}
             </div>
