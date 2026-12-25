@@ -764,5 +764,14 @@
     initMentorRequestForm();
     initReaderErgonomics();
     initChildAssessment();
+
+    // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all 98 pages
+    if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
+      const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
+      const s = document.createElement("script");
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=1.0`;
+      s.defer = true;
+      document.body.appendChild(s);
+    }
   });
 })();
