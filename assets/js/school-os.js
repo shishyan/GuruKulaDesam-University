@@ -13,6 +13,7 @@
   const LMS_KEY = "gkd_univ_lms_v2";
   const PLAN_KEY = "vwa_custom_plans_v4";
   const BADGE_KEY = "vwa_badges_v1";
+  const COUNSEL_KEY = "vwa_counseling_v1";
   const ASSIGN_KEY = "vwa_assignments_v1";
   const AI_CFG_KEY = "vwa_ai_config_v1";
   const AI_LOG_KEY = "vwa_ai_history_v1";
@@ -121,18 +122,28 @@
       });
 
       root.innerHTML = `
+        <div class="vwa-card" style="background:linear-gradient(135deg,#FFFBEB 0%,#EEF2FF 55%,#FFF1F2 100%);border-color:#C7D2FE;margin-bottom:24px;">
+          <div class="vwa-eyebrow" style="color:#4338CA;margin-bottom:6px;">${bi("The Highway of Life · 1–3 Month Guided Counseling Mini-Books", "வாழ்வியல் நெடுஞ்சாலை · 1–3 மாத ஆலோசனைச் சிறுநூல்கள்")}</div>
+          <p style="margin:0;font-size:0.93rem;color:var(--ink);line-height:1.68;">
+            ${bi(
+              "Every soul came here to do something unique and useful—erasing karmic debt and softening rough edges to rise to higher consciousness. Bad habits are detours off the Highway of Life and real tests you must pass honestly within your tolerance—zero shortcuts, zero cheating. Whenever the test feels intolerable, turning to the Almighty above and a Guru's guidance makes returning home steadier and faster.",
+              "ஒவ்வொரு ஆன்மாவும் தனித்துவமான பயனுள்ள கடமையைச் செய்து, கன்மக் கடனைக் குறைத்து, ஆன்மக் கூர்மைகளை மெருகேற்றி உயர் உணர்வு நிலைக்கு வளரவே இப்பிறவி எடுத்துள்ளது. தீய பழக்கங்கள் வாழ்வியல் நெடுஞ்சாலையின் திசைமாற்றங்கள்; அவற்றைக் குறுக்குவழியோ ஏமாற்றோ இன்றி நேர்மையாகக் கடக்கும்போதுதான் பதக்கம் கிடைக்கும். தாங்க முடியாதபோது இறையருளும் குரு வழிகாட்டலும் பயணத்தை எளிதாகவும் வேகமாகவும் மாற்றும்."
+            )}
+          </p>
+        </div>
+
         <div class="vwa-school-kpi-row" style="margin-bottom:28px;">
           <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;">
-            <span class="vwa-kpi-lbl">${bi("Active Learner", "மாணவர்")}</span>
+            <span class="vwa-kpi-lbl">${bi("Active Traveler", "பயணி")}</span>
             <strong>${esc(stu.name)}</strong>
           </div>
           <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;">
-            <span class="vwa-kpi-lbl">${bi("Merit Badges Earned", "பெற்ற பதக்கங்கள்")}</span>
+            <span class="vwa-kpi-lbl">${bi("Merit Badges Passed", "வென்ற பதக்கங்கள்")}</span>
             <strong>${earnedCount} / ${data.courses.length}</strong>
           </div>
           <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;">
-            <span class="vwa-kpi-lbl">${bi("Self-Study Format", "பயிற்சி முறை")}</span>
-            <strong>${bi("21–30 Day Habit Quests", "21–30 நாள் பழக்கப் பயிற்சி")}</strong>
+            <span class="vwa-kpi-lbl">${bi("Counseling Format", "ஆலோசனை அமைப்பு")}</span>
+            <strong>${bi("1–3 Month Mini-Books · 6 Sessions Each", "1–3 மாதச் சிறுநூல்கள் · தலா 6 அமர்வுகள்")}</strong>
           </div>
         </div>
 
@@ -157,11 +168,14 @@
 
             return `
               <article class="vwa-course-card" style="border-top:4px solid ${c.color};">
-                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
-                  <span style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:${c.color};">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</span>
-                  <span class="vwa-badge-chip" style="background:${earned ? c.color : c.tint};color:${earned ? "#FFFFFF" : c.color};border-color:${c.color};">
-                    ${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}
-                  </span>
+                <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
+                  <img class="vwa-badge-medallion ${earned ? "earned" : ""}" src="${base}/assets/badges/${esc(c.id)}.svg" alt="${esc(c.badge_en)}" loading="lazy">
+                  <div style="flex:1;min-width:0;">
+                    <div style="font-size:0.71rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:${c.color};margin-bottom:4px;">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</div>
+                    <span class="vwa-badge-chip" style="background:${earned ? c.color : c.tint};color:${earned ? "#FFFFFF" : c.color};border-color:${c.color};">
+                      ${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}
+                    </span>
+                  </div>
                 </div>
                 <h3 class="vwa-h3" style="margin-bottom:6px;">${String(c.num).padStart(2, "0")}. ${bi(esc(c.title_en), esc(c.title_ta))}</h3>
                 <div style="font-size:0.82rem;color:var(--ink-2);background:${c.tint};padding:10px 12px;border-radius:8px;margin:8px 0 12px;">
@@ -188,9 +202,14 @@
                   }).join("")}
                 </div>
 
-                <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-                  <div style="display:flex;gap:6px;flex-wrap:wrap;">${linkedBooks}</div>
-                  <span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">${esc(c.duration)}</span>
+                <div style="margin-top:auto;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:10px;">
+                  <a class="vwa-btn vwa-btn-primary vwa-btn-sm" style="width:100%;justify-content:center;background:${c.color};border-color:${c.color};" href="${base}/courses/${esc(c.id)}/">
+                    ${bi("Open Counseling Mini-Book (6 Sessions) →", "ஆலோசனைச் சிறுநூலைத் திற (6 அமர்வுகள்) →")}
+                  </a>
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                    <div style="display:flex;gap:6px;flex-wrap:wrap;">${linkedBooks}</div>
+                    <span style="font-size:0.74rem;color:var(--ink-muted);font-weight:700;">${esc(c.duration)}</span>
+                  </div>
                 </div>
               </article>`;
           }).join("")}
@@ -265,7 +284,7 @@
           <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + AI Teacher →", "பாடத்தைப் படி + AI ஆசிரியர் →")}</a>
-            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi("Earn Character Badges (20)", "நற்பண்புப் பதக்கங்கள் (20)")}</a>
+            <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`40 Life & Recovery Badges`, `40 மீட்புப் பதக்கங்கள்`)}</a>
             <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
           </div>
         </div>
@@ -283,8 +302,8 @@
             <span>${bi("Lessons Done", "முடித்த பாடங்கள்")}</span>
           </div>
           <div class="vwa-stat-tile" style="background:#FFF1F2;border-color:#FECDD3;">
-            <strong style="color:#BE123C;">${earnedBadges.length} / 20</strong>
-            <span>${bi("Merit Badges", "பதக்கங்கள்")}</span>
+            <strong style="color:#BE123C;">${earnedBadges.length} / ${coursesData.courses.length}</strong>
+            <span>${bi("Recovery Badges", "மீட்புப் பதக்கங்கள்")}</span>
           </div>
         </div>
       </div>
@@ -324,18 +343,26 @@
             <ol style="margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.8;">
               <li>${bi("Read 1 illustrated lesson & listen with Voice Mode.", "1 படக்கதைப் பாடத்தைப் படித்துக் குரல் முறையில் கேளுங்கள்.")}</li>
               <li>${bi("Ask the AI Teacher 1 'Why?' question or view a Visual Diagram.", "AI ஆசிரியரிடம் 1 கேள்வி கேட்டு காட்சி வரைபடம் பாருங்கள்.")}</li>
-              <li>${bi("Check off 1 real-life habit in your 20 Character Courses.", "20 நற்பண்புப் பாடங்களில் 1 அன்றாடப் பழக்கத்தை நிறைவு செய்யுங்கள்.")}</li>
+              <li>${bi("Check off 1 honest counseling step in your 40 Recovery & Life Mini-Books.", "40 மீட்பு & ஆலோசனைச் சிறுநூல்களில் 1 நேர்மையான பயிற்சியை நிறைவு செய்யுங்கள்.")}</li>
             </ol>
             ${assignments.length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid #FDE68A;"><strong>${bi("Assigned by Teacher:", "ஆசிரியர் வழங்கிய பணி:")}</strong><ul style="margin:6px 0 0;padding-left:18px;font-size:0.86rem;">${assignments.map((a) => `<li>${esc(a.title)} (${esc(a.due || "This week")})</li>`).join("")}</ul></div>` : ""}
           </div>
 
           <div class="vwa-card" style="background:#ECFDF5;border-color:#A7F3D0;">
-            <div class="vwa-eyebrow" style="color:#047857;margin-bottom:6px;">${bi("Collectible Merit Badges", "நற்பண்புப் பதக்கப் பேழை")}</div>
-            <h3 class="vwa-h3">${bi("Featured Habit Badges", "சிறப்பு நற்பண்புப் பதக்கங்கள்")}</h3>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <div>
+                <div class="vwa-eyebrow" style="color:#047857;margin-bottom:4px;">${bi("Collectible Recovery Crests", "வண்ண மீட்புப் பதக்கப் பேழை")}</div>
+                <h3 class="vwa-h3" style="margin:0;">${bi("Your Recovery Badge Gallery", "உங்கள் மீட்புப் பதக்கங்கள்")}</h3>
+              </div>
+              <a class="vwa-slim-btn" href="${base}/courses/">${bi("All 40 →", "அனைத்தும் 40 →")}</a>
+            </div>
+            <div class="vwa-badge-trophy-grid">
               ${coursesData.courses.slice(0, 6).map((c) => {
                 const isDone = (badges[c.id] || []).length >= c.missions_en.length;
-                return `<a href="${base}/courses/" class="vwa-badge-chip" style="text-decoration:none;background:${isDone ? c.color : "#FFFFFF"};color:${isDone ? "#FFF" : c.color};border-color:${c.color};">${isDone ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</a>`;
+                return `<a href="${base}/courses/${esc(c.id)}/" class="vwa-badge-trophy-item">
+                  <img class="vwa-badge-medallion ${isDone ? "earned" : ""}" style="width:62px;height:62px;" src="${base}/assets/badges/${esc(c.id)}.svg" alt="${esc(c.badge_en)}">
+                  <span>${bi(esc(c.badge_en), esc(c.badge_ta))}</span>
+                </a>`;
               }).join("")}
             </div>
           </div>
@@ -384,7 +411,7 @@
           <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;"><span class="vwa-kpi-lbl">${bi("Current Track", "தற்போதைய நிலை")}</span><strong>${esc(stu.grade)}</strong></div>
           <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">${bi("Lessons Completed", "முடித்த பாடங்கள்")}</span><strong>${doneLessons}</strong></div>
           <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">${bi("Quiz Average", "தேர்வு சராசரி")}</span><strong>${avgScore != null ? avgScore + "%" : "—"}</strong></div>
-          <div class="vwa-kpi-pill" style="background:#F5F3FF;border-color:#DDD6FE;"><span class="vwa-kpi-lbl">${bi("Character Badges", "நற்பண்புப் பதக்கங்கள்")}</span><strong>${earned.length} / 20</strong></div>
+          <div class="vwa-kpi-pill" style="background:#F5F3FF;border-color:#DDD6FE;"><span class="vwa-kpi-lbl">${bi("Recovery Badges", "மீட்புப் பதக்கங்கள்")}</span><strong>${earned.length} / ${coursesData.courses.length}</strong></div>
         </div>
 
         <div class="vwa-two-col">
@@ -547,7 +574,7 @@
 
       <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
-        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Character Courses</span><strong>20 Badge Tracks</strong></div>
+        <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling Mini-Books</span><strong>40 Recovery Badges</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
         <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">AI Teacher Mode</span><strong>${cfg.apiKey || cfg.endpoint ? "Live Gemini Connected" : "Built-In Tutor Active"}</strong></div>
       </div>

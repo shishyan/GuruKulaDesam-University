@@ -1,0 +1,330 @@
+{
+  "id": "compassionate-speech-listening",
+  "num": 16,
+  "duration_months": 2,
+  "duration_label_en": "2-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "2-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "The Alchemy of Insol: Mastering Compassionate Speech & Deep Listening",
+  "book_title_ta": "இன்சொல் ரசவாதம்: பரிவான பேச்சும் ஆழ்ந்த செவிமடுப்பும்",
+  "subtitle_en": "Transforming reactive tongues and hurried ears into instruments of dharmic grace and soul-level harmony.",
+  "subtitle_ta": "அவசர நாவையும் அலட்சிய செவியையும் அறமும் அமைதியும் பொழியும் கருவிகளாக மாற்றும் ஆன்மப் பயிற்சி.",
+  "badge_en": "Insol Harmony Badge",
+  "badge_ta": "இன்சொல் பதக்கம்",
+  "color": "#9333EA",
+  "tint": "#FAF5FF",
+  "hero_image": "wise_counsel_nobility.jpg",
+  "highway_preface_en": "Sit beside me for a quiet moment, dear seeker, and notice how heavy the air feels after an unkind sentence leaves our lips. You did not take this human birth merely to win arguments, score clever points, or fill silence with restless chatter. Your soul arrived on earth to perform something useful and singular—erasing ancient karmic debt and softening the jagged edges of its nature so it may ascend to a clearer, higher level of consciousness. Yet few detours pull travelers off the highway of life faster than an unguarded tongue and an impatient ear.\n\nWatch how easily the detour begins: someone speaks slowly, disagrees with us, or touches an old insecurity, and before conscience can even reach the steering wheel, sarcasm, interruption, or harsh judgment veers us onto a dusty side road. Each barbed word leaves a subtle debt on our soul's ledger and returns later as isolation, regret, and inner friction. This harshness is not a random flaw—it is a real karmic test placed in your path so that by conquering it honestly, your spirit becomes polished gold.\n\nOver the next two months, we will walk gently back onto the main highway home—no shortcuts, no fake politeness hiding silent resentment. Whenever the urge to snap or tune out feels unbearable, we will turn upward to the Almighty, remembering that no test held in His light exceeds our strength, and lean on the steady lamp of Guru and loved ones until gentle speech and sacred listening become your natural breath.",
+  "highway_preface_ta": "அன்புள்ள சாதகனே, சற்று அமைதியாக என் அருகே அமர்ந்து பார்; கடுமையான ஒரு சொல் நம் உதடுகளிலிருந்து புறப்பட்ட பிறகு காற்றே எவ்வளவு கனமாகிவிடுகிறது என்பதை உணர்ந்து பார். வெறும் விவாதங்களில் வெல்லவோ, புத்திசாலித்தனமான கிண்டல் பேசவோ, வீண் பேச்சால் மௌனத்தை நிரப்பவோ நீ இப்பூமியில் பிறக்கவில்லை. உனக்கென உரிய பயனுள்ள ஒரு பணியைச் செய்து, பழைய கன்மக் கடன்களைக் கரைத்து, ஆன்மாவின் கூர்மையான முரண்களை மெருகேற்றி உயர்ந்த விழிப்புணர்வு நிலைக்கு ஏறுவதே இப்பிறவியின் நோக்கம். ஆனால் காவலில்லாத நாவும், பொறுமையில்லாத செவியும் மனிதனை வாழ்க்கை நெடுஞ்சாலையிலிருந்து எளிதாகத் திசைமாற்றிவிடுகின்றன.\n\nஅந்தத் திசைமாற்றம் எவ்வளவு நுட்பமாகத் தொடங்குகிறது பார்: எதிராளி மெதுவாகப் பேசினாலோ, மாறுபட்ட கருத்து சொன்னாலோ, நம் உள்ளத்துப் புண்ணைத் தொட்டாலோ, அறிவு விழிக்கும் முன்பே குறுக்கீடு, ஏளனம் அல்லது சுடுசொல் நம்மைப் பக்கத்துப் புழுதிப் பாதைக்கு இழுத்துச் சென்றுவிடுகிறது. ஒவ்வொரு கடுஞ்சொல்லும் நம் ஆன்மக் கணக்கில் ஒரு கடனைச் சேர்த்து, தனிமை, வருத்தம், மன அமைதியின்மை என்ற கசப்பான கனியாகத் திரும்புகிறது. இது தற்செயலான குறை அல்ல; நேர்மையாக வென்று தேர்ச்சி பெற உனக்கு அளிக்கப்பட்ட உண்மையான கன்மத் தேர்வே.\n\nஅடுத்த இரண்டு மாதங்களில் நாம் மெதுவாகவும் உறுதியாகவும் பிறவி நோக்க நெடுஞ்சாலைக்குத் திரும்புவோம். உள்ளே கோபத்தை மறைத்து வெளியே போலிப் புன்னகை காட்டும் குறுக்குவழிகள் இங்கு இல்லை. கடுஞ்சொல் உந்தும் தருணங்கள் தாங்க முடியாததாகத் தோன்றும்போது, இறைவனை நினைத்து மேலே நோக்குவோம்; குருவும் பெற்றோரும் காட்டும் விளக்கொளியில் இன்சொல்லும் ஆழ்ந்த செவிமடுப்பும் உன் இயல்பான சுவாசமாக மாறும் வரை நேர்மையுடன் பயணிப்போம்.",
+  "karmic_test_summary_en": "This counseling badge polishes the jagged edge of verbal impulsiveness, defensive interruption, and ego-driven listening that unknowingly wound others and accumulate karmic friction. Passing this test transforms your voice from a weapon of self-defense into a bridge of truthful warmth, clarity, and healing presence.",
+  "karmic_test_summary_ta": "அவசரக் கடுஞ்சொல், இடைமறித்துப் பேசுதல் மற்றும் அகந்தையுடன் செவிமடுத்தல் ஆகிய ஆன்மாவின் கரடுமுரடான முனைகளை இப்பதக்கம் மெருகேற்றுகிறது. இத்தேர்வில் நேர்மையாக வெல்வது, உன் குரலைத் தற்காப்பு ஆயுதத்திலிருந்து உண்மையும் அன்பும் அமைதியும் பாலம் கட்டும் கருவியாக மாற்றுகிறது.",
+  "no_shortcut_vow_en": "I vow to endure the brief heat of biting my tongue and listening with full presence without faking politeness, suppressing truth dishonestly, or excusing sharp words as 'just my personality.'",
+  "no_shortcut_vow_ta": "போலி மரியாதையால் கோபத்தை மறைக்காமலும், 'என் சுபாவமே இப்படித்தான்' என்று கடுஞ்சொற்களுக்குச் சாக்குப்போக்கு சொல்லாமலும், நாவடக்கத்தின் அசௌகரியத்தை முழு நேர்மையுடன் தாங்கி ஆழ்ந்து செவிமடுப்பேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Week 1",
+      "timeline_ta": "வாரம் 1",
+      "phase_en": "Naming the Detour",
+      "phase_ta": "திசைமாற்றத்தை உணர்தல்",
+      "title_en": "Spotting the Side Roads of Sharp Speech & Half-Listening",
+      "title_ta": "கடுஞ்சொல்லும் அரைகுறைச் செவிமடுப்பும் எனும் பக்கப்பாதைகளை அடையாளம் காணல்",
+      "opening_dialogue_en": "Welcome to our first quiet conversation, dear learner. Before we try to change a single sentence you speak, let us sit honestly by the roadside and map the exact moments your tongue leaves the highway. Have you noticed how often you stop listening mid-sentence because your mind is already busy drafting a sharper reply?",
+      "opening_dialogue_ta": "நமது முதல் அமைதியான உரையாடலுக்கு அன்புடன் வரவேற்கிறேன். நீ பேசும் ஒரு வாக்கியத்தைக் கூட உடனே மாற்ற முயற்சிக்கும் முன், சாலையோரத்தில் சற்று நின்று உன் நாவு எப்போதெல்லாம் நெடுஞ்சாலையை விட்டு விலகுகிறது என்பதை நேர்மையாகப் பார்ப்போம். எதிராளி பேசி முடிக்கும் முன்பே, உன் மனம் பதிலடி தயாரிக்கத் தொடங்கிவிடுவதை எப்போதாவது கவனித்திருக்கிறாயா?",
+      "sacred_anchor": {
+        "source_en": "Thirukkural, Verse 100 (Iniyavai Kooral — Uttering Pleasant Words)",
+        "source_ta": "திருக்குறள், குறள் 100 (இனியவை கூறல்)",
+        "verse_ta": "இனிய உளவாக இன்னாத கூறல்\nகனிஇருப்பக் காய்கவர்ந் தற்று.",
+        "translit": "Iniya ulavaaga innaadha kooral\nKani iruppak kaai kavarnthatru.",
+        "meaning_en": "To utter harsh words when gentle, sweet words are readily available is like plucking unripe, bitter fruit when ripe, nourishing fruit hangs right within reach.",
+        "meaning_ta": "இனிமையான சொற்கள் அருகிலேயே இருக்கும்போது கடுமையான சொற்களைப் பேசுவது, சுவையான கனி கண்முன் இருக்கப் பச்சைக் காயைப் பறித்து உண்பதற்குச் சமமாகும்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how Thiruvalluvar does not scold us with anger; he holds up a gentle mirror. When you snap at a tired parent, talk over a younger sibling, or drop a sarcastic remark in a group chat, you have walked past a tree heavy with ripe fruit and bitten into a sour, green branch. Every detour in speech starts with a tiny inner hurry—the restless fear that if we do not strike first, prove we are right, or fill the air immediately, we will somehow shrink in importance.",
+        "On the highway of life, speech was gifted to humanity as a sacred vehicle to share wisdom, relieve sorrow, and coordinate useful service. Yet distraction pulls us off onto four familiar side roads: interrupting before understanding, rehearsing rebuttals instead of listening, gossiping to feel momentarily bonded, and speaking blunt 'truths' soaked in subtle contempt. None of these detours brings us closer to home; each one leaves both speaker and listener drained, guarded, and slightly more estranged.",
+        "This week, your only assignment is fearless observation without self-hatred. Like a calm surveyor checking where the wheels drift across the lane line, notice the physical warning signals before a harsh word escapes: the tightened jaw, the rising chest heat, the urge to roll your eyes or glance at a phone while someone opens their heart. Naming the detour accurately is the first honest milestone of your karmic exam."
+      ],
+      "counseling_paragraphs_ta": [
+        "திருவள்ளுவர் நம்மைக் கோபமாகத் திட்டவில்லை; மிக மென்மையான ஒரு கண்ணாடியை நம் முன் பிடிக்கிறார். களைத்த பெற்றோரிடம் எரிந்து விழும்போதும், இளையவரைப் பேச விடாமல் இடைமறிக்கும்போதும், நண்பர்கள் மத்தியில் குத்தலாகப் பேசும்போதும், சுவையான கனி இருக்கக் கசப்பான காயைப் பறிக்கும் தவறையே செய்கிறோம். பேச்சில் ஏற்படும் ஒவ்வொரு திசைமாற்றமும் உள்ளுக்குள் எழும் ஓர் அவசரத்தில் தொடங்குகிறது—உடனே பதிலளிக்காவிட்டால் நம் மதிப்பு குறைந்துவிடுமோ என்ற அகந்தையின் பதற்றமே அது.",
+        "வாழ்க்கை நெடுஞ்சாலையில் பேச்சுத்திறன் மனிதனுக்கு அருளப்பட்டதே அறிவைப் பகிரவும், துயரத்தை ஆற்றவும், பயனுள்ள அறப்பணிகளை ஒருங்கிணைக்கவும் தான். ஆனால் கவனம் சிதறும்போது நான்கு பழக்கமான பக்கப்பாதைகளில் நாம் விலகுகிறோம்: புரிந்துகொள்ளும் முன் இடைமறிப்பது, கேட்பதை விட்டுவிட்டு மறுப்புரை தயாரிப்பது, புறம்பேசித் தற்காலிக நெருக்கம் தேடுவது, மற்றும் அலட்சியத்துடன் கூடிய கடுமையான 'நேர்மை' பேசுவது. இவை எதுவுமே நம்மை இல்லம் சேர்ப்பதில்லை; பேசுபவரையும் கேட்பவரையும் சோர்வடையவே செய்கின்றன.",
+        "இந்த வாரம் உன்னை வெறுக்காமல், அமைதியான சாட்சியாகக் கவனிப்பதே உன் பணி. வாகனம் சாலையின் கோட்டை எப்போது தாண்டுகிறது என்று கவனிக்கும் ஓட்டுநரைப் போல, கடுஞ்சொல் வருவதற்கு முந்தைய உடல் அறிகுறிகளைக் கவனி: இறுகும் தாடை, உயரும் மூச்சு, எதிராளி மனம் திறக்கும்போது கைப்பேசியைப் பார்க்கத் தூண்டும் சலிப்பு. திசைமாற்றத்திற்குச் சரியான பெயர் சூட்டுவதே இந்தக் கன்மத் தேர்வின் முதல் நேர்மையான படி."
+      ],
+      "practice_protocol_en": [
+        "Carry a small pocket notebook (or quiet private note) for seven days titled 'Speech Detour Log'; each evening, record three moments where you interrupted, spoke sharply, or mentally drifted while another person spoke.",
+        "Next to each entry, write the honest root impulse in two words (for example: 'wanted control,' 'felt rushed,' or 'wanted applause') without adding excuses about the other person's faults.",
+        "Choose one daily conversation—such as dinner with family—to practice the Two-Second Anchor: wait two full calm breaths after the other person finishes before speaking your first word."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாட்களுக்கு 'பேச்சுத் திசைமாற்றக் குறிப்பேடு' ஒன்றை வைத்து, ஒவ்வொரு மாலையும் நீ இடைமறித்த, கடுமையாகப் பேசிய அல்லது கவனமின்றிக் கேட்ட மூன்று தருணங்களை நேர்மையாகப் பதிவு செய்.",
+        "ஒவ்வொரு பதிவின் அருகிலும் எதிராளியைக் குறை சொல்லாமல், உன் உள்ளத்திலிருந்து எழுந்த உண்மையான உந்துதலை இரு சொற்களில் எழுது (உதா: 'அவசரப் பதற்றம்', 'வெல்லும் ஆசை', 'அங்கீகாரத் தேடல்').",
+        "தினமும் ஒரு உரையாடலில்—குடும்ப உணவு நேரம்போல்—'இரு விநாடி நங்கூரம்' பயிற்சி செய்: எதிராளி பேசி முடித்த பின் இரு அமைதியான மூச்சுகள் பொறுத்த பிறகே உன் முதல் சொல்லைப் பேசு."
+      ],
+      "grace_reset_en": "When a stinging remark rises to your tongue and feels impossible to hold back, close your lips for ten seconds, place one hand softly over your collarbone, and whisper silently: 'Almighty Lord, You dwell inside the person before me as well as in me—cool this fire and hold my tongue.' Take three slow exhalations, and if the conflict still aches afterward, speak openly with your parent or Guru before sleeping so resentment never hardens overnight.",
+      "grace_reset_ta": "சுடும் சொல் நாவின் நுனிக்கு வந்து அடக்கவே முடியாதுபோல் தோன்றும்போது, பத்து விநாடிகள் உதடுகளை மூடி, வலது கையை நெஞ்சின் மீது மென்மையாக வைத்து உள்ளுக்குள் சொல்: 'எம்பெருமானே, என்னுள் இருக்கும் நீயே என் எதிரில் நிற்பவரிலும் உறைகிறாய்; இந்த நெருப்பைத் தணித்து என் நாவைக் காத்தருள்.' மூன்று மெதுவான மூச்சுகள் வெளியேற்று; மன அழுத்தம் தொடர்ந்தால் இரவு உறங்கும் முன் பெற்றோர் அல்லது குருவிடம் மனம் திறந்து ஆலோசனை கேள்.",
+      "reflection_prompts_en": [
+        "Which relationship in my life currently receives my most hurried ears and sharpest tone, and why do I feel 'safe' being careless there?",
+        "When I look back at my Speech Detour Log this week, what single emotion triggers my interruptions more than any other?",
+        "What ripe, nourishing word did I leave unpicked this week when I reached for a sour remark instead?"
+      ],
+      "reflection_prompts_ta": [
+        "என் வாழ்வில் எந்த உறவு என் அவசரமான செவியையும் கூர்மையான குரலையும் அதிகம் தாங்குகிறது, அங்கு மட்டும் ஏன் கவனக்குறைவாக நடந்துகொள்கிறேன்?",
+        "இந்த வாரப் பதிவைப் பார்க்கும்போது, எந்த ஒரு உணர்ச்சி என்னை அதிகம் இடைமறித்துப் பேசத் தூண்டுகிறது?",
+        "கசப்பான சொல்லைப் பயன்படுத்திய தருணத்தில், அருகிலேயே இருந்த எந்த இனிய கனியை நான் பறிக்காமல் விட்டுவிட்டேன்?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Week 2",
+      "timeline_ta": "வாரம் 2",
+      "phase_en": "The Karmic Test & Rough Edges of the Soul",
+      "phase_ta": "கன்மத் தேர்வும் ஆன்ம மெருகேற்றமும்",
+      "title_en": "Why Words Burn Longer Than Fire: Understanding Verbal Karma",
+      "title_ta": "தீப்புண்ணை விட ஆழமான நாப்புண்: வாக்குக் கன்மத்தின் உண்மை",
+      "opening_dialogue_en": "You looked bravely into the mirror last week, and that honesty already separates you from the crowd. Now let us look deeper beneath the surface of everyday annoyance. Why does a single careless sentence spoken in three seconds echo inside another human heart for thirty years?",
+      "opening_dialogue_ta": "கடந்த வாரம் கண்ணாடியை நேர்மையாகப் பார்த்த உன் துணிச்சலே உன்னைப் பெரும்பான்மையினரிடமிருந்து உயர்த்திவிட்டது. இப்போது அன்றாட எரிச்சலுக்கு அடியிலுள்ள ஆழமான உண்மையைப் பார்ப்போம். மூன்று விநாடிகளில் உதிர்க்கப்படும் ஒரே ஒரு கவனக்குறைவான சொல், இன்னொரு மனிதரின் இதயத்தில் முப்பது ஆண்டுகள் ஏன் எதிரொலிக்கிறது?",
+      "sacred_anchor": {
+        "source_en": "Thirukkural, Verse 129 (Adakkamudaimai — Possession of Self-Control)",
+        "source_ta": "திருக்குறள், குறள் 129 (அடக்கமுடைமை)",
+        "verse_ta": "தீயினால் சுட்டபுண் உள்ளாறும் ஆறாதே\nநாவினால் சுட்ட வடு.",
+        "translit": "Theeyinaal suttapun ullaarum aaraadhae\nNaavinaal sutta vadu.",
+        "meaning_en": "A blister burned by physical fire eventually heals from within, but the scar branded upon a soul by a cruel tongue never truly fades away.",
+        "meaning_ta": "நெருப்பினால் சுடப்பட்ட புண் காலப்போக்கில் உள்ளிருந்து ஆறிவிடும்; ஆனால் கடுமையான நாவினால் சுடப்பட்ட மனவடு என்றும் ஆறாது."
+      },
+      "counseling_paragraphs_en": [
+        "In Vedic understanding, speech is never mere vibrating air—it is sculpted Prana, living life-force shaped by intention. When a fire burns skin, the body's cells quietly repair the wound. When mockery, contempt, or icy dismissal strikes a human spirit, it lands directly on the subtle mind, leaving an imprint that alters how that person trusts the world. That is why every harsh habit we carry is part of our soul's exact karmic test plan, bearing quiet suffering as its inevitable fruit.",
+        "Notice how the karmic ledger works in both directions. First, our rough verbal edges—impatience, cutting sarcasm, passive-aggressive silence—may feel like protective armor we built long ago. Yet that very armor scratches everyone who approaches us and keeps our own heart lonely inside an iron shell. Second, when others speak harshly to us, our soul is handed a live exam paper: will we pass the fire forward and multiply the karmic debt, or absorb the heat consciously and polish our own rough stone?",
+        "Your soul came to earth with a unique, useful mission that requires people to feel safe, seen, and dignified in your presence. A rough diamond cannot reflect sunlight until its sharpest fractures are patiently ground smooth. Do not resent the difficult conversations that appear in your week—those exact moments are the polishing wheel appointed for your spiritual graduation."
+      ],
+      "counseling_paragraphs_ta": [
+        "வேதப் பார்வையில் பேச்சு என்பது வெறும் காற்று அதிர்வு அல்ல; அது எண்ணத்தால் வடிவமைக்கப்படும் உயிர்ப்புள்ள பிராண சக்தி. நெருப்பு தோலைச் சுட்டால் உடலின் அணுக்கள் அதை மெதுவாக ஆற்றிவிடும். ஆனால் ஏளனம், அலட்சியம் அல்லது கடுஞ்சொல் ஒரு மனிதரின் உள்ளத்தைத் தாக்கும்போது, அது நுண்மனதில் பதிந்து உலகத்தின் மீதான அவருடைய நம்பிக்கையையே சிதைத்துவிடுகிறது. அதனால்தான் நாம் சுமக்கும் ஒவ்வொரு கெட்ட பேச்சுப் பழக்கமும், துயரத்தைக் கனியாகத் தரும் நம் ஆன்மாவின் கன்மத் தேர்வுத் திட்டத்தின் ஒரு பகுதியாக அமைகிறது.",
+        "கன்மக் கணக்கு இருபுறமும் செயல்படுவதைக் கவனி. முதலாவதாக, எரிச்சல், குத்தல் பேச்சு, அலட்சிய மௌனம் போன்ற நம் கூர்மையான முரண்கள் நம்மைக் காக்கும் கவசம்போல் தோன்றலாம்; ஆனால் அந்த இரும்புக் கவசம் நம்மை நெருங்கும் அனைவரையும் கீறிவிட்டு நம்மையே தனிமைப்படுத்துகிறது. இரண்டாவதாக, பிறர் நம்மை நோக்கிக் கடுமையாகப் பேசும்போது நம் ஆன்மாவுக்கு நேரடித் தேர்வுத்தாள் வழங்கப்படுகிறது: அந்த நெருப்பைத் திருப்பி வீசி கன்மக் கடனைப் பெருக்குவோமா, அல்லது விழிப்புடன் தணித்து நம் ஆன்மாவைப் பட்டை தீட்டுவோமா?",
+        "மனிதர்கள் உன் முன்னிலையில் பாதுகாப்பாகவும் மரியாதையாகவும் உணர வேண்டிய பயனுள்ள ஒரு பிறவிப் பணிக்காகவே நீ பூமிக்கு வந்திருக்கிறாய். பட்டை தீட்டப்படாத வைரம் சூரிய ஒளியைப் பிரதிபலிக்க முடியாது. இந்த வாரம் உனக்கு எதிர்ப்படும் கடினமான உரையாடல்களை வெறுக்காதே—அந்தத் தருணங்களே உன் ஆன்மாவைப் பொன்னாக்கும் சாணைக்கற்கள்."
+      ],
+      "practice_protocol_en": [
+        "Identify one person you wounded in the past six months with a sharp, dismissive, or impatient remark; offer a clean, un-defensive apology this week without adding the word 'but.'",
+        "Whenever someone speaks to you with irritation this week, mentally whisper 'This is my live karmic exam paper' before your posture or tone reacts.",
+        "Spend ten quiet minutes recalling a time someone's gentle word healed you, and write down how that single sentence still shapes your courage today."
+      ],
+      "practice_protocol_ta": [
+        "கடந்த ஆறு மாதங்களில் உன் கடுஞ்சொல்லால் அல்லது அலட்சியத்தால் புண்பட்ட ஒருவரை நினைவுகூர்ந்து, 'ஆனால்' என்ற சாக்குப்போக்கு ஏதும் சேர்க்காமல் தூய மனதுடன் இந்த வாரம் மன்னிப்புக் கேள்.",
+        "இந்த வாரம் யாரேனும் உன்னிடம் எரிச்சலுடன் பேசும்போது, உன் குரல் மாறுவதற்கு முன்பே மனதிற்குள் 'இது என் நேரடிக் கன்மத் தேர்வுத்தாள்' என்று அமைதியாக நினைவுபடுத்திக் கொள்.",
+        "பிறர் பேசிய ஒரு பரிவான சொல் உன் மனதை ஆற்றிய பழைய நிகழ்வை பத்து நிமிடங்கள் நினைவுகூர்ந்து, அந்த ஒரு வாக்கியம் இன்றும் உனக்குத் தரும் துணிவை எழுதி வை."
+      ],
+      "grace_reset_en": "If old guilt over past harsh words begins crushing you into hopelessness, pause immediately—remorse that paralyzes is another detour. Look upward, breathe slowly for sixty seconds, and pray: 'Lord of Mercy, I cannot erase yesterday's scar alone; pour Your healing grace upon those I hurt and refine my tongue today.' Then share one honest reflection with a trusted mentor or parent to walk forward lighter.",
+      "grace_reset_ta": "கடந்த காலக் கடுஞ்சொற்கள் குறித்த குற்றவுணர்வு உன்னை முடக்கி விரக்தியில் தள்ளத் தொடங்கினால் உடனே நில்—செயலிழக்க வைக்கும் குற்றவுணர்வும் ஒரு திசைமாற்றமே. மேலே நோக்கி அறுபது விநாடிகள் அமைதியாக மூச்சு விட்டுப் பிரார்த்தி: 'கருணைக் கடலே, நேற்றைய வடுவை என்னால் தனியே அழிக்க இயலாது; என்னால் புண்பட்டவர்களுக்கு உன் அருளாலே ஆறுதல் தந்து, இன்று என் நாவைத் தூய்மைப்படுத்து.' பின்னர் நம்பிக்கையான குரு அல்லது பெற்றோரிடம் மனம் திறந்து இலகுவாக முன்செல்.",
+      "reflection_prompts_en": [
+        "What rough edge in my speech has felt like 'armor' in the past, yet secretly created the very loneliness I complain about?",
+        "How did my body and conscience feel after offering a clean apology without defending myself?",
+        "When someone provoked me this week, where did I succeed in absorbing the spark instead of spreading the fire?"
+      ],
+      "reflection_prompts_ta": [
+        "என் பேச்சிலுள்ள எந்தக் கூர்மையான பழக்கம் என்னைக் காக்கும் கவசமாகத் தோன்றி, ரகசியமாக என் தனிமைக்கே காரணமாக இருந்துள்ளது?",
+        "என்னை நியாயப்படுத்தாமல் தூய மன்னிப்புக் கேட்ட பிறகு என் உடலும் மனசாட்சியும் எவ்வாறு உணர்ந்தன?",
+        "இந்த வாரம் யாரேனும் என்னைத் தூண்டியபோது, தீயைப் பரப்பாமல் பொறியை உள்ளேயே அணைத்த தருணம் எது?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரங்கள் 3–4",
+      "phase_en": "Enduring Discomfort Without Shortcuts",
+      "phase_ta": "குறுக்குவழி இன்றி எதிர்கொள்ளல்",
+      "title_en": "The Tapas of Speech: Holding Truth, Warmth, and Silence Together",
+      "title_ta": "வாக்குத் தவம்: உண்மை, பரிவு, மௌனம் மூன்றையும் குறுக்குவழியின்றித் தாங்குதல்",
+      "opening_dialogue_en": "Now comes the real climb, my friend, where shortcuts tempt every student. Some try to 'cheat' this badge by becoming fake people-pleasers who swallow honest boundaries and seethe inside; others retreat into cold, sulking silence and call it self-control. Neither of those is Tapas—real austerity of speech asks you to sit inside the honest heat of discomfort while remaining both truthful and kind.",
+      "opening_dialogue_ta": "நண்பா, ஒவ்வொரு மாணவனையும் குறுக்குவழிகள் சோதிக்கும் உண்மையான ஏற்றம் இப்போது தொடங்குகிறது. சிலர் உள்ளே கோபத்தை அடக்கிக்கொண்டு வெளியே போலிச் சிரிப்பு காட்டும் குறுக்குவழியைத் தேடுகிறார்கள்; இன்னும் சிலர் முகத்தைத் திருப்பிக்கொண்டு பேசாமல் இருக்கும் குளிர் மௌனத்தை நாவடக்கம் என்று எண்ணுகிறார்கள். இவை இரண்டும் தவம் அல்ல; அசௌகரியத்தின் வெப்பத்தை நேர்மையாகத் தாங்கிக்கொண்டே உண்மையாகவும் அன்பாகவும் இருப்பதே உண்மையான வாக்குத் தவம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita, Chapter 17, Verse 15 (Vangmayam Tapas — Austerity of Speech)",
+        "source_ta": "பகவத் கீதை, அத்தியாயம் 17, சுலோகம் 15 (வாங்மயம் தபஸ்)",
+        "verse_ta": "அநுத்வேக-கரம் வாக்யம் ஸத்யம் ப்ரிய-ஹிதம் ச யத் |\nஸ்வாத்யாயாப்யஸனம் சைவ வாங்மயம் தப உச்யதே ||",
+        "translit": "Anudvega-karam vaakyam satyam priya-hitam cha yat |\nSvaadhyaayaabhyasanam chaiva vaangmayam tapa uchyate ||",
+        "meaning_en": "Words that do not agitate or wound, that are truthful, gentle, and genuinely beneficial—together with steady study of sacred wisdom—are called the true austerity of speech.",
+        "meaning_ta": "பிறர் மனதைக் கலக்காததும், உண்மையானதும், இனிமையானதும், நன்மை பயப்பதுமான சொற்களைப் பேசுவதும், மெய்ஞ்ஞான நூல்களை ஓதுவதுமே வாக்கின் தவம் எனப்படும்."
+      },
+      "counseling_paragraphs_en": [
+        "Sri Krishna places four diamond gates before every sentence: non-agitating, truthful, pleasant, and beneficial. Passing a difficult conversation through all four gates is genuinely uncomfortable—just like holding steady posture while a muscle strengthens. Your ego wants a shortcut: either blurt the brutal 'truth' without kindness, or offer sugary flattery without truth, or ghost the conversation altogether so you do not have to feel awkward.",
+        "Do not take any of those escape hatches. Notice the precise physical heat in your throat when you disagree respectfully, when you decline an unfair demand calmly, or when you remain quietly attentive while someone vents their pain without rushing to fix them. That tolerable ache is the exact sensation of old karmic habits dissolving. If you run away from that five-second burn, the habit survives untouched; if you breathe inside it with honesty, your consciousness rises a full rung.",
+        "During these two weeks, practice what our sages called conscious speech-fasting. Whenever you feel tempted to gossip, exaggerate for drama, interrupt a slower speaker, or send a passive-aggressive text, hold your ground inside the discomfort until the urge passes on its own. Each time you refuse a shortcut, you earn real spiritual weight—not a cosmetic mask, but a calmer, nobler nervous system."
+      ],
+      "counseling_paragraphs_ta": [
+        "ஸ்ரீ கிருஷ்ணர் ஒவ்வொரு வாக்கியத்திற்கும் முன்பாக நான்கு வைரக் கதவுகளை அமைக்கிறார்: மனம் கலக்காதது, உண்மையானது, இனிமையானது, நன்மை தருவது. கடினமான உரையாடலை இந்த நான்கு கதவுகளின் வழியாகக் கடத்துவது உண்மையிலேயே சிரமமானது—தசை வலுப்பெறும் போது எழும் வலியைப் போன்றது. உன் அகந்தை உடனே ஒரு குறுக்குவழியைத் தேடும்: அன்பில்லாமல் கடுமையான 'உண்மையை' வெடிப்பது, அல்லது உண்மையில்லாமல் இனிப்பு முகஸ்துதி பேசுவது, அல்லது உரையாடலிலிருந்து ஓடி ஒளிவது.",
+        "அந்தத் தப்பிக்கும் பாதைகள் எதிலும் செல்லாதே. மரியாதையுடன் மாறுபட்ட கருத்தைச் சொல்லும்போதும், நியாயமற்ற கோரிக்கையை அமைதியாக மறுக்கும்போதும், துயரப்படும் ஒருவரை உடனே அறிவுரை சொல்லாமல் முழுக் கவனத்துடன் கேட்கும்போதும் தொண்டையில் எழும் நுட்பமான வெப்பத்தை உணர். உன் சகிப்புத்தன்மைக்குள் இருக்கும் அந்த அசௌகரியமே பழைய கன்மப் பழக்கங்கள் கரையும் அடையாளம். அந்த ஐந்து விநாடி வெப்பத்திலிருந்து ஓடினால் பழக்கம் தப்பித்துவிடும்; நேர்மையுடன் அதில் நின்றால் உன் ஆன்ம நிலை ஒரு படி உயரும்.",
+        "இந்த இரு வாரங்களில் சான்றோர் கூறும் விழிப்புணர்வு கொண்ட 'வாக்கு நோன்பை' பயிற்சி செய். புறம்பேசவோ, மிகைப்படுத்தவோ, மெதுவாகப் பேசுபவரை இடைமறிக்கவோ, குத்தலான குறுஞ்செய்தி அனுப்பவோ தூண்டப்படும்போது, அந்த உந்துதல் தானாக அடங்கும் வரை குறுக்குவழியின்றி அமைதியாக நில். ஒவ்வொரு முறை குறுக்குவழியை மறுக்கும்போதும் நீ போலி முகமூடியல்ல, உண்மையான ஆன்ம வலிமையைப் பெறுகிறாய்."
+      ],
+      "practice_protocol_en": [
+        "Apply the Four-Gate Filter before sending any sensitive message or voice note: ask silently, 'Is it calm, true, kind, and genuinely helpful?'—rewrite any message that fails even one gate.",
+        "Complete one 14-day Gossip & Sarcasm Fast: whenever a room turns toward mocking an absent person, neither laugh along nor preach—simply redirect gently or remain warmly silent.",
+        "Hold one honest, slightly uncomfortable conversation you have been avoiding, stating your truth in a soft, steady voice without raising volume or retreating into coldness."
+      ],
+      "practice_protocol_ta": [
+        "உணர்வுபூர்வமான எந்தக் குறுஞ்செய்தி அல்லது குரல் பதிவையும் அனுப்புமுன் 'நான்கு கதவு சோதனை' செய்: 'இது அமைதியானதா, உண்மையானதா, இனிமையானதா, நன்மை தருமா?'—ஒன்றில் தோற்றாலும் திருத்தி எழுது.",
+        "14 நாட்கள் புறம்பேச்சு மற்றும் ஏளன நோன்பு மேற்கொள்: இல்லாத ஒருவரைப் பற்றி நகைக்கும் சூழலில் கூடச் சிரிக்காமலும், போதிக்காமலும் அன்புடன் பேச்சைத் திருப்பு அல்லது அமைதியாக இரு.",
+        "நீ தவிர்த்து வந்த ஒரு அவசியமான, சற்று சங்கடமான உரையாடலைக் குரலை உயர்த்தாமலும், கோபமாக விலகாமலும், மென்மையான உறுதியுடன் நேர்மையாக நடத்து."
+      ],
+      "grace_reset_en": "When holding back a defensive outburst feels like pressure building behind a dam, step aside for sixty seconds, inhale deeply, and turn your awareness upward: 'Supreme Indweller, this test feels heavier than my ego can carry alone—steady my breath and speak only what heals through me.' Before re-entering a heated debate, send a brief message or speak with your mentor or parent to check whether your planned words carry grace or hidden pride.",
+      "grace_reset_ta": "தற்காப்புக் கோபத்தை அடக்குவது அணைக்கட்டு உடைவதுபோல் தாங்க முடியாத அழுத்தமாக உணரப்படும்போது, அறுபது விநாடிகள் சற்று ஒதுங்கி நின்று மேலே நோக்கிப் பிரார்த்தி: 'உள்ளுறையும் இறைவா, என் அகந்தையால் தனியே தாங்க இயலாத அளவு இத்தேர்வு கனமாகத் தோன்றுகிறது; என் மூச்சைச் சீராக்கி ஆற்றும் சொற்களை மட்டுமே என் வழியே ஒலிக்கச் செய்.' சூடான விவாதத்திற்குள் திரும்புமுன், நீ பேச நினைக்கும் சொற்களில் அருள் உள்ளதா அல்லது மறைந்த ஆணவம் உள்ளதா என்பதைக் குரு அல்லது பெற்றோரிடம் சரிபார்த்துக் கொள்.",
+      "reflection_prompts_en": [
+        "Which shortcut tempts me more when a conversation turns tense—harsh bluntness, dishonest flattery, or icy withdrawal?",
+        "What did it feel like physically to let a sarcastic joke pass unsaid during the 14-day fast?",
+        "Where did speaking a gentle truth actually deepen trust more than my old habit of avoiding or arguing?"
+      ],
+      "reflection_prompts_ta": [
+        "உரையாடல் இறுக்கமாகும்போது எந்தக் குறுக்குவழி என்னை அதிகம் ஈர்க்கிறது—கடுமையான வெடிப்பா, போலி முகஸ்துதியா, அல்லது குளிர் மௌனமா?",
+        "14 நாள் நோன்பில் ஒரு கிண்டல் பேச்சைச் சொல்லாமல் விட்டபோது என் உடலும் மனமும் எவ்வாறு உணர்ந்தன?",
+        "தவிர்ப்பதையும் வாதிடுவதையும் விட்டு மென்மையான உண்மையைப் பேசிய எந்தத் தருணம் உறவில் ஆழமான நம்பிக்கையை உருவாக்கியது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Weeks 5–6",
+      "timeline_ta": "வாரங்கள் 5–6",
+      "phase_en": "Seeking Grace Above & The Guru's Lamp",
+      "phase_ta": "இறையருளும் குரு வழிகாட்டலும்",
+      "title_en": "Sevichelvam: Listening as Sacred Reverence for the Almighty Within",
+      "title_ta": "செவிச்செல்வம்: எதிராளியுள் உறைந்த இறைவனைக் கேட்கும் ஆழ்ந்த செவிமடுப்பு",
+      "opening_dialogue_en": "Halfway through our journey, let us turn our lamp from the tongue to the ear. Most people believe great communication is about talking brilliantly, yet the saints knew a higher secret: true power lives in the rare soul who can listen without ego. And when your own mind feels too crowded or wounded to listen well, remember you were never asked to walk this road alone.",
+      "opening_dialogue_ta": "நமது பயணத்தின் பாதித் தொலைவில், இப்போது விளக்கை நாவிலிருந்து செவியின் பக்கம் திருப்புவோம். சிறந்த தொடர்பாடல் என்பது சாமர்த்தியமாகப் பேசுவது என்றே பலரும் எண்ணுகின்றனர்; ஆனால் அகந்தையின்றிச் செவிமடுக்கும் அரிய ஆன்மாவிடமே உண்மையான ஆற்றல் உள்ளது என்பதைச் சான்றோர் அறிந்திருந்தனர். உன் மனம் சோர்வாலும் காயத்தாலும் கேட்க இயலாமல் தவிக்கும்போது, நீ இப்பயணத்தில் தனியாக விடப்படவில்லை என்பதை நினைவில் கொள்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural, Verse 411 (Kelvi — The Wealth of Deep Listening)",
+        "source_ta": "திருக்குறள், குறள் 411 (கேள்வி)",
+        "verse_ta": "செல்வத்துள் செல்வம் செவிச்செல்வம் அச்செல்வம்\nசெல்வத்துள் எல்லாம் தலை.",
+        "translit": "Selvaththul selvam sevichelvam achchelvam\nSelvaththul ellaam thalai.",
+        "meaning_en": "Among all treasures a human being can ever possess, the wealth gained through attentive, humble listening stands supreme above every material fortune.",
+        "meaning_ta": "ஒரு மனிதன் சேர்க்கக்கூடிய அனைத்துச் செல்வங்களிலும், ஆழ்ந்து கேட்பதால் பெறும் செவிச்செல்வமே எல்லாச் செல்வங்களுக்கும் தலையாய சிறந்த செல்வமாகும்."
+      },
+      "counseling_paragraphs_en": [
+        "Why does deep listening feel so exhausting when we feel disconnected from the Almighty? Because an isolated ego feels perpetually starved—it listens to every conversation asking, 'When is it my turn? Do they respect me? How do I defend myself?' When a soul forgets the Divine presence anchoring it, even a ten-minute conversation with a stressed parent or frustrated friend feels like an intolerable weight, and loneliness whispers that nobody truly hears us.",
+        "Shift your gaze upward for even one quiet breath, and everything transforms. Remember that when you keep the Almighty in mind, every test brought to your doorstep stays within your real capacity to bear. More wondrously, the very Presence supporting your heart also listens from behind the eyes of the person speaking to you. Listening then stops being a tedious chore and becomes quiet darshan—offering undivided hospitality to another living soul.",
+        "And when your own heart feels too bruised to hold space for others, practice the wisdom of turning toward your Guru, a wise elder, or loving parents. Asking to be listened to and counseled is never weakness; it is the exact grace-channel that makes a steep, lonely climb far gentler and faster. First receive the steady light of higher guidance, and your ears will overflow with patience for everyone else."
+      ],
+      "counseling_paragraphs_ta": [
+        "இறைவனுடனான தொடர்பு அறுந்ததாக உணரும்போது, பிறருக்கு ஆழ்ந்து செவிமடுப்பது ஏன் இவ்வளவு சோர்வாகத் தெரிகிறது? தனிமைப்பட்ட அகந்தை எப்போதும் பசியுடன் இருக்கிறது—ஒவ்வொரு உரையாடலிலும் 'என் முறை எப்போது வரும்? என்னை மதிக்கிறார்களா? என்னை எப்படிக் காத்துக்கொள்வது?' என்றே கேட்கிறது. தன்னைத் தாங்கும் இறை இருப்பை ஆன்மா மறக்கும்போது, சோர்வான பெற்றோர் அல்லது நண்பருடன் பத்து நிமிடங்கள் பேசுவதுகூடத் தாங்க முடியாத சுமையாகவும், 'என்னை யாரும் புரிந்துகொள்ளவில்லை' என்ற விரக்தியாகவும் மாறிவிடுகிறது.",
+        "ஒரே ஒரு அமைதியான மூச்சில் உன் பார்வையை மேலே திருப்பு—அனைத்தும் மாறிவிடும். இறைவனை உள்ளத்தில் நிறுத்தும்போது, நம் வாசலுக்கு வரும் எந்தத் தேர்வும் நம் தாங்கும் சக்திக்குள்ளேயே இருக்கும். அதையும் விட அற்புதம் என்னவென்றால், உன் இதயத்தைத் தாங்கும் அதே இறை இருப்பு, உன் எதிரில் பேசுபவரின் கண்களுக்குப் பின்னாலும் அமர்ந்திருக்கிறது. அப்போது செவிமடுப்பது சுமையல்ல—இன்னொரு உயிருக்கு நீ வழங்கும் அமைதியான விருந்தோம்பலாகவும் தரிசனமாகவும் மாறுகிறது.",
+        "உன் சொந்த இதயமே புண்பட்டுப் பிறரைக் கேட்க வலு இல்லாதபோது, உன் குருவிடமோ, அறிவுடைய பெரியோரிடமோ, அன்பான பெற்றோரிடமோ சரணடைந்து ஆலோசனை கேட்பது மிக உயர்ந்த விவேகம். வழிகாட்டல் கேட்பது பலவீனம் அல்ல; கரடுமுரடான பயணத்தை மிக எளிதாகவும் வேகமாகவும் கடக்க உதவும் அருள்வழி அதுவே. முதலில் மேலான வழிகாட்டலின் ஒளியைப் பெறு; பின்னர் உன் செவிகள் பிறருக்கான பொறுமையால் நிரம்பி வழியும்."
+      ],
+      "practice_protocol_en": [
+        "Schedule two 15-minute 'Sacred Listening' sessions each week with a parent, elder, sibling, or friend: silence all screens, maintain soft eye contact, and ask only clarifying questions without offering unsolicited advice.",
+        "At the end of the conversation, summarize what you heard in one warm sentence ('What I hear matters most to you right now is...') and ask if you understood them faithfully.",
+        "Once each week, sit humbly at the feet or on a call with your Guru, mentor, or parent—not to report successes, but to share one area where your speech or listening still feels strained and ask for their honest counsel."
+      ],
+      "practice_protocol_ta": [
+        "வாரத்திற்கு இருமுறை பெற்றோர், பெரியோர், சகோதரர் அல்லது நண்பருடன் 15 நிமிட 'புனித செவிமடுப்பு' நேரம் ஒதுக்கு: திரைகளை அணைத்து, பரிவான பார்வையுடன், கேட்காத அறிவுரை சொல்லாமல் புரிந்துகொள்ளும் கேள்விகள் மட்டுமே கேள்.",
+        "உரையாடலின் முடிவில் நீ கேட்டதை ஒரே ஒரு அன்பான வாக்கியத்தில் சுருக்கிச் சொல் ('இப்போது உங்களுக்கு மிகவும் முக்கியமாகத் தோன்றுவது இதுதான் என்று புரிகிறது...')—அது சரியா என்று கேட்டு உறுதிப்படுத்து.",
+        "வாரம் ஒருமுறை குரு, வழிகாட்டி அல்லது பெற்றோரிடம் வெற்றிகளை மட்டும் சொல்லாமல், பேச்சிலும் செவிமடுப்பிலும் இன்னும் எங்கு சிரமம் உள்ளது என்பதைப் பணிவுடன் பகிர்ந்து நேர்மையான வழிகாட்டல் கேள்."
+      ],
+      "grace_reset_en": "When you feel unheard, overwhelmed, or emotionally empty while someone needs your attention, take a 60-second Grace Reset: close your eyes for a few beats, whisper 'Omnipresent Lord, refill my silent cup; You hear every unspoken ache inside me, so let me hear this soul with Your patience,' and schedule a check-in with your Guru or parent afterward so your own heart is also held.",
+      "grace_reset_ta": "உன் உணர்வுகளை யாரும் கேட்கவில்லை என்ற வெறுமையோ மனச்சோர்வோ சூழும்போது, 60 விநாடி இறையருள் மீட்டமைப்பு செய்: கண்களைச் சற்று மூடி உள்ளுக்குள் சொல்—'எங்கும் நிறைந்த இறைவா, என் சொல்லப்படாத வலியை நீ கேட்கிறாய்; என் உள்ளக் கோப்பையை நிரப்பி, எதிரில் உள்ள இவரை உன் பொறுமையுடன் கேட்கும் அருள் தா.' அதன்பின் உன் மனத்தையும் பகிர்ந்துகொள்ள குரு அல்லது பெற்றோருடன் பேச நேரம் ஒதுக்கு.",
+      "reflection_prompts_en": [
+        "What changed in the other person's face and voice when I listened for fifteen minutes without interrupting or trying to fix them?",
+        "When I felt most emotionally alone this fortnight, what shifted the moment I remembered the Almighty and reached out to a mentor or parent?",
+        "What quiet wisdom did I finally hear from an elder or loved one that my former hurried mind used to miss?"
+      ],
+      "reflection_prompts_ta": [
+        "இடைமறிக்காமலும் தீர்வு திணிக்காமலும் பதினைந்து நிமிடங்கள் நான் ஆழ்ந்து கேட்டபோது, எதிராளியின் முகத்திலும் குரலிலும் என்ன மாற்றம் தெரிந்தது?",
+        "இந்த இரு வாரங்களில் தனிமையாக உணர்ந்த தருணத்தில், இறைவனை நினைத்துப் பெரியோர் அல்லது குருவிடம் பேசியதும் என் உள்ளத்தில் என்ன மாறியது?",
+        "என் பழைய அவசர மனம் தவறவிட்ட எந்த அமைதியான ஞானம் இப்போது பெரியோர் அல்லது அன்பானவரிடமிருந்து என் செவிகளுக்குக் கேட்டது?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Week 7",
+      "timeline_ta": "வாரம் 7",
+      "phase_en": "Returning to the Highway of Useful Purpose",
+      "phase_ta": "பிறவி நோக்க நெடுஞ்சாலைக்குத் திரும்புதல்",
+      "title_en": "Turning Purified Speech into Daily Service & Peace-Making",
+      "title_ta": "தூய்மையான வாக்கை அன்றாட அறப்பணியாகவும் அமைதிப் பாலமாகவும் மாற்றுதல்",
+      "opening_dialogue_en": "Feel how much quieter the road beneath your feet has grown, dear learner. You are no longer fighting simply to stop hurting people—you are back on the main highway where your voice can actively heal, encourage, and lift the rooms you enter. Now let us ask: how will your polished speech serve the unique purpose you came to earth to fulfill?",
+      "opening_dialogue_ta": "அன்புள்ள சாதகனே, உன் காலடியிலுள்ள சாலை எவ்வளவு அமைதியாகிவிட்டது என்பதை உணர்ந்து பார். இப்போது பிறரைப் புண்படுத்தாமல் இருப்பதற்கான போராட்டத்தைத் தாண்டி, நீ நுழையும் இடங்களுக்கெல்லாம் ஆறுதலும் ஊக்கமும் தரும் முதன்மை நெடுஞ்சாலைக்குத் திரும்பிவிட்டாய். இப்போது கேட்போம்: மெருகேற்றப்பட்ட உன் வாக்கு இப்பூமியில் நீ ஆற்ற வந்த தனித்துவமான பிறவிப் பணிக்கு எவ்வாறு பயன்படும்?",
+      "sacred_anchor": {
+        "source_en": "Thirukkural, Verse 95 (Iniyavai Kooral — The True Ornament)",
+        "source_ta": "திருக்குறள், குறள் 95 (இனியவை கூறல்)",
+        "verse_ta": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு\nஅணியல்ல மற்றுப் பிற.",
+        "translit": "Panivudaiyan insolan aadhal oruvarku\nAniyalla matru pira.",
+        "meaning_en": "Genuine humility and gentle, gracious speech are the only true ornaments of a human being; every other adornment is merely outer decoration.",
+        "meaning_ta": "உண்மையான பணிவும் இனிமையான சொல்லும் உடையவனாக இருப்பதே ஒரு மனிதனுக்கு அழியாத அணிகலன்; மற்ற ஆபரணங்கள் அனைத்தும் வெறும் புற அலங்காரங்களே."
+      },
+      "counseling_paragraphs_en": [
+        "Think about the classrooms, homes, workplaces, and online spaces around you today—how starving they are for a single calm, dignified human voice. Everywhere you look, people are shouting to be noticed, competing in cynicism, or hiding behind hurried emojis. When you return to the highway of your birth purpose wearing Thiruvalluvar's two true ornaments—humility and Insol—your ordinary everyday conversations quietly become acts of public service.",
+        "A purified tongue does not mean a timid voice. It means speaking with serene courage when someone vulnerable needs defending, offering specific sincere gratitude to people whose quiet labor goes unnoticed, and cooling tense family or team disagreements before they split into bitterness. Every time you use your words to dissolve misunderstanding rather than score points, you repay ancient karmic debts and elevate the collective consciousness of the space around you.",
+        "Notice too how your own mind grows sharper and more creative when it is no longer wasting energy nursing petty verbal battles. Energy that once leaked out through gossip, resentment, and mental rebuttals now flows directly into your studies, craft, family devotion, and dharma. That is the quiet miracle of returning to the highway: goodness is never boring—it is extraordinarily efficient, luminous, and free."
+      ],
+      "counseling_paragraphs_ta": [
+        "இன்று நம்மைச் சுற்றியுள்ள வகுப்பறைகள், இல்லங்கள், பணியிடங்கள் மற்றும் இணையத் தளங்களைப் பார்—அமைதியான, கண்ணியமான ஒரே ஒரு மனிதக் குரலுக்காக அவை எவ்வளவு ஏங்கிக் கிடக்கின்றன! எங்கு பார்த்தாலும் கவனத்தை ஈர்க்கும் கூச்சலும், அவநம்பிக்கைப் போட்டியும், அவசரச் செய்திகளுமே நிறைந்துள்ளன. திருவள்ளுவர் கூறும் பணிவு, இன்சொல் என்ற இரு மெய்யான அணிகலன்களை அணிந்து நீ உன் பிறவி நோக்க நெடுஞ்சாலைக்குத் திரும்பும்போது, உன் சாதாரண அன்றாட உரையாடல்களே அமைதியான சமூக சேவையாக மாறிவிடுகின்றன.",
+        "தூய்மையான நாவு என்பது பயந்த குரல் அல்ல. பலவீனமான ஒருவர் பாதுகாக்கப்பட வேண்டியபோது நிதானமான துணிச்சலுடன் பேசுவதும், கவனிக்கப்படாமல் உழைக்கும் மனிதர்களுக்கு மனம் திறந்து நன்றி கூறுவதும், குடும்பத்திலும் குழுவிலும் எழும் முரண்பாடுகள் கசப்பாகும் முன்பே அமைதியாக ஆற்றுவதும் இதன் அடையாளம். வெற்றிக்காக அல்லாமல் புரிதலுக்காக நீ பேசும் ஒவ்வொரு கணமும் பழைய கன்மக் கடன்கள் கரைந்து, உன்னைச் சுற்றியுள்ள சூழலின் விழிப்புணர்வே உயர்கிறது.",
+        "அற்பமான வாய்த்தர்க்கங்களிலும் மனத்திற்குள் பதிலடி தயாரிப்பதிலும் வீணான உன் உயிர்சக்தி இப்போது எவ்வளவு தெளிவாகத் திரும்பியுள்ளது என்பதைப் பார். அந்த ஆற்றல் இப்போது உன் கல்வி, தொழில் திறமை, குடும்ப அன்பு மற்றும் தர்மப் பணிகளில் நேராகப் பாய்கிறது. நெடுஞ்சாலைக்குத் திரும்புவதன் அற்புதம் இதுவே: நல்லறம் ஒருபோதும் சலிப்பூட்டுவதில்லை—அது அளவற்ற தெளிவையும் விடுதலையையும் தருகிறது."
+      ],
+      "practice_protocol_en": [
+        "Offer one specific, heartfelt spoken appreciation every day for seven days to someone whose quiet effort is usually taken for granted (a family member, teacher, sanitation worker, or colleague).",
+        "Step into one minor misunderstanding or tense exchange this week as a calm bridge-builder—listening fairly to both sides and reflecting shared goodwill without taking ego-sides.",
+        "Write a three-line 'Voice Mission Charter' describing how you want people to feel in their hearts five minutes after speaking with you, and place it where you see it each morning."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாட்களுக்கு தினமும் உழைப்பு கவனிக்கப்படாமல் போகும் ஒருவரிடம் (குடும்ப உறுப்பினர், ஆசிரியர், தூய்மைப் பணியாளர் அல்லது சக ஊழியர்) குறிப்பிட்ட, மனம் நிறைந்த நன்றியை நேரில் கூறு.",
+        "இந்த வாரம் ஏற்படும் ஒரு சிறிய கருத்து வேறுபாட்டில் அகந்தை சார்பு எடுக்காமல், இரு தரப்பையும் அமைதியாகக் கேட்டு நல்லெண்ணத்தை இணைக்கும் அமைதிப் பாலமாகச் செயல்படு.",
+        "உன்னுடன் பேசி முடித்து ஐந்து நிமிடங்கள் கழித்து மற்றவர்களின் இதயம் எவ்வாறு உணர வேண்டும் என்பதை மூன்று வரிகளில் 'என் வாக்கு நோக்கப் பிரகடனம்' என எழுதி, தினம் காலையில் பார்க்கும் இடத்தில் வை."
+      ],
+      "grace_reset_en": "If someone responds coldly to your gentle words and tempts you to think 'Kindness doesn't work in this world,' pause for sixty seconds and look upward: 'Lord of Dharma, I offer my speech to You, not to human applause—keep my voice steady and unshaken.' Share the moment calmly with your parent or Guru so discouragement never lures you back onto the detour of cynicism.",
+      "grace_reset_ta": "உன் அன்பான சொற்களுக்கு யாரேனும் குளிராகப் பதிலளித்து 'இந்த உலகத்தில் நல்ல பேச்சுக்கு மதிப்பில்லை' என்ற விரக்தி எழுந்தால், அறுபது விநாடிகள் நின்று மேலே நோக்கிப் பிரார்த்தி: 'தர்ம நாயகனே, என் சொற்களை மனிதப் பாராட்டுக்காக அல்ல, உனக்கே அர்ப்பணிக்கிறேன்; என் குரலைத் தளராமல் காத்தருள்.' அவநம்பிக்கை உன்னைப் பழைய திசைமாற்றத்திற்கு இழுக்காமல் இருக்க, அந்த அனுபவத்தை குரு அல்லது பெற்றோரிடம் அமைதியாகப் பகிர்.",
+      "reflection_prompts_en": [
+        "Which person's eyes lit up unexpectedly this week when I offered sincere, unhurried words of gratitude?",
+        "How much mental energy did I reclaim this week by refusing to replay petty arguments in my head?",
+        "In what specific way can my voice and listening become a steady refuge inside my home or community this year?"
+      ],
+      "reflection_prompts_ta": [
+        "மனம் நிறைந்த நன்றியையும் அவசரமில்லாத அன்பையும் நான் பேசியபோது, யாரின் கண்கள் எதிர்பாராத விதமாக ஒளிர்ந்தன?",
+        "மனத்திற்குள் அற்ப விவாதங்களை மீண்டும் மீண்டும் ஓட்டுவதை நிறுத்தியதால், இந்த வாரம் எவ்வளவு மன ஆற்றல் எனக்குத் திரும்பக் கிடைத்தது?",
+        "இந்த ஆண்டு என் இல்லத்திலோ சமூகத்திலோ என் குரலும் செவிமடுப்பும் யாருக்கு அமைதியான புகலிடமாக மாற முடியும்?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Week 8",
+      "timeline_ta": "வாரம் 8",
+      "phase_en": "Passing the Soul-Polish Exam & Earning the Badge",
+      "phase_ta": "ஆன்மத் தேர்ச்சியும் பதக்கப் பெறுதலும்",
+      "title_en": "Earning the Insol Harmony Badge: Love Speaking as Consciousness",
+      "title_ta": "இன்சொல் பதக்கம் பெறுதல்: அன்பே சிவமாக ஒலிக்கும் வாழ்வியல்",
+      "opening_dialogue_en": "We have reached the eighth week together, dear seeker, and I am deeply proud of the quiet honesty you have walked with. Remember: a badge at Vedic Wisdom Academy is never handed out for reading inspiring paragraphs—it is earned in the invisible moments when nobody was clapping and you still chose grace over sharpness. Let us examine your heart truthfully before you claim the Insol Harmony Badge.",
+      "opening_dialogue_ta": "அன்புள்ள சாதகனே, எட்டாவது வாரத்திற்கு நாம் ஒன்றாக வந்து சேர்ந்துவிட்டோம்; நீ நடந்து வந்த அமைதியான நேர்மை என் உள்ளத்தை மகிழ்விக்கிறது. ஒன்றை நினைவில் கொள்: வேத ஞானக் கழகத்தின் பதக்கம் என்பது வெறும் நல்ல வரிகளைப் படித்ததற்காகத் தரப்படுவதல்ல—யாரும் கைதட்டாத தனிமையான தருணங்களில் நீ கடுமையை விடுத்துக் கருணையைத் தேர்ந்தெடுத்த உண்மையான தேர்ச்சிக்கே உரியது. இன்சொல் பதக்கத்தை ஏற்கும் முன் உன் இதயத்தை நேர்மையாகப் பரிசோதிப்போம்.",
+      "sacred_anchor": {
+        "source_en": "Thirumandiram, Verse 270 (Saint Thirumoolar)",
+        "source_ta": "திருமந்திரம், பாடல் 270 (திருமூலர்)",
+        "verse_ta": "அன்பும் சிவமும் இரண்டென்பர் அறிவிலார்\nஅன்பே சிவமாவது ஆரும் அறிகிலார்\nஅன்பே சிவமாவது ஆரும் அறிந்தபின்\nஅன்பே சிவமாய் அமர்ந்திருப் பாரே.",
+        "translit": "Anbum Sivamum irandenbar arivilaar\nAnbae Sivamaavadhu aarum arigilaar\nAnbae Sivamaavadhu aarum arindhapin\nAnbae Sivamaai amarndhiruppaarae.",
+        "meaning_en": "The unwise think Love and the Supreme Lord are two separate things; few realize that pure Love itself is the Divine. Once a soul awakens to this truth, it abides effortlessly as compassionate Love.",
+        "meaning_ta": "அன்பும் சிவமும் வேறு வேறு என்று அறியாதவர் கூறுவர்; தூய அன்பே சிவமாக விளங்குவதைப் பலர் உணர்வதில்லை. அன்பே சிவம் என்ற உண்மையை உணர்ந்த பின், ஆன்மா அன்புமயமான சிவமாகவே நிலைத்து வாழும்."
+      },
+      "counseling_paragraphs_en": [
+        "Saint Thirumoolar unveils the grand finish line of this two-month journey. Early on, speaking gently required conscious effort, two-second pauses, and careful checklists—like a traveler re-learning how to steer smoothly after years on bumpy detours. Gradually, however, something far deeper happens: you begin to sense that the kindness in your voice and the patience in your ears are not techniques at all—they are the living fragrance of the Almighty shining through a newly polished heart.",
+        "Before you accept your Insol Harmony Badge, pass through the honest Soul-Polish Exam. Ask yourself without flattery: when tired, criticized, or misunderstood, do I now pause naturally before reacting? When I slip—as every growing soul occasionally does—do I repair the wound swiftly and humbly without hiding behind pride? And do I still remember to look upward to the Almighty and consult my Guru or parents whenever a heavy relational storm tests my limits?",
+        "If your conscience answers yes with quiet steadiness, accept this badge not as a trophy of perfection, but as a sacred lifelong vow. Your rough verbal edges have been lovingly smoothed, a real chapter of karmic debt has been lightened, and you stand back on the bright highway home—ready to walk into every room leaving hearts a little warmer, clearer, and closer to peace than you found them."
+      ],
+      "counseling_paragraphs_ta": [
+        "இந்த இரண்டு மாதப் பயணத்தின் உச்ச இலக்கைத் திருமூலர் நமக்குத் திறந்து காட்டுகிறார். தொடக்கத்தில் மென்மையாகப் பேசுவதற்கு இரு விநாடி இடைவெளி, சரிபார்ப்புப் பட்டியல் எனக் கவனமான முயற்சி தேவைப்பட்டது—பல ஆண்டுகள் மேடுபள்ளமான பக்கப்பாதையில் ஓட்டிவிட்டு மீண்டும் நெடுஞ்சாலையில் சீராகச் செலுத்தப் பழகுவதைப் போல. ஆனால் மெல்ல ஆழமான மாற்றம் நிகழ்கிறது: உன் குரலிலுள்ள கருணையும் செவியிலுள்ள பொறுமையும் வெறும் பயிற்சி முறைகள் அல்ல—பட்டை தீட்டப்பட்ட இதயத்தின் வழியே வெளிப்படும் இறைமணமே என்பதை உணரத் தொடங்குகிறாய்.",
+        "இன்சொல் பதக்கத்தை ஏற்கும் முன் நேர்மையான ஆன்மத் தேர்ச்சிப் பரிசோதனையை நடத்து. உன்னை நீயே ஏமாற்றாமல் கேள்: களைப்பு, விமர்சனம் அல்லது தவறான புரிதல் நேரும்போது இப்போது இயல்பாகவே ஒரு கணம் நின்று சிந்திக்கிறேனா? வளரும் எந்த ஆன்மாவும் போல எப்போதாவது தவறினாலும், அகந்தைக்குப் பின்னால் ஒளியாமல் உடனே பணிவுடன் சரிசெய்கிறேனா? உறவுப் புயல்கள் என் எல்லைகளைச் சோதிக்கும்போது இறைவனை நினைத்து குரு அல்லது பெற்றோரிடம் வழிகாட்டல் கேட்கும் பணிவு என்னிடம் நிலைத்திருக்கிறதா?",
+        "உன் மனசாட்சி அமைதியான உறுதியுடன் 'ஆம்' என்று பதிலளித்தால், இப்பதக்கத்தை முழுமையின் பெருமையாக அல்ல, வாழ்நாள் முழுவதும் காக்க வேண்டிய புனித உறுதியாக ஏற்றுக்கொள். உன் வாக்கின் கூர்மையான முரண்கள் மெருகேறிவிட்டன; கன்மக் கணக்கின் ஒரு கனமான பகுதி இலகுவாகிவிட்டது; நுழையும் இடமெல்லாம் இதயங்களை இன்னும் அமைதியாகவும் தெளிவாகவும் விட்டுச்செல்லும் உன் பிறவி நோக்க நெடுஞ்சாலையில் நீ உறுதியாக நிலைத்திருக்கிறாய்."
+      ],
+      "practice_protocol_en": [
+        "Complete an honest 8-Week Conscience Audit with your parent, spouse, close friend, or Guru: ask them directly, 'Have you felt safer and more genuinely heard when speaking with me over the past month?'",
+        "Perform a quiet Gratitude & Dedication Ritual: read your Voice Mission Charter aloud, thank the Almighty for walking with you through every uncomfortable pause, and offer your future words to useful dharmic service.",
+        "Set one Monthly Tune-Up reminder on your calendar to revisit the Four-Gate Filter and Sevichelvam practice so old verbal detours never quietly creep back."
+      ],
+      "practice_protocol_ta": [
+        "பெற்றோர், வாழ்க்கைத் துணை, நெருங்கிய நண்பர் அல்லது குருவிடம் நேர்மையான 8-வார மனசாட்சி ஆய்வை நடத்து: 'கடந்த ஒரு மாதத்தில் என்னுடன் பேசும்போது நீங்கள் இன்னும் பாதுகாப்பாகவும் முழுமையாகக் கேட்கப்பட்டதாகவும் உணர்ந்தீர்களா?' என்று நேரடியாகக் கேள்.",
+        "அமைதியான நன்றி மற்றும் அர்ப்பணிப்பு நிகழ்வைச் செய்: உன் வாக்கு நோக்கப் பிரகடனத்தை உரக்க வாசித்து, ஒவ்வொரு சிரமமான தருணத்திலும் உடன் வந்த இறைவனுக்கு நன்றி கூறி, உன் எதிர்காலச் சொற்களை நல்லறப் பணிக்கு அர்ப்பணி.",
+        "பழைய பேச்சுத் திசைமாற்றங்கள் ரகசியமாகத் திரும்பாமல் இருக்க, மாதம் ஒருமுறை நான்கு கதவு சோதனையையும் செவிச்செல்வப் பயிற்சியையும் மீளாய்வு செய்ய நினைவூட்டல் அமைத்துக்கொள்."
+      ],
+      "grace_reset_en": "Whenever life hands you a future season of grief, exhaustion, or sharp conflict that tests your Insol Badge, return immediately to the 60-second Anchor: breathe softly, look upward, and whisper 'Anbae Sivam—Love itself is Your presence, Lord; let me neither abandon truth nor abandon tenderness.' Reach out early to your Guru or loved ones before carrying any silence alone.",
+      "grace_reset_ta": "எதிர்காலத்தில் துயரம், களைப்பு அல்லது கடும் முரண்பாடு உன் இன்சொல் பதக்கத்தைச் சோதிக்கும் எந்தத் தருணத்திலும், உடனே 60 விநாடி நங்கூரத்திற்குத் திரும்பு: மெதுவாக மூச்சு விட்டு மேலே நோக்கிச் சொல்—'அன்பே சிவம்; இறைவா, உண்மையையும் விடாமல் கருணையையும் விடாமல் என்னைக் காத்தருள்.' எந்தக் கனமான மௌனத்தையும் தனியே சுமக்காமல், தொடக்கத்திலேயே குரு அல்லது அன்பானவர்களிடம் பேசு.",
+      "reflection_prompts_en": [
+        "Looking back at Week 1 and standing here in Week 8, what single transformation in my speech and listening surprises me most?",
+        "What honest feedback did my loved one or mentor share during my 8-Week Conscience Audit that I want to treasure going forward?",
+        "How will carrying the Insol Harmony Badge shape the way I speak in my next major challenge?"
+      ],
+      "reflection_prompts_ta": [
+        "முதல் வாரத்தையும் இன்றைய எட்டாவது வாரத்தையும் ஒப்பிடும்போது, என் பேச்சிலும் செவிமடுப்பிலும் ஏற்பட்ட எந்த மாற்றம் எனக்கு மிகுந்த வியப்பைத் தருகிறது?",
+        "என் 8-வார மனசாட்சி ஆய்வில் அன்பானவர் அல்லது குரு பகிர்ந்த எந்த நேர்மையான கருத்தை நான் தொடர்ந்து போற்றிப் பாதுகாப்பேன்?",
+        "இன்சொல் பதக்கத்தைச் சுமந்திருப்பது, எனக்கு எதிர்காலத்தில் வரும் அடுத்த பெரிய சவாலில் நான் பேசும் விதத்தை எவ்வாறு வடிவமைக்கும்?"
+      ]
+    }
+  ]
+}

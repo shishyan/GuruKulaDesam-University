@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Steady Mind Badge">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#075985"/>
+      <stop offset="52%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="38%" stop-color="#F59E0B"/>
+      <stop offset="72%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="68" fill="url(#bg)" stroke="url(#gold)" stroke-width="5.5"/><circle cx="80" cy="80" r="59" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.8"/>
+  <ellipse cx="80" cy="48" rx="46" ry="26" fill="url(#sheen)"/>
+  <g><path d="M80 50 C88 64 96 74 80 86 C64 74 72 64 80 50 Z" fill="#FFFFFF"/>
+           <path d="M80 86 C64 82 54 74 56 64 C66 66 74 74 80 86 Z M80 86 C96 82 106 74 104 64 C94 66 86 74 80 86 Z" fill="#FDE68A" opacity="0.92"/>
+           <path d="M48 96 Q64 90 80 96 Q96 102 112 96 M54 105 Q68 100 80 105 Q92 110 106 105" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/></g>
+  <rect x="44" y="118" width="72" height="16" rx="8" fill="rgba(15,23,42,0.58)" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="80" y="129.5" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="8.5" font-weight="800" letter-spacing="0.8" fill="#FEF3C7">RECOVERY #06</text>
+</svg>

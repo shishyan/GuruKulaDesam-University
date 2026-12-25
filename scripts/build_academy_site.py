@@ -181,7 +181,7 @@ def render_shell(
           <h4>{bi("Online School", "இணையப் பள்ளி")}</h4>
           <ul>
             <li><a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a></li>
-            <li><a href="{r}/courses/">{bi("20 Character & Habit Courses", "20 நற்பண்புப் பதக்கப் பாடங்கள்")}</a></li>
+            <li><a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <li><a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a></li>
             <li><a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a></li>
@@ -229,7 +229,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=6.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=6.5">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -268,7 +268,7 @@ def render_shell(
       <a href="{r}/parent/">{bi("Parent Mode (Family Console)", "பெற்றோர் பிரிவு")}</a>
       <a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a>
       <a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a>
-      <a href="{r}/courses/">{bi("20 Character & Habit Courses", "20 நற்பண்புப் பதக்கப் பாடங்கள்")}</a>
+      <a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a>
       <a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a>
       <a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a>
       <a href="{r}/levels/">{bi("7-Level Progression", "7-நிலை பயணம்")}</a>
@@ -382,16 +382,16 @@ def main():
                 <div class="vwa-eyebrow">{bi("Vedic Wisdom Academy · by Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</div>
                 <h1 class="vwa-h1">{bi("The student-first AI online school for character, focus & Vedic clarity.", "நல்லொழுக்கம், கவனம் & வேதத் தெளிவு வளர்க்கும் மாணவர் இணையப் பள்ளி.")}</h1>
                 <p class="vwa-lead">
-                  {bi("100% self-paced learning with an interactive AI Teacher (Text, Voice & Visual Diagrams), 20 badge-driven habit courses to overcome gaming addiction & build respect, and 31 illustrated Vedic books across 7 mastery levels.", "உரை, குரல் மற்றும் காட்சி வரைபடங்களுடன் உதவும் AI ஆசிரியர், விளையாட்டு அடிமைத்தனம் நீக்கி மரியாதை வளர்க்கும் 20 நற்பண்புப் பதக்கப் பாடங்கள் மற்றும் 31 வண்ணப் பாடநூல்களுடன் முழுமையான சுய கற்றல் பள்ளி.")}
+                  {bi("A complete Vedic life-coaching & online school sanctuary for students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen—combining 40 guided 1–3 month counseling mini-books with colorful recovery badges, an interactive AI Guru Counselor, and 31 illustrated Vedic books.", "மாணவர்கள், நவீன அடிமைத்தனங்களில் சிக்கிய இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள், வண்ண மீட்புப் பதக்கங்கள், AI குரு ஆலோசகர் மற்றும் 31 வண்ணப் பாடநூல்கள் கொண்ட முழுமையான இணையப் பள்ளி.")}
                 </p>
                 <div class="vwa-hero-cta">
                   <a class="vwa-btn vwa-btn-crimson" href="{r}/student/">{bi("Enter Student Mode →", "மாணவர் பகுதிக்குள் செல்க →")}</a>
-                  <a class="vwa-btn vwa-btn-primary" href="{r}/courses/">{bi("20 Character Courses", "20 நற்பண்புப் பாடங்கள்")}</a>
+                  <a class="vwa-btn vwa-btn-primary" href="{r}/courses/">{bi("40 Counseling Mini-Books", "40 ஆலோசனைச் சிறுநூல்கள்")}</a>
                   <a class="vwa-btn vwa-btn-outline" href="{r}/assessment/">{bi("Child Assessment", "மாணவர் மதிப்பீடு")}</a>
                 </div>
                 <div class="vwa-hero-meta">
                   <div><strong>{bi("AI Teacher", "AI ஆசிரியர்")}</strong>{bi("Text · Voice · Visual", "உரை · குரல் · காட்சி")}</div>
-                  <div><strong>{bi("20 Badges", "20 பதக்கங்கள்")}</strong>{bi("Habit & Character Tracks", "நற்பண்புப் பயிற்சிகள்")}</div>
+                  <div><strong>{bi("40 Badges", "40 பதக்கங்கள்")}</strong>{bi("Youth · Addictions · Family · Business", "மாணவர் · மீட்பு · குடும்பம் · தொழில்")}</div>
                   <div><strong>{bi("31 Books", "31 நூல்கள்")}</strong>{bi("Illustrated Web + Chapter PDFs", "படக்கதை வலை + இயல் PDF")}</div>
                   <div><strong>{bi("4 Modes", "4 பிரிவுகள்")}</strong>{bi("Student · Parent · Teacher · Admin", "மாணவர் · பெற்றோர் · ஆசிரியர் · நிர்வாகம்")}</div>
                 </div>
@@ -455,38 +455,50 @@ def main():
           <div class="vwa-container">
             <div class="vwa-section-head" style="margin-bottom:24px;">
               <div>
-                <div class="vwa-eyebrow">{bi("Solving 20 Modern Global Parent Challenges", "இன்றைய பெற்றோரின் 20 முக்கிய சவால்களுக்குத் தீர்வு")}</div>
-                <h2 class="vwa-h2">{bi("20 Badge-Driven Character & Habit Courses", "20 நற்பண்பு & பழக்க மேம்பாட்டுப் பதக்கப் பாடங்கள்")}</h2>
+                <div class="vwa-eyebrow">{bi("Vedic Life-Coaching for Students, Youth, Families & Businessmen", "மாணவர், இளைஞர், குடும்பம் & தொழிலதிபருக்கான வேத ஆலோசனை")}</div>
+                <h2 class="vwa-h2">{bi("40 Badge-Driven Counseling Mini-Books (1–3 Months)", "40 வண்ணப் பதக்க ஆலோசனைச் சிறுநூல்கள் (1–3 மாதங்கள்)")}</h2>
               </div>
-              <a class="vwa-section-link" href="{r}/courses/">{bi("Explore All 20 Courses →", "20 பாடங்களையும் காண்க →")}</a>
+              <a class="vwa-section-link" href="{r}/courses/">{bi("Explore All 40 Mini-Books & Badges →", "40 சிறுநூல்களையும் காண்க →")}</a>
             </div>
             <div class="vwa-role-cards-grid">
-              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #E11D48;">
+              <a class="vwa-role-card" href="{r}/courses/reduce-gaming-addiction/" style="background:#FFFFFF;border-top:4px solid #4F46E5;">
                 <div>
-                  <span class="vwa-badge-chip" style="background:#FFF1F2;color:#E11D48;border-color:#E11D48;">{bi("Screen-Free Focus Crest", "திரை வென்ற கவனம்")}</span>
-                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Reduce Gaming & Screen Addiction", "விளையாட்டு & திரை அடிமைத்தனம் வெல்ல")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Replace dopamine scrolling with real-life Vedic self-mastery quests in 21 days.", "21 நாட்களில் திரை அடிமைத்தனத்தை வென்று மனக் கட்டுப்பாடு வளர்க்க.")}</p>
+                  <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+                    <img class="vwa-badge-medallion" style="width:58px;height:58px;" src="{r}/assets/badges/reduce-gaming-addiction.svg" alt="Screen-Free Focus Crest">
+                    <span class="vwa-badge-chip" style="background:#EEF2FF;color:#4F46E5;border-color:#4F46E5;">{bi("2-Month Mini-Book", "2-மாதச் சிறுநூல்")}</span>
+                  </div>
+                  <h3 class="vwa-h3">{bi("Gaming & Short-Video Addictions", "விளையாட்டு & திரை அடிமைத்தனம்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("6 honest counseling sessions to leave screen & social-media detours and return to the Highway of Life.", "திரைத் திசைமாற்றத்தைக் கடந்து வாழ்வியல் நெடுஞ்சாலைக்குத் திரும்ப 6 ஆலோசனை அமர்வுகள்.")}</p>
                 </div>
               </a>
-              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #059669;">
+              <a class="vwa-role-card" href="{r}/courses/vaping-smoking-substance-recovery/" style="background:#FFFFFF;border-top:4px solid #BE123C;">
                 <div>
-                  <span class="vwa-badge-chip" style="background:#ECFDF5;color:#059669;border-color:#059669;">{bi("Earth & Friend Builder", "நட்பு & இயற்கை")}</span>
-                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Increase Physical & Social Interest", "உடல் உழைப்பு & நேரடி நட்பு")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Move from bedroom isolation to joyful outdoor play, sports, and eye-contact conversation.", "அறைத் தனிமையிலிருந்து வெளிப்புற விளையாட்டு மற்றும் உற்சாக நட்புக்கு.")}</p>
+                  <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+                    <img class="vwa-badge-medallion" style="width:58px;height:58px;" src="{r}/assets/badges/vaping-smoking-substance-recovery.svg" alt="Pure Prana Warrior Crest">
+                    <span class="vwa-badge-chip" style="background:#FFF1F2;color:#BE123C;border-color:#BE123C;">{bi("3-Month Recovery", "3-மாத மீட்பு")}</span>
+                  </div>
+                  <h3 class="vwa-h3">{bi("Youth Addictions & Pure Prana", "இளைஞர் அடிமைத்தன மீட்பு")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Dignified Vedic recovery from vaping, lust, betting, junk food & loneliness—guided by Grace & Guru.", "புகை, சூதாட்டம், தனிமை ஆகியவற்றிலிருந்து இறையருள் துணையுடன் கண்ணியமான மீட்பு.")}</p>
                 </div>
               </a>
-              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #D97706;">
+              <a class="vwa-role-card" href="{r}/courses/marital-harmony-ego-dissolution/" style="background:#FFFFFF;border-top:4px solid #DB2777;">
                 <div>
-                  <span class="vwa-badge-chip" style="background:#FFFBEB;color:#D97706;border-color:#D97706;">{bi("Dignity & Respect Shield", "மரியாதைக் கவசம்")}</span>
-                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Learn & Earn Respect", "மரியாதை கற்றுப் பெறுதல்")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("End back-talk and eye-rolling—discover why respect for parents & elders earns true trust.", "பெற்றோர்–பெரியோர் மரியாதை மூலம் தன்னம்பிக்கையும் நற்பெயரும் பெற.")}</p>
+                  <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+                    <img class="vwa-badge-medallion" style="width:58px;height:58px;" src="{r}/assets/badges/marital-harmony-ego-dissolution.svg" alt="Illara Harmony Crest">
+                    <span class="vwa-badge-chip" style="background:#FDF2F8;color:#DB2777;border-color:#DB2777;">{bi("Family Counseling", "குடும்ப ஆலோசனை")}</span>
+                  </div>
+                  <h3 class="vwa-h3">{bi("Marriage, Parenting & Family Peace", "இல்லறம், பெற்றோரியல் & குடும்பம்")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Counseling for marital ego clashes, in-laws, parent–teen bridges, elderly parent care & family grief.", "தம்பதியர், கூட்டுக் குடும்பம், பெற்றோர்–இளைஞர் பாலம் & முதுமைப் பெற்றோர் சேவை.")}</p>
                 </div>
               </a>
-              <a class="vwa-role-card" href="{r}/courses/" style="background:#FFFFFF;border-top:4px solid #7C3AED;">
+              <a class="vwa-role-card" href="{r}/courses/entrepreneur-stress-ethical-wealth/" style="background:#FFFFFF;border-top:4px solid #15803D;">
                 <div>
-                  <span class="vwa-badge-chip" style="background:#F5F3FF;color:#7C3AED;border-color:#7C3AED;">{bi("Sacred Sound Keeper", "புனித ஒலிக் காவலர்")}</span>
-                  <h3 class="vwa-h3" style="margin-top:10px;">{bi("Learn Sacred Mantras & Virtues", "புனித மந்திரங்கள் & நற்பண்புகள்")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Master clear pronunciation, real meanings, and peaceful daily chanting habits.", "தெளிவான உச்சரிப்பு, பொருள் மற்றும் தினசரி மந்திரப் பயிற்சி.")}</p>
+                  <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+                    <img class="vwa-badge-medallion" style="width:58px;height:58px;" src="{r}/assets/badges/entrepreneur-stress-ethical-wealth.svg" alt="Dharmic Founder Crest">
+                    <span class="vwa-badge-chip" style="background:#F0FDF4;color:#15803D;border-color:#15803D;">{bi("Business & Leaders", "தொழில் & தலைமை")}</span>
+                  </div>
+                  <h3 class="vwa-h3">{bi("Business Stress, Debt & Source Purpose", "தொழில் அழுத்தம், கடன் & மூல அறிவு")}</h3>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Poruliyal & Gita coaching for founders, executives, workaholics & adults seeking higher purpose.", "தொழிலதிபர் மன அழுத்தம், கடன் பயம் & வெறுமை நீக்கி மூல அறிவு பெறும் வழிகாட்டி.")}</p>
                 </div>
               </a>
             </div>
@@ -1338,21 +1350,57 @@ def main():
     # =====================================================================
     co_path = "courses/index.html"
     co_r = rel_root(co_path)
-    write_page(co_path, render_shell(co_path, "20 Badge-Driven Character & Habit Courses | Vedic Wisdom Academy", "20 real-world badge-driven courses tackling gaming addiction, respect, physical play, virtues, and sacred mantras.", "courses", f'''
+    write_page(co_path, render_shell(co_path, "40 Life-Coaching, Addiction & Family Counseling Mini-Books | Vedic Wisdom Academy", "40 guided 1–3 month Vedic counseling mini-books with bespoke colorful recovery badges for students, youth addictions, families, parents, and businessmen.", "courses", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:linear-gradient(135deg,#EEF2FF 0%,#FFFBEB 55%,#ECFDF5 100%);">
       <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
         <div>
-          <nav class="vwa-breadcrumb"><a href="{co_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("20 Character Courses", "20 நற்பண்புப் பாடங்கள்")}</span></nav>
-          <div class="vwa-eyebrow">{bi("Built from 20 Global Parent & Child Archetypes", "உலகளாவிய 20 பெற்றோர்–மாணவர் சவால்களுக்கான தீர்வு")}</div>
-          <h1 class="vwa-h1">{bi("20 Badge-Driven Character & Habit Courses", "20 நற்பண்பு & பழக்க மேம்பாட்டுப் பதக்கப் பாடங்கள்")}</h1>
-          <p class="vwa-lead">{bi("Practical 21–30 day habit tracks—reduce gaming addiction, boost outdoor & social interest, earn respect, master virtues, and learn sacred mantras. Check off real-life missions to earn every Merit Badge!", "விளையாட்டு அடிமைத்தனத்தை வெல்ல, உடல் உழைப்பு & நட்பை வளர்க்க, மரியாதை பெற மற்றும் புனித மந்திரங்களைக் கற்க 20 செயல்வடிவப் பதக்கப் பாடங்கள்.")}</p>
+          <nav class="vwa-breadcrumb"><a href="{co_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("40 Counseling Mini-Books", "40 ஆலோசனைச் சிறுநூல்கள்")}</span></nav>
+          <div class="vwa-eyebrow">{bi("Vedic Life-Coaching · 1–3 Month Mini-Books · Zero Shortcuts", "வேத வாழ்வியல் வழிகாட்டி · 1–3 மாதச் சிறுநூல்கள் · குறுக்குவழி இல்லை")}</div>
+          <h1 class="vwa-h1">{bi("40 Recovery & Life Counseling Mini-Books", "40 மீட்பு & வாழ்வியல் ஆலோசனைச் சிறுநூல்கள்")}</h1>
+          <p class="vwa-lead">{bi("For students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen. Vedic wisdom holds the solution to every test once we understand the Source of it all—earn each colorful Recovery Crest honestly.", "மாணவர்கள், இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள் & வண்ண மீட்புப் பதக்கங்கள்.")}</p>
         </div>
-        <a class="vwa-btn vwa-btn-crimson" href="{co_r}/assessment/">{bi("Match Courses via Assessment →", "மதிப்பீடு மூலம் பாடப் பரிந்துரை →")}</a>
+        <a class="vwa-btn vwa-btn-crimson" href="{co_r}/assessment/">{bi("Match Mini-Books via Assessment →", "மதிப்பீடு மூலம் பரிந்துரை →")}</a>
       </div>
     </section>
-    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 20 Character Courses…", "20 நற்பண்புப் பாடங்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
-    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=6.0"></script>'))
+    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 40 Counseling Mini-Books…", "40 ஆலோசனைச் சிறுநூல்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
+    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=6.5"></script>'))
     generated.append(co_path)
+
+    # 40 Dedicated Counseling Mini-Book Pages (/courses/<id>/index.html)
+    courses_catalog = json.loads((DATA / "character_courses.json").read_text(encoding="utf-8")).get("courses", [])
+    for c_item in courses_catalog:
+        cid = c_item["id"]
+        cm_path = f"courses/{cid}/index.html"
+        cm_r = rel_root(cm_path)
+        write_page(
+            cm_path,
+            render_shell(
+                cm_path,
+                f"{c_item['title_en']} — Counseling Mini-Book | Vedic Wisdom Academy",
+                f"{c_item['duration']} guided Vedic counseling mini-book: {c_item['wish_en']}",
+                "courses",
+                f'''
+                <section class="vwa-section-sm" style="padding-top:20px;padding-bottom:56px;">
+                  <div class="vwa-container">
+                    <nav class="vwa-breadcrumb" style="margin-bottom:16px;">
+                      <a href="{cm_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span>
+                      <a href="{cm_r}/courses/">{bi("40 Counseling Mini-Books", "40 ஆலோசனைச் சிறுநூல்கள்")}</a> <span>/</span>
+                      <span>{bi(e(c_item["title_en"]), e(c_item["title_ta"]))}</span>
+                    </nav>
+                    <div class="vwa-counsel-studio">
+                      <div id="vwaCounselingBook" data-course-id="{e(cid)}">
+                        <div class="vwa-card">{bi("Loading Counseling Mini-Book…", "ஆலோசனைச் சிறுநூல் ஏற்றப்படுகிறது…")}</div>
+                      </div>
+                      <aside id="vwaAiCounselorPanel" class="vwa-ai-panel no-print" aria-label="AI Guru Counselor"></aside>
+                    </div>
+                  </div>
+                </section>
+                ''',
+                academy,
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=6.5"></script>',
+            ),
+        )
+        generated.append(cm_path)
 
     for role_slug, role_nav, role_title, role_desc, mount_id in [
         ("student/index.html", "student", "Student Mode — Self-Study Hub | Vedic Wisdom Academy", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
@@ -1367,7 +1415,7 @@ def main():
             <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
           </div>
         </section>
-        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=6.0"></script>'))
+        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=6.5"></script>'))
         generated.append(role_slug)
 
     # =====================================================================
@@ -1393,7 +1441,7 @@ def main():
         ''', academy))
         generated.append(rel_path)
 
-    print(f"SUCCESS: Generated {len(generated)} v6.0 Online School bilingual pages!")
+    print(f"SUCCESS: Generated {len(generated)} v6.5 Online School + 40 Counseling Mini-Book pages!")
 
 
 if __name__ == "__main__":

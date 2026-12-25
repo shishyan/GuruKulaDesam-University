@@ -1,0 +1,330 @@
+{
+  "id": "physical-social-interest",
+  "num": 2,
+  "duration_months": 2,
+  "duration_label_en": "2-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "2-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "Stepping Into Living Sunlight: Awakening Physical Vitality & Real Friendship",
+  "book_title_ta": "உயிரோட்டமான சூரிய ஒளியில் நடை: உடல் வலிமையும் நேரடி நட்பும் மலர்தல்",
+  "subtitle_en": "A two-month Guru counseling companion to leave indoor withdrawal behind and rediscover living movement, nature, and warm face-to-face fellowship.",
+  "subtitle_ta": "அறைக்குள் சுருங்கும் தனிமையிலிருந்து வெளியேறி, இயற்கை இயக்கம், உடல் உற்சாகம் மற்றும் நேரடி மனித நட்பை மலரச் செய்யும் இருமாத குரு ஆலோசனைச் சிறுநூல்.",
+  "badge_en": "Real-World Explorer Badge",
+  "badge_ta": "நேரடி நட்புப் பதக்கம்",
+  "color": "#059669",
+  "tint": "#ECFDF5",
+  "hero_image": "dharma_15_planting_shade_trees.jpg",
+  "highway_preface_en": "Come step onto the veranda with me, dear traveler, and feel the living breeze across your face. Look how much of our modern day shrinks into four silent walls, slumped shoulders, and typed messages that carry neither eye contact nor warmth. Yet your soul did not enter this living earth to hide indoors like a seed locked inside a tin box. You came here to offer something useful and unique through a strong body and an open heart, erasing old karmic inertia and smoothing the rough edges of shyness and lethargy so your consciousness rises bright and steady.\n\nPicture life as driving along a wide, tree-lined highway toward Home. Indoor withdrawal—choosing cushioned couches, muted rooms, and distant digital chatter over fresh air, real play, and face-to-face care—is a quiet fog-covered detour. At first it feels safe because nobody can reject you, rain cannot wet your shoes, and muscles never ache. Soon, however, that detour delivers its inevitable fruit of suffering: sluggish limbs, restless sleep, awkward silence around relatives and peers, and a dull heaviness in the chest. Stepping outside despite awkwardness and fatigue is one of the truest examinations of this birth.\n\nThere are no shortcuts to real vitality or real friendship; you cannot earn this badge by merely reading about exercise or liking posts online. You must carry your own feet onto soil, endure the initial shyness of greeting living people honestly, and sweat under open sky. Whenever social fear or physical laziness feels too thick, remember that with the Almighty in mind, no test exceeds your strength. Turn upward for courage, take the hand of your parents or Guru mentor, and let us guide your stride steadily back onto the living highway home.",
+  "highway_preface_ta": "அன்புள்ள பயணியே, என்னுடன் முற்றத்திற்கு வந்து உன் முகத்தில் தவழும் உயிரோட்டமான காற்றை உணர். நம் நவீன நாட்கள் எவ்வளவு விரைவாக நான்கு சுவர்களுக்குள், குனிந்த தோள்களிலும், கண் தொடர்போ அன்பின் வெப்பமோ இல்லாத தட்டச்சுச் செய்திகளிலும் சுருங்கிவிடுகின்றன! ஆனால் உன் ஆன்மா தகரப் பெட்டிக்குள் பூட்டப்பட்ட விதை போல உள்ளே ஒளிந்திருப்பதற்காக இந்த உயிருள்ள பூமிக்கு வரவில்லை. வலிமையான உடலாலும் திறந்த உள்ளத்தாலும் பயனுள்ள, தனித்துவமான தொண்டு செய்யவும், பழைய கன்மச் சோம்பலைக் கரைத்து கூச்சத்தையும் மந்தத்தையும் மெருகேற்றி உயர்ந்த விழிப்புநிலைக்கு ஏறவுமே நீ பிறந்தாய்.\n\nவாழ்க்கையை மரங்கள் நிறைந்த நெடுஞ்சாலையில் வீடு நோக்கிச் செல்லும் பயணமாக நினைத்துப் பார். வெயில், விளையாட்டு, நேரடி மனித அன்பு ஆகியவற்றைத் தவிர்த்து, மௌனமான அறையிலும் தொலைதூரத் திரை அரட்டைகளிலும் சுருங்குவது பனி மூடிய ஒரு திசைமாற்றமாகும். முதலில் யாரும் நம்மைப் பார்க்காததால் அது பாதுகாப்பாகத் தோன்றும். ஆனால் விரைவிலேயே அது தன் உண்மையான துன்பக் கனியைத் தருகிறது: சோர்வான உடல், ஆழமற்ற தூக்கம், உறவினர்கள் மற்றும் நண்பர்கள் முன் பேசத் தயங்கும் சங்கடம், நெஞ்சில் ஒரு மந்தமான பாரம். அந்தச் சங்கடத்தையும் சோர்வையும் தாண்டி வெளி உலகில் காலடி வைப்பது இப்பிறவியின் முக்கியத் தேர்வுகளில் ஒன்றாகும்.\n\nஉண்மையான உடல் ஆரோக்கியத்திற்கும் நேரடி நட்புக்கும் குறுக்குவழிகள் இல்லை; உடற்பயிற்சியைப் பற்றிப் படிப்பதாலோ திரையில் விருப்பக்குறி இடுவதாலோ இப்பதக்கத்தை வெல்ல முடியாது. உன் கால்களால் மண்ணில் நடந்து, நேரடி உரையாடலின் ஆரம்பக் கூச்சத்தை நேர்மையாகத் தாங்கி, திறந்த வானத்தின் கீழ் வியர்வை சிந்த வேண்டும். சமூக அச்சமோ உடல் சோம்பலோ பெரிதாகத் தோன்றும்போது, இறைவனை நெஞ்சில் நிறுத்தினால் எந்தச் சோதனையும் உன் வலிமையை மிஞ்சாது என்பதை நினைவில் கொள். மேலே இறைவனிடம் துணிவு கேட்டு, பெற்றோர் மற்றும் குருவின் கையைப் பிடித்து, அடுத்த இரண்டு மாதங்களில் உயிரோட்டமான நெடுஞ்சாலைக்குத் திரும்புவோம்.",
+  "karmic_test_summary_en": "Indoor isolation tests the rough edges of bodily inertia and social timidity—the temptation to stay safely hidden rather than sweat, play, and care in the real world. Polishing this edge turns heaviness into vibrant energy and genuine human fellowship.",
+  "karmic_test_summary_ta": "அறைக்குள் சுருங்கும் தனிமை, உடல் சோம்பல் மற்றும் சமூகக் கூச்சம் ஆகிய கரடுமுரடான முனைகளைச் சோதிக்கிறது—நிஜ உலகில் உழைத்துப் பழகுவதைவிட மறைந்திருப்பதே பாதுகாப்பு என்ற மயக்கத்தை அது பரிசோதிக்கிறது. இதை மெருகேற்றுவது மந்தத்தை உயிரோட்டமான ஆற்றலாகவும் உண்மையான மனித நட்பாகவும் மாற்றும்.",
+  "no_shortcut_vow_en": "I vow to step into real sunlight, move my body honestly, and speak face-to-face with living people without hiding behind screens or inventing excuses to stay indoors.",
+  "no_shortcut_vow_ta": "திரைகளுக்குப் பின்னால் ஒளியாமலும் உள்ளேயே இருக்கச் சாக்குப்போக்கு சொல்லாமலும், தினமும் உண்மையான சூரிய ஒளியில் நடந்து, உடலை உழைக்கச் செய்து, மனிதர்களிடம் நேரில் உரையாடுவேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Week 1",
+      "timeline_ta": "வாரம் 1",
+      "phase_en": "Naming the Detour",
+      "phase_ta": "திசைமாற்றத்தை உணர்தல்",
+      "title_en": "Waking Up Inside the Indoor Shell",
+      "title_ta": "நான்கு சுவர் கூட்டிலிருந்து விழித்தெழுதல்",
+      "opening_dialogue_en": "Look gently at how your body feels right now, dear traveler—your breath, your shoulders, and how many real human eyes you met today. We are not here to scold shyness or fatigue; we are here to notice how quietly the indoor detour shrinks a wide soul into a small room.",
+      "opening_dialogue_ta": "இப்போது உன் உடல் எப்படி உணர்கிறது என்பதை மென்மையாகக் கவனி, பயணியே—உன் மூச்சு, உன் தோள்கள், இன்று எத்தனை மனிதர்களின் கண்களை நேரில் சந்தித்தாய் என்பதைப் பார். கூச்சத்தையோ சோர்வையோ திட்டுவதற்காக நாம் இங்கே அமரவில்லை; நான்கு சுவர் திசைமாற்றம் எவ்வளவு அமைதியாக ஒரு விரிந்த ஆன்மாவைச் சுருக்குகிறது என்பதை உணரவே அமர்ந்துள்ளோம்.",
+      "sacred_anchor": {
+        "source_en": "Thirumandiram 724 (Honoring the Living Body)",
+        "source_ta": "திருமந்திரம் 724 (உடம்பின் சிறப்பு)",
+        "verse_ta": "உடம்பார் அழியின் உயிரார் அழிவர்\nதிடம்பட மெய்ஞ்ஞானம் சேரவு மாட்டார்.",
+        "translit": "Udambaar azhiyin uyiraar azhivar\nThidampada meijnjaanam seravu maattaar.",
+        "meaning_en": "When the living body is neglected and weakens, life-force itself dims, and the seeker cannot firmly attain steady wisdom; therefore caring for the body is a sacred duty.",
+        "meaning_ta": "உடல் புறக்கணிக்கப்பட்டு நலிவடைந்தால் உயிர் ஆற்றலும் குன்றும்; உறுதியான மெய்ஞ்ஞானத்தையும் அடைய முடியாது. எனவே உடலைப் பேணுவது புனிதக் கடமையாகும்."
+      },
+      "counseling_paragraphs_en": [
+        "Every soul receives a marvelously crafted living vehicle—this human body—to drive along the highway of useful purpose. Yet when days pass sitting hunched indoors with pale light on the face and silence in the legs, the vehicle begins to rust while the engine is still young. Notice how easily the detour justifies itself: 'It is too warm outside,' 'I am tired from sitting,' or 'Talking to people in person is awkward.' Before long, even a ten-minute walk or greeting a neighbor feels heavier than it truly is.",
+        "Saint Thirumoolar speaks plainly in Thirumandiram 724: caring for the body is not vanity or obsession with looks—it is preserving the sacred temple through which your soul serves the world and holds clear awareness. Similarly, real-world social interest is not about becoming the loudest person in a crowd. It is simply refusing to let your heart freeze behind glass when living neighbors, grandparents, classmates, trees, and morning birds stand just beyond your doorway waiting to share life with you.",
+        "During this opening week, you simply map the boundaries of your indoor shell honestly. Count how many minutes each day your feet touch natural ground or outdoor air, and how many warm face-to-face conversations you hold beyond single-word replies. Do not judge yourself harshly if the numbers look small; an honest map is the doorway out of fog. Once you see the detour clearly, the first step onto the sunlit porch already feels lighter."
+      ],
+      "counseling_paragraphs_ta": [
+        "பிறவி நோக்க நெடுஞ்சாலையில் பயணிப்பதற்காக ஒவ்வொரு ஆன்மாவிற்கும் அற்புதமாக வடிவமைக்கப்பட்ட உயிருள்ள வாகனமாக இந்த மனித உடல் வழங்கப்பட்டுள்ளது. ஆனால் இளமையிலேயே நான்கு சுவர்களுக்குள் முதுகு கூனி அமர்ந்து, கால்களுக்கு இயக்கம் இல்லாமல் நாட்கள் கழியும்போது அந்த வாகனம் துருப்பிடிக்கத் தொடங்குகிறது. அந்தத் திசைமாற்றம் எவ்வளவு எளிதாகச் சாக்குச் சொல்கிறது பார்: 'வெளியில் வெயிலாக உள்ளது', 'அமர்ந்திருந்தே சோர்வாக உள்ளது', 'நேரில் பேசுவது சங்கடமாக இருக்கிறது'. விரைவில் பத்து நிமிட நடை கூடப் பெரிய பாரமாகத் தோன்றத் தொடங்கிவிடும்.",
+        "திருமந்திரம் 724-இல் திருமூலர் தெளிவாக உரைக்கிறார்: உடலைப் பேணுவது வெளி அழகிற்கான ஆடம்பரம் அல்ல; ஆன்மா உலகிற்குத் தொண்டு செய்யவும் தெளிவான ஞானத்தைப் பெறவும் உதவும் புனித ஆலயத்தைக் காப்பதாகும். அதேபோல நேரடி சமூக ஆர்வம் என்பது கூட்டத்தில் சத்தமாகப் பேசுவது அல்ல. வாசலுக்கு வெளியே அண்டை வீட்டார், பெரியவர்கள், நண்பர்கள், மரங்கள், காலைப் பறவைகள் உயிரோட்டத்தோடு இருக்கும்போது, கண்ணாடித் திரைக்குப் பின்னால் இதயம் உறைந்து போகாமல் திறந்து வைப்பதே அது.",
+        "இந்த முதல் வாரத்தில், உன் அறைக் கூட்டின் எல்லைகளை நேர்மையாக வரைபடமாக்கு. தினமும் எத்தனை நிமிடங்கள் உன் கால்கள் மண்ணையோ வெளிப்புறக் காற்றையோ தொடுகின்றன, ஒற்றை வார்த்தை பதில்களைத் தாண்டி எத்தனை நேரடி உரையாடல்களைச் செய்கிறாய் என்பதைக் குறித்துக்கொள். எண்ணிக்கை சிறியதாக இருந்தால் உன்னைத் திட்டாதே; நேர்மையான வரைபடமே பனியிலிருந்து வெளியேறும் வாசல். திசைமாற்றத்தைத் தெளிவாகப் பார்த்தாலே வெயிலில் வைக்கும் முதல் காலடி எளிதாகும்."
+      ],
+      "practice_protocol_en": [
+        "Keep a 7-day 'Sunlight & Voice Log': record daily outdoor minutes, physical movement minutes, and every real face-to-face conversation lasting longer than two minutes.",
+        "Step outside within 30 minutes of waking for 10 unhurried minutes of open-air walking—no earbuds, no phone in hand—noticing five living details (trees, sky, birds, neighbors, breeze).",
+        "Greet at least two real people each day with full eye contact, a natural smile, and a genuine question about their day."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாட்களுக்கு 'சூரிய ஒளி & உரையாடல் குறிப்பேடு' வைத்து, தினசரி வெளிப்புற நிமிடங்கள், உடல் இயக்க நிமிடங்கள், இரண்டு நிமிடத்திற்கு மேல் நீடித்த நேரடி உரையாடல்களைப் பதிவு செய்.",
+        "காலை எழுந்த 30 நிமிடத்திற்குள், காதணியும் கைபேசியும் இன்றி 10 நிமிடம் திறந்த வெளியில் மெதுவாக நடந்து, ஐந்து உயிரோட்டமான காட்சிகளை (மரம், வானம், பறவை, காற்று, மனிதர்கள்) கவனி.",
+        "தினமும் குறைந்தது இரு மனிதர்களைக் கண்களைப் பார்த்து இயல்பான புன்னகையுடன் நலம் விசாரித்து, அவர்களின் நாளைப் பற்றி அன்பான ஒரு கேள்வி கேள்."
+      ],
+      "grace_reset_en": "When the couch feels magnetic and the front door feels miles away, pause for 60 seconds: stand up immediately, stretch both arms toward the ceiling, breathe deeply, and whisper, 'Lord, You gave me this living body to move and serve; bless my very first step outside.' Then invite a parent or sibling to walk to the gate or corner street with you right now.",
+      "grace_reset_ta": "நாற்காலி உன்னைக் கட்டிப்போட்டு வாசற்கதவு தூரமாகத் தோன்றும்போது 60 விநாடிகள் நிறுத்து: உடனே எழுந்து நின்று இரு கைகளையும் மேலே உயர்த்தி ஆழ்ந்த மூச்சு விட்டு, 'இறைவா, இயங்கித் தொண்டு செய்யவே இந்த உயிருள்ள உடலைக் கொடுத்தாய்; வெளியில் வைக்கும் என் முதல் அடியை ஆசீர்வதி' என வேண்டு. உடனே பெற்றோர் அல்லது உடன்பிறந்தவரை அழைத்து வாசல் அல்லது தெரு முனை வரை சேர்ந்து நட.",
+      "reflection_prompts_en": [
+        "What excuses most frequently keep me inside four walls when daylight and living company are right outside?",
+        "How did my breathing and energy feel after ten minutes of screen-free morning sunlight?",
+        "Which face-to-face greeting this week felt warmer than I expected before I spoke?"
+      ],
+      "reflection_prompts_ta": [
+        "வெளியில் பகல் வெளிச்சமும் மனிதர்களும் இருக்கும்போது என்னை நான்கு சுவர்களுக்குள்ளேயே நிறுத்தி வைக்கும் வழக்கமான சாக்குப்போக்குகள் யாவை?",
+        "திரை இல்லாத காலை சூரிய ஒளியில் பத்து நிமிடம் நடந்த பிறகு என் மூச்சும் உற்சாகமும் எவ்வாறு இருந்தன?",
+        "பேசுவதற்கு முன் தயக்கமாக இருந்தாலும், பேசிய பிறகு எதிர்பார்த்ததைவிட இதமாக இருந்த நேரடி உரையாடல் எது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Week 2",
+      "timeline_ta": "வாரம் 2",
+      "phase_en": "The Karmic Test & Rough Edges of the Soul",
+      "phase_ta": "கன்மத் தேர்வும் ஆன்ம மெருகேற்றமும்",
+      "title_en": "Seeing Inertia and Shyness as Soul-Polishing Stones",
+      "title_ta": "சோம்பலையும் கூச்சத்தையும் ஆன்ம மெருகேற்றும் கற்களாகக் காணுதல்",
+      "opening_dialogue_en": "You stepped onto the veranda this week, and perhaps you felt two honest things: stiff muscles and a shy flutter in the stomach when greeting people. Welcome both, my child! Those sensations show you the exact rough edges your soul came here to polish.",
+      "opening_dialogue_ta": "இந்த வாரம் முற்றத்தில் காலடி வைத்தாய்; ஒருவேளை தசைகளில் சிறிய இறுக்கமும், பிறரிடம் பேசும்போது வயிற்றில் சிறிய தயக்கமும் தோன்றியிருக்கலாம். இரண்டையும் வரவேற்றுக்கொள், குழந்தாய்! அந்த உணர்வுகள்தான் உன் ஆன்மா மெருகேற்ற வந்திருக்கும் சரியான கரடுமுரடான முனைகளைக் காட்டுகின்றன.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 619 (Manly Effort)",
+        "source_ta": "திருக்குறள் 619 (ஆள்வினையுடைமை)",
+        "verse_ta": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்\nமெய்வருத்தக் கூலி தரும்.",
+        "translit": "Dheivaththaan aagaa dheninum muyarchidhan\nMeivaruththak kooli tharum.",
+        "meaning_en": "Even when outer fortune seems slow to cooperate, sincere physical exertion never goes unpaid; honest bodily effort always yields its true reward.",
+        "meaning_ta": "வெளிச் சூழல்கள் உடனே ஒத்துழைக்காவிட்டாலும், உடலை வருத்திச் செய்யும் நேர்மையான முயற்சி ஒருபோதும் வீணாகாது; அதற்குரிய நற்பலனை அது நிச்சயம் வழங்கும்."
+      },
+      "counseling_paragraphs_en": [
+        "In the grand school of karma, inertia—what Vedic wisdom calls tamas—is a heavy blanket that makes stillness feel comforting while quietly draining life's brightness. Alongside it sits social shyness, often fueled by worrying how others might judge our words, clothes, or skills. Look at the suffering those twin habits quietly produce: lonely evenings, weakened stamina, missed friendships, and a lingering wish to belong without daring to cross the room. That ache is your karmic syllabus pointing straight to the work that will set you free.",
+        "When you lace up shoes for a brisk walk, join a neighborhood badminton game, or dig earth to water a sapling, your muscles protest at first. Similarly, when you walk up to a classmate or elder without hiding behind a phone, your heart beats faster. Do not mistake that protest for a sign that 'I am just not an outdoor or social person.' It is simply the sound of friction as a rough stone meets the polishing wheel. Every drop of honest sweat and every brave greeting dissolves old karmic heaviness.",
+        "Thirukkural 619 gives a luminous promise to every traveler willing to move their limbs: honest bodily effort always pays its wages. Even on days when your game is clumsy or a conversation lasts only three sentences, the act of showing up physically in the living world strengthens your spine and expands your courage. You are not trying to impress a stadium; you are softening inertia into radiant, reliable vitality."
+      ],
+      "counseling_paragraphs_ta": [
+        "கன்மப் பள்ளிக்கூடத்தில், வேத ஞானம் 'தாமசம்' என்று அழைக்கும் சோம்பல் என்பது ஒரு கனமான போர்வை போன்றது; அது ஓய்வாக இருப்பது போல் காட்டி வாழ்க்கையின் ஒளியை மெல்ல உறிஞ்சிவிடும். அதோடு இணைந்து நிற்பது சமூகக் கூச்சம்—மற்றவர்கள் நம் பேச்சையோ தோற்றத்தையோ எப்படி நினைப்பார்களோ என்ற கவலை. இந்த இரண்டும் சேர்ந்து தரும் துன்பத்தைப் பார்: தனிமையான மாலைகள், குன்றிய உடல் வலிமை, தவறவிட்ட நட்புகள், சேர்ந்து வாழ ஆசை இருந்தும் அருகில் செல்லத் தயங்கும் தவிப்பு. அந்தத் தவிப்பே உன்னை விடுவிக்க வேண்டிய பாடத்தைக் காட்டுகிறது.",
+        "வேகமான நடைக்குக் காலணி அணியும்போதோ, தெருவில் விளையாட்டில் சேரும்போதோ, மரக்கன்றுக்குத் தண்ணீர் ஊற்ற மண் கிளறும்போதோ முதலில் தசைகள் சற்று மறுக்கும். அதேபோல கைபேசி இல்லாமல் நண்பரிடமோ பெரியவரிடமோ சென்று பேசும்போது இதயம் சற்று வேகமாகத் துடிக்கும். அதைக் கண்டு 'நான் வெளிப்புற மனிதன் அல்ல' என்று தவறாக எண்ணாதே. கரடுமுரடான கல் சாணைச் சக்கரத்தில் படும்போது எழும் உராய்வு அது. ஒவ்வொரு துளி நேர்மையான வியர்வையும் ஒவ்வொரு துணிச்சலான நலவிசாரிப்பும் பழைய கன்மக் கனத்தைக் கரைக்கும்.",
+        "உடலை வருத்தி உழைக்கத் தயாராகும் ஒவ்வொரு பயணிக்கும் திருக்குறள் 619 ஒரு ஒளிமயமான வாக்குறுதி தருகிறது: நேர்மையான உடல் முயற்சி தன் கூலியை ஒருபோதும் தராமல் போகாது. ஆட்டம் சற்றுத் தடுமாறினாலும், உரையாடல் மூன்று வாக்கியங்களில் முடிந்தாலும், நிஜ உலகில் உடலோடு நேரில் நிற்பதே உன் முதுகெலும்பையும் துணிவையும் வளர்க்கும். கூட்டத்தைப் பிரமிக்க வைக்க நீ வரவில்லை; சோம்பலை உயிரோட்டமான வலிமையாக மாற்றவே வந்துள்ளாய்."
+      ],
+      "practice_protocol_en": [
+        "Commit to 25 minutes of honest outdoor bodily movement 5 days this week—brisk walking, cycling, skipping rope, gardening, or a physical sport—finishing with real warmth in your limbs.",
+        "Choose one living natural stewardship task (planting or watering two shade saplings, tending terrace pots, or feeding morning birds) so your hands meet earth and living creatures daily.",
+        "Initiate one real 5-minute conversation with a neighbor, grandparent, or classmate by asking about something they know well and listening attentively without checking a device."
+      ],
+      "practice_protocol_ta": [
+        "இந்த வாரம் 5 நாட்கள் தினமும் 25 நிமிடம் நேர்மையான வெளிப்புற உடல் இயக்கம் செய்—வேக நடை, மிதிவண்டி, கயிறு தாண்டுதல், தோட்ட வேலை அல்லது நேரடி விளையாட்டு—உடலில் உண்மையான சூடு வரும் வரை உழை.",
+        "தினமும் உன் கைகள் மண்ணையும் உயிர்களையும் தொடும் வகையில் ஒரு இயற்கைப் பராமரிப்புப் பணியை ஏற்றுக்கொள் (இரு மரக்கன்றுகள் நடுதல்/நீர் ஊற்றுதல், மொட்டை மாடிச் செடிகள் பேணுதல் அல்லது காலைப் பறவைகளுக்கு உணவு வைத்தல்).",
+        "அண்டை வீட்டார், தாத்தா-பாட்டி அல்லது வகுப்புத் தோழரிடம், அவர்களுக்கு நன்கு தெரிந்த ஒரு விஷயத்தைப் பற்றிக் கேட்டு, கருவியைப் பார்க்காமல் 5 நிமிடம் ஆழ்ந்து கவனிக்கும் நேரடி உரையாடலைத் தொடங்கு."
+      ],
+      "grace_reset_en": "When shyness freezes your tongue before speaking to someone, or bodily heaviness urges you to cancel your walk, stop for 60 seconds: stand tall, drop your shoulders, smile softly inward, and pray, 'Lord, You dwell inside my body and inside the person before me; dissolve my fear into simple friendliness.' Then take two steps forward or call a trusted friend to walk alongside you.",
+      "grace_reset_ta": "பிறரிடம் பேசுவதற்கு முன் கூச்சம் நாக்கை அடைக்கும்போதோ, உடல் மந்தம் நடைப்பயிற்சியை ரத்து செய்யச் சொல்லும்போதோ 60 விநாடிகள் நிறுத்து: நிமிர்ந்து நின்று தோள்களைத் தளர்த்தி, உள்ளுக்குள் மென்மையாகப் புன்னகைத்து, 'இறைவா, என் உடலிலும் என் முன்னால் நிற்பவரிடமும் நீயே வசிக்கிறாய்; என் அச்சத்தை எளிய நட்பாக மாற்று' என வேண்டு. உடனே இரு அடி முன்னோக்கி வை அல்லது நம்பிக்கையான நண்பரை நடக்க அழை.",
+      "reflection_prompts_en": [
+        "How did my mood and mental clarity shift right after completing 25 minutes of real outdoor sweat?",
+        "What small fear of judgment did I notice before starting a face-to-face conversation, and did that fear actually come true?",
+        "What living detail in nature or in another person's story surprised me this week?"
+      ],
+      "reflection_prompts_ta": [
+        "25 நிமிட வெளிப்புற உடல் உழைப்பிற்குப் பிறகு என் மனநிலையும் சிந்தனைத் தெளிவும் எவ்வாறு மாறின?",
+        "நேரடி உரையாடலைத் தொடங்கும் முன் பிறர் என்ன நினைப்பார்களோ என்ற எந்தச் சிறிய அச்சம் தோன்றியது, அது உண்மையில் நடந்ததா?",
+        "இயற்கையிலோ அல்லது இன்னொரு மனிதரின் பேச்சிலோ இந்த வாரம் என்னை வியக்க வைத்த உயிரோட்டமான செய்தி எது?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரம் 3–4",
+      "phase_en": "Enduring Discomfort Without Shortcuts",
+      "phase_ta": "குறுக்குவழி இன்றி எதிர்கொள்ளல்",
+      "title_en": "Walking Through Awkwardness and Sore Muscles Honestly",
+      "title_ta": "சங்கடத்தையும் தசை வலி சோதனையையும் குறுக்குவழி இன்றி கடத்தல்",
+      "opening_dialogue_en": "Here comes the true mid-journey test, dear traveler. In weeks three and four, the novelty of stepping outside wears off, legs feel sore on windy mornings, and group play or family gatherings bring real awkward pauses. Stay right inside that discomfort without slipping back behind a screen—that is how real stamina is forged.",
+      "opening_dialogue_ta": "இப்போதுதான் பயணத்தின் நடுப்பகுதி உண்மைத் தேர்வு வருகிறது, அன்புள்ள பயணியே. மூன்றாம் நான்காம் வாரங்களில் ஆரம்ப புதுமை குறைந்து, காற்று வீசும் காலைகளில் கால்களில் சோர்வும், குழு விளையாட்டு அல்லது குடும்ப நிகழ்வுகளில் சங்கடமான மௌனங்களும் எழும். திரைக்குப் பின்னால் தப்பாமல் அந்த அசௌகரியத்திலேயே நேர்மையாக நில்—அப்படித்தான் உண்மையான மனவலிமையும் உடல் திடமும் உருவாகின்றன.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 611 (Energy and Determination)",
+        "source_ta": "திருக்குறள் 611 (ஆள்வினையுடைமை)",
+        "verse_ta": "அருமை உடைத்தென்று அசாவாமை வேண்டும்\nபெருமை முயற்சி தரும்.",
+        "translit": "Arumai udaiththendru asaavaamai vendum\nPerumai muyarchi tharum.",
+        "meaning_en": "Never lose heart thinking a task is too difficult or awkward; steadfast effort itself generates the strength and greatness needed to complete it.",
+        "meaning_ta": "இச்செயல் மிகக் கடினமானது அல்லது சங்கடமானது என்று மனம் தளரக் கூடாது; விடாமுயற்சியே அதை நிறைவேற்றும் பெருமையையும் வலிமையையும் உருவாக்கித் தரும்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the tempting shortcuts that appear during Weeks 3 and 4. When you arrive at a family gathering or playground and feel briefly out of place, the phone in your pocket whispers, 'Just pull me out and pretend you are checking a message—then you won't look awkward.' When your calves ache after three days of walking, inertia whispers, 'Skip today and watch a fitness video indoors instead.' Both are disguised exits off the highway. Looking busy on a glowing screen inside a room full of living people cheats you out of the very social courage you came to build.",
+        "Enduring a ten-second awkward silence with a calm smile—or finishing your brisk walk when the first five minutes feel stiff—teaches your soul a priceless lesson. Discomfort in healthy movement and honest social contact is completely safe within your tolerance; it is simply growth stretching old limits. Look at how athletes build lung capacity or how gardeners build calloused, capable hands: never by skipping the uncomfortable minutes, always by staying steady through them.",
+        "Hold Thirukkural 611 close during these two weeks: greatness of spirit is produced by the effort itself, not before the effort begins. You do not wait until you feel confident to join the outdoor match or speak kindly to an aunt or new classmate; you walk forward while your knees still feel slightly unsure, and steady confidence grows right beneath your feet."
+      ],
+      "counseling_paragraphs_ta": [
+        "மூன்றாம் நான்காம் வாரங்களில் தோன்றும் கவர்ச்சியான குறுக்குவழிகளைக் கவனி. குடும்ப நிகழ்விலோ விளையாட்டு மைதானத்திலோ சிறிது தயக்கம் தோன்றும்போது, பையில் இருக்கும் கைபேசி 'என்னை வெளியே எடுத்துச் செய்தி பார்ப்பது போல் நடி, அப்போது சங்கடமாகத் தெரியாது' என்று கிசுகிசுக்கும். மூன்று நாள் நடைக்குப் பின் கால்களில் லேசான வலி இருக்கும்போது, சோம்பல் 'இன்று உள்ளேயே இருந்து உடற்பயிற்சி காணொளி பார்' என்று சொல்லும். மனிதர்கள் நிறைந்த அறையில் திரையைப் பார்த்து நடிப்பது, நீ வளர்க்க வந்த சமூகத் துணிவையே திருடிவிடும் குறுக்குவழி.",
+        "பத்து விநாடி சங்கடமான மௌனத்தை அமைதியான புன்னகையோடு தாங்குவதும், முதல் ஐந்து நிமிடம் இறுக்கமாக இருந்தாலும் நடைப்பயிற்சியை முழுமையாக முடிப்பதும் உன் ஆன்மாவிற்கு விலைமதிப்பற்ற பாடம் கற்பிக்கின்றன. ஆரோக்கியமான உடலுழைப்பிலும் நேர்மையான மனிதப் பழக்கத்திலும் தோன்றும் அசௌகரியம் உன் தாங்கும் எல்லைக்குள் முற்றிலும் பாதுகாப்பானது; அது பழைய எல்லைகளை விரிக்கும் வளர்ச்சி அறிகுறி மட்டுமே.",
+        "இந்த இரண்டு வாரங்களிலும் திருக்குறள் 611-ஐ நெஞ்சில் நிறுத்து: பெருமையும் தன்னம்பிக்கையும் முயற்சி தொடங்குவதற்கு முன்பு வருவதில்லை; முயற்சியிலிருந்தே பிறக்கின்றன. முழுத் தன்னம்பிக்கை வரும் வரை காத்திருக்காமல், கால்கள் சற்றுத் தயங்கும்போதே மைதானத்தில் இறங்கி, அன்போடு உரையாடத் தொடங்கு—உன் காலடிகளின் கீழேயே உறுதியான நம்பிக்கை வளர்வதைக் காண்பாய்."
+      ],
+      "practice_protocol_en": [
+        "Practice the 'Pocket-Closed Presence Rule' at every meal, park visit, and family gathering for 14 days: keep phones completely out of sight and sit through any awkward silence with an open posture and curious question.",
+        "Join at least two group physical activities each week (neighborhood outdoor game, family walk, community garden cleanup, or yoga/martial-arts class) even if you feel like a beginner.",
+        "When bodily stiffness tempts you to skip outdoor movement, commit to the honest 'First Ten Minutes Rule'—step outside and move gently for ten full minutes before ever judging your energy."
+      ],
+      "practice_protocol_ta": [
+        "14 நாட்களுக்கு உணவு நேரம், பூங்கா, குடும்ப நிகழ்வுகள் அனைத்திலும் 'கைபேசி பைக்குள்ளேயே' என்ற விதியைக் கடைப்பிடித்து, சங்கடமான மௌனம் வந்தாலும் திரையை எடுக்காமல் திறந்த மனதுடன் ஒரு அன்பான கேள்வி கேள்.",
+        "புதியவராகத் தோன்றினாலும், வாரத்திற்குக் குறைந்தது இரு குழு உடல் செயல்பாடுகளில் (தெரு விளையாட்டு, குடும்ப நடை, பொதுத் தோட்டப் பணி அல்லது யோகா/சிலம்பம்) நேரில் பங்கேற்பு செய்.",
+        "உடல் சற்று இறுக்கமாக இருப்பதால் நடைப்பயிற்சியைத் தவிர்க்கத் தோன்றும்போது 'முதல் பத்து நிமிட நேர்மை விதியை' பின்பற்று—எந்த முடிவும் எடுக்கும் முன் வெளியில் இறங்கிப் பத்து நிமிடம் மெதுவாக நட."
+      ],
+      "grace_reset_en": "If social anxiety inside a group or physical fatigue feels overwhelming, pause for 60 seconds: step calmly to the edge of the courtyard or open window, exhale long and slow, and pray inwardly, 'Lord, give me the quiet courage to stay present without running away; let Your warmth flow through my simple greeting.' Then look for one kind elder, parent, or mentor in the room and sit right beside them.",
+      "grace_reset_ta": "குழுவிற்குள் சமூகப் பதற்றமோ உடல் சோர்வோ தாங்க முடியாததாகத் தோன்றினால், 60 விநாடிகள் நிறுத்து: முற்றத்தின் ஓரத்திற்கோ திறந்த ஜன்னல் அருகிலோ அமைதியாக நின்று, நீளமாக மூச்சு விட்டு, 'இறைவா, ஓடிப்போகாமல் இங்கேயே அன்போடு நிற்கும் அமைதியான துணிவைத் தா; என் எளிய பேச்சில் உன் கனிவு ஒளிரட்டும்' என வேண்டு. பின்னர் அறையில் இருக்கும் அன்பான பெரியவர், பெற்றோர் அல்லது வழிகாட்டியின் அருகில் சென்று அமர்.",
+      "reflection_prompts_en": [
+        "When I kept my phone hidden during an awkward moment in a group, what actually happened next?",
+        "How did joining a physical activity as an honest beginner soften my pride or fear of looking imperfect?",
+        "Which evening this fortnight proved that my body had more joyful energy once I moved past the first ten stiff minutes?"
+      ],
+      "reflection_prompts_ta": [
+        "குழுவில் சங்கடமான ஒரு கணத்தில் கைபேசியை எடுக்காமல் அமைதியாக நின்றபோது அடுத்து என்ன நடந்தது?",
+        "புதியவராக இருந்தாலும் நேரடி உடல் விளையாட்டில் கலந்துகொண்டது, தவறு செய்துவிடுவேனோ என்ற என் அச்சத்தை எவ்வாறு குறைத்தது?",
+        "முதல் பத்து நிமிட இறுக்கத்தைத் தாண்டிய பிறகு உடலில் எதிர்பாராத உற்சாகம் பிறந்த மாலை எது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Week 5",
+      "timeline_ta": "வாரம் 5",
+      "phase_en": "Seeking Grace Above & The Guru's Lamp",
+      "phase_ta": "இறையருளும் குரு வழிகாட்டலும்",
+      "title_en": "Seeing the Divine Spark in Every Living Face",
+      "title_ta": "ஒவ்வொரு உயிரோட்டமான முகத்திலும் இறையொளியைக் காணுதல்",
+      "opening_dialogue_en": "Sit peacefully beneath the open sky with me today, dear child. Sometimes stepping into the social world feels exhausting because we treat every room like a courtroom judging us. Today we shift our eyes upward: when you remember the Almighty dwelling in you and in every neighbor, loneliness melts and real friendship becomes effortless grace.",
+      "opening_dialogue_ta": "இன்று திறந்த வானத்தின் கீழ் என்னுடன் அமைதியாக அமர், குழந்தாய். சில நேரங்களில் மனிதர்களோடு பழகுவது சோர்வாகத் தோன்றுவதற்குக் காரணம், ஒவ்வொரு அறையையும் நம்மைத் தீர்ப்பிடும் நீதிமன்றமாக நினைப்பதுதான். இன்று பார்வையை மேலே உயர்த்துவோம்: உன்னிலும் உன் அண்டை மனிதரிடமும் இறைவனே உறைகிறான் என்பதை உணரும்போது, தனிமை கரைந்து உண்மையான நட்பு இயல்பான அருளாக மலரும்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 786 (True Friendship)",
+        "source_ta": "திருக்குறள் 786 (நட்பு)",
+        "verse_ta": "முகநக நட்பது நட்பன்று நெஞ்சத்து\nஅகநக நட்பது நட்பு.",
+        "translit": "Muganaga natpadhu natpandru nenjaththu\nAganaga natpadhu natpu.",
+        "meaning_en": "A mere smile on the face is not true friendship; genuine friendship is the warmth that smiles from the depths of the heart.",
+        "meaning_ta": "வெறும் முகத்தில் மட்டும் மலரும் சிரிப்பு உண்மை நட்பு அல்ல; நெஞ்சின் ஆழத்திலிருந்து மகிழ்ந்து இணைவதே உண்மையான நட்பாகும்."
+      },
+      "counseling_paragraphs_en": [
+        "Loneliness feels terrifying only when a soul believes it stands utterly disconnected—cut off from the Almighty above and unwelcome among people below. In that dark silence, every rejection feels permanent and the urge to retreat behind closed curtains grows intense. Turn your compass upward right there. When you hold the Almighty in mind, you carry an unbreakable home inside your own chest; you walk into a playground, temple courtyard, or neighborhood street already loved, already guarded, and tested strictly within what your heart can bear.",
+        "Notice how that inward security transforms the way you meet living people. You no longer enter a conversation nervously begging for approval or comparing yourself to others. Instead, you arrive like a warm lamp asking quietly, 'Who here might enjoy a kind word, a listening ear, or a helping hand today?' As Thirukkural 786 teaches, heart-to-heart warmth outshines every surface performance. A single sincere listener in a noisy world becomes a treasure everyone trusts.",
+        "Never hesitate to ask your parents, elder relatives, or Guru mentor to introduce you to wholesome communities—a neighborhood walking circle, a temple service group, a local sports club, or a tree-planting drive. Seeking wise guidance from elders who already know how to weave real-world friendships makes your journey vastly warmer, safer, and faster than stumbling through isolation alone."
+      ],
+      "counseling_paragraphs_ta": [
+        "மேலே இறைவனிடமிருந்தும் கீழே மனித அன்பிலிருந்தும் முற்றிலும் துண்டிக்கப்பட்டுவிட்டோம் என்ற எண்ணம் தோன்றும்போது மட்டுமே தனிமை அச்சமூட்டுவதாக மாறும். அந்த இருட்டில் சிறிய புறக்கணிப்பு கூட நிரந்தரமாகத் தோன்றி மீண்டும் திரைக்குள் சுருங்கத் தூண்டும். அந்தக் கணத்திலேயே உன் திசைகாட்டியை மேலே திருப்பு. இறைவனை நெஞ்சில் நிறுத்தும்போது, உன் உள்ளத்திலேயே உடையாத ஒரு வீடு அமைந்துவிடுகிறது; விளையாட்டுத் திடலுக்கோ கோயில் முற்றத்திற்கோ தெருவிற்கோ ஏற்கனவே அன்பு செய்யப்பட்ட பாதுகாப்போடு நீ நடந்து செல்கிறாய்.",
+        "அந்த அகப் பாதுகாப்பு மனிதர்களைச் சந்திக்கும் விதத்தை எப்படி மாற்றுகிறது பார். இனி மற்றவர்களின் அங்கீகாரத்திற்காகப் பதற்றத்தோடு ஏங்காமல், 'இங்கே இன்று யாருக்கு ஒரு கனிவான வார்த்தையோ, கேட்கும் காதோ, உதவும் கரமோ தேவைப்படும்?' என்று கேட்கும் அன்பான விளக்காக நீ நுழைகிறாய். திருக்குறள் 786 கூறுவது போல, வெளி நடிப்பைவிட அகத்தின் ஆழத்திலிருந்து வரும் நட்பே ஒளிவீசும். சத்தம் நிறைந்த உலகில் உண்மையாகக் காதுகொடுத்துக் கேட்கும் ஒருவர் அனைவரின் நம்பிக்கையையும் பெறுகிறார்.",
+        "நல்ல நட்பு வட்டங்களை—காலை நடைக் குழு, கோயில் உழவாரத் தொண்டு, உள்ளூர் விளையாட்டுக் குழு அல்லது மரம் நடும் பணி—அறிமுகப்படுத்தி வைக்கப் பெற்றோர், பெரியவர்கள் அல்லது குருவிடம் தயங்காமல் கேள். நேரடி நட்பை வளர்க்கத் தெரிந்த பெரியவர்களின் வழிகாட்டலைப் பெறுவது, தனிமையில் தடுமாறுவதைவிடப் பயணத்தை மிக இனிதாகவும் விரைவாகவும் ஆக்கும்."
+      ],
+      "practice_protocol_en": [
+        "Before stepping out each afternoon or morning, pause for 30 seconds of inward gratitude to the Almighty for fresh air, working legs, and the living souls you will meet today.",
+        "Ask a parent or Guru mentor to introduce or accompany you once this week to a wholesome real-world circle (community park group, temple garden seva, sports club, or family elder visit).",
+        "Practice 'Heart-First Listening' in two real conversations: ask two thoughtful follow-up questions about the other person's joy or challenge before speaking about yourself."
+      ],
+      "practice_protocol_ta": [
+        "காலை அல்லது மாலையில் வெளியில் செல்வதற்கு முன், தூய காற்று, இயங்கும் கால்கள் மற்றும் இன்று சந்திக்கப்போகும் உயிர்களுக்காக 30 விநாடிகள் இறைவனுக்கு நன்றி செலுத்து.",
+        "இந்த வாரம் ஒருமுறை பெற்றோர் அல்லது வழிகாட்டியின் துணையோடு ஒரு நல்ல நேரடி சமூக வட்டத்தில் (பூங்கா நடைக்குழு, கோயில் நந்தவனத் தொண்டு, விளையாட்டுக் குழு அல்லது பெரியவர் இல்லச் சந்திப்பு) கலந்துகொள்.",
+        "இரு நேரடி உரையாடல்களில் 'இதயப்பூர்வ செவிமடுத்தல்' பயிற்சி செய்: உன்னைப் பற்றிப் பேசுவதற்கு முன், எதிரில் இருப்பவரின் மகிழ்ச்சி அல்லது அனுபவம் குறித்து இரு அன்பான தொடர் கேள்விகளைக் கேள்."
+      ],
+      "grace_reset_en": "If feeling left out or misunderstood in a real-world group makes you want to retreat indoors forever, pause for 60 seconds: look up at the trees or sky, place your palm calmly over your heart, and pray, 'Almighty Companion, You never leave me alone; heal this sting and guide me to one warm, faithful heart.' Then walk straight home to a parent or speak openly with your Guru mentor instead of locking yourself inside a dark room.",
+      "grace_reset_ta": "நேரடி குழுவில் ஒதுக்கப்பட்டதாகவோ தவறாகப் புரிந்துகொள்ளப்பட்டதாகவோ உணர்ந்து உள்ளே ஒளிந்துகொள்ளத் தோன்றினால், 60 விநாடிகள் நிறுத்து: மரங்களையோ வானத்தையோ பார்த்து, நெஞ்சில் கை வைத்து, 'என்றும் உடனிருக்கும் இறைவா, நீ என்னைக் கைவிடுவதில்லை; இந்த வருத்தத்தை ஆற்றி, உண்மையான அன்புள்ள ஒரு நட்பை நோக்கி என்னை நடத்து' என வேண்டு. இருண்ட அறையில் பூட்டிக்கொள்ளாமல் உடனே பெற்றோரிடமோ வழிகாட்டியிடமோ மனம் விட்டுப் பேசு.",
+      "reflection_prompts_en": [
+        "How did remembering the Almighty inside myself and others change the tension I usually carry in social spaces?",
+        "What wholesome real-world circle did my parents or mentor help connect me with this week?",
+        "When I focused on genuinely listening rather than trying to look impressive, how did the other person respond?"
+      ],
+      "reflection_prompts_ta": [
+        "என்னிலும் பிறரிலும் இறைவன் உறைகிறான் என்பதை நினைத்தது, சமூக இடங்களில் நான் வழக்கமாக உணரும் பதற்றத்தை எவ்வாறு மாற்றியது?",
+        "இந்த வாரம் பெற்றோர் அல்லது வழிகாட்டி என்னை எந்த நல்ல நேரடி சமூக வட்டத்தோடு இணைத்து வைத்தார்கள்?",
+        "என்னைப் பெரிதாகக் காட்டிக்கொள்ளாமல் பிறரின் பேச்சை அன்போடு கேட்டபோது, அவர்களின் எதிர்வினை எவ்வாறு இருந்தது?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Weeks 6–7",
+      "timeline_ta": "வாரம் 6–7",
+      "phase_en": "Returning to the Highway of Useful Purpose",
+      "phase_ta": "பிறவி நோக்க நெடுஞ்சாலைக்குத் திரும்புதல்",
+      "title_en": "Turning Living Energy into Hands-On Care for Community",
+      "title_ta": "உடலின் உயிராற்றலைச் சமூக அன்பிலும் நேரடித் தொண்டிலும் மலரச் செய்தல்",
+      "opening_dialogue_en": "Look at the color returning to your cheeks and the ease returning to your stride, dear traveler! Your body is awake again, and your voice is no longer locked indoors. Now we put both gifts straight onto the highway of useful purpose: real vitality becomes unforgettable when it lifts another living soul.",
+      "opening_dialogue_ta": "உன் முகத்தில் திரும்பியுள்ள பொலிவையும் நடையில் பிறந்துள்ள உற்சாகத்தையும் பார், அன்புள்ள பயணியே! உன் உடல் மீண்டும் விழித்துவிட்டது; உன் குரலும் அறைக்குள் பூட்டப்பட்டிருக்கவில்லை. இனி இவ்விரண்டு வரங்களையும் பிறவி நோக்க நெடுஞ்சாலையில் சேர்ப்போம்: பிற உயிர்களை உயர்த்த உதவும்போதுதான் உடல் ஆற்றல் மறக்க முடியாத ஆனந்தமாகிறது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 788 (Helpful Friendship)",
+        "source_ta": "திருக்குறள் 788 (நட்பு)",
+        "verse_ta": "உடுக்கை இழந்தவன் கைபோல ஆங்கே\nஇடுக்கண் களைவதாம் நட்பு.",
+        "translit": "Udukkai izhandhavan kaipola aangey\nIdukkan kalaivadhaam natpu.",
+        "meaning_en": "Just as one's hand rushes instantly without hesitation to hold a slipping garment, true real-world companionship steps in swiftly to relieve another's difficulty.",
+        "meaning_ta": "உடை நழுவும்போது ஒருவனின் கை எவ்விதத் தயக்கமும் இன்றி உடனே சென்று காப்பது போல, உண்மையான நேரடி நட்பு பிறரின் துன்பத்தைக் கண்ட கணத்திலேயே விரைந்து உதவும்."
+      },
+      "counseling_paragraphs_en": [
+        "There is a profound joy no video screen can ever imitate: planting a shade sapling whose leaves will cool travelers twenty years from now, carrying heavy groceries up the stairs for an elderly neighbor, or organizing an evening outdoor game so younger neighborhood children laugh under the open sky. When you step outside not merely to exercise for yourself, but to be physically useful to your street, school, and family, social shyness dissolves almost automatically. Your attention turns outward toward real needs rather than inward toward self-consciousness.",
+        "Thirukkural 788 paints the purest portrait of real-world friendship: it lives in hands that move swiftly when someone nearby needs help. Digital emojis cannot carry a water pot, patch a bicycle chain, or sit beside a recovering grandparent holding a warm cup of tea. Only a healthy, willing body walking in the real world can perform those quiet miracles. Every time you show up physically for another person, you erase old self-centered inertia and shine brightly on the highway home.",
+        "Across Weeks 6 and 7, let outdoor movement and living service braid together into one natural rhythm. Invite a friend or sibling to join your physical routine so healthy habits become shared joy rather than lonely chores. Notice how deeply you sleep at night after a day filled with sunlight, honest sweat, laughter in real voices, and hands that left the earth slightly kinder than they found it."
+      ],
+      "counseling_paragraphs_ta": [
+        "எந்தத் திரையாலும் ஒருபோதும் நகலெடுக்க முடியாத ஆழ்ந்த ஆனந்தம் ஒன்று உண்டு: இருபது ஆண்டுகளுக்குப் பின் வரும் வழிப்போக்கர்களுக்கு நிழல் தரும் மரக்கன்றை நடுதல், வயதான அண்டை வீட்டாரின் பாரமான பையை மாடி ஏற்றி உதவுதல், மாலை வேளையில் தெருச் சிறுவர்களை இணைத்துத் திறந்த வெளியில் விளையாட வைத்தல். உனக்காக மட்டும் உடற்பயிற்சி செய்யாமல், தெருவிற்கும் பள்ளியிற்கும் குடும்பத்திற்கும் உடலால் பயனுள்ளவனாக வெளியில் இறங்கும்போது சமூகக் கூச்சம் தானாகக் கரைந்துவிடும். கவனம் சுய தயக்கத்திலிருந்து பிறரின் தேவை நோக்கித் திரும்பும்.",
+        "திருக்குறள் 788 நேரடி நட்பின் தூய சித்திரத்தை வரைகிறது: அருகில் இருப்பவருக்கு உதவி தேவைப்படும்போது தயங்காமல் விரைந்து செயல்படும் கைகளில்தான் நட்பு வாழ்கிறது. இணையக் குறியீடுகளால் தண்ணீர்க் குடம் தூக்க முடியாது, மிதிவண்டிச் சங்கிலியைச் சரி செய்ய முடியாது, ஓய்வெடுக்கும் தாத்தா-பாட்டியின் அருகில் அமர்ந்து தேநீர் கொடுக்க முடியாது. நிஜ உலகில் நடமாடும் ஆரோக்கியமான உடலால் மட்டுமே அந்த அமைதியான அற்புதங்களைச் செய்ய முடியும்.",
+        "ஆறாம் ஏழாம் வாரங்களில், வெளிப்புற உடலுழைப்பும் நேரடித் தொண்டும் ஒரே இயல்பான தாளமாக இணையட்டும். உன் நடை அல்லது விளையாட்டில் ஒரு நண்பரையோ உடன்பிறந்தவரையோ அழைத்துச் சேர்த்துக்கொள்; அப்போது ஆரோக்கியப் பழக்கம் தனிமைப் பணியாக இல்லாமல் பகிரப்படும் மகிழ்ச்சியாக மாறும். சூரிய ஒளி, நேர்மையான வியர்வை, நேரடிச் சிரிப்பு மற்றும் பிறருக்கு உதவிய கைகளோடு முடியும் இரவின் தூக்கம் எவ்வளவு ஆழமாக இருக்கிறது என்பதை உணர்."
+      ],
+      "practice_protocol_en": [
+        "Maintain at least 35 minutes of daily outdoor movement or physical play on 6 days per week, inviting a friend, sibling, or parent to join you at least twice.",
+        "Lead or join one tangible outdoor service project during these two weeks—planting and watering shade trees, cleaning a neighborhood path or temple courtyard, or helping an elder with errands.",
+        "Host or organize one screen-free real-world gathering (an outdoor game, board game on the porch, or shared evening walk with tea) where people look into each other's eyes and laugh together."
+      ],
+      "practice_protocol_ta": [
+        "வாரத்தில் 6 நாட்கள் தினமும் குறைந்தது 35 நிமிடம் வெளிப்புற நடை அல்லது நேரடி உடல் விளையாட்டைத் தொடர்ந்து, வாரம் இருமுறையாவது நண்பர், உடன்பிறந்தவர் அல்லது பெற்றோரை உடன் அழைத்துச் செல்.",
+        "இந்த இரண்டு வாரங்களில் ஒரு நேரடி வெளிப்புறத் தொண்டுப் பணியில் பங்கேற்று செய்—நிழல் மரக்கன்று நட்டு நீர் ஊற்றுதல், தெருப் பாதை அல்லது கோயில் முற்றம் சுத்தம் செய்தல், அல்லது பெரியவர்களுக்கு உதவுதல்.",
+        "மனிதர்கள் நேரில் கண்களைப் பார்த்துச் சிரித்துப் பழகும் வகையில் ஒரு திரை இல்லா நேரடிச் சந்திப்பை (வெளிப்புற விளையாட்டு, திண்ணையில் பாரம்பரிய விளையாட்டு அல்லது மாலை நடை) ஏற்பாடு செய்."
+      ],
+      "grace_reset_en": "If someone turns down your invitation or a group activity feels messy and discourages you, pause for 60 seconds: breathe under the open sky, thank the Almighty for the willingness in your heart, and whisper, 'My offering of friendliness is never wasted; Lord, keep my heart open and steady.' Then offer a simple physical kindness to someone right inside your own home.",
+      "grace_reset_ta": "உன் அழைப்பை யாராவது மறுத்தாலோ, குழு நிகழ்வு எதிர்பார்த்தபடி அமையாமல் மனம் தளர்ந்தாலோ 60 விநாடிகள் நிறுத்து: திறந்த வானத்தின் கீழ் மூச்சு விட்டு, உன் மனதிலுள்ள நல்லெண்ணத்திற்காக இறைவனுக்கு நன்றி கூறி, 'நட்புக்காக நான் எடுத்த முயற்சி ஒருபோதும் வீணாகாது; இறைவா, என் இதயத்தைத் திறந்தும் உறுதியாகவும் வைத்திரு' என வேண்டு. உடனே உன் வீட்டிற்குள்ளேயே இருப்பவருக்கு ஒரு எளிய நேரடி உதவியைச் செய்.",
+      "reflection_prompts_en": [
+        "How did serving someone physically in the real world change my own energy and sense of belonging?",
+        "Which friend, sibling, or neighbor has grown closer to me over the last two weeks because I showed up in person?",
+        "What difference do I notice in my sleep, appetite, and daytime calm compared to when I stayed indoors?"
+      ],
+      "reflection_prompts_ta": [
+        "நிஜ உலகில் பிறருக்கு உடலால் உதவியது என் சொந்த ஆற்றலையும் சமூக இணைப்பு உணர்வையும் எவ்வாறு மாற்றியது?",
+        "நான் நேரில் சென்று பழகியதால் கடந்த இரண்டு வாரங்களில் எந்த நண்பர், உடன்பிறந்தவர் அல்லது அண்டை வீட்டார் எனக்கு நெருக்கமாகியுள்ளனர்?",
+        "உள்ளேயே அடைந்திருந்த காலத்தோடு ஒப்பிடும்போது, இப்போது என் தூக்கம், பசி, பகல் நேர அமைதியில் என்ன மாற்றம் தெரிகிறது?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Week 8",
+      "timeline_ta": "வாரம் 8",
+      "phase_en": "Passing the Soul-Polish Exam & Earning the Badge",
+      "phase_ta": "ஆன்மத் தேர்ச்சியும் பதக்கப் பெறுதலும்",
+      "title_en": "Celebrating a Living Body & Open Heart: The Real-World Explorer Badge",
+      "title_ta": "உயிரோட்டமான உடலும் திறந்த இதயமும்: நேரடி நட்புப் பதக்கப் பெறுதல்",
+      "opening_dialogue_en": "Stand tall in the morning light, dear traveler—your stride, your voice, and your eyes tell the whole story of these eight honest weeks. Today you pass your real-world exploration exam with both feet on living earth and real friendships warming your days.",
+      "opening_dialogue_ta": "காலை வெயிலில் நிமிர்ந்து நில், அன்புள்ள பயணியே—இந்த எட்டு நேர்மையான வாரங்களின் கதையை உன் நடையும் குரலும் கண்களின் ஒளியுமே சொல்கின்றன. உயிருள்ள மண்ணில் இரு கால்களையும் பதித்து, நேரடி நட்புகள் உன் நாட்களை ஒளிரச் செய்ய, இன்று உன் ஆன்ம மெருகேற்ற நிறைவுத் தேர்வை எழுதுகிறாய்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 211 (Duty to Society)",
+        "source_ta": "திருக்குறள் 211 (ஒப்புரவறிதல்)",
+        "verse_ta": "கைம்மாறு வேண்டா கடப்பாடு மாரிமாட்டு\nஎன்ஆற்றும் கொல்லோ உலகு.",
+        "translit": "Kaimmaaru vendaa kadappaadu maarimaattu\nEnnaatrum kollo ulagu.",
+        "meaning_en": "True service to the living world asks for no repayment—what return can the earth ever give to the rain clouds that nourish it freely?",
+        "meaning_ta": "உயிருள்ள உலகிற்குச் செய்யும் அன்புத் தொண்டு எந்தப் பிரதிபலனையும் எதிர்பார்ப்பதில்லை; தன்னை வாழவைக்கும் மழைமேகத்திற்கு இந்த உலகம் என்ன கைம்மாறு செய்ய முடியும்?"
+      },
+      "counseling_paragraphs_en": [
+        "Your Week 8 exam is lived outdoors and in human company: seven consecutive days of honest physical movement under open sky, zero hiding behind phones during family or social hours, active care for one living plant or neighborhood space, and warm face-to-face connection every single day. Think back to Week 1, when stepping onto the veranda or speaking beyond a single syllable felt heavy. You did not overcome inertia through a trick; you melted it through honest footsteps, awkward brave greetings, and steady sweat.",
+        "Thirukkural 211 crowns your journey with the spirit of the rain cloud: a vibrant body and an open heart exist to refresh the world freely. Wherever you travel on the highway of life—school, university, workplace, or family home—you now carry the priceless capacity to walk into a living room, greet strangers with calm warmth, tend the earth around you, and build real friendships that weather storms.",
+        "Before claiming the Real-World Explorer Badge, walk outdoors one evening with your parent or Guru mentor, share what changed inside your body and heart over these two months, and thank the Almighty for keeping every uncomfortable step within your strength. Wear this badge as a living commitment: whenever indoor shadows try to pull you back into isolation, you will open the door, greet the sun, and walk among living souls with joy."
+      ],
+      "counseling_paragraphs_ta": [
+        "உன் எட்டாம் வாரத் தேர்வு திறந்த வானத்தின் கீழும் மனிதர்களின் அன்பிலும் வாழப்படுகின்றது: ஏழு தொடர்ச்சியான நாட்கள் நேர்மையான வெளிப்புற உடலுழைப்பு, குடும்பம் மற்றும் சமூக நேரங்களில் கைபேசிக்குப் பின்னால் ஒளியாமை, ஒரு செடி அல்லது பொது இடத்தைப் பராமரித்தல், தினமும் அன்பான நேரடி உரையாடல். முற்றத்தில் இறங்குவதும் ஒற்றை வார்த்தைக்கு மேல் பேசுவதும் கனமாகத் தோன்றிய முதல் வாரத்தை நினைத்துப் பார். எந்தத் தந்திரத்தாலும் சோம்பல் மறையவில்லை; நேர்மையான காலடிகள், துணிச்சலான நலவிசாரிப்புகள், உண்மையான வியர்வையால் அதைக் கரைத்தாய்.",
+        "திருக்குறள் 211 மழைமேகத்தின் மனநிலையோடு உன் பயணத்திற்கு மகுடம் சூட்டுகிறது: ஆரோக்கியமான உடலும் திறந்த இதயமும் உலகை இலவசமாகப் புதுப்பிக்கவே உள்ளன. வாழ்க்கை நெடுஞ்சாலையில் நீ செல்லும் பள்ளி, கல்லூரி, பணியிடம், குடும்பம் எங்காயினும், அன்போடு நடந்து சென்று மனிதர்களைக் கனிவாக வரவேற்கும் ஆற்றலும், சூழலைப் பேணும் வலிமையும் இப்போது உன்னிடம் நிலைத்துள்ளன.",
+        "நேரடி நட்புப் பதக்கத்தை ஏற்றுக்கொள்வதற்கு முன், ஒரு மாலையில் பெற்றோர் அல்லது வழிகாட்டியுடன் வெளியில் நடந்து, இந்த இரண்டு மாதங்களில் உன் உடலிலும் உள்ளத்திலும் நிகழ்ந்த மாற்றத்தைப் பகிர்ந்துகொள்; ஒவ்வொரு சவாலையும் நீ தாங்கும் அளவுக்குள் வைத்த இறைவனுக்கு நன்றி செலுத்து. உள்ளே இழுக்கும் தனிமை நிழல்கள் மீண்டும் தோன்றும்போதெல்லாம் கதவைத் திறந்து சூரியனை வரவேற்று மனிதர்களோடு மகிழ்ச்சியாக நடப்பேன் என்ற உறுதியாக இப்பதக்கத்தை அணிந்துகொள்."
+      ],
+      "practice_protocol_en": [
+        "Complete the 7-Day Real-World Explorer Exam: daily outdoor movement (30+ minutes), daily phone-free face-to-face meals and conversations, and daily care of your chosen outdoor plant or living space.",
+        "Write your permanent 'Living Highway Routine' listing your weekly outdoor sport or walk schedule and three real-world friends or elders you will check in with in person every week.",
+        "Take a celebratory 20-minute outdoor walk with your parent or Guru mentor to review your 8-week Sunlight & Voice Log and receive the Real-World Explorer Badge honestly."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாள் நேரடி நட்புத் தேர்வை நிறைவு செய்: தினமும் 30 நிமிடத்திற்கு மேல் வெளிப்புற இயக்கம், கைபேசி இல்லாத நேரடி உணவு மற்றும் உரையாடல்கள், நீ தேர்ந்தெடுத்த செடி அல்லது வெளிப்புற இடத்தின் தினசரி பராமரிப்பு.",
+        "வாராந்திர வெளிப்புற விளையாட்டு அல்லது நடை அட்டவணையையும், வாரந்தோறும் நேரில் நலம் விசாரிக்கும் மூன்று நிஜ நண்பர்கள் அல்லது பெரியவர்களின் பெயர்களையும் கொண்டு உன் நிரந்தர 'உயிரோட்ட நெடுஞ்சாலை அட்டவணை' எழுது.",
+        "பெற்றோர் அல்லது வழிகாட்டியுடன் 20 நிமிட மகிழ்ச்சியான வெளிப்புற நடை சென்று, உன் எட்டு வாரக் குறிப்பேட்டைப் பகிர்ந்து நேரடி நட்புப் பதக்கத்தை நேர்மையாகப் பெறு."
+      ],
+      "grace_reset_en": "Whenever a stressful week tempts you back into indoor withdrawal, use this 60-second reset: step onto your porch or balcony, inhale fresh air deeply three times, whisper, 'Lord, keep my body vibrant and my heart turned outward in love,' and walk over to greet one living soul in person.",
+      "grace_reset_ta": "அழுத்தமான ஒரு வாரம் மீண்டும் உன்னை நான்கு சுவர்களுக்குள் இழுக்க முயன்றால், இந்த 60 விநாடி மீட்பைப் பயன்படுத்து: முற்றத்திலோ பால்கனியிலோ நின்று மூன்று முறை தூய காற்றை ஆழமாக உள்ளிழுத்து, 'இறைவா, என் உடலை உற்சாகமாகவும் என் இதயத்தை அன்போடு வெளிநோக்கியும் வைத்திரு' என்று சொல்லி, நேரில் சென்று ஒரு மனிதரை நலம் விசாரி.",
+      "reflection_prompts_en": [
+        "What tangible physical strength and social ease have I genuinely earned over these eight weeks without shortcuts?",
+        "Which outdoor habit and which real-world friendship do I treasure most from this counseling journey?",
+        "How will I use my renewed bodily energy to make my home and neighborhood brighter in the months ahead?"
+      ],
+      "reflection_prompts_ta": [
+        "குறுக்குவழி இன்றி இந்த எட்டு வாரங்களில் நான் உண்மையாக ஈட்டிய உடல் வலிமையும் சமூக இயல்பும் யாவை?",
+        "இந்த ஆலோசனைப் பயணத்தில் உருவான எந்த வெளிப்புறப் பழக்கத்தையும் எந்த நேரடி நட்பையும் நான் மிக உயர்வாகப் போற்றுகிறேன்?",
+        "மீட்டெடுத்த என் உடல் ஆற்றலைக் கொண்டு வரும் மாதங்களில் என் வீட்டையும் சுற்றுப்புறத்தையும் எவ்வாறு இன்னும் ஒளிமயமாக்குவேன்?"
+      ]
+    }
+  ]
+}

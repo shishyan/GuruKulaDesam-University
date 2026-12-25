@@ -1,8 +1,8 @@
 {
-  "title_en": "20 Badge-Driven Character & Life-Habit Mastery Courses",
-  "title_ta": "20 நற்பண்பு & வாழ்வியல் பழக்கவழக்கப் பட்டயப் பாடங்கள்",
-  "subtitle_en": "Designed from 20 real parent & child archetypes across the globe—solving modern screen addiction, disrespect, anxiety, and identity drift through practical Vedic habits and collectible merit badges.",
-  "subtitle_ta": "உலகளாவிய 20 பெற்றோர்–குழந்தை சவால்களை ஆராய்ந்து, திரை அடிமைத்தனம், மரியாதைக் குறைவு, கோபம் மற்றும் கவனச் சிதறலைத் தீர்க்கும் நடைமுறை வேதப் பயிற்சிப் பாடங்கள்.",
+  "title_en": "40 Vedic Life-Coaching, Addiction & Family Counseling Mini-Books (1–3 Months)",
+  "title_ta": "40 வேத வாழ்வியல், அடிமைத்தன மீட்பு & குடும்ப ஆலோசனைச் சிறுநூல்கள் (1–3 மாதங்கள்)",
+  "subtitle_en": "Complete 1–3 month Vedic counseling mini-books with collectible recovery badges—for students, youth overcoming addictions, couples & extended families, struggling parents, and businessmen. Every problem has a Vedic solution once you understand the Source of it all.",
+  "subtitle_ta": "மாணவர்கள், இளைஞர்கள், தம்பதியர் & கூட்டுக் குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள் மற்றும் வண்ண மீட்புப் பதக்கங்கள்.",
   "courses": [
     {
       "id": "reduce-gaming-addiction",
@@ -18,9 +18,13 @@
       "badge_ta": "கவன வெற்றிப் பதக்கம்",
       "color": "#4F46E5",
       "tint": "#EEF2FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 7–16",
-      "books": ["2", "12", "10"],
+      "books": [
+        "2",
+        "12",
+        "10"
+      ],
       "missions_en": [
         "Complete a 24-hour 'Dopamine Sunset' (zero screens 1 hour before sleep) for 3 days.",
         "Study Gunaviyal: spot Tamas/Rajas screen triggers before clicking play.",
@@ -48,9 +52,13 @@
       "badge_ta": "நேரடி நட்புப் பதக்கம்",
       "color": "#059669",
       "tint": "#ECFDF5",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 6–15",
-      "books": ["7", "1", "9"],
+      "books": [
+        "7",
+        "1",
+        "9"
+      ],
       "missions_en": [
         "Spend 45 minutes outdoors playing a physical game or walking with family 4 days this week.",
         "Start a warm face-to-face conversation with 2 real neighbors, elders, or classmates.",
@@ -78,9 +86,13 @@
       "badge_ta": "கண்ணிய மரியாதைப் பதக்கம்",
       "color": "#BE123C",
       "tint": "#FFF1F2",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 7–17",
-      "books": ["1", "4", "15"],
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
       "missions_en": [
         "Read Panbiyal Ch. 2 (Annaiyum Pithavum) and write 3 quiet things your parents do for you unseen.",
         "Practice the '3-Second Pause' before replying whenever corrected—zero eye-rolling or raised voice.",
@@ -108,9 +120,13 @@
       "badge_ta": "பொன்மனப் பதக்கம்",
       "color": "#D97706",
       "tint": "#FFFBEB",
-      "duration": "30 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "Ages 5–12",
-      "books": ["1", "A", "B"],
+      "books": [
+        "1",
+        "A",
+        "B"
+      ],
       "missions_en": [
         "Read Panbiyal Ch. 3 (Light of Truth) and tell the whole truth even when a mistake happens.",
         "Leave water or grains for birds/animals and reflect on Jeevakarunya (Compassion for All).",
@@ -138,9 +154,13 @@
       "badge_ta": "மந்திர ஒலிப் பதக்கம்",
       "color": "#7C3AED",
       "tint": "#F5F3FF",
-      "duration": "30 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "Ages 5–18+",
-      "books": ["6", "19", "C"],
+      "books": [
+        "6",
+        "19",
+        "C"
+      ],
       "missions_en": [
         "Listen & chant Om Saha Navavatu with AI Teacher Voice Mode until pronounced clearly.",
         "Learn the word-by-word meaning of 3 foundational shlokas from Bhakthiyiyal.",
@@ -168,9 +188,13 @@
       "badge_ta": "அமைதி மனப் பதக்கம்",
       "color": "#0284C7",
       "tint": "#F0F9FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 6–16",
-      "books": ["2", "9", "10"],
+      "books": [
+        "2",
+        "9",
+        "10"
+      ],
       "missions_en": [
         "Identify your top 3 anger triggers in Gunaviyal and name them calmly.",
         "Use 5 slow belly breaths whenever losing a game or hearing 'no' this week.",
@@ -198,9 +222,13 @@
       "badge_ta": "ஏகாக்ரதா கவனப் பதக்கம்",
       "color": "#0F766E",
       "tint": "#F0FDFA",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 8–18",
-      "books": ["12", "13", "3"],
+      "books": [
+        "12",
+        "13",
+        "3"
+      ],
       "missions_en": [
         "Complete 3 distraction-free 20-minute study sprints with phone/tabs completely closed.",
         "Keep your desk clear of everything except one book and one notebook before starting.",
@@ -228,9 +256,13 @@
       "badge_ta": "நன்றி உள்ளப் பதக்கம்",
       "color": "#B45309",
       "tint": "#FFFBEB",
-      "duration": "21 Days · 4 Missions",
+      "duration": "1 Month · 6 Counseling Sessions",
       "ages": "Ages 6–16",
-      "books": ["1", "7", "8"],
+      "books": [
+        "1",
+        "7",
+        "8"
+      ],
       "missions_en": [
         "Say a 10-second food gratitude prayer honoring farmers and cooks before every meal for 7 days.",
         "Write thank-you notes to 3 people who serve your life quietly (teacher, driver, parent).",
@@ -258,9 +290,13 @@
       "badge_ta": "அக திசைகாட்டிப் பதக்கம்",
       "color": "#4338CA",
       "tint": "#EEF2FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 11–18",
-      "books": ["10", "4", "16"],
+      "books": [
+        "10",
+        "4",
+        "16"
+      ],
       "missions_en": [
         "Study Meiyiyal on Viveka (discernment between popularity and truth).",
         "Rehearse 3 calm, friendly ways to say 'no thanks' without judging others.",
@@ -288,9 +324,14 @@
       "badge_ta": "மரபு ஒளிப் பதக்கம்",
       "color": "#C2410C",
       "tint": "#FFF7ED",
-      "duration": "30 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "Ages 6–18",
-      "books": ["5", "6", "15", "24"],
+      "books": [
+        "5",
+        "6",
+        "15",
+        "24"
+      ],
       "missions_en": [
         "Learn the deeper meaning behind lighting the evening brass lamp and Namaskaram.",
         "Tell one story from Ramayanaviyal or Andaviyal in your own words at dinner.",
@@ -318,9 +359,12 @@
       "badge_ta": "பொறுப்புணர்வுப் பதக்கம்",
       "color": "#1D4ED8",
       "tint": "#EFF6FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 8–17",
-      "books": ["3", "1"],
+      "books": [
+        "3",
+        "1"
+      ],
       "missions_en": [
         "Read Kanmaviyal Ch. 1 on Cause & Effect and keep a 5-day 'My Choice → Result' mini log.",
         "Catch yourself before blaming someone else and say 'Here is what I can fix next time.'",
@@ -348,9 +392,13 @@
       "badge_ta": "சூரிய ஒழுக்கப் பதக்கம்",
       "color": "#EA580C",
       "tint": "#FFF7ED",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 6–18",
-      "books": ["12", "22", "7"],
+      "books": [
+        "12",
+        "22",
+        "7"
+      ],
       "missions_en": [
         "Make your bed and drink warm water within 10 minutes of waking for 7 straight days.",
         "Park all screens outside the bedroom 45 minutes before lights out.",
@@ -378,9 +426,13 @@
       "badge_ta": "குடும்ப ஒற்றுமைப் பதக்கம்",
       "color": "#DB2777",
       "tint": "#FDF2F8",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 5–15",
-      "books": ["4", "15", "7"],
+      "books": [
+        "4",
+        "15",
+        "7"
+      ],
       "missions_en": [
         "Read the brotherhood ideals of Rama, Lakshmana & Bharata in Ramayanaviyal.",
         "Do one secret kind favor for a sibling or family member every day for 5 days.",
@@ -408,9 +460,13 @@
       "badge_ta": "அச்சமற்ற தெளிவுப் பதக்கம்",
       "color": "#0891B2",
       "tint": "#ECFEFF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 10–18+",
-      "books": ["6", "11", "10"],
+      "books": [
+        "6",
+        "11",
+        "10"
+      ],
       "missions_en": [
         "Study Nishkama Karma in Bhakthiyiyal Ch. 3: separate effort (yours) from fear of outcome.",
         "Practice a 3-minute calm breath & shloka reset before every test or quiz.",
@@ -438,9 +494,13 @@
       "badge_ta": "அறப் பொருளியல் பதக்கம்",
       "color": "#15803D",
       "tint": "#F0FDF4",
-      "duration": "30 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "Ages 12–18+",
-      "books": ["8", "7", "3"],
+      "books": [
+        "8",
+        "7",
+        "3"
+      ],
       "missions_en": [
         "Read Poruliyal Ch. 1–2 on Dharmic wealth vs greed and create a 3-jar Split (Save · Give · Spend).",
         "Wait 72 hours before asking to buy any non-essential item.",
@@ -468,9 +528,12 @@
       "badge_ta": "இன்சொல் பதக்கம்",
       "color": "#9333EA",
       "tint": "#FAF5FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 7–18",
-      "books": ["1", "17"],
+      "books": [
+        "1",
+        "17"
+      ],
       "missions_en": [
         "Read Panbiyal Ch. 6 (Insol Amaithi) and practice the 3-Gate Speech Filter: Is it true? Kind? Helpful?",
         "Go 7 days with zero sarcastic put-downs—both in person and in text/chats.",
@@ -498,9 +561,13 @@
       "badge_ta": "அண்டவியல் அறிஞர் பதக்கம்",
       "color": "#0369A1",
       "tint": "#F0F9FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "1 Month · 6 Counseling Sessions",
       "ages": "Ages 6–15",
-      "books": ["5", "1", "22"],
+      "books": [
+        "5",
+        "1",
+        "22"
+      ],
       "missions_en": [
         "Study the Pancha Bhutas (Earth, Water, Fire, Air, Space) in Andaviyal.",
         "Plant or care for one living herb/flower pot for 21 days and observe daily changes.",
@@ -528,9 +595,13 @@
       "badge_ta": "விநய மாணவர் பதக்கம்",
       "color": "#6D28D9",
       "tint": "#F5F3FF",
-      "duration": "21 Days · 4 Missions",
+      "duration": "2 Months · 6 Counseling Sessions",
       "ages": "Ages 9–18+",
-      "books": ["6", "11", "13"],
+      "books": [
+        "6",
+        "11",
+        "13"
+      ],
       "missions_en": [
         "Study Bhakthiyiyal Ch. 2 (Glory of the Guru) and the lamp-lighting-lamp principle.",
         "When given feedback by a teacher or coach, respond with 'Thank you, I will practice that.'",
@@ -558,9 +629,14 @@
       "badge_ta": "சுயதர்மத் தெளிவுப் பதக்கம்",
       "color": "#1E1B4B",
       "tint": "#EEF2FF",
-      "duration": "30 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "Ages 14–22",
-      "books": ["11", "16", "12", "10"],
+      "books": [
+        "11",
+        "16",
+        "12",
+        "10"
+      ],
       "missions_en": [
         "Study Gnanaviyal (Who Am I? — Upanishadic inquiry) and journal 3 core strengths.",
         "Audit your weekly hours: shift 3 hours from passive scrolling to active craft or service.",
@@ -588,9 +664,14 @@
       "badge_ta": "நல்லறப் பெற்றோர் பதக்கம்",
       "color": "#9F1239",
       "tint": "#FFF1F2",
-      "duration": "21 Days · 4 Missions",
+      "duration": "3 Months · 6 Counseling Sessions",
       "ages": "For Parents & Guardians",
-      "books": ["4", "7", "6", "9"],
+      "books": [
+        "4",
+        "7",
+        "6",
+        "9"
+      ],
       "missions_en": [
         "Establish a 15-minute phone-free 'Family Lamp & Story Circle' 3 evenings a week.",
         "Model the exact screen sunset rule you ask of your children for 7 consecutive nights.",
@@ -602,6 +683,686 @@
         "குழந்தைகளுக்குச் சொல்லும் திரைக் கட்டுப்பாட்டைப் பெற்றோரும் 7 நாட்கள் முன்மாதிரியாகப் பின்பற்றுதல்.",
         "பாட முடிவில் உள்ள பெற்றோர் உரையாடல் குறிப்பை உபதேசமாக இல்லாமல் அன்பான கேள்வியாகப் பகிர்தல்.",
         "பெற்றோர் பிரிவில் குழந்தையின் AI ஆசிரியர் கேள்விகளைப் பார்த்து அவர்களின் ஆர்வத்தைப் பாராட்டுதல்."
+      ]
+    },
+    {
+      "id": "social-media-short-video-addiction",
+      "num": 21,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Infinite-Scroll Teen / Young Adult & Helpless Parent",
+      "pain_en": "Hours lost to Reels, Shorts, and TikTok loops; restless mind, late-night scrolling, and total loss of deep thinking.",
+      "wish_en": "A practical Vedic attention-reclamation journey that breaks algorithmic dopamine hooks from the root.",
+      "title_en": "Breaking Short-Video & Social Media Addiction",
+      "title_ta": "சமூக ஊடக & குறுங்காணொளி அடிமைத்தனம் வெல்லுதல்",
+      "badge_en": "Sovereign Attention Crest",
+      "badge_ta": "தன்னாட்சி கவனப் பதக்கம்",
+      "color": "#4F46E5",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 10–30",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Log 7 honest days of mindless scroll triggers without hiding a single slip.",
+        "Enforce a daily 90-minute 'Source First' morning window with zero feeds.",
+        "Replace evening scrolling with 20 minutes of physical craft, reading, or family talk.",
+        "Complete all 6 Counseling Sessions and pass the 14-day feed-fast honestly."
+      ],
+      "missions_ta": [
+        "7 நாட்கள் திரைத் தூண்டல்களை மறைக்காமல் நேர்மையாகப் பதிவு செய்தல்.",
+        "காலை முதல் 90 நிமிடங்கள் சமூக ஊடகமின்றித் தொடங்குதல்.",
+        "மாலை திரை நேரத்திற்குப் பதில் வாசிப்பு அல்லது குடும்ப உரையாடல் செய்தல்.",
+        "6 ஆலோசனை அமர்வுகளையும் நேர்மையாக நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "vaping-smoking-substance-recovery",
+      "num": 22,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Youngster Caught in Vaping, Nicotine or Substance Detours",
+      "pain_en": "Hidden vapes, peer-driven smoking/substance habits, secrecy at home, and feeling trapped by physical cravings.",
+      "wish_en": "Dignified, shame-free spiritual & pranayama counseling that restores self-respect, lung purity, and honest courage.",
+      "title_en": "Breaking Free from Vaping, Smoking & Substance Detours",
+      "title_ta": "புகை, வேப்பிங் & போதைப் பழக்கத்திலிருந்து விடுதலை",
+      "badge_en": "Pure Prana Warrior Crest",
+      "badge_ta": "தூய பிராண வீரர் பதக்கம்",
+      "color": "#BE123C",
+      "tint": "#FFF1F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 13–35",
+      "books": [
+        "12",
+        "22",
+        "10"
+      ],
+      "missions_en": [
+        "Confess the habit honestly to one trusted elder, parent, or mentor—ending secrecy.",
+        "Use the 90-second Prana Surge breath & Grace invocation whenever a craving peaks.",
+        "Exit 1 toxic peer environment that normalizes vaping or substances.",
+        "Complete 90 days of clean Prana stewardship with weekly honest check-ins."
+      ],
+      "missions_ta": [
+        "மறைப்பை முடித்து நம்பிக்கையான பெரியவர் அல்லது வழிகாட்டியிடம் நேர்மையாகப் பகிர்தல்.",
+        "ஆசை எழும்போது 90-விநாடி மூச்சுப் பயிற்சி & இறையருள் மீட்பைப் பயன்படுத்துதல்.",
+        "தவறான பழக்கத்தைத் தூண்டும் சூழலிலிருந்து துணிவுடன் விலகுதல்.",
+        "90 நாட்கள் தூய பிராண ஒழுக்கத்தை நேர்மையாக நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "pornography-lust-brahmacharya",
+      "num": 23,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Youth or Adult Secretly Battling Digital Lust & Energy Drain",
+      "pain_en": "Secret late-night viewing, deep shame, brain fog, weakened willpower, and inability to respect oneself or others.",
+      "wish_en": "Dignified Vedic Brahmacharya counseling that transmutes restless desire into Ojas—clarity, strength, and sacred self-respect.",
+      "title_en": "Reclaiming Inner Purity & Overcoming Digital Lust (Brahmacharya)",
+      "title_ta": "மனத்தூய்மையும் பிரம்மச்சரிய ஆற்றல் மீட்பும்",
+      "badge_en": "Ojas Purity Shield",
+      "badge_ta": "ஓஜஸ் தூய்மைப் பதக்கம்",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 14–40",
+      "books": [
+        "12",
+        "9",
+        "11"
+      ],
+      "missions_en": [
+        "Remove all private-bedroom device triggers (charge phones in a common room nightly).",
+        "Study how restless desire is misdirected life-force seeking the Source (Ojas).",
+        "Channel surge moments immediately into physical exercise, cold-water wash, or mantra.",
+        "Walk 90 days of honest self-mastery with zero self-deception."
+      ],
+      "missions_ta": [
+        "தனி அறையில் இரவு நேரக் கைபேசி பயன்பாட்டை முற்றிலும் நீக்குதல்.",
+        "சிதறும் ஆற்றலை ஓஜஸ் எனும் உயிர் ஆற்றலாக மாற்றும் வேத நெறியைக் கற்றல்.",
+        "தூண்டுதல் எழும்போது உடனே உடல் உழைப்பு அல்லது மந்திர தியானத்திற்குத் திருப்புதல்.",
+        "90 நாட்கள் சுய ஏமாற்றின்றி மனத்தூய்மைப் பயணத்தை நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "junk-food-sugar-night-bingeing",
+      "num": 24,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Emotional Eater & Sugar/Junk-Food Craving Household",
+      "pain_en": "Ultra-processed snacks, soda/sugar spikes, late-night stress bingeing, sluggishness, and fogged thinking.",
+      "wish_en": "Ayurvedic & Sattvic Ahara counseling connecting food directly to mental clarity, mood stability, and bodily reverence.",
+      "title_en": "Healing Junk-Food, Sugar & Late-Night Binge Cravings",
+      "title_ta": "துரித உணவு, சர்க்கரை & இரவு நேர உண்ணும் பழக்கம் வெல்லுதல்",
+      "badge_en": "Sattvic Temple Body Badge",
+      "badge_ta": "சாத்வீக ஆரோக்கியப் பதக்கம்",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 8–45",
+      "books": [
+        "22",
+        "12",
+        "7"
+      ],
+      "missions_en": [
+        "Honor the body as a living temple: eat every meal seated without a screen.",
+        "Close the kitchen 2 hours before sleep for 21 honest nights.",
+        "Replace refined sugar & soda triggers with fresh fruits, nuts, and warm spiced water.",
+        "Offer gratitude before eating and stop at 80% fullness (Mitahara)."
+      ],
+      "missions_ta": [
+        "திரையின்றி அமர்ந்து நன்றியுடன் உணவருந்தும் பழக்கத்தைக் கடைப்பிடித்தல்.",
+        "தூங்குவதற்கு 2 மணி நேரம் முன்பே இரவு உணவை நிறைவு செய்தல்.",
+        "செயற்கை சர்க்கரைப் பண்டங்களுக்குப் பதில் இயற்கை சாத்வீக உணவைத் தேர்ந்தெடுத்தல்.",
+        "மிதாஹாரம் (அளவான உணவு) ஒழுக்கத்தை 2 மாதங்கள் பின்பற்றுதல்."
+      ]
+    },
+    {
+      "id": "online-gambling-betting-lootboxes",
+      "num": 25,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Teen or Young Adult Hooked on Sports Betting, Crypto Thrills & Loot Boxes",
+      "pain_en": "Chasing easy money, hidden losses, gaming microtransactions, and the illusion of shortcuts without honest work.",
+      "wish_en": "Sharp Mahabharata & Poruliyal counseling exposing the gambling illusion and restoring honest Dharmic effort.",
+      "title_en": "Escaping Online Betting, Loot-Box & Quick-Money Traps",
+      "title_ta": "இணையச் சூதாட்டம் & குறுக்குவழிப் பண மோகத்திலிருந்து விடுதலை",
+      "badge_en": "Honest Effort Crest",
+      "badge_ta": "நேர்மை உழைப்புப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 14–45",
+      "books": [
+        "16",
+        "8",
+        "3"
+      ],
+      "missions_en": [
+        "Delete every betting, loot-box, and speculative thrill app permanently.",
+        "Bring total transparency to a parent, spouse, or mentor about past spending/losses.",
+        "Study how Yudhishthira's dice detour teaches the karmic cost of shortcuts.",
+        "Build a 90-day honest skill-and-earning plan rooted in useful service."
+      ],
+      "missions_ta": [
+        "அனைத்து இணையச் சூதாட்ட மற்றும் குறுக்குவழிச் செயலிகளையும் நிரந்தரமாக நீக்குதல்.",
+        "குடும்பத்தினர் அல்லது வழிகாட்டியிடம் முழு வெளிப்படைத்தன்மையை ஏற்படுத்துதல்.",
+        "மகாபாரத சூதாட்டப் பாடத்தின் மூலம் குறுக்குவழியின் கன்ம விளைவை உணர்தல்.",
+        "90 நாட்கள் நேர்மையான திறன் வளர்ப்பு மற்றும் சேவைத் திட்டத்தைச் செயல்படுத்துதல்."
+      ]
+    },
+    {
+      "id": "toxic-validation-fomo-comparison",
+      "num": 26,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Comparison-Trapped Youth Measuring Worth by Likes & Followers",
+      "pain_en": "Constant envy, body/status insecurity, obsessive checking of likes, and emptiness whenever attention fades.",
+      "wish_en": "Upanishadic self-worth counseling anchored in the unchanging Soul rather than shifting online applause.",
+      "title_en": "Healing Social Comparison, FOMO & Craving Online Likes",
+      "title_ta": "ஒப்பீடு, பொறாமை & இணையப் பாராட்டு ஏக்கத்திலிருந்து விடுதலை",
+      "badge_en": "Unshakeable Self-Worth Badge",
+      "badge_ta": "தன்னிறைவு ஆன்மப் பதக்கம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 11–35",
+      "books": [
+        "10",
+        "11",
+        "9"
+      ],
+      "missions_en": [
+        "Go 14 days without posting for likes or checking follower metrics.",
+        "Practice Mudita—genuinely celebrating one peer's success daily without envy.",
+        "Write 5 quiet virtues you carry that no camera or algorithm can measure.",
+        "Complete all 6 sessions anchored in your unique birth assignment."
+      ],
+      "missions_ta": [
+        "14 நாட்கள் இணையப் பாராட்டுகளுக்காகப் பதிவிடாமல் அமைதி காத்தல்.",
+        "தினமும் ஒருவரின் வெற்றியைப் பொறாமையின்றி மனமாரப் பாராட்டுதல் (முதிதா).",
+        "எந்தத் திரையும் அளவிட முடியாத உங்களின் 5 ஆன்ம நற்பண்புகளை எழுதுதல்.",
+        "6 ஆலோசனை அமர்வுகளையும் நேர்மையாக நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "chronic-lying-secrecy-double-life",
+      "num": 27,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Secretive Teen Living One Life at Home & Another Online",
+      "pain_en": "Automatic white lies, hidden accounts, fear of disappointment, and heavy inner anxiety from maintaining a mask.",
+      "wish_en": "Liberating Satyam counseling showing how truth erases fear and earns deep lifelong trust.",
+      "title_en": "Ending Chronic Lying, Secrecy & Double-Life Habits (Satyam)",
+      "title_ta": "பொய், மறைப்பு & இரட்டை வாழ்வை நீக்கும் வாய்மைப் பயணம்",
+      "badge_en": "Crystal Satyam Crest",
+      "badge_ta": "பளிங்கு வாய்மைப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 10–30",
+      "books": [
+        "1",
+        "3",
+        "4"
+      ],
+      "missions_en": [
+        "Correct any exaggeration or untruth within 5 minutes of speaking it for 30 days.",
+        "Close hidden/secret online personas and live with one clean, integrated identity.",
+        "Have one courageous honest conversation with a parent or mentor about a hidden mistake.",
+        "Keep a 60-day Truth Journal verifying zero shortcuts."
+      ],
+      "missions_ta": [
+        "30 நாட்கள் மிகைப்படுத்தியோ தவறாகவோ பேசினால் 5 நிமிடத்தில் திருத்திக் கூறுதல்.",
+        "மறைவான இரட்டை இணைய அடையாளங்களை நீக்கி ஒரே நேர்மையான வாழ்வு வாழ்தல்.",
+        "மறைத்த ஒரு தவறைப் பெற்றோர் அல்லது வழிகாட்டியிடம் துணிவுடன் ஒப்புக்கொள்ளுதல்.",
+        "60 நாட்கள் வாய்மைக் குறிப்பேட்டை நேர்மையாகப் பராமரித்தல்."
+      ]
+    },
+    {
+      "id": "loneliness-despair-spiritual-anchor",
+      "num": 28,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "ஆன்மப் பாதுகாப்பு & மீட்பு",
+      "archetype_en": "The Quietly Hurting Soul Feeling Overwhelmed, Alone & Lost",
+      "pain_en": "Heavy isolation, feeling misunderstood, unbearable pressure, and forgetting that life has a sacred purpose and Higher Support.",
+      "wish_en": "Compassionate sanctuary counseling restoring connection with the Almighty above, living Gurus, and family—so no traveler walks alone.",
+      "title_en": "Through Deep Loneliness & Dark Moments: Holding the Almighty's Hand",
+      "title_ta": "தனிமையும் மனச்சோர்வும் கடந்து இறையருள் கைப்பற்றுதல்",
+      "badge_en": "Sanctuary Light Crest",
+      "badge_ta": "அருள் ஒளிப் பாதுகாப்புப் பதக்கம்",
+      "color": "#9F1239",
+      "tint": "#FFF1F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 13–Adult",
+      "books": [
+        "6",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Build a written 3-Person Lifeline (Parent, Mentor/Guru, Trusted Friend) to call whenever weight feels unbearable.",
+        "Practice a 5-minute morning surrender prayer placing unbearable burdens at the Almighty's feet.",
+        "Step outside daily into living sunlight and perform 1 tiny act of service for another soul.",
+        "Complete all 6 Sanctuary sessions recognizing the sacred value of your unique birth."
+      ],
+      "missions_ta": [
+        "மனம் கனமாகும்போது உடனே அழைக்க 3 நம்பிக்கைத் துணைவர்களை (பெற்றோர்/குரு/நண்பர்) உறுதி செய்தல்.",
+        "தினமும் காலை 5 நிமிடம் தாங்க முடியாத சுமைகளை இறைவன் திருவடியில் சமர்ப்பித்தல்.",
+        "தினமும் இயற்கை வெளிச்சத்தில் நடந்து மற்றொரு உயிருக்கு ஒரு சிறு உதவி செய்தல்.",
+        "இப்பிறவியின் புனித நோக்கத்தை உணர்ந்து 6 அமர்வுகளையும் நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "entrepreneur-stress-ethical-wealth",
+      "num": 29,
+      "category": "Parents & Business Leaders",
+      "category_ta": "தொழில் & தலைமை வழிகாட்டி",
+      "archetype_en": "The Pressured Business Owner & Startup Founder",
+      "pain_en": "Sleepless cash-flow anxiety, temptation to cut ethical corners, constant comparison with competitors, and relentless inner agitation.",
+      "wish_en": "Poruliyal & Bhagavad Gita Karma-Yoga coaching for building thriving, ethical enterprises with unshakeable inner calm.",
+      "title_en": "The Dharmic Entrepreneur: Business Stress & Ethical Wealth",
+      "title_ta": "அறவழித் தொழிலதிபர்: மன அழுத்தமற்ற நேர்மையான வளர்ச்சி",
+      "badge_en": "Dharmic Founder Crest",
+      "badge_ta": "அறவழித் தொழில் பதக்கம்",
+      "color": "#15803D",
+      "tint": "#F0FDF4",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Businessmen & Founders",
+      "books": [
+        "8",
+        "16",
+        "12"
+      ],
+      "missions_en": [
+        "Audit one business practice where shortcuts tempted you and realign it to 100% Satyam.",
+        "Open every workday with 15 minutes of silent Nishkama Karma planning before opening messages.",
+        "Treat customers, staff, and vendors as living embodiments of Dharma—never mere transactions.",
+        "Establish a voluntary Dharmic giving pledge (Eegai) from honest profits."
+      ],
+      "missions_ta": [
+        "தொழிலில் குறுக்குவழித் தூண்டல் உள்ள ஒரு பகுதியை 100% நேர்மைக்குத் திருப்புதல்.",
+        "வேலை நாளைத் தொடங்கும் முன் 15 நிமிடம் அமைதியாக நிஷ்காம கர்மத் திட்டமிடல் செய்தல்.",
+        "வாடிக்கையாளர்கள் மற்றும் பணியாளர்களைத் தர்ம வடிவாக மதித்தல்.",
+        "நேர்மையான வருவாயில் தன்னார்வ ஈகைப் பங்கை அமைத்தல்."
+      ]
+    },
+    {
+      "id": "workaholism-family-neglect",
+      "num": 30,
+      "category": "Parents & Business Leaders",
+      "category_ta": "பெற்றோர் & தொழில் சமநிலை",
+      "archetype_en": "The Exhausted Executive Winning at Work While Losing Family Presence",
+      "pain_en": "Always checking work emails at dinner, missing children's formative years, and justifying neglect as 'doing it for the family'.",
+      "wish_en": "Grihastha Dharma coaching that restores sacred boundaries between livelihood and living presence at home.",
+      "title_en": "Healing Workaholism & Returning Home to Your Family",
+      "title_ta": "வேலை அடிமைத்தனத்தை வென்று குடும்ப வாழ்விற்குத் திரும்புதல்",
+      "badge_en": "Present Grihastha Badge",
+      "badge_ta": "நிறை இல்லறப் பதக்கம்",
+      "color": "#EA580C",
+      "tint": "#FFF7ED",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Working Parents & Executives",
+      "books": [
+        "4",
+        "7",
+        "8"
+      ],
+      "missions_en": [
+        "Institute a sacred phone-free 'Sunset Threshold' when stepping into family dinner.",
+        "Give 20 minutes of undivided eye-contact presence to spouse/children daily for 30 days.",
+        "Audit 3 low-value work busyness habits masquerading as necessity.",
+        "Plan one weekly unhurried family ritual rooted in joy, not productivity."
+      ],
+      "missions_ta": [
+        "மாலை குடும்ப உணவு நேரத்தில் வேலைக் கைபேசியை முழுமையாக விலக்கி வைத்தல்.",
+        "30 நாட்கள் தினமும் 20 நிமிடம் குடும்பத்தினருக்கு முழுமையான கவனம் அளித்தல்.",
+        "அவசியமில்லாத 3 வேலைப் பரபரப்புப் பழக்கங்களைக் கண்டறிந்து நீக்குதல்.",
+        "வாரந்தோறும் அவசரமற்ற குடும்ப மகிழ்ச்சி நேரத்தை உருவாக்குதல்."
+      ]
+    },
+    {
+      "id": "marital-harmony-ego-dissolution",
+      "num": 31,
+      "category": "Parents & Business Leaders",
+      "category_ta": "குடும்ப & இல்லற ஆலோசனை",
+      "archetype_en": "The Stressed Couple Caught in Ego Clashes & Cold Distance",
+      "pain_en": "Keeping score of past hurts, sharp remarks in front of children, silent treatment, and forgetting why two souls united.",
+      "wish_en": "Illara Dharma counseling that melts ego rough edges and transforms marriage into a shared spiritual highway.",
+      "title_en": "Healing Marital Conflict, Ego Clashes & Illara Dharma",
+      "title_ta": "இல்லற ஒற்றுமையும் அகந்தை கரைக்கும் அறப் பயணமும்",
+      "badge_en": "Illara Harmony Crest",
+      "badge_ta": "இல்லற ஒற்றுமைப் பதக்கம்",
+      "color": "#DB2777",
+      "tint": "#FDF2F8",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Couples & Parents",
+      "books": [
+        "4",
+        "7",
+        "9"
+      ],
+      "missions_en": [
+        "Drop score-keeping for 30 days: ask 'How can I soften my own rough edge first?'",
+        "Practice a weekly 20-minute calm dialogue with zero interrupting or blaming.",
+        "Speak one genuine word of respect and gratitude to your partner daily in front of children.",
+        "Light the evening lamp together once a week praying for shared patience and grace."
+      ],
+      "missions_ta": [
+        "30 நாட்கள் பழைய குறைகளை எண்ணுவதை நிறுத்தி நம் ஆன்மக் கூர்மையைத் திருத்துதல்.",
+        "வாரம் ஒருமுறை 20 நிமிடம் குறுக்கிடாமல் அமைதியாகக் கலந்துரையாடுதல்.",
+        "குழந்தைகள் முன்னிலையில் வாழ்க்கைத் துணையை மதிப்புடனும் நன்றியுடனும் போற்றுதல்.",
+        "வாரம் ஒருமுறை இணைந்து விளக்கேற்றி அமைதியும் அருளும் வேண்டுதல்."
+      ]
+    },
+    {
+      "id": "parental-burnout-anger-guilt",
+      "num": 32,
+      "category": "Parents & Business Leaders",
+      "category_ta": "பெற்றோர் மன அமைதி",
+      "archetype_en": "The Exhausted Parent Cycling Between Shouting & Midnight Guilt",
+      "pain_en": "Snapping at children after stressful workdays, feeling like a failing parent, and absorbing constant fear about their future.",
+      "wish_en": "Compassionate Vedic parenting counseling replacing fear-based control with serene, steady leadership.",
+      "title_en": "Healing Parental Burnout, Shouting & Quiet Guilt",
+      "title_ta": "பெற்றோர் மனச்சோர்வு, கோபம் & குற்ற உணர்வு நீக்கும் ஆலோசனை",
+      "badge_en": "Serene Guardian Crest",
+      "badge_ta": "அமைதிப் பெற்றோர் பதக்கம்",
+      "color": "#0891B2",
+      "tint": "#ECFEFF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Struggling Parents",
+      "books": [
+        "2",
+        "6",
+        "7"
+      ],
+      "missions_en": [
+        "Take a 3-minute silent 'Threshold Reset' breath before reacting to household chaos.",
+        "When you lose your temper, model true Dharma by apologizing cleanly to your child.",
+        "Surrender anxious control over your child's future to the Almighty nightly—focus only on today's loving duty.",
+        "Protect 15 minutes of daily quiet recharge so you pour from fullness, not depletion."
+      ],
+      "missions_ta": [
+        "வீட்டுப் பரபரப்பில் எதிர்வினையாற்றுமுன் 3 நிமிடம் அமைதி மூச்சுப் பயிற்சி எடுத்தல்.",
+        "கோபப்பட்டால் குழந்தையிடம் நேர்மையாக மன்னிப்புக் கேட்டு முன்மாதிரியாதல்.",
+        "குழந்தையின் எதிர்காலப் பயத்தை இறைவனிடம் ஒப்படைத்து இன்றைய அன்புக் கடமையைச் செய்தல்.",
+        "தினமும் 15 நிமிடம் அமைதியான ஆன்மப் புத்துணர்ச்சி நேரத்தைக் காத்தல்."
+      ]
+    },
+    {
+      "id": "debt-greed-financial-peace",
+      "num": 33,
+      "category": "Parents & Business Leaders",
+      "category_ta": "பொருள் அமைதி & அறம்",
+      "archetype_en": "The Household or Founder Weighed Down by Debt, Lifestyle Inflation & Money Fear",
+      "pain_en": "Living to impress neighbors, restless craving for more, sleepless debt anxiety, and never feeling 'enough'.",
+      "wish_en": "Poruliyal & Santosha counseling restoring disciplined simplicity, honest repayment, and true abundance of mind.",
+      "title_en": "Out of Financial Anxiety, Debt & Greed into Artha Peace",
+      "title_ta": "கடன் பயம், பேராசை நீக்கிப் பொருள் அமைதி பெறுதல்",
+      "badge_en": "Santosha Artha Crest",
+      "badge_ta": "நிறை பொருள் பதக்கம்",
+      "color": "#D97706",
+      "tint": "#FFFBEB",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Adults & Businessmen",
+      "books": [
+        "8",
+        "3",
+        "10"
+      ],
+      "missions_en": [
+        "Face every number honestly on one sheet—zero avoidance, zero wishful shortcuts.",
+        "Cut 3 status-driven expenses immediately and practice joyful simplicity (Aparigraha).",
+        "Build a realistic honest debt-clearance rhythm paired with steady ethical effort.",
+        "Practice small daily generosity (Eegai) to dissolve the poverty mindset from the root."
+      ],
+      "missions_ta": [
+        "அனைத்து வரவு–செலவு–கடன் கணக்குகளையும் மறைக்காமல் நேர்மையாக எழுதுதல்.",
+        "பிறரைக் காட்டுவதற்கான 3 ஆடம்பரச் செலவுகளை உடனே நிறுத்துதல் (அபரிக்ரகம்).",
+        "குறுக்குவழியின்றி நேர்மையான கடன் தீர்க்கும் திட்டத்தைப் பின்பற்றுதல்.",
+        "வறுமை பயத்தை நீக்கச் சிறிய அளவிலேனும் அன்றாட ஈகையைக் கடைப்பிடித்தல்."
+      ]
+    },
+    {
+      "id": "alcohol-coping-adult-habits",
+      "num": 34,
+      "category": "Youth & Adult Addiction Recovery",
+      "category_ta": "அடிமைத்தன மீட்பு",
+      "archetype_en": "The Stressed Professional or Parent Relying on Alcohol or Escapism to Unwind",
+      "pain_en": "Reaching for evening drinks, endless binge TV, or numbing habits to silence work stress—waking up heavy and disconnected.",
+      "wish_en": "Deep Sattvic recovery counseling showing how facing pain directly within tolerance with Almighty Grace heals what numbing never could.",
+      "title_en": "Breaking Adult Stress-Coping Addictions (Alcohol & Escapism)",
+      "title_ta": "மது & மன அழுத்த தப்பித்தல் பழக்கங்களிலிருந்து மீட்பு",
+      "badge_en": "Clear Conscience Crest",
+      "badge_ta": "தெளிவு ஆன்மப் பதக்கம்",
+      "color": "#6D28D9",
+      "tint": "#F5F3FF",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Adults & Professionals",
+      "books": [
+        "12",
+        "10",
+        "22"
+      ],
+      "missions_en": [
+        "Replace the 6–9 PM stress-numbing trigger hour with a fixed walk, shower, and quiet reflection.",
+        "Remove alcohol/escapist triggers from the home and tell one accountable partner honestly.",
+        "Sit through 15 minutes of raw stress without numbing it—calling on Grace above to steady you.",
+        "Track 90 clear mornings waking up light, dignified, and present for your family."
+      ],
+      "missions_ta": [
+        "மாலை 6–9 மணி மன அழுத்த நேரத்தை நடைப்பயிற்சி மற்றும் அமைதித் தியானமாக மாற்றுதல்.",
+        "வீட்டிலிருந்து தீய தூண்டல்களை அகற்றி நம்பிக்கையான ஒருவரிடம் நேர்மைப் பொறுப்பு ஏற்றல்.",
+        "மன அழுத்தத்தை மழுங்கடிக்காமல் இறையருள் துணையுடன் 15 நிமிடம் அமைதியாக எதிர்கொள்ளுதல்.",
+        "90 தெளிவான, கண்ணியமான காலைப் பொழுதுகளைப் பதிவு செய்தல்."
+      ]
+    },
+    {
+      "id": "leadership-ego-betrayal-calm",
+      "num": 35,
+      "category": "Parents & Business Leaders",
+      "category_ta": "தலைமைத்துவ அறம்",
+      "archetype_en": "The Leader or Businessperson Wounded by Betrayal, Politics & Fierce Competition",
+      "pain_en": "Resentment toward ungrateful partners, workplace politics, wounded pride, and burning desire for revenge.",
+      "wish_en": "Raja-Dharma & Gita equanimity coaching turning betrayal into fearless wisdom without losing integrity or peace.",
+      "title_en": "Dharmic Leadership: Handling Betrayal, Ego & Competition",
+      "title_ta": "அறத் தலைமை: துரோகம், போட்டி & அகந்தையை அமைதியுடன் வெல்லுதல்",
+      "badge_en": "Raja-Dharma Equanimity Crest",
+      "badge_ta": "அறத் தலைமைப் பதக்கம்",
+      "color": "#1E1B4B",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Businessmen & Leaders",
+      "books": [
+        "16",
+        "8",
+        "11"
+      ],
+      "missions_en": [
+        "Apply the 24-hour cooling rule before sending any reactive email or decision after a slight.",
+        "Separate firm protective boundaries from personal hatred—act firmly without bitterness.",
+        "Audit one place where your own ego invited friction and polish it calmly.",
+        "Lead one tense meeting anchored in clarity, fairness, and silent inner steadiness."
+      ],
+      "missions_ta": [
+        "மனவருத்தம் ஏற்பட்டால் 24 மணி நேரம் காத்திருந்து அமைதியாக முடிவெடுத்தல்.",
+        "பகைமையின்றி உறுதியான அற எல்லைகளைக் காத்தல்.",
+        "நம் சொந்த அகந்தை உருவாக்கிய ஒரு உரசலை நேர்மையாகக் கண்டறிந்து சரிசெய்தல்.",
+        "ஒரு கடினமான கூட்டத்தைத் தெளிவுடனும் நடுநிலைமையுடனும் வழிநடத்துதல்."
+      ]
+    },
+    {
+      "id": "midlife-emptiness-higher-purpose",
+      "num": 36,
+      "category": "Parents & Business Leaders",
+      "category_ta": "ஆன்ம நோக்கம் & மூல அறிவு",
+      "archetype_en": "The Successful Adult Who Achieved Everything—Yet Feels Quietly Empty Inside",
+      "pain_en": "Career milestones reached, house and income secure, yet a haunting whisper asks: 'Why did I really come into this birth?'",
+      "wish_en": "Upanishadic & Vedantic counseling revealing the Source of it all and turning the second half of life into joyful, useful service.",
+      "title_en": "Beyond Material Success: Healing Midlife Emptiness & Finding the Source",
+      "title_ta": "வெளிவெற்றிகளுக்கு அப்பால்: மன வெறுமை நீக்கி மூலத்தை அறிதல்",
+      "badge_en": "Source Return Crest",
+      "badge_ta": "மூல அறிவுப் பதக்கம்",
+      "color": "#C2410C",
+      "tint": "#FFF7ED",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Adults, Parents & Leaders",
+      "books": [
+        "11",
+        "12",
+        "24"
+      ],
+      "missions_en": [
+        "Spend 20 silent minutes weekly asking: 'What unique useful service was my soul sent here to offer?'",
+        "Shift 2 hours per week from accumulating more to mentoring, teaching, or serving others freely.",
+        "Study Gnanaviyal & Yogaviyal to see how life's highway leads back to the Source with promotion.",
+        "Write your Second-Half Dharma Blueprint clearing karmic debt with joy and humility."
+      ],
+      "missions_ta": [
+        "வாரம் 20 நிமிடம் அமைதியாக அமர்ந்து 'இப்பிறவியில் என் தனித்துவமான பயனுள்ள பணி எது?' எனச் சிந்தித்தல்.",
+        "வாரம் 2 மணி நேரம் பிறருக்கு வழிகாட்டல் அல்லது தன்னலமற்ற சேவைக்காக ஒதுக்குதல்.",
+        "ஞானவியல் & யோகவியல் வழியே மூலத்திற்கு உயர்வுடன் திரும்பும் பாதையை அறிதல்.",
+        "கன்மக் கடன் குறைத்துப் பயனுள்ள வாழ்வு வாழும் தனிப்பட்ட அறத் திட்டத்தை எழுதுதல்."
+      ]
+    },
+    {
+      "id": "inlaws-extended-family-grace",
+      "num": 37,
+      "category": "Family Life Counseling",
+      "category_ta": "குடும்ப வாழ்வியல் ஆலோசனை",
+      "archetype_en": "The Household Navigating In-Law Friction & Extended-Family Boundaries",
+      "pain_en": "Silent resentment between generations, unspoken expectations, gossiping relays, and spouses feeling torn in the middle.",
+      "wish_en": "Wise Illara Dharma counseling balancing respectful boundaries, patience, and united spousal dignity without family division.",
+      "title_en": "In-Laws, Extended-Family Harmony & Dignified Boundaries",
+      "title_ta": "கூட்டுக் குடும்ப ஒற்றுமையும் மரியாதையான எல்லைகளும்",
+      "badge_en": "Kudumba Grace Crest",
+      "badge_ta": "குடும்ப அருள் பதக்கம்",
+      "color": "#BE185D",
+      "tint": "#FDF2F8",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Couples & Extended Families",
+      "books": [
+        "4",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "End triangulated complaints: speak directly, gently, and respectfully without carrying hurtful gossip.",
+        "Align privately with your spouse on one clear, loving family boundary before festivals or visits.",
+        "Offer one unprompted act of warm honor to an elder/in-law without expecting perfection back.",
+        "Complete all 6 sessions releasing accumulated family bitterness."
+      ],
+      "missions_ta": [
+        "மறைமுகக் குறைகூறலை நிறுத்தி அன்போடும் மரியாதையோடும் நேரடியாக உரையாடுதல்.",
+        "வாழ்க்கைத் துணையுடன் இணைந்து தெளிவான, அன்பான குடும்ப எல்லைகளை அமைத்தல்.",
+        "எதிர்பார்ப்பின்றி பெரியவர்களுக்கு ஒரு மனமார்ந்த மரியாதைச் செயல் செய்தல்.",
+        "பழைய கசப்புகளைக் கரைத்து 6 அமர்வுகளையும் நிறைவு செய்தல்."
+      ]
+    },
+    {
+      "id": "bridging-teen-parent-generation-gap",
+      "num": 38,
+      "category": "Family Life Counseling",
+      "category_ta": "குடும்ப வாழ்வியல் ஆலோசனை",
+      "archetype_en": "The Parent & Teenager Living Under One Roof Like Strangers",
+      "pain_en": "Closed bedroom doors, one-word answers, lecturing met with silence, and mutual fear of being judged or misunderstood.",
+      "wish_en": "Warm two-way Gurukulam listening counseling that reopens honest parent–teen conversation and mutual respect.",
+      "title_en": "Bridging the Generation Gap: Rebuilding Parent–Teen Trust",
+      "title_ta": "தலைமுறை இடைவெளி நீக்கி பெற்றோர்–இளைஞர் நம்பிக்கை வளர்த்தல்",
+      "badge_en": "Bridge of Trust Badge",
+      "badge_ta": "நம்பிக்கைப் பாலம் பதக்கம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Parents & Teens (Ages 12–21)",
+      "books": [
+        "1",
+        "7",
+        "10"
+      ],
+      "missions_en": [
+        "Hold one 20-minute 'Zero-Lecture Walk' weekly where parent listens 80% and asks curious questions.",
+        "Teen shares one genuine goal or worry honestly without retreating behind sarcasm.",
+        "Replace 'Why can't you be like...' comparisons with recognizing the child's unique birth assignment.",
+        "Co-author one mutual home agreement honoring both freedom and responsibility."
+      ],
+      "missions_ta": [
+        "வாரம் ஒருமுறை 20 நிமிட 'உபதேசமற்ற நடை உரையாடல்' மூலம் மனம் திறந்து கேட்டல்.",
+        "இளைஞர் கேலியின்றித் தனது உண்மையான எண்ணத்தைப் பெற்றோருடன் பகிர்தல்.",
+        "பிறருடன் ஒப்பிடுவதை நிறுத்தி குழந்தையின் தனித்துவமான பிறவி நோக்கத்தைப் போற்றுதல்.",
+        "சுதந்திரமும் பொறுப்பும் இணைந்த குடும்ப ஒப்பந்தத்தை இணைந்து உருவாக்குதல்."
+      ]
+    },
+    {
+      "id": "elderly-parent-care-pithru-seva",
+      "num": 39,
+      "category": "Family Life Counseling",
+      "category_ta": "குடும்ப வாழ்வியல் ஆலோசனை",
+      "archetype_en": "The Sandwich-Generation Adult Caring for Aging Parents While Raising Kids",
+      "pain_en": "Caregiver fatigue, impatience with repetitive questions, guilt from living abroad, and balancing work, children, and elderly needs.",
+      "wish_en": "Sacred Pithru-Seva counseling turning elderly care from stressful obligation into a grace-filled karmic blessing.",
+      "title_en": "Honoring Aging Parents: Patience, Pithru-Seva & Caregiver Grace",
+      "title_ta": "முதுமை பெற்றோர் பேணல்: பொறுமை & பித்ரு சேவை அருள்",
+      "badge_en": "Pithru Seva Crest",
+      "badge_ta": "பித்ரு சேவைப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Adult Children & Caregivers",
+      "books": [
+        "1",
+        "4",
+        "6"
+      ],
+      "missions_en": [
+        "Give 15 unhurried minutes daily (in person or video call) listening to an aging parent's stories with full tenderness.",
+        "Respond to repetition or frailty with calm softness—remembering their patience when you were an infant.",
+        "Involve your own children in one loving service to grandparents weekly so Dharma passes down.",
+        "Establish sustainable caregiver support & daily Almighty surrender so exhaustion never turns to resentment."
+      ],
+      "missions_ta": [
+        "தினமும் 15 நிமிடங்கள் அவசரமின்றி வயதான பெற்றோரின் பேச்சை அன்புடன் கேட்டல்.",
+        "முதுமைத் தளர்ச்சியைக் குழந்தைப் பருவத்தில் அவர்கள் காட்டிய பொறுமையை நினைத்துப் பணிவுடன் எதிர்கொள்ளுதல்.",
+        "தாத்தா–பாட்டி சேவையில் குழந்தைகளையும் இணைத்துத் தர்ம மரபை அடுத்த தலைமுறைக்குக் கடத்துதல்.",
+        "சோர்வு கசப்பாக மாறாமல் இறையருள் & குடும்பத் துணையுடன் சேவை செய்தல்."
+      ]
+    },
+    {
+      "id": "family-grief-crisis-resilience",
+      "num": 40,
+      "category": "Family Life Counseling",
+      "category_ta": "குடும்ப வாழ்வியல் ஆலோசனை",
+      "archetype_en": "The Family Walking Through Bereavement, Illness, Separation or Sudden Crisis",
+      "pain_en": "Shattered plans, raw grief, asking 'Why did this happen to our family?', and feeling immobilized by fear or sorrow.",
+      "wish_en": "Upanishadic & Gita shelter counseling helping families grieve honestly, hold one another closely, and find steady light in the Source.",
+      "title_en": "Healing Family Grief, Loss & Crisis Together Under Grace",
+      "title_ta": "குடும்பத் துயரம், இழப்பு & நெருக்கடியில் இறையருள் அடைக்கலம்",
+      "badge_en": "Eternal Shelter Crest",
+      "badge_ta": "அருள் அடைக்கலப் பதக்கம்",
+      "color": "#6D28D9",
+      "tint": "#F5F3FF",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Families & Adults in Crisis",
+      "books": [
+        "6",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Allow honest grief without rushing or suppressing tears—holding family members in quiet presence.",
+        "Study the Gita's eternal soul teaching (2.20) gently as comfort, never as cold dismissal of pain.",
+        "Light a weekly remembrance & gratitude lamp together honoring love that never dies.",
+        "Carry one small daily useful duty together, leaning on the Almighty whenever sorrow feels intolerable."
+      ],
+      "missions_ta": [
+        "துயரத்தை மறைக்காமல் குடும்பமாக அன்போடும் அமைதியோடும் பகிர்ந்து கொள்ளுதல்.",
+        "ஆன்மாவின் அழிவற்ற தன்மையை ஆறுதலான வேத ஒளியாக உணர்தல்.",
+        "வாரம் ஒருமுறை நன்றி & நினைவு தீபம் ஏற்றி அன்பைப் போற்றுதல்.",
+        "துயரம் தாங்க முடியாதபோது இறையருள் துணையுடன் அடுத்த சிறு கடமையில் அடியெடுத்து வைத்தல்."
       ]
     }
   ]

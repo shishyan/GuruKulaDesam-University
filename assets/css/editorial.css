@@ -1813,12 +1813,156 @@ body.vwa-reader-page .gkd-wb-main {
 }
 
 /* ==========================================================================
+   v6.5 COUNSELING MINI-BOOKS (1-3 Months · Highway of Life · AI Guru Studio)
+   ========================================================================== */
+.vwa-counsel-studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 365px;
+  gap: 24px;
+  align-items: start;
+}
+.vwa-counsel-studio .vwa-ai-panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  top: 84px;
+  height: calc(100vh - 104px);
+}
+.vwa-counsel-hero {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  margin-bottom: 20px;
+}
+.vwa-highway-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin-bottom: 18px;
+}
+.vwa-vow-bar {
+  background: #FFF1F2;
+  border: 1px solid #FECDD3;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-bottom: 20px;
+}
+.vwa-vow-bar.signed {
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+.vwa-session-pills {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.vwa-session-pill {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink);
+  transition: border-color 0.14s ease, transform 0.14s ease;
+}
+.vwa-session-pill small { font-size: 0.68rem; font-weight: 500; opacity: 0.8; }
+.vwa-session-pill.done { background: #ECFDF5; border-color: #6EE7B7; color: #065F46; }
+.vwa-session-pill:hover { border-color: var(--ink); }
+.vwa-session-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+}
+.vwa-dialogue-box {
+  padding: 16px 18px;
+  border-radius: 10px;
+  border-left: 4px solid #4F46E5;
+  margin-bottom: 18px;
+}
+.vwa-grace-box {
+  background: #FFF1F2;
+  border: 1px solid #FECDD3;
+  border-left: 4px solid #BE123C;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 20px 0;
+}
+.vwa-journal-box {
+  background: #F0FDFA;
+  border: 1px solid #99F6E4;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 20px;
+}
+
+/* Bespoke Colorful Recovery Crest Medallions (40 SVG Badges) */
+.vwa-badge-medallion {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  filter: drop-shadow(0 6px 14px rgba(15, 23, 42, 0.16));
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+.vwa-badge-medallion-lg {
+  width: 102px;
+  height: 102px;
+}
+.vwa-course-card:hover .vwa-badge-medallion,
+.vwa-badge-trophy-item:hover .vwa-badge-medallion {
+  transform: scale(1.07) rotate(-2deg);
+}
+.vwa-badge-medallion.earned {
+  filter: drop-shadow(0 0 14px rgba(245, 158, 11, 0.58)) drop-shadow(0 8px 16px rgba(15, 23, 42, 0.22));
+}
+.vwa-badge-trophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.vwa-badge-trophy-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 12px 8px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-badge-trophy-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--ink);
+}
+.vwa-badge-trophy-item span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* ==========================================================================
    RESPONSIVE & PRINT
    ========================================================================== */
 @media (max-width: 1240px) {
   .vwa-courses-grid { grid-template-columns: repeat(2, 1fr); }
   .vwa-role-cards-grid { grid-template-columns: repeat(2, 1fr); }
   body.vwa-reader-page .vwa-studio-shell { grid-template-columns: minmax(0, 1fr) 320px; }
+  .vwa-counsel-studio { grid-template-columns: minmax(0, 1fr) 320px; }
 }
 @media (max-width: 1120px) {
   .vwa-levels-strip { grid-template-columns: repeat(4, 1fr); }
@@ -1827,9 +1971,11 @@ body.vwa-reader-page .gkd-wb-main {
   .vwa-role-bar { display: none; }
 }
 @media (max-width: 960px) {
-  body.vwa-reader-page .vwa-studio-shell { grid-template-columns: 1fr; }
+  body.vwa-reader-page .vwa-studio-shell,
+  .vwa-counsel-studio { grid-template-columns: 1fr; }
   .vwa-ai-panel { position: static; height: auto; max-height: 540px; border-left: 0; border-top: 2px solid var(--border); }
   .vwa-student-hero { grid-template-columns: 1fr; }
+  .vwa-session-pills { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 900px) {
   .vwa-nav, .vwa-header-actions .vwa-nav-quiet, .vwa-header-actions .vwa-btn { display: none; }

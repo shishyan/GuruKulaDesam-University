@@ -733,7 +733,7 @@
             <div class="vwa-eyebrow" style="margin-bottom:10px;">${bi(`Recommended Badge-Driven Character Courses (${recCourses.length})`, `பரிந்துரைக்கப்படும் நற்பண்புப் பதக்கப் பாடங்கள் (${recCourses.length})`)}</div>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;">
               ${recCourses.map((c) => `
-                <a href="${base}/courses/" style="text-decoration:none;color:var(--ink);background:${c.tint};border:1px solid ${c.color};border-radius:10px;padding:14px;">
+                <a href="${base}/courses/${esc(c.id)}/" style="text-decoration:none;color:var(--ink);background:${c.tint};border:1px solid ${c.color};border-radius:10px;padding:14px;">
                   <div style="font-size:0.72rem;font-weight:700;color:${c.color};text-transform:uppercase;margin-bottom:4px;">${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
                   <div style="font-weight:700;font-size:0.92rem;margin-bottom:4px;">${bi(esc(c.title_en), esc(c.title_ta))}</div>
                   <div style="font-size:0.8rem;color:var(--ink-2);">${esc(c.duration)}</div>
