@@ -769,7 +769,7 @@
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=1.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=2.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

@@ -1,8 +1,8 @@
 /* ==========================================================================
-   Vedic Wisdom Academy — Interactive AI Teacher ("AI Acharya / Teacher Lotus")
+   Vedic Wisdom Institute — Interactive AI Teacher ("AI Acharya / Teacher Lotus")
    3 Seamless Modes: TEXT · VOICE (Mic + Speech Synthesis) · VISUAL (SVG Diagrams)
-   Works 100% out-of-the-box via contextual Lesson Knowledge Engine AND upgrades
-   to live Gemini API (gemini-2.5-flash) whenever configured in Admin Mode.
+   100% Open-Weight & Local Grounded Skills (Qwen 3.8 27B / Gemma SEA-LION 27B /
+   15 Verified Book Skills) — ZERO frontier models, ZERO API key required.
    ========================================================================== */
 (function () {
   "use strict";
@@ -30,11 +30,11 @@
   function getConfig() {
     try {
       return Object.assign(
-        { apiKey: "", endpoint: "", model: "gemini-2.5-flash", voiceRate: 0.94, autoSpeak: false },
+        { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false },
         JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}")
       );
     } catch {
-      return { apiKey: "", endpoint: "", model: "gemini-2.5-flash", voiceRate: 0.94, autoSpeak: false };
+      return { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false };
     }
   }
 
@@ -188,38 +188,65 @@
   }
 
   /* =====================================================================
-     LIVE GEMINI API + BUILT-IN CONTEXTUAL LESSON TUTOR ENGINE
+     OPEN-WEIGHT 15-SKILL TEACHER ENGINE + CONTEXTUAL LESSON FALLBACK
      ===================================================================== */
   async function generateAiReply(question, ctx) {
     const cfg = getConfig();
     const lang = getLang();
     const les = ctx.lesson || {};
     const qLower = question.toLowerCase();
+    const wantsVisual = activeMode === "visual" || qLower.includes("visual") || qLower.includes("diagram") || qLower.includes("picture") || qLower.includes("draw");
+    const visualHtml = wantsVisual ? buildVisualDiagram(ctx, (qLower.includes("duty") || qLower.includes("3d") || qLower.includes("கடமை")) ? "3d" : "flow") : "";
 
-    // 1. If Admin configured a live Gemini API key or custom proxy endpoint, call live Gemini!
-    if (cfg.apiKey || cfg.endpoint) {
-      try {
-        const sys = `You are Teacher Lotus / AI Acharya at Vedic Wisdom Academy by Guru Kula Desam. Answer clearly, warmly, and concisely (max 130 words) in ${lang === "ta" ? "pure natural Tamil" : "clear, child-friendly English"}. Ground your answer strictly in Indian Vedic/Tamil Dharmic wisdom and the active lesson context below. Never preach harshly; encourage self-inquiry.\nActive Book: ${ctx.bookTitleEn} (${ctx.bookTitleTa})\nActive Chapter: ${ctx.chapterTitleEn} (${ctx.chapterTitleTa})\nActive Lesson: ${les.title_en || ""} (${les.title_ta || ""})\nVerse: ${les.verse_ta || ""} | ${les.translit || ""}\nMeaning: ${les.meaning || ""}\nMoral: ${les.story_moral || ""}\n3D Dharma: ${JSON.stringify(les.duty_3ds || {})}`;
-        const url = cfg.endpoint || `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cfg.model || "gemini-2.5-flash")}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`;
-        const resp = await fetch(url, {
+    // 1. Live Open-Weight 15-Skill Engine (Qwen 3.8 27B / Gemma SEA-LION 27B — zero frontier models, zero API key!)
+    const lessonContext = [
+      `Active Book: ${ctx.bookTitleEn || ""} (${ctx.bookTitleTa || ""})`,
+      `Active Chapter: ${ctx.chapterTitleEn || ""} (${ctx.chapterTitleTa || ""})`,
+      `Active Lesson: ${les.title_en || ""} (${les.title_ta || ""})`,
+      les.verse_ta ? `Sacred Verse: ${les.verse_ta} | ${les.translit || ""}` : "",
+      les.meaning ? `Meaning: ${les.meaning}` : "",
+      les.story_moral ? `Story Moral: ${les.story_moral}` : "",
+      les.key_takeaway ? `Key Takeaway: ${les.key_takeaway}` : "",
+      les.duty_3ds ? `3D Dharma: ${JSON.stringify(les.duty_3ds)}` : "",
+    ].filter(Boolean).join("\n");
+
+    try {
+      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "qwen3.8-27b" : cfg.model;
+      if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
+        const res = await window.GKD_TEACHER.queryOpenWeight(question, {
+          agentId: "v1",
+          engine: openModel === "zero" ? "zero" : `cloud:${openModel}`,
+          extraContext: lessonContext,
+          maxTokens: 520,
+        });
+        if (res && res.text) {
+          return { text: res.text, visual: visualHtml };
+        }
+      } else {
+        const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
+          ? cfg.endpoint
+          : "https://ai.gurukuladesam.org/api/chat";
+        const sys = `You are Teacher Lotus / AI Acharya at Vedic Wisdom Institute by Guru Kula Desam. Answer clearly, warmly, and concisely (max 150 words) in ${lang === "ta" ? "pure natural Tamil" : "clear, child-friendly English"}. Ground your answer strictly in Vedic/Tamil Dharmic wisdom and the active lesson context below.\n${lessonContext}`;
+        const resp = await fetch(apiUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            contents: [{ role: "user", parts: [{ text: sys + "\n\nStudent Question: " + question }] }],
-            generationConfig: { temperature: 0.45, maxOutputTokens: 320 },
+            model: openModel === "zero" ? "qwen3.8-27b" : openModel,
+            max_tokens: 480,
+            messages: [
+              { role: "system", content: sys },
+              { role: "user", content: question }
+            ],
           }),
         });
         if (resp.ok) {
           const data = await resp.json();
-          const txt = data && data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts
-            ? data.candidates[0].content.parts.map((p) => p.text || "").join("\n").trim()
-            : "";
-          if (txt) {
-            return { text: txt, visual: activeMode === "visual" || qLower.includes("visual") || qLower.includes("diagram") ? buildVisualDiagram(ctx, qLower.includes("duty") || qLower.includes("3d") ? "3d" : "flow") : "" };
+          if (data && data.content) {
+            return { text: data.content, visual: visualHtml };
           }
         }
-      } catch {}
-    }
+      }
+    } catch {}
 
     // 2. Built-in Zero-Config Contextual Curriculum Tutor (Works immediately with zero API key!)
     const lTitleEn = les.title_en || ctx.chapterTitleEn || "this lesson";
@@ -253,7 +280,7 @@
       const takeaway = les.key_takeaway ? `\nKey Takeaway: ${les.key_takeaway}` : "";
       text = lang === "ta"
         ? `"${lTitleTa}" எளிய விளக்கம்:\n${les.meaning || "இப்பாடம் அன்றாட வாழ்வில் அமைதி, நேர்மை மற்றும் மரியாதையை வளர்க்கக் கற்றுத் தருகிறது."}${moral}\n\nஇன்று நீங்கள் செய்ய வேண்டியது: ${les.activity || "இக்கதையின் நீதியைக் குடும்பத்தினருடன் பகிருங்கள்."}`
-        : `Simple English Guide to "${lTitleEn}" (${lTitleTa}):\nThis lesson belongs to ${ctx.bookTitleEn || "Vedic Wisdom Academy"} — ${ctx.chapterTitleEn || ""}.${translit}\n\nWhat this teaches you in daily life: Focus on practicing the lesson's core virtue calmly at home—especially when facing distractions or impatience.${moral}${takeaway}\n\nTip: Switch to Visual Mode to see the 3D Duty-Discipline-Dignity diagram, or click Admin → AI Settings to connect a live Gemini API key for full word-for-word translation of every Tamil paragraph!`;
+        : `Simple English Guide to "${lTitleEn}" (${lTitleTa}):\nThis lesson belongs to ${ctx.bookTitleEn || "Vedic Wisdom Institute"} — ${ctx.chapterTitleEn || ""}.${translit}\n\nWhat this teaches you in daily life: Focus on practicing the lesson's core virtue calmly at home—especially when facing distractions or impatience.${moral}${takeaway}\n\nTip: Switch to Visual Mode to see the 3D Duty-Discipline-Dignity diagram, or tap Voice Mode to listen aloud!`;
       if (activeMode === "visual") visual = buildVisualDiagram(ctx, "flow");
     } else if (qLower.includes("gaming") || qLower.includes("screen") || qLower.includes("distract") || qLower.includes("focus")) {
       visual = buildVisualDiagram(ctx, "3d");
@@ -331,7 +358,10 @@
     const appendMsg = (role, text, visualHtml) => {
       const div = document.createElement("div");
       div.className = `vwa-ai-msg ${role}`;
-      div.innerHTML = `<div style="white-space:pre-line;">${esc(text)}</div>${visualHtml || ""}`;
+      const bodyHtml = (role === "bot" && window.GKD_TEACHER && window.GKD_TEACHER.renderMarkdown)
+        ? window.GKD_TEACHER.renderMarkdown(text)
+        : `<div style="white-space:pre-line;">${esc(text)}</div>`;
+      div.innerHTML = `${bodyHtml}${visualHtml || ""}`;
       if (role === "bot") {
         const readBtn = document.createElement("button");
         readBtn.type = "button";

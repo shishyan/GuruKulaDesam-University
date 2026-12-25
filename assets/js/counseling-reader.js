@@ -160,7 +160,7 @@
   }
 
   /* =====================================================================
-     AI GURU COUNSELOR ENGINE (Built-in + Live Gemini API via Admin Mode)
+     AI GURU COUNSELOR ENGINE (Open-Weight 15-Skill Engine + Contextual Fallback)
      ===================================================================== */
   async function generateCounselorReply(question) {
     const book = activeBook;
@@ -168,28 +168,56 @@
     const cfg = loadJson(AI_CFG_KEY, {});
     const qLow = question.toLowerCase();
     const ta = isTa();
+    const wantsVisual = aiMode === "visual" || qLow.includes("map") || qLow.includes("visual") || qLow.includes("highway") || qLow.includes("வரைபடம்");
+    const visualSvg = wantsVisual ? buildHighwayVisualSvg(book, ses) : "";
 
-    if (cfg.apiKey || cfg.endpoint) {
-      try {
-        const sys = `You are a compassionate Vedic Guru Counselor at Vedic Wisdom Academy by Guru Kula Desam. Answer in ${ta ? "natural warm Tamil" : "warm, clear English"} (max 140 words). Ground every answer in our core philosophy: every soul came here for a unique useful mission to clear karmic debt and soften rough edges toward higher consciousness; habits and suffering are real tests to pass honestly within tolerance (zero shortcuts, zero cheating); when a test feels intolerable, seeking guidance from the Almighty above and a living Guru/parents makes returning to the Highway of Life easier and faster.\nMini-Book: ${book.book_title_en} (${book.duration_label_en})\nActive Session ${ses ? ses.session_num : 1}: ${ses ? ses.title_en : ""}\nSacred Anchor: ${ses && ses.sacred_anchor ? ses.sacred_anchor.source_en + " — " + ses.sacred_anchor.meaning_en : ""}\nEmergency Grace Reset: ${ses ? ses.grace_reset_en : ""}`;
-        const url = cfg.endpoint || `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cfg.model || "gemini-2.5-flash")}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`;
-        const resp = await fetch(url, {
+    const extraContext = [
+      `Counseling Mini-Book: ${book.book_title_en} (${book.duration_label_en || ""})`,
+      `Active Session ${ses ? ses.session_num : 1}: ${ses ? ses.title_en : ""}`,
+      ses && ses.sacred_anchor ? `Sacred Anchor: ${ses.sacred_anchor.source_en} — ${ses.sacred_anchor.meaning_en}` : "",
+      ses && ses.grace_reset_en ? `Grace Reset: ${ses.grace_reset_en}` : "",
+      book.no_shortcut_vow_en ? `No-Shortcut Vow: ${book.no_shortcut_vow_en}` : "",
+    ].filter(Boolean).join("\n");
+
+    try {
+      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "qwen3.8-27b" : cfg.model;
+      const isAddiction = /addiction|alcohol|smoking|vaping|gambling|pornography|gaming|social-media/i.test(book.id || book.book_title_en || "");
+      const agentId = isAddiction ? "l3" : "l2";
+      if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
+        const res = await window.GKD_TEACHER.queryOpenWeight(question, {
+          agentId,
+          engine: openModel === "zero" ? "zero" : `cloud:${openModel}`,
+          extraContext,
+          maxTokens: 540,
+        });
+        if (res && res.text) {
+          return { text: res.text, visual: visualSvg };
+        }
+      } else {
+        const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
+          ? cfg.endpoint
+          : "https://ai.gurukuladesam.org/api/chat";
+        const sys = `You are a compassionate Vedic Guru Counselor at Vedic Wisdom Institute by Guru Kula Desam. Answer in ${ta ? "natural warm Tamil" : "warm, clear English"} (max 150 words). For self-harm, severe withdrawal, or abuse, immediately escalate to Level 4 Human Counselor + Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.\n${extraContext}`;
+        const resp = await fetch(apiUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            contents: [{ role: "user", parts: [{ text: sys + "\n\nLearner / Parent Question: " + question }] }],
-            generationConfig: { temperature: 0.45, maxOutputTokens: 320 },
+            model: openModel === "zero" ? "qwen3.8-27b" : openModel,
+            max_tokens: 480,
+            messages: [
+              { role: "system", content: sys },
+              { role: "user", content: question }
+            ],
           }),
         });
         if (resp.ok) {
           const data = await resp.json();
-          const txt = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("\n").trim();
-          if (txt) {
-            return { text: txt, visual: (aiMode === "visual" || qLow.includes("map") || qLow.includes("visual") || qLow.includes("highway")) ? buildHighwayVisualSvg(book, ses) : "" };
+          if (data && data.content) {
+            return { text: data.content, visual: visualSvg };
           }
         }
-      } catch {}
-    }
+      }
+    } catch {}
 
     let text = "";
     let visual = "";

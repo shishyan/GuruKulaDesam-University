@@ -559,51 +559,50 @@
     try { chPdfs = await (await fetch(`${base}/data/chapter_pdfs.json?v=6.0`)).json(); } catch {}
 
     const cfg = Object.assign(
-      { apiKey: "", endpoint: "", model: "gemini-2.5-flash", voiceRate: 0.94, autoSpeak: false },
+      { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false },
       loadJson(AI_CFG_KEY, {})
     );
+    if (!cfg.model || cfg.model.startsWith("gemini")) cfg.model = "qwen3.8-27b";
     const totalChPdfs = Object.values(chPdfs).reduce((acc, m) => acc + Object.keys(m || {}).length, 0);
 
     root.innerHTML = `
       <div class="vwa-card" style="background:#EEF2FF;border-color:#C7D2FE;margin-bottom:24px;">
-        <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & AI Engine", "நிர்வாகப் பிரிவு · அமைப்பு & AI கட்டுப்பாடு")}</div>
-        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, AI Teacher & Data Governance", "தள அமைப்புகள், AI ஆசிரியர் & தரவு மேலாண்மை")}</h1>
-        <p style="margin:0;color:var(--ink-2);">${bi("Manage live Gemini AI Teacher connectivity, inspect split Chapter PDFs, and export/import school LMS backups.", "AI ஆசிரியருக்கான Gemini API இணைப்பு, பிரிவு PDF நிலை மற்றும் பள்ளியின் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
+        <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & Open-Weight AI Engine", "நிர்வாகப் பிரிவு · அமைப்பு & AI கட்டுப்பாடு")}</div>
+        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, Native AI Teacher & Data Governance", "தள அமைப்புகள், AI ஆசிரியர் & தரவு மேலாண்மை")}</h1>
+        <p style="margin:0;color:var(--ink-2);">${bi("Manage the open-weight 15-skill AI Teacher (Qwen / Gemma / Local Zero-Model), voice cadence, split Chapter PDFs, and LMS backups — zero frontier models or API keys required.", "திறந்த 15-திறன் AI ஆசிரியர் (Qwen / Gemma / உள்ளூர் திறன்கள்), குரல் வேகம், PDF நிலை மற்றும் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
       </div>
 
       <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling Mini-Books</span><strong>40 Recovery Badges</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
-        <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;"><span class="vwa-kpi-lbl">AI Teacher Mode</span><strong>${cfg.apiKey || cfg.endpoint ? "Live Gemini Connected" : "Built-In Tutor Active"}</strong></div>
+        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Native AI Teacher</span><strong>15 Skills · Open-Weight Active</strong></div>
       </div>
 
       <div class="vwa-two-col">
         <div class="vwa-card">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("AI Teacher Engine Settings", "AI ஆசிரியர் அமைப்புகள்")}</div>
-          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Live Gemini API & Voice Configuration", "Gemini AI & குரல் அமைப்பு")}</h2>
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Native AI Teacher Settings", "AI ஆசிரியர் அமைப்புகள்")}</div>
+          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Open-Weight Model & Voice Configuration", "திறந்த AI & குரல் அமைப்பு")}</h2>
           <form id="vwaAdminAiForm">
             <div class="vwa-field">
-              <label for="vaApiKey">Gemini API Key (stored locally in this browser only — optional for live open-ended AI &amp; full English translation)</label>
-              <input id="vaApiKey" type="password" value="${esc(cfg.apiKey)}" placeholder="AIzaSy... (leave blank to use built-in curriculum tutor)">
-            </div>
-            <div class="vwa-field">
-              <label for="vaEndpoint">Or Custom AI Proxy Endpoint URL (Cloudflare Worker / Backend)</label>
-              <input id="vaEndpoint" type="url" value="${esc(cfg.endpoint)}" placeholder="https://ai.gurukuladesam.org/ask">
-            </div>
-            <div class="vwa-field">
-              <label for="vaModel">Gemini Model</label>
+              <label for="vaModel">Default Open-Weight Model (Zero Frontier Models · Free)</label>
               <select id="vaModel">
-                <option value="gemini-2.5-flash" ${cfg.model === "gemini-2.5-flash" ? "selected" : ""}>gemini-2.5-flash (Recommended — Fast &amp; Bilingual)</option>
-                <option value="gemini-2.5-pro" ${cfg.model === "gemini-2.5-pro" ? "selected" : ""}>gemini-2.5-pro (Deep Scriptural Commentary)</option>
+                <option value="qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Qwen 3.8 27B (Recommended — Fast &amp; Clear)</option>
+                <option value="gemma-sea-lion" ${cfg.model === "gemma-sea-lion" ? "selected" : ""}>Gemma SEA-LION v4 27B (Tamil &amp; Indic Specialist)</option>
+                <option value="gemma4-26b" ${cfg.model === "gemma4-26b" ? "selected" : ""}>Gemma 4 26B (Deep Scriptural Reasoning)</option>
+                <option value="zero" ${cfg.model === "zero" ? "selected" : ""}>Zero-Model Local Skills Only (Instant · Offline · No LLM)</option>
               </select>
             </div>
             <div class="vwa-field">
-              <label for="vaRate">Voice Speed (${cfg.voiceRate}x)</label>
+              <label for="vaEndpoint">Optional Custom Open-Weight Endpoint (leave blank for default Institute Edge AI)</label>
+              <input id="vaEndpoint" type="url" value="${esc(cfg.endpoint)}" placeholder="https://ai.gurukuladesam.org/api/chat">
+            </div>
+            <div class="vwa-field">
+              <label for="vaRate">Teacher Voice Speed (${cfg.voiceRate}x)</label>
               <input id="vaRate" type="number" step="0.02" min="0.75" max="1.20" value="${esc(cfg.voiceRate)}">
             </div>
             <label style="display:flex;gap:8px;align-items:center;font-size:0.88rem;margin-bottom:16px;">
-              <input id="vaAutoSpeak" type="checkbox" ${cfg.autoSpeak ? "checked" : ""}> Auto-read every AI Teacher answer aloud
+              <input id="vaAutoSpeak" type="checkbox" ${cfg.autoSpeak ? "checked" : ""}> Auto-read every AI Teacher answer aloud (Voice Mode)
             </label>
             <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Save AI Teacher Configuration</button>
           </form>
@@ -620,7 +619,7 @@
           </div>
           <div id="vwaAdminBackupToast" aria-live="polite"></div>
           <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:0.85rem;color:var(--ink-2);">
-            <strong>Domain Readiness:</strong> <code>gurukuladesam.org</code> (4 GitHub Pages apex A-records ready)<br>
+            <strong>Domain Readiness:</strong> <code>gurukuladesam.org</code> (Live HTTPS · 15 Skills · Zero Frontier Models)<br>
             <strong>Authority Policy:</strong> Sovereign Indian Dharmic &amp; Vedic Traditional Authorities Only<br>
             <strong>Access Policy:</strong> 100% Open Free · Voluntary Guru-Dakshina Only
           </div>
@@ -631,14 +630,13 @@
     document.getElementById("vwaAdminAiForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const next = {
-        apiKey: document.getElementById("vaApiKey").value.trim(),
         endpoint: document.getElementById("vaEndpoint").value.trim(),
         model: document.getElementById("vaModel").value,
         voiceRate: Number(document.getElementById("vaRate").value || 0.94),
         autoSpeak: document.getElementById("vaAutoSpeak").checked,
       };
       saveJson(AI_CFG_KEY, next);
-      document.getElementById("vwaAdminAiToast").innerHTML = `<div class="vwa-toast">AI Teacher settings saved! Open the Web Reader to test Text, Voice, and Visual modes.</div>`;
+      document.getElementById("vwaAdminAiToast").innerHTML = `<div class="vwa-toast">Open-Weight AI Teacher settings saved! Reload any page or open Ask Teacher to test Text &amp; Voice modes.</div>`;
     });
 
     document.getElementById("vwaExportLmsBtn").addEventListener("click", () => {
