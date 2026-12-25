@@ -1,0 +1,342 @@
+{
+  "id": "toxic-workplace-keeping-integrity",
+  "num": 95,
+  "duration_months": 2,
+  "duration_label_en": "2-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "2-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "Lotus in Muddy Corridors: Surviving Office Politics Without Losing Your Soul",
+  "book_title_ta": "சேற்றில் மலரும் தாமரை: நச்சுப் பணியிட அரசியலை நேர்மையை இழக்காமல் கடத்தல்",
+  "subtitle_en": "A steady two-month Vedic counseling guide to navigate office politics, credit-stealing, and toxic bosses with Chanakya-like clarity, firm boundaries, and unstained integrity.",
+  "subtitle_ta": "பணியிட அரசியல், உழைப்பைத் திருடும் போக்கு மற்றும் நச்சு மேலாளர்களைச் சாணக்கியத் தெளிவுடனும் உறுதியான எல்லைகளுடனும் நேர்மையை இழக்காமல் கடக்க உதவும் இருமாத வேத ஆலோசனைச் சிறுநூல்.",
+  "badge_en": "Unstained Integrity Shield",
+  "badge_ta": "கறையற்ற நேர்மைக் கவசப் பதக்கம்",
+  "color": "#334155",
+  "tint": "#F8FAFC",
+  "hero_image": "dharma_10_truthful_merchant_dharma.jpg",
+  "highway_preface_en": "Sit straight and let your jaw unclench for a quiet moment, dear traveler. Few things drain human vitality faster than waking up every Monday with a tight stomach because your workplace rewards flattery over truth, whispers behind closed doors, or hands your hard-earned credit to louder voices. When bills and family duties prevent you from walking out overnight, a bitter temptation quietly approaches: either swallow every injustice in silent dread until your health breaks, or start playing the same cynical political games just to survive.\n\nThink of your career as a stretch of the sunlit highway toward Home. A toxic office is a stretch of thick fog and reckless drivers—not a reason to abandon your own steering wheel or start driving recklessly yourself. The detour begins when resentment follows you home to your dinner table, or when fear persuades you to gossip, flatter falsely, or bend your conscience for temporary safety. That inner knot in your chest is not weakness; it is the rough edge of fear and wounded pride waiting to be refined into fearless, strategic dharma.\n\nNever imagine you must stand in muddy corridors without a compass or a shield. When the Almighty stays present in your awareness, no scheming colleague holds ultimate authority over your destiny, and every test placed before you remains strictly within what your spirit can bear. Over the next two months, drawing on Thiruvalluvar, Vidura Niti, and the Bhagavad Gita, we will help you stay alert without becoming cynical, protect your work cleanly, and either transform your stance or prepare a dignified exit with your conscience spotless.",
+  "highway_preface_ta": "நிமிர்ந்து அமர்ந்து ஒரு கணம் உன் தாடை இறுக்கத்தைத் தளர்த்திக்கொள், அன்புள்ள பயணியே. உண்மையைவிட முகஸ்துதியை மதிக்கும், பின்புறம் கிசுகிசுக்கும், உன் உழைப்பின் பலனைக் கூச்சலிடுபவருக்கு வழங்கும் நச்சுப் பணியிடத்தை எண்ணி ஒவ்வொரு திங்கட்கிழமையும் வயிற்று இறுக்கத்தோடு விழிப்பதைவிட மனித ஆற்றலை வற்றச் செய்வது வேறில்லை. குடும்பக் கடமைகள் உடனடியாக வேலையை விட அனுமதிக்காதபோது இரு கசப்பான சோதனைகள் நெருங்கும்: உடல்நலம் உடையுமளவுக்கு எல்லா அநீதியையும் மௌன அச்சத்தில் விழுங்குவது, அல்லது பிழைப்பதற்காக நாமும் அதே நச்சு அரசியலில் இறங்கிவிடுவது.\n\nஉன் தொழிலை வீடு நோக்கிச் செல்லும் நெடுஞ்சாலையின் ஒரு பகுதியாக எண்ணிப் பார். நச்சு அலுவலகம் என்பது மூடுபனியும் கவனக்குறைவான ஓட்டுநர்களும் நிறைந்த சாலைப் பகுதி—அதற்காக நீ உன் சக்கரத்தைக் கைவிடவோ அவர்களைப் போலத் தாறுமாறாக ஓட்டவோ தேவையில்லை. அலுவலகக் கசப்பு உன் இரவு உணவு மேசை வரை தொடரும்போதும், தற்காலிகப் பாதுகாப்பிற்காக வதந்தி பேசவோ பொய் முகஸ்துதி செய்யவோ மனம் சாயும்போதும் திசைமாற்றம் தொடங்குகிறது. நெஞ்சில் இருக்கும் அந்த முடிச்சு பலவீனம் அல்ல; அது அஞ்சாத் தந்திர அறமாக மெருகேறக் காத்திருக்கும் அச்சத்தின் கரடுமுரடான முனை மட்டுமே.\n\nசேறு நிறைந்த அந்த நடைபாதைகளில் நீ திசைகாட்டி இன்றியோ கவசமின்றியோ நிற்க வேண்டியதில்லை. இறைவனை நெஞ்சில் நிறுத்தும்போது, சூழ்ச்சி செய்யும் எந்தச் சக ஊழியரும் உன் விதியின் இறுதி எஜமானர் அல்ல; உன் முன் உள்ள சோதனை நீ தாங்கக்கூடிய அளவுக்குள்ளேயே இருக்கும். அடுத்த இரண்டு மாதங்களில், திருவள்ளுவர், விதுர நீதி மற்றும் பகவத் கீதையின் வழிகாட்டலோடு கசப்படையாமல் விழிப்பாக இருக்கவும், உன் உழைப்பைத் தூய்மையாகக் காக்கவும், மனசாட்சி கறையின்றித் தெளிவான முடிவெடுக்கவும் கற்றுக்கொள்வோம்.",
+  "karmic_test_summary_en": "A toxic workplace tests the rough edge of fearful reactivity—the pull either to surrender your voice in victimhood or to stoop to manipulative office politics. Polishing this edge honestly forges calm, strategic integrity that stays spotless in any storm.",
+  "karmic_test_summary_ta": "நச்சுப் பணியிடம், அச்சத்தால் குரலை இழக்கும் பலவீனத்தையும் அல்லது பதிலுக்கு நச்சு அரசியலில் இறங்கும் சபலத்தையும் சோதிக்கிறது. இந்த முனையை நேர்மையாக மெருகேற்றுவது எந்தப் புயலிலும் கறையற்ற அமைதியான தந்திர நேர்மையை உருவாக்கும்.",
+  "no_shortcut_vow_en": "I vow never to trade my truthfulness for flattery, gossip, or retaliatory sabotage—protecting my work with calm documentation and dignity instead of cynicism.",
+  "no_shortcut_vow_ta": "முகஸ்துதிக்கோ, வதந்திக்கோ, பழிவாங்கும் சூழ்ச்சிக்கோ என் வாய்மையை ஒருபோதும் விற்க மாட்டேன்; கசப்புக்குப் பதிலாக அமைதியான ஆவணப்படுத்தலும் கண்ணியமும் கொண்டு என் பணியைக் காப்பேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Week 1",
+      "timeline_ta": "வாரம் 1",
+      "phase_en": "Seeing the Arena Clearly Without Panic",
+      "phase_ta": "களத்தை பதற்றமின்றித் தெளிவாகப் பார்த்தல்",
+      "title_en": "Separating Facts From Poisonous Rumors and Inner Dread",
+      "title_ta": "உண்மைத் தரவுகளையும் நச்சு வதந்திகளையும் பிரித்தறிதல்",
+      "opening_dialogue_en": "Welcome, steady friend. A toxic office feels twice as terrifying when gossip, guesses, and late-night mental replays blur together into one dark cloud. This first week, we turn on clear fluorescent light: observe patterns factually without feeding the rumor mill.",
+      "opening_dialogue_ta": "வா, உறுதியான நண்பனே. வதந்திகள், யூகங்கள், நள்ளிரவு மன ஓட்டங்கள் அனைத்தும் ஒரே கரிய மேகமாகக் கலக்கும்போது நச்சு அலுவலகம் இரு மடங்கு அச்சமூட்டும். இந்த முதல் வாரத்தில் தெளிவான வெளிச்சம் பாய்ச்சுவோம்: வதந்தி ஆலைக்குத் தீனி போடாமல், நடப்பவற்றை உண்மைத் தரவுகளாக மட்டுமே கவனி.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 423 (Discriminating Wisdom)",
+        "source_ta": "திருக்குறள் 423 (அறிவுடைமை)",
+        "verse_ta": "எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\nமெய்ப்பொருள் காண்ப தறிவு.",
+        "translit": "Epporul yaaryaavaayk ketpinum apporul\nMeipporul kaanba dharivu.",
+        "meaning_en": "Whatever whisper, accusation, or claim reaches your ears from any colleague or hallway, true wisdom looks past drama to verify the solid core of truth.",
+        "meaning_ta": "அலுவலக நடைபாதையில் யார் வாயிலிருந்து எந்தக் கிசுகிசுப்பு அல்லது புகார் வந்தாலும், நாடகங்களைக் கடந்து அதிலுள்ள மெய்ப்பொருளை ஆராய்ந்து காண்பதே அறிவு."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how toxic environments hijack your nervous system even after you log off at six o'clock. A passive-aggressive email, a sudden meeting exclusion, or a colleague whispering 'Watch out for that manager' triggers hours of mental courtroom arguments in the shower and at the dinner table. Soon you are spending twelve unpaid hours every day rehearsing battles that haven't even happened, while your real clarity and sleep erode.",
+        "Look closely at the difference between naive trust and calm discernment. Vedic statecraft—from Vidura Niti to Thiruvalluvar—never asks a dharmic worker to be gullible. You are fully permitted to recognize when a manager shifts blame, when a peer takes undue credit, or when a team culture rewards noise over substance. What harms your soul is not seeing toxicity clearly; what harms your soul is getting pulled into emotional reactivity and hallway gossip.",
+        "Thirukkural 423 gives you your Week 1 discipline: separate verifiable facts from emotional drama. Start a private, factual 'Clear-Sight Log' kept strictly on your personal notebook at home—recording dates, deliverables, promises, and observable behaviors with zero angry adjectives. The moment a vague dread becomes clear written facts, panic shrinks and strategic steadiness begins."
+      ],
+      "counseling_paragraphs_ta": [
+        "மாலை ஆறு மணிக்குக் கணினியை அணைத்த பிறகும் நச்சுப் பணியிடம் உன் மனதை எப்படிக் கடத்துகிறது என்பதைக் கவனி. மறைமுகக் குத்தல் மின்னஞ்சல், திடீர் கூட்டப் புறக்கணிப்பு, அல்லது 'அந்த மேலாளரிடம் ஜாக்கிரதை' என்ற கிசுகிசுப்பு ஆகியவை குளியலறையிலும் இரவு உணவு மேசையிலும் மணிக்கணக்கான மன நீதிமன்ற வாதங்களைத் தூண்டுகின்றன. நடக்காத போர்களை ஒத்திகை பார்ப்பதிலேயே உன் தூக்கமும் தெளிவும் கரைந்துபோகின்றன.",
+        "அறியாமை நம்பிக்கைக்கும் அமைதியான விவேகத்திற்கும் உள்ள வேறுபாட்டைப் பார். விதுர நீதியோ திருவள்ளுவரோ அறம் சார்ந்த பணியாளரை ஏமாளியாக இருக்கச் சொல்வதில்லை. பழி போடும் மேலாளரையோ உழைப்பைத் திருடும் சக ஊழியரையோ தெளிவாக அடையாளம் காண உனக்கு முழு உரிமை உண்டு. நச்சைத் தெளிவாகப் பார்ப்பது ஆன்மாவைத் தீண்டாது; உணர்ச்சிப் பதற்றத்திலும் நடைபாதை வதந்தியிலும் சிக்கிக்கொள்வதுதான் ஆன்மாவைக் கெடுக்கும்.",
+        "திருக்குறள் 423 உனக்கு முதல் வார ஒழுக்கத்தைத் தருகிறது: உணர்ச்சி நாடகங்களிலிருந்து சரிபார்க்கக்கூடிய உண்மைகளைப் பிரித்துப் பார். வீட்டில் உள்ள உன் தனிப்பட்ட குறிப்பேட்டில் கோபச் சொற்கள் இன்றித் தேதிகள், முடித்த பணிகள், கொடுக்கப்பட்ட வாக்குறுதிகள் மற்றும் நேரடி நிகழ்வுகளை மட்டும் பதிவு செய். தெளிவற்ற அச்சம் எழுத்து வடிவ உண்மைகளாக மாறியதும் பதற்றம் சுருங்கித் தெளிவான உறுதி பிறக்கும்."
+      ],
+      "practice_protocol_en": [
+        "Start a private home-only 'Fact Ledger' for 7 days: log key meetings, commitments, and boundary breaches using neutral dates and facts—never emotional labels.",
+        "Declare a strict 7-day 'Zero Hallway Gossip Fast': when colleagues invite you to vent viciously about a boss or peer, listen politely for 30 seconds and steer the talk back to neutral topics.",
+        "Create a crisp 5-minute 'Threshold Shutdown' after work—closing tabs, washing your face, and stepping outside for fresh air before greeting family."
+      ],
+      "practice_protocol_ta": [
+        "வீட்டில் மட்டும் வைக்கும் தனிப்பட்ட 'உண்மைக் குறிப்பேடு' தொடங்கி, 7 நாட்களுக்கு முக்கியக் கூட்டங்கள், பணிகள் மற்றும் எல்லை மீறல்களைக் கோபச் சொற்களின்றித் தேதியுடன் நடுநிலையாகப் பதிவு செய்.",
+        "ஏழு நாட்களுக்கு 'நடைபாதை வதந்தி விரதம்' கடைப்பிடி: மேலாளரையோ சக ஊழியரையோ பற்றித் தீயதாகப் பேச அழைக்கும்போது 30 விநாடிகள் அமைதியாகக் கேட்டுவிட்டு நடுநிலை விஷயத்திற்குப் பேச்சைத் திருப்பு.",
+        "வேலை முடிந்ததும் 5 நிமிட 'அலுவலக மூடல் எல்லை' கடைப்பிடி—அனைத்துத் திரையையும் மூடி, முகம் கழுவி, குடும்பத்தைச் சந்திக்குமுன் வெளிப்புறக் காற்றில் ஐந்து நிமிடம் நட."
+      ],
+      "grace_reset_en": "When a stinging email or political slight spikes your pulse at your desk, pause for 60 seconds: lift your fingers off the keyboard completely, exhale longer than you inhale four times, and whisper inwardly, 'Lord, keep my eyes sharp as a hawk and my heart still as deep water; I will not reply from fear or anger.' Then wait at least 20 minutes before writing a factual, courteous response.",
+      "grace_reset_ta": "குத்தலான மின்னஞ்சலோ அரசியல் புறக்கணிப்போ மேசையில் உன் நாடித்துடிப்பை உயர்த்தும்போது 60 விநாடிகள் நிறுத்து: விசைப்பலகையிலிருந்து விரல்களை முற்றிலும் எடுத்து, நான்கு முறை மெதுவாக மூச்சு விட்டு, 'இறைவா, என் பார்வை கழுகு போல் கூர்மையாகவும் என் உள்ளம் ஆழ்கடல் போல் அமைதியாகவும் இருக்கட்டும்; அச்சத்திலோ கோபத்திலோ பதில் எழுத மாட்டேன்' என வேண்டு. குறைந்தது 20 நிமிடங்கள் காத்திருந்த பின்னரே நாகரிகமான, உண்மை சார்ந்த பதில் எழுது.",
+      "reflection_prompts_en": [
+        "Which workplace patterns are verified facts, and which fears are stories my anxious mind added overnight?",
+        "How did abstaining from hallway gossip change my inner peace and sense of self-respect this week?",
+        "How much of my home evening has been silently stolen by replaying office politics?"
+      ],
+      "reflection_prompts_ta": [
+        "அலுவலகத்தில் எவை உறுதிப்படுத்தப்பட்ட உண்மைகள், எவை என் பதற்ற மனம் இரவில் சேர்த்த கற்பனை அச்சங்கள்?",
+        "நடைபாதை வதந்திகளிலிருந்து விலகியிருந்தது இந்த வாரம் என் சுயமரியாதையையும் மன அமைதியையும் எவ்வாறு மாற்றியது?",
+        "அலுவலக அரசியலை மனதில் திரும்பத் திரும்ப ஓட்டியதால் என் குடும்ப மாலை நேரத்தில் எவ்வளவு திருடப்பட்டுள்ளது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Week 2",
+      "timeline_ta": "வாரம் 2",
+      "phase_en": "Polishing Fear of Retaliation & People-Pleasing",
+      "phase_ta": "பதிலடி அச்சத்தையும் எல்லோரையும் திருப்திப்படுத்தும் போக்கையும் நீக்குதல்",
+      "title_en": "Replacing Silent People-Pleasing With Clean, Visible Documentation",
+      "title_ta": "மௌன அடிபணிதலுக்குப் பதில் தெளிவான ஆவணப்படுத்தலும் மரியாதையான எல்லைகளும்",
+      "opening_dialogue_en": "Let us examine a subtle rough edge today, dear friend. Many noble, hardworking professionals suffer in toxic offices because they assume quiet goodness will automatically be noticed—and say 'yes' to unfair dumping out of fear of conflict. Let us learn how dharma protects itself cleanly.",
+      "opening_dialogue_ta": "இன்று ஒரு நுட்பமான கரடுமுரடான முனையை ஆராய்வோம், நண்பனே. நேர்மையாக உழைக்கும் பலர் நச்சுப் பணியிடங்களில் துன்புறுவதற்குக் காரணம், அமைதியான நல்லெண்ணம் தானாகவே கவனிக்கப்படும் என நம்புவதும், மோதல் அச்சத்தால் நியாயமற்ற சுமைகளுக்கு 'சரி' சொல்வதும்தான். அறம் தன்னைத் தூய்மையாக எவ்வாறு பாதுகாக்கிறது என்பதைப் பார்ப்போம்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 509 (Careful Discernment in Trust)",
+        "source_ta": "திருக்குறள் 509 (தெரிந்து தெளிதல்)",
+        "verse_ta": "தேறற்க யாரையும் தேராது தேர்ந்தபின்\nதேறுக தேறும் பொருள்.",
+        "translit": "Therarka yaaraiyum theraadhu therndhapin\nTheruga therum porul.",
+        "meaning_en": "Do not place blind trust in anyone before testing their character through conduct; once tested wisely, entrust only what matches their proven reliability.",
+        "meaning_ta": "நடத்தையால் ஆராய்ந்து அறியாமல் யாரையும் கண்மூடித்தனமாக நம்பாதே; ஆராய்ந்து அறிந்த பின்னரும் அவர்களின் தகுதிக்கு ஏற்ற அளவிலேயே பொறுப்பையும் நம்பிக்கையையும் வை."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how good people accidentally feed office manipulators. You finish a demanding project quietly without writing a summary, and a smooth talker presents your slides in the leadership meeting. Or a colleague drops last-minute weekend work onto your desk verbally, and because you hate awkwardness, you smile tightly and absorb it—then burn with quiet resentment for three weeks. Kindness without clear boundaries is not spiritual humility; it is unguarded vulnerability that invites exploitation.",
+        "Thirukkural 509 teaches crisp worldly wisdom: trust is earned through observed conduct, not handed out blindly. Protecting your work does not require bragging or backstabbing. It requires calm, transparent habits: sending brief written recaps after verbal agreements, sharing clear weekly milestone summaries with stakeholders, and asking clarifying questions aloud when scope creeps unfairly ('Happy to take this on—which of our two current priorities should shift to next week?').",
+        "Look how clean your conscience remains under this approach. You never spread poison, never belittle anyone, and never beg for favor—yet your contributions stand in unmistakable daylight where credit-stealers cannot easily erase them. Honest professionalism is armor woven from truth itself."
+      ],
+      "counseling_paragraphs_ta": [
+        "நல்லவர்கள் எவ்வாறு அறியாமலேயே அலுவலகச் சூழ்ச்சியாளர்களுக்குத் தீனி போடுகிறார்கள் என்பதைக் கவனி. கடினமான பணியைச் சுருக்கக் குறிப்பு எழுதாமல் அமைதியாக முடித்து வைக்கிறாய்; சாமர்த்தியமாகப் பேசும் ஒருவர் தலைமைக் கூட்டத்தில் உன் உழைப்பைத் தனதாகக் காட்டுகிறார். அல்லது ஒருவர் வாய்மொழியாக வார இறுதிப் பணியை உன் தலையில் சுமத்தும்போது, சங்கடத்திற்கு அஞ்சி நீ புன்னகையோடு ஏற்றுக்கொண்டு மூன்று வாரம் உள்ளுக்குள் எரிகிறாய். தெளிவான எல்லைகள் இல்லாத மென்மை ஆன்மீகப் பணிவு அல்ல; அது சுரண்டலை அழைக்கும் பாதுகாப்பற்ற நிலை.",
+        "திருக்குறள் 509 தெளிவான உலகியல் ஞானத்தைக் கற்பிக்கிறது: நடத்தையை ஆராயாமல் யாரையும் கண்மூடித்தனமாக நம்பாதே. உன் உழைப்பைப் பாதுகாக்கப் பெருமையடிப்பதோ முதுகில் குத்துவதோ தேவையில்லை. அதற்குத் தேவை அமைதியான, வெளிப்படையான பழக்கங்கள்: வாய்மொழி முடிவுகளுக்குப் பின் சுருக்கமான எழுத்துப் பதிவை அனுப்புவது, வாராந்திரப் பணி முன்னேற்றத்தைத் தெளிவாகப் பகிர்வது, நியாயமற்ற கூடுதல் பணி வரும்போது அமைதியாக 'இதை மகிழ்ச்சியுடன் செய்கிறேன்—தற்போதைய இரு முக்கியப் பணிகளில் எதை அடுத்த வாரத்திற்கு மாற்றலாம்?' என்று கேட்பது.",
+        "இந்த அணுகுமுறையில் உன் மனசாட்சி எவ்வளவு தூய்மையாக இருக்கிறது பார். நீ யாரையும் தாழ்த்தவில்லை, நச்சுப் பேச்சு பேசவில்லை, முகஸ்துதி செய்யவில்லை—ஆனால் உன் பங்களிப்பு யாராலும் எளிதில் அழிக்க முடியாத பகல் வெளிச்சத்தில் நிற்கிறது. நேர்மையான தொழில்முறை ஒழுக்கமே வாய்மையால் நெய்யப்பட்ட கவசம்."
+      ],
+      "practice_protocol_en": [
+        "After every verbal work assignment or key meeting this week, send a polite 3-line written recap ('To confirm our alignment: I will deliver X by Thursday; Y moves to next week').",
+        "Share one brief, factual weekly progress note highlighting team milestones and your completed deliverables without boasting or complaining.",
+        "Rehearse and use one calm boundary phrase once this week when unfair last-minute work or scope creep appears."
+      ],
+      "practice_protocol_ta": [
+        "இந்த வாரம் ஒவ்வொரு வாய்மொழிப் பணி ஒப்படைப்பு அல்லது முக்கியக் கூட்டத்திற்குப் பிறகும் 3 வரி நாகரிகமான எழுத்துச் சுருக்கத்தை ('நம் முடிவை உறுதிப்படுத்த: X-ஐ வியாழனுக்குள் முடிக்கிறேன்; Y அடுத்த வாரம்') அனுப்பு.",
+        "பெருமையடிப்பும் புகாரும் இன்றி, வாராந்திர முக்கிய சாதனைகளையும் உன் முடித்த பணிகளையும் காட்டும் சுருக்கமான உண்மை அறிக்கை ஒன்றைப் பகிர்.",
+        "நியாயமற்ற கடைசி நேரப் பணி வரும்போது இந்த வாரம் ஒருமுறையாவது அமைதியான, நாகரிகமான எல்லை வாக்கியத்தைப் பயன்படுத்து."
+      ],
+      "grace_reset_en": "When fear of displeasing a loud boss tempts you to say an automatic 'yes' that violates your health or dignity, pause for 60 seconds: plant both feet flat on the floor, breathe slowly, and whisper inwardly, 'Lord, give me calm clarity over fearful compliance; truth needs no aggression.' Then say neutrally, 'Let me check my current commitments and get back to you within the hour.'",
+      "grace_reset_ta": "சத்தமிடும் மேலாளரைத் திருப்திப்படுத்தும் அச்சத்தால் உன் ஆரோக்கியத்தையும் கண்ணியத்தையும் மீறித் தானாக 'சரி' சொல்லத் தோன்றும்போது 60 விநாடிகள் நிறுத்து: இரு பாதங்களையும் தரையில் உறுதியாகப் பதித்து மெதுவாக மூச்சு விட்டு, 'இறைவா, அச்ச அடிபணிதலைவிட அமைதியான தெளிவைத் தா; உண்மைக்கு ஆவேசம் தேவையில்லை' என வேண்டு. பின்னர் 'என் தற்போதைய பணிப் பட்டியலைப் பார்த்து ஒரு மணி நேரத்தில் பதில் சொல்கிறேன்' என்று நடுநிலையாகக் கூறு.",
+      "reflection_prompts_en": [
+        "Where have I confused conflict-avoidance with spiritual humility in my workplace?",
+        "How did writing calm, factual recaps shift the power dynamic in my daily interactions?",
+        "Which boundary feels hardest for me to state aloud, and what fear sits behind it?"
+      ],
+      "reflection_prompts_ta": [
+        "பணியிடத்தில் மோதலைத் தவிர்க்கும் அச்சத்தை நான் எங்கே ஆன்மீகப் பணிவு என்று தவறாக எண்ணிக்கொண்டேன்?",
+        "அமைதியான, உண்மை சார்ந்த எழுத்துச் சுருக்கங்களை அனுப்பத் தொடங்கியது அன்றாட உறவுச் சமநிலையை எவ்வாறு மாற்றியது?",
+        "எந்த எல்லையை வாய்விட்டுச் சொல்வது எனக்கு மிகக் கடினமாக உள்ளது, அதன் பின்னால் உள்ள அச்சம் என்ன?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரம் 3–4",
+      "phase_en": "Enduring Provocation Without Lowering Your Standard",
+      "phase_ta": "சீண்டல்களைத் தரம் தாழாமல் தாங்குதல்",
+      "title_en": "Refusing the Bait: Staying Unstained When Others Play Dirty",
+      "title_ta": "தூண்டிலில் சிக்காமல் நிற்றல்: பிறர் சூழ்ச்சி செய்யும்போது கறையற்று இருத்தல்",
+      "opening_dialogue_en": "Weeks three and four are the true crucible, dear friend. When you stop gossiping and start setting clean boundaries, political players often test your nerves—dropping a sharp jab in a group call or trying to provoke an angry outburst they can point to. Hold your ground calmly; passing through this heat unstained is where real inner sovereignty is forged.",
+      "opening_dialogue_ta": "மூன்றாம் நான்காம் வாரங்களே உண்மையான புடமிடும் காலம், நண்பனே. நீ வதந்தியை நிறுத்தித் தெளிவான எல்லைகளை அமைக்கும்போது, அரசியல் ஆட்டக்காரர்கள் உன் பொறுமையைச் சோதிப்பார்கள்—கூட்டத்தில் கூர்மையான குத்தல் சொல் வீசி உன்னைக் கோபப்பட வைத்துக் குற்றம் காட்ட முயல்வார்கள். உன் நிலையில் அமைதியாக நில்; இந்த வெப்பத்தைக் கறையின்றித் தாண்டுவதில்தான் உண்மைத் தன்னாட்சி உருவாகிறது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 151 (Forbearance & Inner Steadiness)",
+        "source_ta": "திருக்குறள் 151 (பொறையுடைமை)",
+        "verse_ta": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை\nஇகழ்வார்ப் பொறுத்தல் தலை.",
+        "translit": "Agazhvaarai thaangum nilampola thammai\nIgazhvaarp poruththal thalai.",
+        "meaning_en": "Just as the steady earth quietly bears even those who dig into it without trembling, bearing petty provocations without losing your dignity is the highest strength.",
+        "meaning_ta": "தன்னைத் தோண்டுபவரையும் கலங்காமல் தாங்கும் பூமியைப் போல, சிறுமைப்படுத்திச் சீண்டுபவர்களிடம் தரம் தாழாமல் பொறுமை காப்பதே உயர்ந்த வலிமை."
+      },
+      "counseling_paragraphs_en": [
+        "Every toxic workplace relies on emotional contagion: if a scheming peer can make you lose your temper in a public meeting, fire off a bitter late-night message, or retaliate with petty sabotage, they immediately drag you down to their level and erase the moral contrast between you. Watch for the sneaky shortcut of justified bitterness—whispering to yourself, 'Everyone here cheats, so why should I be the only fool who stays honest?' That single thought is how a toxic office slowly clones itself inside a good person's heart.",
+        "Look at the majestic strength in Thirukkural 151: the earth is not weak because it stays calm while someone digs at its surface; it simply knows how vast and unshakable its own foundation is. When someone interrupts you sharply or takes credit unfairly, you do not melt into silence, nor do you explode in fury. You breathe, keep your voice low and even, and redirect calmly back to data and solutions ('Thank you for highlighting that section—as documented in the Tuesday analysis I shared, the next technical step is...').",
+        "Notice the quiet respect that gathers around the one person in a turbulent room who never shouts, never grovels, and never spreads poison. Even if toxic managers never change, honest peers, quiet leaders above, and your own nervous system witness an unmistakable standard of character that outlives any single job title."
+      ],
+      "counseling_paragraphs_ta": [
+        "ஒவ்வொரு நச்சுப் பணியிடமும் உணர்ச்சித் தொற்றை நம்பியே இயங்குகிறது: ஒரு சூழ்ச்சியாளர் பொதுக் கூட்டத்தில் உன்னைக் கோபப்பட வைத்தாலோ, கசப்பான மின்னஞ்சல் எழுத வைத்தாலோ, பதிலுக்குச் சிறுமை செய்ய வைத்தாலோ, உன்னையும் தன் தரத்திற்குக் கீழே இழுத்து உன் அற மேன்மையை அழித்துவிடுவார். 'இங்கே எல்லோரும் ஏமாற்றுகிறார்கள், நான் மட்டும் ஏன் நேர்மையாக இருக்க வேண்டும்?' என்ற கசப்பான குறுக்குவழி எண்ணத்தைக் கவனி. அந்த ஒரு எண்ணம் வழியாகத்தான் நச்சு அலுவலகம் நல்ல மனிதர்களின் உள்ளத்திற்குள்ளும் தன்னைப் பிரதி எடுத்துக்கொள்கிறது.",
+        "திருக்குறள் 151 காட்டும் கம்பீரமான வலிமையைப் பார்: தன்னைத் தோண்டும்போது பூமி கலங்காததற்குக் காரணம் அதன் பலவீனம் அல்ல—தன் அடித்தளம் எவ்வளவு விசாலமானது என்பதை அது அறிந்திருப்பதுதான். யாராவது உன்னைக் கூர்மையாகக் குறுக்கிட்டாலோ உன் உழைப்பைத் தனதாகக் காட்டினாலோ, மௌனமாகச் சுருங்கவும் வேண்டாம், கோபத்தில் வெடிக்கவும் வேண்டாம். மூச்சைச் சீராக்கி, அமைதியான குரலில் தரவுகளுக்குத் திருப்பு ('அதைக் குறிப்பிட்டதற்கு நன்றி—செவ்வாய் அறிக்கையில் நான் பகிர்ந்த தரவுகளின்படி அடுத்த கட்டம்...').",
+        "கொந்தளிப்பான அறையில் ஒருபோதும் கூச்சலிடாத, கெஞ்சாத, நஞ்சு பரப்பாத அந்த ஒரே மனிதரைச் சுற்றி எத்தகைய மௌன மரியாதை கூடுகிறது என்பதைக் கவனி. நச்சு மேலாளர்கள் மாறாவிட்டாலும், நேர்மையான சக ஊழியர்களும் மேலதிகாரிகளும் உன் சொந்த மனசாட்சியும் எந்தப் பதவியையும் விட நீடித்து நிற்கும் உன் நற்பண்பை நேரில் காண்பார்கள்."
+      ],
+      "practice_protocol_en": [
+        "Apply the '3-Second Low-Voice Rule' during every tense meeting in Weeks 3–4: pause three silent seconds after a sharp jab, drop your tone slightly slower, and answer strictly on facts.",
+        "Resist every retaliatory shortcut for 14 full days—zero sarcastic replies, zero subtle withholding of help needed for the mission, and zero venting in company chat tools.",
+        "Practice one nightly 3-minute 'Mud Rinse' reflection: write down any insult absorbed today, separate what was yours to learn from what belonged purely to the other person's restlessness, and release the rest."
+      ],
+      "practice_protocol_ta": [
+        "மூன்றாம் நான்காம் வாரங்களின் ஒவ்வொரு இறுக்கமான கூட்டத்திலும் '3-விநாடி அமைதிக் குரல் விதி' கடைப்பிடி: குத்தல் சொல் வந்ததும் மூன்று விநாடிகள் மௌனமாக நிறுத்தி, குரலைச் சற்று மெதுவாக்கித் தரவுகளில் மட்டும் பதில் சொல்.",
+        "பதினான்கு நாட்களுக்குப் பழிவாங்கும் குறுக்குவழிகள் அனைத்தையும் முற்றிலும் தவிர்த்து—கிண்டல் பதில்கள், வேலையைத் தாமதப்படுத்துதல், அலுவலக அரட்டையில் புகார் செய்தல் ஆகியவற்றை நிறுத்து.",
+        "இரவில் 3 நிமிட 'சேறு கழுவல்' சிந்தனை செய்: அன்று எதிர்கொண்ட சீண்டலில் நீ கற்க வேண்டியது எது, மற்றவரின் அமைதியின்மை எது எனப் பிரித்து மற்றதை அன்றே விட்டுவிடு."
+      ],
+      "grace_reset_en": "When a colleague provokes you in front of others and anger floods your chest, pause for 60 seconds: feel the solid floor beneath your shoes like the earth in Thirukkural 151, breathe out slowly, and whisper inwardly, 'Lord, do not let their restlessness pull me down to their level; guard my tongue and dignity.' Then respond with one brief, crystal-clear sentence.",
+      "grace_reset_ta": "பலர் முன்னால் ஒரு சக ஊழியர் உன்னைச் சீண்டி நெஞ்சில் கோபம் பொங்கும்போது 60 விநாடிகள் நிறுத்து: திருக்குறள் 151 கூறும் பூமியைப் போலக் காலடியில் உள்ள உறுதியான தரையை உணர்ந்து மெதுவாக மூச்சு விட்டு, 'இறைவா, அவர்களின் அமைதியின்மை என்னைத் தரம் தாழ்த்தாமல் காத்திடு; என் நாவையும் கண்ணியத்தையும் காப்பாய்' என வேண்டு. பின்னர் சுருக்கமான, தெளிவான ஒரு வாக்கியத்தில் பதிலளி.",
+      "reflection_prompts_en": [
+        "What moment this fortnight tested my patience hardest, and how did staying calm change the room?",
+        "Where did the shortcut of cynical retaliation whisper to me, and how did I refuse it?",
+        "What does staying unstained prove to my own conscience even if a difficult coworker never apologizes?"
+      ],
+      "reflection_prompts_ta": [
+        "இந்த இரு வாரங்களில் என் பொறுமையை மிகக் கடுமையாகச் சோதித்த தருணம் எது, அமைதியாக நின்றதால் அறையில் என்ன மாறியது?",
+        "பழிவாங்கும் கசப்பான குறுக்குவழி எங்கே என்னை அழைத்தது, அதை நான் எவ்வாறு மறுத்தேன்?",
+        "கடினமான சக ஊழியர் மன்னிப்பு கேட்காவிட்டாலும், கறையற்று நிற்பது என் மனசாட்சிக்கு எதை நிரூபிக்கிறது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Week 5",
+      "timeline_ta": "வாரம் 5",
+      "phase_en": "Reclaiming Sovereign Refuge Beyond the Payroll",
+      "phase_ta": "ஊதியப் பட்டியலைக் கடந்த உயர்ந்த அடைக்கலத்தை உணர்தல்",
+      "title_en": "No Toxic Manager Is Your Sustainer: Resting in the Almighty and Wise Counsel",
+      "title_ta": "எந்த நச்சு மேலாளரும் உன் வாழ்வாதார எஜமானர் அல்ல: இறைவனிலும் நல்ல ஆலோசனையிலும் நிலைத்தல்",
+      "opening_dialogue_en": "Sit close today, dear friend. Beneath almost every panic in a toxic office hides one silent terror: 'If this boss turns against me, my family's livelihood collapses.' This week we break that illusion cleanly by remembering who truly sustains every breath and every paycheck.",
+      "opening_dialogue_ta": "இன்று அருகில் வந்து அமர், நண்பனே. நச்சு அலுவலகத்தில் ஏற்படும் ஒவ்வொரு பதற்றத்தின் அடியிலும் ஒரே ஒரு மௌன அச்சம் ஒளிந்திருக்கிறது: 'இந்த மேலாளர் எனக்கு எதிராகத் திரும்பினால் என் குடும்ப வாழ்வாதாரம் நொறுங்கிவிடுமே.' ஒவ்வொரு மூச்சையும் ஒவ்வொரு வாழ்வாதாரத்தையும் உண்மையில் தாங்குபவர் யார் என்பதை நினைவுகூர்ந்து அந்த மாயையை இன்று உடைப்போம்.",
+      "sacred_anchor": {
+        "source_en": "Mahabharata (Dharma Maxim)",
+        "source_ta": "மகாபாரதம் (தர்ம வாக்கியம்)",
+        "verse_ta": "தர்மோ ரக்ஷதி ரக்ஷித:.",
+        "translit": "Dharmo rakshati rakshitah.",
+        "meaning_en": "Dharma protects the one who protects dharma—when you refuse to betray truth out of fear, unseen grace opens doors no human schemer can shut.",
+        "meaning_ta": "அறத்தைக் காப்பவனை அறமே காக்கும்—அச்சத்திற்காக வாய்மையைக் கைவிடாமல் நிற்கும்போது, எந்த மனித சூழ்ச்சியும் மூட முடியாத வாசல்களை இறையருள் திறந்துவிடும்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how fear makes a single manager or company loom as large as destiny itself. When you forget the Almighty and feel isolated inside a hostile department, every cold glance from a boss feels like a threat to your survival. That terror pushes good people into silence, sleeplessness, or moral compromise—giving an ordinary, flawed human being godlike power over their peace of mind.",
+        "Step back and remember the eternal truth proclaimed in the Mahabharata: Dharmo rakshati rakshitah—dharma itself guards the soul that guards dharma. Your company is merely one temporary channel through which the Supreme currently sends your livelihood; it is NOT the Source of your livelihood. When one flawed channel clogs or turns poisonous, the Source of all provision does not run dry. Remembering this truth does not make you careless about bills—it strips away the paralyzing terror that keeps you trapped.",
+        "This week, also break the isolation that toxic workplaces thrive on. Speak openly with an outside mentor, senior friend, trusted industry peer, or spiritual counselor who has no stake in your office politics. One calm hour with an honest outside mirror clears months of workplace gaslighting and helps you hear your own dignity clearly again."
+      ],
+      "counseling_paragraphs_ta": [
+        "அச்சம் எவ்வாறு ஒரு தனி மேலாளரையோ நிறுவனத்தையோ விதியளவிற்குப் பெரிதாகக் காட்டுகிறது என்பதைக் கவனி. இறைவனை மறந்து பகைமையான துறைக்குள் தனிமையில் சிக்கிக்கொள்ளும்போது, மேலாளரின் ஒவ்வொரு குளிர்ந்த பார்வையும் உன் உயிர்வாழ்விற்கே அச்சுறுத்தலாகத் தோன்றும். அந்தப் பயம் நல்லவர்களைத் தூக்கமின்மையிலும் அற சமரசத்திலும் தள்ளி, ஒரு சாதாரண குறைபாடுள்ள மனிதருக்கு உன் மன அமைதியின் மேல் அளவற்ற அதிகாரத்தைக் கொடுத்துவிடும்.",
+        "ஒரு அடி பின்வாங்கி மகாபாரதத்தின் அழியா உண்மையை நினைவுகூர்: 'தர்மோ ரக்ஷதி ரக்ஷித:'—அறத்தைக் காப்பவனை அறமே காக்கும். உன் தற்போதைய நிறுவனம் என்பது பரம்பொருள் உன் வாழ்வாதாரத்தை அனுப்பும் ஒரு தற்காலிகக் கால்வாய் மட்டுமே; அதுவே வாழ்வாதாரத்தின் மூலம் அல்ல. ஒரு கால்வாய் அடைபட்டாலோ நச்சானாலோ, எல்லா வளங்களுக்கும் மூலமான இறைவன் ஒருபோதும் வற்றுவதில்லை. இந்த உண்மை உன்னைப் பொறுப்பற்றவனாக்காது—உன்னைச் சிறைப்பிடித்து வைத்திருக்கும் முடக்கும் அச்சத்தை மட்டுமே அறுத்தெறியும்.",
+        "இந்த வாரம் நச்சு அலுவலகம் உருவாக்கும் தனிமையையும் உடைத்திடு. உன் அலுவலக அரசியலில் சம்பந்தமில்லாத வெளிப்புற வழிகாட்டி, மூத்த நண்பர் அல்லது ஆன்மீக ஆலோசகருடன் வெளிப்படையாகப் பேசு. நேர்மையான வெளிப்புறக் கண்ணாடியோடு பேசும் ஒரு அமைதியான மணிநேரம் பல மாதக் குழப்பங்களைத் துடைத்து உன் சுயகண்ணியத்தை மீண்டும் தெளிவாகக் காட்டும்."
+      ],
+      "practice_protocol_en": [
+        "Begin every workday morning with 2 minutes of silent prayer before opening email: 'Lord, You are my true Sustainer; I offer honest work today and fear no unfair hand.'",
+        "Schedule one candid 30-minute conversation this week with a trustworthy mentor or respected peer outside your current company to reality-check your environment.",
+        "Review your personal financial runway calmly on paper (savings, essential monthly costs) so reality replaces vague survival terror."
+      ],
+      "practice_protocol_ta": [
+        "தினமும் அலுவலக மின்னஞ்சலைத் திறக்கும் முன் 2 நிமிடம் அமைதியாக இறைவனை நினை: 'இறைவா, நீயே என் உண்மை வாழ்வாதாரம்; இன்று நேர்மையான உழைப்பை வழங்குகிறேன், அநீதியான எதற்கும் அஞ்ச மாட்டேன்.'",
+        "உன் தற்போதைய நிறுவனத்திற்கு வெளியே உள்ள நம்பிக்கைக்குரிய வழிகாட்டி அல்லது மூத்த நண்பருடன் இந்த வாரம் 30 நிமிடம் வெளிப்படையாகப் பேசி உன் சூழலைத் தெளிவுபடுத்திக்கொள்.",
+        "தெளிவற்ற வாழ்வாதார அச்சத்தை நீக்க, உன் சேமிப்பு மற்றும் அத்தியாவசிய மாதாந்திரச் செலவுகளைத் தாளில் அமைதியாகக் கணக்கிட்டுப் பார்."
+      ],
+      "grace_reset_en": "When a sudden rumor of layoffs, unfair performance ratings, or political targeting makes your stomach drop, pause for 60 seconds: sit straight, place your palm over your heart, and pray, 'Lord, You feed every bird on earth; no flawed boss can close the road You hold open for me.' Then breathe deeply until your pulse settles.",
+      "grace_reset_ta": "திடீர் பணிநீக்க வதந்தியோ நியாயமற்ற மதிப்பீடோ அரசியல் குறிவைப்போ வயிற்றைக் கலக்கும்போது 60 விநாடிகள் நிறுத்து: நிமிர்ந்து அமர்ந்து நெஞ்சில் கை வைத்து, 'இறைவா, உலகின் எல்லாப் பறவைகளுக்கும் உணவளிக்கும் நீ என் வழியைக் காப்பாய்; எந்த மனிதரும் நீ திறக்கும் பாதையை மூட முடியாது' என வேண்டு. நாடித்துடிப்பு தணியும் வரை ஆழ்ந்து மூச்சு விடு.",
+      "reflection_prompts_en": [
+        "Have I unconsciously treated my current employer as my sole source of safety instead of the Almighty?",
+        "What clarity arrived when I spoke honestly with a trusted mentor outside my office bubble?",
+        "Knowing my real financial runway, how much freer do I feel to stand cleanly on principle?"
+      ],
+      "reflection_prompts_ta": [
+        "இறைவனுக்குப் பதிலாக என் தற்போதைய நிறுவனமே என் ஒரே பாதுகாப்பு என்று நான் அறியாமல் நம்பிக்கொண்டிருந்தேனா?",
+        "அலுவலகக் கூண்டிற்கு வெளியே உள்ள நேர்மையான வழிகாட்டியிடம் பேசியபோது எனக்குக் கிடைத்த தெளிவு என்ன?",
+        "என் உண்மையான நிதி இருப்பை அறிந்த பிறகு, கொள்கையில் உறுதியாக நிற்பதில் எவ்வளவு சுதந்திரம் உணர்கிறேன்?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Weeks 6–7",
+      "timeline_ta": "வாரம் 6–7",
+      "phase_en": "Strategic Action: Transform, Transfer, or Exit With Dignity",
+      "phase_ta": "தந்திர நடவடிக்கை: சீரமைப்பு, இடமாற்றம் அல்லது கண்ணியமான வெளியேற்றம்",
+      "title_en": "Choosing Your Next Highway Lane Like a Wise Strategist",
+      "title_ta": "அறிவுள்ள தந்திரியாய் உன் அடுத்த நெடுஞ்சாலைத் தடத்தைத் தேர்ந்தெடுத்தல்",
+      "opening_dialogue_en": "Now that panic has left the driver's seat, dear traveler, you can make a clear-eyed adult decision. Staying in toxicity forever out of passivity is NOT a virtue, and storming out in rage is NOT strategy. In weeks six and seven, we weigh your true options calmly and act with quiet excellence.",
+      "opening_dialogue_ta": "இப்போது பதற்றம் ஓட்டுநர் இருக்கையை விட்டு அகன்றுவிட்டது, பயணியே; தெளிவான முதிர்ந்த முடிவை எடுக்கும் நேரம் இது. செயலற்ற நிலையில் என்றென்றும் நச்சில் மூழ்கிக் கிடப்பது நற்பண்பு அல்ல; கோபத்தில் கதவை அறைந்து வெளியேறுவதும் தந்திரம் அல்ல. ஆறாம் ஏழாம் வாரங்களில் உன் உண்மை வாய்ப்புகளை அமைதியாக எடைபோட்டு கண்ணியத்தோடு செயல்படுவோம்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 471 (Measuring Strength & Timing)",
+        "source_ta": "திருக்குறள் 471 (வலியறிதல்)",
+        "verse_ta": "வினைவலியும் தன்வலியும் மாற்றான் வலியும்\nதுணைவலியும் தூக்கிச் செயல்.",
+        "translit": "Vinaivaliyum thanvaliyum maatraan valiyum\nThunaivaliyum thookkich seyal.",
+        "meaning_en": "Before making a major move, weigh the demands of the task, your own capacity, the obstacles ahead, and the allies supporting you—then act with calm precision.",
+        "meaning_ta": "பெரிய முடிவை எடுக்கும் முன் செயலின் வலிமை, தன் வலிமை, எதிர்ப்பின் வலிமை, துணைவர்களின் வலிமை ஆகிய நான்கையும் சீர்தூக்கிப் பார்த்துத் தெளிவாகச் செயல்படு."
+      },
+      "counseling_paragraphs_en": [
+        "Every person facing an unhealthy workplace stands before three dignified paths: (1) Stay and reshape your boundary if toxicity is localized and leadership listens to calm data; (2) Seek an internal transfer to a healthier manager or team; or (3) Prepare a calm, methodical exit to a workplace that honors craft and integrity. None of these three is failure—the only failure is staying stuck in helpless complaining month after month while letting bitterness age your heart.",
+        "Apply Thirukkural 471 like a seasoned Chanakya strategist. Evaluate honestly whether the toxicity comes from one transient friction or from the core values of the leadership at the top. If top leadership itself rewards dishonesty and cruelty, do not waste years trying to reform an institution that refuses reform—quietly polish your skills, update your portfolio, reconnect with honorable peers across your field, and build a clean bridge to your next chapter while continuing to deliver honest work right up to your final day.",
+        "Watch how much lighter your Mondays feel the instant you shift from feeling trapped to taking calm, constructive steps each week. Even while you remain in the same desk, your posture changes—because you are no longer waiting for a toxic system to rescue you; you are steering your own highway purposefully."
+      ],
+      "counseling_paragraphs_ta": [
+        "நச்சுப் பணியிடத்தை எதிர்கொள்ளும் ஒவ்வொருவருக்கும் முன் மூன்று கண்ணியமான பாதைகள் உள்ளன: (1) சிக்கல் சிறிய அளவில் இருந்து தலைமை தரவுகளைக் கேட்கும் நிலையில் இருந்தால் உறுதியான எல்லைகளுடன் அங்கேயே சீரமைப்பது; (2) அதே நிறுவனத்தின் ஆரோக்கியமான வேறு குழுவிற்கு மாறுவது; (3) திறமையையும் நேர்மையையும் மதிக்கும் புதிய பணியிடத்திற்கு அமைதியாகவும் திட்டமிட்டும் வெளியேறுவது. இம்மூன்றில் எதுவும் தோல்வி அல்ல—கசப்பில் மூழ்கி மாதக்கணக்கில் புலம்பிக்கொண்டே நகராமல் நிற்பது மட்டுமே தோல்வி.",
+        "திருக்குறள் 471-ஐச் சாணக்கியத் தெளிவோடு பயன்படுத்து. அந்த நச்சு ஒரு தற்காலிக உராய்வால் வந்ததா அல்லது உச்சத் தலைமையின் அடிப்படை இயல்பாகவே உள்ளதா என்பதை நேர்மையாக ஆராய். உச்சத் தலைமையே நேர்மையின்மையையும் கொடூரத்தையும் ஊக்குவித்தால், திருந்த விரும்பாத அமைப்பை மாற்ற ஆண்டுகளை வீணடிக்காதே—உன் இறுதி நாள் வரை நேர்மையாகப் பணியாற்றிக்கொண்டே அமைதியாகத் திறமைகளை மெருகேற்றி, நேர்மையான தொழில் நண்பர்களைத் தொடர்புகொண்டு அடுத்த அத்தியாயத்திற்குத் தூய்மையான பாலம் கட்டு.",
+        "சிறைப்பட்ட உணர்விலிருந்து விலகி ஒவ்வொரு வாரமும் அமைதியான ஆக்கப்பூர்வ அடிகளை எடுத்து வைக்கத் தொடங்கிய உடனேயே உன் திங்கட்கிழமைகள் எவ்வளவு லேசாகின்றன பார். அதே மேசையில் அமர்ந்திருந்தாலும் உன் நிமிர்வு மாறும்—ஏனெனில் நச்சு அமைப்பு உன்னைக் காப்பாற்றும் எனக் காத்திருக்காமல் நீயே உன் நெடுஞ்சாலையை நோக்கத்தோடு ஓட்டுகிறாய்."
+      ],
+      "practice_protocol_en": [
+        "Conduct a calm 20-minute 'Four-Strength Audit' (Thirukkural 471) on paper and choose your primary 90-day lane: Boundary Reset, Internal Move, or Dignified Exit.",
+        "Invest 3 quiet hours per week outside office hours sharpening your core craft, updating your real impact portfolio, and having 2 warm informational conversations with honorable peers.",
+        "Continue delivering crisp, unassailable work on your current responsibilities so your professional reputation remains spotless no matter which lane you walk."
+      ],
+      "practice_protocol_ta": [
+        "திருக்குறள் 471-இன் படி 20 நிமிட 'நால்வகை வலிமை ஆய்வு' செய்து, உன் 90-நாள் முதன்மைத் தடத்தைத் தேர்ந்தெடு: எல்லை சீரமைப்பு, உள் இடமாற்றம், அல்லது கண்ணியமான வெளியேற்றம்.",
+        "அலுவலக நேரத்திற்கு வெளியே வாரத்திற்கு 3 அமைதியான மணிநேரங்களை உன் முதன்மைத் திறமையை மேம்படுத்தவும், உன் சாதனை ஆவணத்தைப் புதுப்பிக்கவும், நேர்மையான இரு தொழில் நண்பர்களுடன் பேசவும் செலவிடு.",
+        "எந்தத் தடத்தைத் தேர்ந்தெடுத்தாலும் உன் தொழில் நற்பெயர் கறையின்றி நிற்கும்படி, தற்போதைய பணிகளைத் தெளிவாகவும் நேர்மையாகவும் தொடர்ந்து நிறைவேற்று."
+      ],
+      "grace_reset_en": "If impatience whispers 'Quit in anger tomorrow morning without a plan,' pause for 60 seconds: sit back, breathe deeply, and whisper, 'Lord, let wisdom—not wounded ego—choose my timing; guide my steps to clean ground.' Then take one small, concrete strategic step instead of an impulsive leap.",
+      "grace_reset_ta": "'திட்டமே இல்லாமல் நாளை காலையிலேயே கோபத்தில் வேலையை விட்டுவிடு' என்று அவசரம் கிசுகிசுக்கும்போது 60 விநாடிகள் நிறுத்து: நிதானமாக மூச்சு விட்டு, 'இறைவா, காயப்பட்ட அகங்காரம் அல்ல, ஞானமே என் நேரத்தைத் தீர்மானிக்கட்டும்; தூய்மையான நிலத்திற்கு என் காலடிகளை நடத்து' என வேண்டு. அவசரப் பாய்ச்சலுக்குப் பதில் ஒரு சிறிய, உறுதியான திட்டமிட்ட அடியை எடுத்து வை.",
+      "reflection_prompts_en": [
+        "Based on observable leadership conduct, which of the three strategic lanes honors my integrity and family best?",
+        "What concrete action this fortnight gave me back a genuine sense of agency?",
+        "How can I exit or stay without leaving behind a single trace of bitterness or unethical conduct?"
+      ],
+      "reflection_prompts_ta": [
+        "நேரடியாகக் கண்ட தலைமையின் நடத்தையின் அடிப்படையில், மூன்று தடங்களில் எது என் நேர்மையையும் குடும்பத்தையும் சிறப்பாகக் காக்கும்?",
+        "இந்த இரு வாரங்களில் எந்த உறுதியான செயல் எனக்கு உண்மையான சுய ஆற்றல் உணர்வைத் திருப்பித் தந்தது?",
+        "கசப்போ அறமீறலோ சிறிதும் இன்றி இங்கேயே தொடர்வது அல்லது வெளியேறுவது எப்படி?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Week 8",
+      "timeline_ta": "வாரம் 8",
+      "phase_en": "Walking Out Unstained & Earning the Shield",
+      "phase_ta": "கறையற்று நிற்றலும் பதக்கப் பெறுதலும்",
+      "title_en": "Integrity Intact, Peace Unbroken: Earning the Unstained Integrity Shield",
+      "title_ta": "நேர்மை சிதையாமல், அமைதி உடையாமல்: கறையற்ற நேர்மைக் கவசப் பதக்கம்",
+      "opening_dialogue_en": "Stand tall and look at the mirror today, dear friend. Eight weeks ago, a toxic workplace threatened to pull your nervous system into fear or your character into cynicism. Today, your facts are clear, your tongue is clean, your boundaries are steady, and your soul still belongs wholly to dharma.",
+      "opening_dialogue_ta": "இன்று நிமிர்ந்து நின்று கண்ணாடியைப் பார், நண்பனே. எட்டு வாரங்களுக்கு முன் ஒரு நச்சுப் பணியிடம் உன் மனதை அச்சத்திற்கோ உன் பண்பைக் கசப்பிற்கோ இழுக்க முயன்றது. இன்று உன் தரவுகள் தெளிவாக உள்ளன, உன் நா தூய்மையாக உள்ளது, உன் எல்லைகள் உறுதியாக உள்ளன, உன் ஆன்மா முழுமையாக அறத்திற்கே உரியதாக நிற்கிறது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 34 (Purity of Heart as Dharma)",
+        "source_ta": "திருக்குறள் 34 (அறன் வலியுறுத்தல்)",
+        "verse_ta": "மனத்துக்கண் மாசிலன் ஆதல் அனைத்தறன்\nஆகுல நீர பிற.",
+        "translit": "Manaththukkan maasilan aadhal anaiththaran\nAagula neera pira.",
+        "meaning_en": "Keeping the mind and conscience unstained by malice, deceit, or bitterness is the whole essence of dharma; all outward pomp and political noise are mere empty clamor.",
+        "meaning_ta": "பகைமை, சூழ்ச்சி, கசப்பு இவற்றால் உள்ளம் கறைபடாமல் தூய்மையாக இருப்பதே முழுமையான அறம்; மற்ற வெளிப்புற ஆடம்பரமும் அரசியல் ஆரவாரமும் வெறும் சத்தம் மட்டுமே."
+      },
+      "counseling_paragraphs_en": [
+        "In this final week, examine your real-world proof honestly. Notice how you now sleep deeply on Sunday nights, leave office drama at the threshold of your home, document clearly without paranoia, and speak cleanly even when provoked. You discovered the rare secret of the lotus: it grows directly in muddy water without letting a single drop of mud cling to its petals.",
+        "Thirukkural 34 crowns this entire two-month discipline: keeping an unstained heart is the whole of dharma. Job titles rise and fall, managers rotate, and corporate org charts dissolve within a few short years—yet the character you forged under pressure travels with you across every future role and straight into your family's respect. No political schemer can ever steal the calm authority of a professional whose conscience is completely clean.",
+        "Before claiming the Unstained Integrity Shield, offer gratitude to the Almighty for keeping this examination within your strength, thank the mentor or loved ones who held a calm lantern beside you, and vow to become the kind of fair, protective leader for others that you once wished you had beside you."
+      ],
+      "counseling_paragraphs_ta": [
+        "இந்த இறுதி வாரத்தில் உன் வாழ்வின் உண்மைச் சான்றுகளை நேர்மையாகப் பார். இப்போது நீ ஞாயிறு இரவுகளில் ஆழமாகத் தூங்குவதையும், அலுவலக நாடகங்களை வீட்டு வாசலிலேயே விட்டுவிடுவதையும், பதற்றமின்றித் தெளிவாக ஆவணப்படுத்துவதையும், சீண்டப்பட்டாலும் தூய்மையாகப் பேசுவதையும் கவனி. சேற்றிலேயே வளர்ந்து ஒரு துளி சேறும் இதழ்களில் ஒட்டாமல் மலரும் தாமரையின் அரிய ரகசியத்தை நீ உணர்ந்துவிட்டாய்.",
+        "திருக்குறள் 34 இந்த இருமாதப் பயிற்சிக்கு மணிமகுடம் சூட்டுகிறது: மனத்துக்கண் மாசிலன் ஆதலே முழு அறம். பதவிகள் உயரும் விழும், மேலாளர்கள் மாறுவர், நிறுவன அமைப்புகள் சில ஆண்டுகளில் கலைந்துவிடும்—ஆனால் நெருக்கடியில் நீ செதுக்கிய நற்பண்பு உன் எதிர்காலப் பயணங்கள் அனைத்திலும் குடும்ப மரியாதையிலும் உன்னோடு நிலைத்து நிற்கும். தூய மனசாட்சி கொண்ட பணியாளரின் அமைதியான அதிகாரத்தை எந்த அரசியல் சூழ்ச்சியும் திருட முடியாது.",
+        "கறையற்ற நேர்மைக் கவசப் பதக்கத்தைப் பெறுவதற்கு முன், இச்சோதனை நீ தாங்கும் அளவிற்குள் இருந்ததற்காக இறைவனுக்கு நன்றி கூறி, அருகில் விளக்குப் பிடித்த வழிகாட்டி மற்றும் குடும்பத்தாருக்கு நன்றி செலுத்தி, பிறருக்கு நீ விரும்பிய அதே நேர்மையான, பாதுகாப்பான தலைவராக வாழ்வாய் என உறுதி பூணு."
+      ],
+      "practice_protocol_en": [
+        "Complete the 7-Day Unstained Professional Exam: zero hallway gossip, calm written recaps, steady low-voice responses under stress, and clean work-home threshold shutdown.",
+        "Write your 5-line 'Workplace Integrity Code' naming the exact standards you will never compromise for any salary, title, or approval.",
+        "Review your Week 1 Fact Ledger beside your Week 8 clarity with your mentor or spouse before claiming the Unstained Integrity Shield."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாள் 'கறையற்ற தொழில்முறைத் தேர்வை' நிறைவு செய்: வதந்தி முற்றிலும் இல்லை, அமைதியான எழுத்துச் சுருக்கங்கள், அழுத்தத்தில் நிதானமான குரல், தெளிவான அலுவலக-வீடு எல்லை.",
+        "எந்த ஊதியம், பதவி அல்லது ஒப்புதலுக்காகவும் ஒருபோதும் விட்டுக்கொடுக்காத உன் 5-வரி 'பணியிட நேர்மை நெறிமுறை'யை எழுது.",
+        "கறையற்ற நேர்மைக் கவசப் பதக்கத்தைப் பெறுவதற்கு முன், முதல் வார உண்மைக் குறிப்பேட்டையும் எட்டாம் வாரத் தெளிவையும் வழிகாட்டி அல்லது துணையுடன் பகிர்ந்து ஆய்வு செய்."
+      ],
+      "grace_reset_en": "In any future career season when office politics turns sharp again, pause for 60 seconds: breathe slowly, touch your heart, and whisper, 'My mind stays unstained; dharma guards me, and I will act from clarity, never fear.' Then take one clean factual step.",
+      "grace_reset_ta": "எதிர்காலத்தில் எந்தப் பணிச் சூழலிலும் அரசியல் கூர்மையானால், 60 விநாடிகள் நிறுத்து: மெதுவாக மூச்சு விட்டு நெஞ்சைத் தொட்டு, 'என் உள்ளம் கறையற்றது; அறம் என்னைக் காக்கும்; அச்சத்தால் அல்ல தெளிவால் செயல்படுவேன்' எனச் சொல். பின்னர் ஒரு தூய்மையான உண்மை அடியை எடுத்து வை.",
+      "reflection_prompts_en": [
+        "What concrete evidence from Weeks 1 to 8 proves I protected both my dignity and my conscience without stooping to politics?",
+        "How has leaving workplace stress at the front door healed my evening peace and family warmth?",
+        "What kind of honorable, fear-free workplace culture will I build wherever I lead next?"
+      ],
+      "reflection_prompts_ta": [
+        "அரசியலில் இறங்காமல் என் கண்ணியத்தையும் மனசாட்சியையும் காத்தேன் என்பதற்கு முதல் வாரம் முதல் எட்டாம் வாரம் வரையிலான உறுதியான சான்று என்ன?",
+        "அலுவலக அழுத்தத்தை வாசலிலேயே விட்டுவிடுவது என் மாலை அமைதியையும் குடும்ப வெப்பத்தையும் எவ்வாறு ஆற்றியது?",
+        "இனி நான் வழிநடத்தும் இடங்களில் எத்தகைய நேர்மையான, அச்சமற்ற பணியிடப் பண்பாட்டை உருவாக்குவேன்?"
+      ]
+    }
+  ],
+  "recovery_image": "scene_courage_standing_tall.jpg",
+  "gender": "male",
+  "speaker": "apollo",
+  "voice_label_en": "Deep Male · Apollo",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "scene_empty_desk_overwhelm.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "scene_quiet_office_release.jpg",
+    "scene_courage_standing_tall.jpg"
+  ]
+}

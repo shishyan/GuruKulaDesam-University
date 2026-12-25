@@ -1,0 +1,342 @@
+{
+  "id": "scattered-attention-restless-mind",
+  "num": 45,
+  "duration_months": 2,
+  "duration_label_en": "2-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "2-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "Gathering the Scattered Flame: Healing Restless Attention (Ekagrata)",
+  "book_title_ta": "சிதறிய சுடரை ஒருமுகப்படுத்தல்: அமைதியற்ற மனதை அமைதிப்படுத்தும் வழிகாட்டி",
+  "subtitle_en": "A steady two-month Vedic training in Pratyahara and Dharana to calm chronic mental restlessness and rebuild deep focus.",
+  "subtitle_ta": "பிரத்யாஹாரம் மற்றும் தாரணைப் பயிற்சிகளால் சிதறிய கவனத்தைத் திரட்டி ஆழ்ந்த மன ஒருமைப்பாட்டை உருவாக்கும் இருமாத வேத ஆலோசனைச் சிறுநூல்.",
+  "badge_en": "Still-Flame Ekagrata Crest",
+  "badge_ta": "அசையா சுடர் ஒருமுகப் பதக்கம்",
+  "color": "#0D9488",
+  "tint": "#F0FDFA",
+  "hero_image": "thavam_tapas_meditation.jpg",
+  "highway_preface_en": "Pause your racing thoughts for one gentle breath, dear friend, and notice how tired your mind feels from sprinting in twelve directions at once. Today's world trains young and adult brains alike to chop attention into six-second confetti: switching tabs every thirty seconds, listening to music while scrolling while half-studying, and panicking the instant a quiet moment arrives. If you can barely finish a two-page chapter without checking your phone or drifting into five daydreams, nothing is defective in your soul—your attention muscle has simply been over-stimulated and splintered.\n\nVedic sages knew this state intimately thousands of years ago; they named it 'Vikshipta'—the distracted, fluttering mind—and compared it to a lamp flickering wildly in a windy doorway. When a flame flickers in the wind, you cannot read clearly by its light; yet the very same flame, placed inside a calm glass shelter, illuminates an entire room effortlessly.\n\nYou do not heal restlessness by shouting at your brain to concentrate. You heal it by lowering incoming noise, steadying your breath, and practicing single-pointedness (Ekagrata) gently in short, honest stretches with the Almighty held as your calm inner witness. Over the next two months, we will gather your scattered sparks back into one clear, serene flame.",
+  "highway_preface_ta": "அன்புள்ள நண்பனே, ஒரே நேரத்தில் பன்னிரண்டு திசைகளில் ஓடிச் சோர்ந்துவிட்ட உன் எண்ணங்களை ஒரு மென்மையான மூச்சிற்கு நிறுத்து. இன்றைய உலகம் இளையோரின் மற்றும் பெரியோரின் கவனத்தை ஆறு விநாடித் துண்டுகளாக வெட்டுகிறது: முப்பது விநாடிக்கு ஒருமுறை திரை மாறுவது, இசை கேட்டுக்கொண்டே அரைகுறையாகப் படிப்பது, ஒரு கணம் மௌனம் வந்தாலே பதறுவது. இரண்டு பக்கப் பாடத்தைக்கூடத் தடுமாறாமல் படிக்க முடியாமல் மனம் தாவிக் கொண்டிருந்தால் உன் ஆன்மாவில் குறை இல்லை—உன் கவனத் தசை அதீதத் தூண்டுதல்களால் சிதறிப் போயிருக்கிறது அவ்வளவே.\n\nவேத ஞானிகள் ஆயிரம் ஆண்டுகளுக்கு முன்பே இந்த நிலையை 'விக்ஷிப்தம்'—சிதறிய அலைபாயும் மனம்—என்று பெயரிட்டு, காற்று வீசும் வாசலில் அசையும் விளக்குச் சுடருக்கு ஒப்பிட்டனர். காற்றில் ஆடும் சுடரின் ஒளியில் தெளிவாகப் படிக்க முடியாது; ஆனால் அதே சுடரை அமைதியான கண்ணாடிக் கூண்டிற்குள் வைத்தால் முழு அறையையும் எளிதாக ஒளிர்விக்கும்.\n\nமூளையைத் திட்டி மிரட்டுவதால் அமைதியின்மை குணமாகாது. உள்ளே வரும் இரைச்சலைக் குறைத்து, மூச்சை நிலைநிறுத்தி, இறைவனை அமைதியான உள் சாட்சியாக நிறுத்திச் சிறிய நேர்மையான அடுக்குகளில் ஒருமுகப்பாட்டை (ஏகாக்ரதா) பழகும்போது மனம் தானாகத் தெளியும். அடுத்த இரண்டு மாதங்களில், உன் சிதறிய பொறிகளை ஒரு தெளிவான, அமைதியான சுடராகத் திரட்டுவோம்.",
+  "karmic_test_summary_en": "Chronic restlessness tests the rough edge of Rajasic agitation—addiction to constant novelty and background stimulation that fractures deep thought. Polishing this edge turns fluttering Vikshipta into calm, luminous Ekagrata.",
+  "karmic_test_summary_ta": "தொடர் அமைதியின்மை, புதுமைத் தூண்டுதல்களையும் பின்னணி இரைச்சலையும் தேடிக்கொண்டே ஆழ்ந்த சிந்தனையை உடைக்கும் ரஜோ சலனத்தைச் சோதிக்கிறது. இதை மெருகேற்றுவது சிதறிய மனதைத் தெளிவான ஒருமுகத் தியானமாக மாற்றும்.",
+  "no_shortcut_vow_en": "I vow to stop bragging about multitasking, to lower sensory noise around my desk, and to train my mind gently on one breath, one page, and one human being at a time.",
+  "no_shortcut_vow_ta": "பல வேலைகளை ஒரே நேரத்தில் செய்வதாக மாயை கொள்ளாமல், என் மேசையைச் சுற்றியுள்ள புலன் இரைச்சலைக் குறைத்து, ஒரு மூச்சு, ஒரு பக்கம், ஒரு மனிதர் என்ற ஒருமுகப் பயிற்சியில் நிலைப்பேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Week 1",
+      "timeline_ta": "வாரம் 1",
+      "phase_en": "Exposing the Multitasking Myth",
+      "phase_ta": "பல-பணி மாயையை உணர்தல்",
+      "title_en": "Why Switching Tabs Drains Your Brain Twice as Fast",
+      "title_ta": "அடிக்கடி திரை மாறுவது ஏன் மூளையை இருமடங்கு சோர்வாக்குகிறது",
+      "opening_dialogue_en": "Welcome, dear friend. Sit back and notice how many sounds, pop-ups, and open tabs competed for your attention in just the last hour. Today we uncover why 'doing three things at once' actually leaves you exhausted and empty-handed.",
+      "opening_dialogue_ta": "வா, அன்புள்ள நண்பனே. கடந்த ஒரு மணி நேரத்தில் மட்டும் எத்தனை ஒலிகள், அறிவிப்புகள், திறந்த திரைப் பக்கங்கள் உன் கவனத்திற்காகப் போட்டி போட்டன என்பதைக் கவனி. 'ஒரே நேரத்தில் மூன்று வேலைகள் செய்வது' ஏன் உன்னைச் சோர்வாக்கி வெறுங்கையோடு விடுகிறது என்பதை இன்று காண்போம்.",
+      "sacred_anchor": {
+        "source_en": "Patanjali Yoga Sutras 1.2 (Chitta Vritti Nirodhah — Calming Mental Ripples)",
+        "source_ta": "பதஞ்சலி யோக சூத்திரம் 1.2 (சித்த விருத்தி நிரோத: — மன அலைகளை அடக்குதல்)",
+        "verse_ta": "யோகஶ் சித்த விருத்தி நிரோத:.",
+        "translit": "Yogash chitta vritti nirodhah.",
+        "meaning_en": "Yoga is the gentle quieting of the restless ripples of the mind—for only when the lake stops churning can it reflect truth clearly.",
+        "meaning_ta": "அலைபாயும் மன விருத்திகளை அமைதிப்படுத்துவதே யோகம்—ஏரியின் அலைகள் அடங்கும்போது மட்டுமே அதில் உண்மை தெளிவாகப் பிரதிபலிக்கும்."
+      },
+      "counseling_paragraphs_en": [
+        "Neuroscience confirms what Patanjali wrote in his opening sutra: the human prefrontal cortex does not truly multitask; it rapidly 'context-switches.' Every single time you glance from your textbook to a chat ping and back, a heavy invisible fog called 'attention residue' lingers for ten to fifteen minutes. So studying for two hours with your phone buzzing nearby feels like exhausting work while delivering barely twenty minutes of real learning.",
+        "Notice too the hidden addiction to background noise. Many restless learners feel uneasy in plain silence—they need podcasts in the shower, music while reading, and videos during meals. That constant audio-visual stream keeps the lake of the mind churning nonstop (Chitta Vritti), starving your brain of the quiet gaps it needs to connect ideas and feel peaceful.",
+        "This first week, we build a simple glass shield around your flame: zero background audio during study, one single active browser window or physical book at a time, and an honest tally of every time your hand unconsciously twitches toward another tab. Simply counting those urges without scolding yourself brings calm awareness right back online."
+      ],
+      "counseling_paragraphs_ta": [
+        "பதஞ்சலி தன் முதல் சூத்திரத்தில் எழுதியதையே நவீன நரம்பியல் உறுதிப்படுத்துகிறது: மனித மூளை உண்மையில் பல பணிகளை ஒரே நேரத்தில் செய்வதில்லை—அது வேகமாகத் தாவுகிறது. பாடப்புத்தகத்திலிருந்து ஒரு செய்தி அறிவிப்பைப் பார்த்துத் திரும்பும் ஒவ்வொரு முறையும், பத்து முதல் பதினைந்து நிமிடங்கள் 'கவன எச்சம்' (attention residue) என்ற பனிமூட்டம் மூளையில் தங்குகிறது. அதனால்தான் கைபேசி அருகில் ஒலித்துக்கொண்டே இரண்டு மணி நேரம் படிப்பது கடும் சோர்வைத் தந்து வெறும் இருபது நிமிடக் கற்றலை மட்டுமே தருகிறது.",
+        "பின்னணி இரைச்சல் மீதான மறைமுகப் பழக்கத்தையும் கவனி. பலருக்கு வெறும் மௌனமே அசௌகரியமாக உள்ளது—குளிக்கும்போது ஒலிப்பதிவு, படிக்கும்போது இசை, உண்ணும்போது காணொளி. இந்தத் தொடர் புலன் ஓட்டம் மன ஏரியை இடைவிடாது கலக்கிக்கொண்டே இருப்பதால், சிந்தனைகளை இணைக்கவும் அமைதி பெறவும் மூளைக்கு அவசியமான மௌன இடைவெளிகள் கிடைப்பதில்லை.",
+        "இந்த முதல் வாரத்தில் உன் சுடரைச் சுற்றி ஒரு எளிய கண்ணாடிக் கவசம் அமைப்போம்: படிக்கும்போது பின்னணி இரைச்சல் இல்லை, ஒரே நேரத்தில் ஒரு திறந்த சாளரம் அல்லது ஒரு புத்தகம் மட்டுமே, மேலும் கை தானாக வேறொரு திரைக்குத் தாவத் துடிக்கும் ஒவ்வொரு முறையும் திட்டாமல் ஒரு கோடு போட்டுக் கணக்கிடு. வெறும் விழிப்புணர்வு எண்ணிக்கையே அமைதியான கவனத்தை மீட்டுக் கொண்டுவரும்."
+      ],
+      "practice_protocol_en": [
+        "Run a 'Single-Tab Shield' for 7 days: keep only ONE relevant tab or physical book open during study/work; close all chat and video tabs.",
+        "Tally every 'Tab-Jump Impulse' on a sticky note beside your keyboard without acting on it—watch the daily number drop.",
+        "Eat one meal daily and take one 10-minute walk without earphones or screens so your nervous system re-learns comfortable silence."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாட்களுக்கு 'ஒற்றை-திரை கவசம்' கடைப்பிடி: படிப்பு/வேலையின்போது தேவையான ஒரே ஒரு திரை அல்லது புத்தகம் மட்டுமே திறந்திருக்கட்டும்.",
+        "வேறொரு திரைக்குத் தாவத் தோன்றும் ஒவ்வொரு தூண்டுதலையும் செயல்படுத்தாமல் அருகிலுள்ள குறிப்புத்தாளில் ஒரு கோடாகக் குறி.",
+        "நரம்பு மண்டலம் அமைதியான மௌனத்தைப் பழக, தினமும் ஒரு உணவும் 10 நிமிட நடையும் காதணிகள் மற்றும் திரைகள் இன்றி மேற்கொள்."
+      ],
+      "grace_reset_en": "When your brain feels like twenty buzzing bees and your fingers itch to open five tabs, pause for 60 seconds: close your eyes, exhale slowly like mist settling over a pond, and whisper, 'Lord, quiet the ripples of my lake; one thing, right here, right now.'",
+      "grace_reset_ta": "மூளை இருபது தேனீக்கள் ரீங்காரமிடுவது போல் கலங்கி விரல்கள் பல திரைகளைத் திறக்கத் துடிக்கும்போது 60 விநாடிகள் நிறுத்து: கண்களை மூடி குளத்தின் மீது பனி அடங்குவது போல் மெதுவாக மூச்சு விட்டு, 'இறைவா, என் மன ஏரியின் அலைகளை அடக்கு; ஒரே செயல், இங்கே, இப்போதே' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "How many unconscious tab-jump or phone-check urges did I catch during a single 30-minute period?",
+        "How did silence feel during my earphone-free walk or meal—uncomfortable at first, then calmer?",
+        "How much sharper was my memory when I read without background music or chat pings?"
+      ],
+      "reflection_prompts_ta": [
+        "ஒரே ஒரு 30 நிமிட அமர்வில் கைபேசி பார்க்கவோ திரை மாறவோ எத்தனை தன்னிச்சையான தூண்டுதல்களைப் பிடித்தேன்?",
+        "காதணிகள் இன்றி நடந்தபோதும் உண்டபோதும் மௌனம் முதலில் எவ்வாறு உணரப்பட்டது, பின்னர் எவ்வாறு மாறியது?",
+        "பின்னணி இசையும் செய்தி ஒலியும் இன்றிப் படித்தபோது என் நினைவாற்றல் எவ்வளவு கூர்மையானது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Week 2",
+      "timeline_ta": "வாரம் 2",
+      "phase_en": "Calming the Breath to Calm the Mind",
+      "phase_ta": "மூச்சைச் சாந்தப்படுத்தி மனதை அமைதிப்படுத்தல்",
+      "title_en": "Using Prana and Eye-Stillness to Anchor a Racing Brain",
+      "title_ta": "பிராணனும் பார்வை நிலைப்பாடும் கொண்டு ஓடும் மனதை நங்கூரமிடல்",
+      "opening_dialogue_en": "Here is an ancient discovery every yogi treasures, dear friend: you cannot grab a restless thought directly with bare hands, because the harder you wrestle a thought, the faster it spins. Instead, you hold the twin reins that control the mind—your breath and your eyes.",
+      "opening_dialogue_ta": "ஒவ்வொரு யோகியும் போற்றும் பழமையான ரகசியம் இதுதான், அன்புள்ள நண்பனே: அலைபாயும் எண்ணத்தை வெறுங்கையால் பிடிக்க முடியாது, எவ்வளவு போராடுகிறாயோ அவ்வளவு வேகமாக அது சுழலும். அதற்குப் பதில் மனதை இயக்கும் இரட்டைக் கடிவாளங்களைப் பிடிக்க வேண்டும்—உன் மூச்சும் உன் கண்களும்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 6.26 (Gently Leading the Wandering Mind Home)",
+        "source_ta": "பகவத் கீதை 6.26 (அலையும் மனதை மென்மையாகத் திருப்பி அழைத்தல்)",
+        "verse_ta": "யதோ யதோ நிஶ்சரதி மனஶ் சஞ்சலம் அஸ்திரம்\nததஸ் ததோ நியம்யைதத் ஆத்மன்யேவ வசம் நயேத்.",
+        "translit": "Yato yato nishcharati manash chanchalam asthiram\nTatas tato niyamyaitad aatmanyeva vasham nayet.",
+        "meaning_en": "From wherever the restless, unsteady mind wanders away, gently lead it back again and again into the calm anchorage of the Self.",
+        "meaning_ta": "அலைபாயும் நிலையற்ற மனம் எங்கெல்லாம் சிதறிச் சென்றாலும், சலிப்படையாமல் அங்கிருந்தெல்லாம் அதை மென்மையாகத் திருப்பி ஆன்ம அமைதியில் நிலைநிறுத்து."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the exquisite patience in Bhagavad Gita 6.26. Lord Krishna never says, 'Get furious when your mind wanders!' He knows the mind's nature is 'chanchalam asthiram'—restless and flickering. Every single time you notice your attention has drifted to tomorrow's plans or a song lyric, and you calmly escort it back to the page without self-anger, you have just completed one golden bicep curl of concentration.",
+        "Now add the two classical Vedic anchors that quiet nervous restlessness in under three minutes. First, Nadi Shodhana (gentle alternate-nostril breathing): inhaling softly through the left nostril, exhaling through the right, inhaling right, exhaling left for six slow rounds balances both hemispheres and lowers racing adrenaline. Second, brief Trataka (steady gaze): resting your eyes quietly on a single small black dot on white paper—or a calm lamp flame—for ninety seconds slows frantic eye-darting, which immediately slows frantic thinking.",
+        "Also give your physical restlessness an honorable outlet! A body that sits slumped in artificial light for nine hours straight naturally fidgets. Five minutes of brisk stretching, ten squats, or a fast walk outdoors before sitting down discharges excess Rajasic kinetic energy so your seat feels calm and settled."
+      ],
+      "counseling_paragraphs_ta": [
+        "பகவத் கீதை 6.26-இல் உள்ள அற்புதமான பொறுமையைக் கவனி. 'மனம் அலைந்தால் கோபப்படு' என்று கண்ணன் ஒருபோதும் சொல்லவில்லை! மனதின் இயல்பே 'சஞ்சலம் அஸ்திரம்'—அலைபாய்வது—என்று அவர் அறிவார். உன் கவனம் நாளைத் திட்டத்திற்கோ பாடல் வரிக்கோ நகர்ந்துவிட்டதை உணர்ந்து, கோபப்படாமல் அமைதியாகப் பக்கத்திற்குத் திருப்பி அழைத்து வரும் ஒவ்வொரு முறையும், ஒரு பொன் கவன உடற்பயிற்சியை நீ வெற்றிகரமாகச் செய்து முடிக்கிறாய்.",
+        "மூன்று நிமிடங்களுக்குள் நரம்புப் பதற்றத்தைத் தணிக்கும் இரு வேத நங்கூரங்களை இணைப்போம். முதலாவது, நாடி சுத்தி (மெதுவான மாற்று நாசி மூச்சு): ஆறு அமைதியான சுற்றுகள் செய்வது மூளையின் இரு பகுதிகளையும் சமநிலைப்படுத்திப் படபடப்பைக் குறைக்கும். இரண்டாவது, சிறு திராடகம் (நிலைத்த பார்வை): வெள்ளைத் தாளில் உள்ள ஒரு சிறிய கரும்புள்ளி அல்லது அமைதியான விளக்குச் சுடரைத் தொண்ணூறு விநாடிகள் அசையாமல் பார்ப்பது கண்களின் தாவலை நிறுத்தி எண்ணங்களின் வேகத்தை உடனே குறைக்கும்.",
+        "உடலின் அமைதியின்மைக்கு ஒரு ஆரோக்கியமான வடிகாலும் கொடு! ஒன்பது மணி நேரம் நாற்காலியில் முடங்கிக் கிடக்கும் உடல் இயல்பாகவே துடிக்கும். படிப்பதற்கு முன் ஐந்து நிமிட நீட்சிப் பயிற்சி அல்லது வேக நடை செய்வது அதிகப்படியான ரஜோ ஆற்றலை வெளியேற்றி, அமர்வை அமைதியாக்கும்."
+      ],
+      "practice_protocol_en": [
+        "Before your main study/work block each day, do 6 slow rounds of Nadi Shodhana (alternate-nostril breathing) and 60–90 seconds of steady gaze on a single dot.",
+        "Discharge physical restlessness with 5 minutes of brisk stretching or outdoor movement before sitting down to focus.",
+        "Celebrate every 'Gentle Return': whenever your mind wanders during reading, touch a fingertip to the line calmly and bring it home without frustration."
+      ],
+      "practice_protocol_ta": [
+        "முக்கியப் படிப்பு/வேலைக்கு முன் தினமும் 6 மெதுவான சுற்று நாடி சுத்தி மூச்சுப் பயிற்சியும் 60–90 விநாடி ஒரு புள்ளி நிலைப்பார்வையும் செய்.",
+        "அமர்வதற்கு முன் 5 நிமிட வேக நீட்சி அல்லது வெளிநடையால் உடலின் அதீத சலனத்தை வெளியேற்று.",
+        "படிக்கும்போது மனம் அலைந்தால் எரிச்சலடையாமல் விரலை வரியில் மென்மையாகத் தொட்டுக் கவனத்தை அன்போடு வீட்டிற்கு அழைத்து வா."
+      ],
+      "grace_reset_en": "When your legs bounce and thoughts scatter mid-paragraph, pause for 60 seconds: inhale slowly for 4 counts, exhale for 6 counts four times, rest your eyes on one calm point across the room, and whisper, 'Lord, steady my breath; gently I bring my mind home.'",
+      "grace_reset_ta": "பத்தியின் நடுவில் கால்களும் எண்ணங்களும் சிதறும்போது 60 விநாடிகள் நிறுத்து: 4 எண்ணிக்கையில் மூச்சை உள்ளிழுத்து 6 எண்ணிக்கையில் நான்கு முறை மெதுவாக வெளிவிட்டு, அறையின் ஒரு அமைதியான புள்ளியில் பார்வையை நிறுத்தி, 'இறைவா, என் மூச்சை நிலைநிறுத்து; மென்மையாக என் மனதை வீட்டிற்கு அழைக்கிறேன்' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "How did 6 rounds of slow alternate-nostril breathing change the speed of my thoughts?",
+        "What happened to my inner tension when I stopped getting angry at my mind for wandering?",
+        "How did 5 minutes of physical movement before desk work affect my ability to stay seated?"
+      ],
+      "reflection_prompts_ta": [
+        "ஆறு சுற்று மெதுவான நாடி சுத்தி மூச்சு என் எண்ணங்களின் வேகத்தை எவ்வாறு குறைத்தது?",
+        "மனம் அலைந்ததற்காகக் கோபப்படுவதை நிறுத்தியபோது என் உள் பதற்றத்திற்கு என்ன நிகழ்ந்தது?",
+        "மேசைப் பணிக்கு முன் 5 நிமிட உடல் அசைவு என் அமைதியான அமர்வை எவ்வாறு மேம்படுத்தியது?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரம் 3–4",
+      "phase_en": "Rebuilding Deep Linear Attention",
+      "phase_ta": "ஆழ்ந்த நேரியல் கவனத்தை மீள்கட்டுதல்",
+      "title_en": "Stretching Your Focus Muscle From Five Minutes to Forty",
+      "title_ta": "கவனத் தசையை ஐந்து நிமிடத்திலிருந்து நாற்பது நிமிடமாக நீட்டுதல்",
+      "opening_dialogue_en": "Now comes the joyful gym of the mind in Weeks 3 and 4, dear traveler. Just as nobody walks into a gymnasium and lifts a hundred kilograms on day one, we stretch your deep focus cleanly step by step—using real paper books, clean intervals, and honest endurance.",
+      "opening_dialogue_ta": "மூன்றாம் நான்காம் வாரங்களில் மனதின் உற்சாகமான பயிற்சிக்கூடத்திற்கு வருகிறோம், அன்புள்ள பயணியே. முதல் நாளே யாரும் நூறு கிலோ எடையைத் தூக்குவதில்லை; அதேபோல அச்சுப் புத்தகங்கள், தெளிவான கால இடைவெளிகள் மற்றும் நேர்மையான பயிற்சியால் உன் ஆழ்ந்த கவனத்தைப் படிப்படியாக நீட்டுவோம்.",
+      "sacred_anchor": {
+        "source_en": "Patanjali Yoga Sutras 1.14 (Steady, Reverent Practice Takes Deep Root)",
+        "source_ta": "பதஞ்சலி யோக சூத்திரம் 1.14 (தீர்க்ககால, தொடர், மரியாதையான பயிற்சி)",
+        "verse_ta": "ஸ து தீர்ககால நைரந்தர்ய ஸத்காராஸேவிதோ த்ருடபூமி:.",
+        "translit": "Sa tu deerghakaala nairantarya satkaaraasevito dridhabhoomih.",
+        "meaning_en": "Practice becomes firmly rooted on unshakable ground when pursued patiently over time, without interruption, and with heartfelt reverence.",
+        "meaning_ta": "நெடுங்காலம், இடைவிடாமல், அன்பும் மரியாதையும் கொண்டு செய்யப்படும் பயிற்சியே அசையாத உறுதியான அடித்தளத்தைப் பெறும்."
+      },
+      "counseling_paragraphs_en": [
+        "Short-form vertical videos train your brain to expect a visual cut every 2.5 seconds; reading a real book asks you to stay inside one quiet paragraph for sixty seconds. That is why returning to deep reading feels almost physically itchy during the first ten days. Do not flee that itch! Patanjali Yoga Sutra 1.14 promises that steady, respectful repetition rewires the nervous system onto 'dridhabhoomi'—firm, unshakable ground.",
+        "During Weeks 3 and 4, practice 'Progressive Focus Intervals.' Start Week 3 with two clean 25-minute single-task sessions separated by a real 5-minute screen-free break (walking, drinking water, looking out a window at distant trees—NEVER scrolling your phone during breaks, which floods your working memory right back with noise!). In Week 4, gently stretch those blocks to 35 or 40 minutes.",
+        "Pair your intervals with the 'Paper Reading Ritual': read ten pages of a physical book daily with a pencil in hand, underlining key phrases and summarizing each page in one margin sentence. Holding paper, moving a pencil, and seeing real ink gives your tactile senses a steady anchor so daydreaming cannot hijack the steering wheel."
+      ],
+      "counseling_paragraphs_ta": [
+        "குறும் செங்குத்து வீடியோக்கள் 2.5 விநாடிக்கு ஒரு காட்சி மாற்றத்தை எதிர்பார்க்க மூளையைப் பழக்கிவிடுகின்றன; ஒரு அச்சுப் புத்தகத்தைப் படிப்பதோ அறுபது விநாடிகள் ஒரே பத்தியில் நிலைத்திருக்கக் கேட்கிறது. அதனால்தான் ஆழ்ந்த வாசிப்புக்குத் திரும்பும் முதல் பத்து நாட்கள் ஒருவித நமைச்சலாக உணரப்படும். அதிலிருந்து ஓடாதே! பதஞ்சலி சூத்திரம் 1.14 உறுதியளிப்பது போல, இடைவிடாத மரியாதையான பயிற்சியே அசையாத உறுதியான அடித்தளத்தை (திருடபூமி) உருவாக்கும்.",
+        "மூன்றாம் நான்காம் வாரங்களில் 'படிநிலை கவன இடைவெளிகளைப்' பழகு. மூன்றாம் வாரத்தில் இரு தூய்மையான 25 நிமிட ஒற்றை-பணி அமர்வுகளும், இடையில் 5 நிமிட திரையற்ற உண்மையான ஓய்வும் (நடப்பது, நீர் குடிப்பது, ஜன்னல் வழியே தூரத்து மரங்களைப் பார்ப்பது—ஓய்வில் ஒருபோதும் கைபேசி பார்க்காதே!). நான்காம் வாரத்தில் அதை 35–40 நிமிடங்களாக மெதுவாக நீட்டு.",
+        "இதனோடு 'அச்சுப் புத்தக வாசிப்புப் பழக்கத்தை' இணை: கையில் எழுதுகோலுடன் தினமும் பத்து அச்சுப் பக்கங்கள் படித்து, முக்கிய வரிகளைக் கோடிட்டு, ஓரத்தில் ஒரு வரி சுருக்கம் எழுது. காகிதத் தொடுதலும் எழுதுகோல் இயக்கமும் புலன்களுக்கு நங்கூரமாகி பகற்கனவுகளைத் தடுக்கும்."
+      ],
+      "practice_protocol_en": [
+        "Complete two daily Progressive Focus Blocks (25 min in Week 3; 35–40 min in Week 4) using strictly screen-free 5-minute rest intervals.",
+        "Read 10 pages of a physical paper book daily with a pencil in hand, writing a 5-word margin summary on each page.",
+        "Avoid short-form rapid-swipe video feeds entirely before 6 PM so your brain's baseline attention pace stays calm all day."
+      ],
+      "practice_protocol_ta": [
+        "திரையற்ற 5 நிமிட ஓய்வுகளுடன் தினமும் இரு படிநிலை கவன அமர்வுகள் செய் (வாரம் 3: 25 நிமிடம்; வாரம் 4: 35–40 நிமிடம்).",
+        "கையில் எழுதுகோலுடன் தினமும் 10 அச்சுப் புத்தகப் பக்கங்கள் படித்து, ஒவ்வொரு பக்க ஓரத்திலும் 5 சொல் சுருக்கம் எழுது.",
+        "நாளின் கவன வேகம் சிதறாமல் இருக்க மாலை 6 மணி வரை வேகமாகத் தள்ளும் குறும் காணொளிகளை முற்றிலும் தவிர்."
+      ],
+      "grace_reset_en": "If boredom feels prickly at minute twelve of deep reading, pause for 60 seconds without reaching for a screen: look out a window at the distant sky, take three calm breaths, whisper 'Lord, bless this quiet stretch of attention,' and read the next five lines with fresh eyes.",
+      "grace_reset_ta": "ஆழ்ந்த வாசிப்பின் பன்னிரண்டாவது நிமிடத்தில் சலிப்பு குத்தும்போது திரையைத் தொடாமல் 60 விநாடிகள் நிறுத்து: ஜன்னல் வழியே தூரத்து வானத்தைப் பார்த்து மூன்று அமைதியான மூச்சு எடுத்து, 'இறைவா, இந்த அமைதியான கவன நீட்சியை ஆசீர்வதி' என வேண்டி அடுத்த ஐந்து வரிகளைப் படி.",
+      "reflection_prompts_en": [
+        "How different did my focus feel during Session 2 when my 5-minute break was completely screen-free?",
+        "What happened to my reading comprehension when I read physical paper with a pencil in hand?",
+        "At what exact minute does boredom peak for me—and what happens once I cross past it?"
+      ],
+      "reflection_prompts_ta": [
+        "5 நிமிட ஓய்வில் கைபேசி பார்க்காமல் இருந்தபோது அடுத்த அமர்வில் என் கவனம் எவ்வளவு வித்தியாசமாக இருந்தது?",
+        "கையில் எழுதுகோலோடு அச்சுப் புத்தகத்தைப் படித்தபோது என் புரிதல் திறன் எவ்வாறு உயர்ந்தது?",
+        "எனக்குச் சலிப்பு எந்த நிமிடத்தில் உச்சம் தொடுகிறது—அதைக் கடந்த பிறகு என்ன நிகழ்கிறது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Week 5",
+      "timeline_ta": "வாரம் 5",
+      "phase_en": "Clearing Inner Emotional Clutter",
+      "phase_ta": "அக உணர்ச்சி இரைச்சலைக் களைதல்",
+      "title_en": "Why Unspoken Worries Scatter Your Concentration",
+      "title_ta": "சொல்லப்படாத கவலைகள் ஏன் கவனத்தைச் சிதறடிக்கின்றன",
+      "opening_dialogue_en": "Sit close today, dear friend. Sometimes a desk is spotless and every phone notification is off—yet the mind STILL leaps around like a startled sparrow. Why? Because unspoken worries, unresolved conversations, and bottled-up feelings are running silently in the background.",
+      "opening_dialogue_ta": "இன்று அருகே வந்து அமர், நண்பனே. சில நேரங்களில் மேசை சுத்தமாக இருக்கும், கைபேசி அறிவிப்புகள் அனைத்தும் அணைந்திருக்கும்—ஆனாலும் மனம் சிட்டுக்குருவி போல் தாவிக் கொண்டே இருக்கும். ஏன்? சொல்லப்படாத கவலைகளும் தீர்க்கப்படாத உணர்வுகளும் மனதின் பின்னணியில் ஓடிக்கொண்டிருக்கின்றன.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 6.35 (Abhyasa & Vairagya — Practice and Non-Clinging)",
+        "source_ta": "பகவத் கீதை 6.35 (அப்பியாசம் & வைராக்கியம் — பயிற்சியும் பற்றின்மையும்)",
+        "verse_ta": "அஸம்ஶயம் மஹாபாஹோ மனோ துர்நிக்ரஹம் சலம்\nஅப்யாஸேன து கௌந்தேய வைராக்யேண ச க்ருஹ்யதே.",
+        "translit": "Asamshayam mahaabaaho mano durnigraham chalam\nAbhyaasena tu kaunteya vairaagyena cha grihyate.",
+        "meaning_en": "Undoubtedly the mind is restless and hard to tame; yet through steady daily practice (Abhyasa) paired with calm letting-go of anxious clinging (Vairagya), it surely becomes serene and mastered.",
+        "meaning_ta": "ஐயமின்றி மனம் அலைபாய்வதும் அடக்கக் கடினமானதுமே; ஆயினும் தொடர் பயிற்சியாலும் (அப்பியாசம்), பதற்றப் பற்றுகளை அமைதியாக விடுவதாலும் (வைராக்கியம்) அது நிச்சயம் வசப்படும்."
+      },
+      "counseling_paragraphs_en": [
+        "When Arjuna sighed that taming the restless mind felt harder than taming the wind, Lord Krishna did not scold him—He validated his honesty in Bhagavad Gita 6.35 and gave the two wings of stillness: Abhyasa (consistent practice) and Vairagya (letting go of anxious mental clinging). Weeks 1–3 built your first wing, Abhyasa. This week builds your second wing, Vairagya.",
+        "Notice what loops steal your working memory silently: worrying about an upcoming test, replaying an awkward comment you made yesterday, or holding ten half-remembered tasks in your head instead of writing them down. Every uncaptured worry acts like an invisible background program burning 40% of your brain's battery. Performing a 5-minute 'Evening Mind-Dump' on paper—writing every loose errand and worry out of your skull and handing the unsolvable ones to the Almighty in prayer—frees vast inner RAM overnight.",
+        "Also check whether chronic restlessness is partly rooted in exhaustion, excessive sugar/caffeine, or needing medical or counseling evaluation for lifelong attention challenges. Seeking wise guidance from a parent, doctor, or mentor is never weakness—it is Vairagya from ego and respect for how the Almighty uniquely wired your mind."
+      ],
+      "counseling_paragraphs_ta": [
+        "அலைபாயும் மனதை அடக்குவது காற்றைப் பிடிப்பதைவிடக் கடினம் என்று அர்ஜுனன் பெருமூச்சு விட்டபோது, கண்ணன் அவனைத் திட்டவில்லை—பகவத் கீதை 6.35-இல் அவனது நேர்மையை ஏற்று அமைதியின் இரு சிறகுகளைத் தந்தார்: அப்பியாசம் (தொடர் பயிற்சி) மற்றும் வைராக்கியம் (பதற்றப் பற்றுகளை விடுதல்). முதல் மூன்று வாரங்கள் முதல் சிறகைக் கட்டின; இந்த வாரம் இரண்டாம் சிறகாகிய வைராக்கியத்தைக் கட்டுவோம்.",
+        "உன் நினைவாற்றலை மௌனமாகத் திருடும் சுழல்களைக் கவனி: வரப்போகும் தேர்வு குறித்த கவலை, நேற்று பேசிய ஒரு சொல்லைத் திரும்ப அசைபோடுவது, தாளில் எழுதாமல் பத்து வேலைகளைத் தலைக்குள் சுமப்பது. ஒவ்வொரு எழுதப்படாத கவலையும் மூளையின் 40% மின்கலத்தை எரிக்கும் பின்னணி நிரலாகச் செயல்படுகிறது. இரவில் 5 நிமிட 'மனக் களைநீக்கக் குறிப்பு' எழுதி, தீர்க்க முடியாதவற்றை இறைவன் திருவடியில் ஒப்படைப்பது மனதில் பெரும் தெளிவைத் திறக்கும்.",
+        "தொடர் அமைதியின்மை தூக்கக் குறைவு, அதிக சர்க்கரை/காஃபின் அல்லது பிறவி கவன இயல்பின் காரணமாகவும் இருக்கலாம் என்பதை உணர்ந்து, தேவைப்பட்டால் பெற்றோர், மருத்துவர் அல்லது ஆலோசகரின் வழிகாட்டலைப் பெறுவதும் அறிவுடைமையாகும்."
+      ],
+      "practice_protocol_en": [
+        "Do a 5-minute 'Evening Mind-Dump' on paper every night: list tomorrow's 3 concrete actions and place every uncontrollable worry inside a brief surrender prayer.",
+        "Audit your physical fuel this week: reduce sugary sodas/energy drinks and guard 8 hours of steady sleep so your brain isn't running on jittery fumes.",
+        "Practice one 5-minute silent morning sitting before the Almighty, watching thoughts pass like clouds without chasing a single one."
+      ],
+      "practice_protocol_ta": [
+        "தினமும் இரவு 5 நிமிட 'மனக் களைநீக்கக் குறிப்பு' எழுது: நாளைய 3 உறுதியான செயல்களைப் பட்டியலிட்டு, கட்டுப்பாட்டிற்கு அப்பாற்பட்ட கவலைகளை இறைவனிடம் ஒப்படை.",
+        "உடல் எரிபொருளை ஆய்வு செய்: இனிப்புப் பானங்களையும் ஆற்றல் பானங்களையும் குறைத்து, 8 மணி நேர அமைதியான தூக்கத்தைக் கா.",
+        "ஒவ்வொரு எண்ணத்தையும் துரத்தாமல் மேகங்கள் கடந்து செல்வது போல் பார்த்து, தினமும் காலை 5 நிமிடம் இறைவன் முன் மௌனமாக அமர்."
+      ],
+      "grace_reset_en": "When a looping worry interrupts your study ten times in a row, pause for 60 seconds: write the worry on paper in one sentence, place your palm over it, and pray, 'Lord, I hand this concern into Your wise keeping for the next hour so I can serve my present duty cleanly.'",
+      "grace_reset_ta": "ஒரே கவலை படிப்பின் நடுவில் பத்து முறை குறுக்கிடும்போது 60 விநாடிகள் நிறுத்து: அந்தக் கவலையை ஒரே வாக்கியத்தில் தாளில் எழுதி, அதன் மேல் கை வைத்து, 'இறைவா, அடுத்த ஒரு மணி நேரம் இந்தக் கவலையை உன் ஞானக் காவலில் ஒப்படைக்கிறேன்; என் தற்போதைய கடமையைத் தூய்மையாகச் செய்ய அருள் செய்' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "Which repeating background worries lost half their noise the moment I wrote them down and surrendered them?",
+        "How did better sleep and lower sugar/caffeine affect my daytime steadiness?",
+        "What did sitting silently for five minutes teach me about how thoughts come and go on their own?"
+      ],
+      "reflection_prompts_ta": [
+        "தாளில் எழுதி இறைவனிடம் ஒப்படைத்த கணத்திலேயே பாதி இரைச்சலை இழந்த பின்னணிக் கவலைகள் எவை?",
+        "நல்ல தூக்கமும் சர்க்கரை/காஃபின் குறைப்பும் பகல் நேர நிலைப்பாட்டை எவ்வாறு மேம்படுத்தின?",
+        "ஐந்து நிமிட மௌன அமர்வு எண்ணங்கள் தாமாக வந்து செல்வதைப் பற்றி எனக்கு என்ன கற்றுத்தந்தது?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Weeks 6–7",
+      "timeline_ta": "வாரம் 6–7",
+      "phase_en": "Undivided Presence in Life & Relationships",
+      "phase_ta": "வாழ்விலும் உறவுகளிலும் முழுமையான இருப்பு",
+      "title_en": "Giving Your Whole Attention to One Person and One Craft",
+      "title_ta": "ஒரு மனிதருக்கும் ஒரு திறனுக்கும் முழுமையான கவனம் தருதல்",
+      "opening_dialogue_en": "Feel how quiet and bright your mind is becoming, dear traveler! Now notice the loveliest fruit of Ekagrata: undivided presence is not only for textbooks—it is the rarest, sweetest gift you can ever give to your family, friends, and creative work.",
+      "opening_dialogue_ta": "இப்போது உன் மனம் எவ்வளவு அமைதியாகவும் பிரகாசமாகவும் மாறி வருகிறது என்பதை உணர், அன்புள்ள பயணியே! ஒருமுகப்பாட்டின் மிக இனிய கனியைப் பார்: முழுமையான கவனம் பாடப்புத்தகங்களுக்கு மட்டுமல்ல—உன் குடும்பத்திற்கும் நண்பர்களுக்கும் படைப்புத் திறனுக்கும் நீ வழங்கக்கூடிய மிக அரிய அன்புப் பரிசு அது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 423 (Deep Attentive Discernment)",
+        "source_ta": "திருக்குறள் 423 (அறிவுடைமை)",
+        "verse_ta": "எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\nமெய்ப்பொருள் காண்ப தறிவு.",
+        "translit": "Epporul yaaryaarvaaik ketpinum apporul\nMeipporul kaanba dharivu.",
+        "meaning_en": "Whatever you hear and from whomever it comes, listening with undivided presence to discern the real truth within is genuine wisdom.",
+        "meaning_ta": "யார் வாயிலிருந்து எந்தச் செய்தியைக் கேட்டாலும், சிதறாத முழு கவனத்தோடு கேட்டு அதன் உண்மையான மெய்ப்பொருளை உணர்வதே அறிவுடைமை."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how starved people today feel for undivided human listening. When someone talks to you while your eyes flick toward your watch or phone notifications, they feel invisible. When you put your device away completely, look calmly into your parent's, teacher's, or friend's eyes, and listen to understand the true heart behind their words (Thirukkural 423), their entire face softens with warmth. Deep attention is love in action.",
+        "During Weeks 6 and 7, extend your single-pointed flame into a meaningful flow craft—playing an instrument, painting, coding an original project, woodworking, cooking a traditional dish from scratch, or mastering complex math proofs. Choose one craft that rewards slow, absorbed patience and immerse yourself in it for one unbroken hour three times a week.",
+        "Watch how deeply satisfying 'Flow' feels compared to fragmented scrolling. When you surface from one absorbed hour of genuine listening or deep making, you feel strangely energized, grounded, and grateful—never foggy or hollow. Your restless brain finally discovers a calm home it truly prefers over noisy stimulation."
+      ],
+      "counseling_paragraphs_ta": [
+        "முழுமையான மனித செவிசாய்ப்பிற்காக இன்றைய மக்கள் எவ்வளவு ஏங்குகிறார்கள் என்பதைக் கவனி. யாராவது பேசும்போது உன் கண்கள் கடிகாரத்தையோ கைபேசியையோ நோக்கித் தாவும்போது அவர்கள் புறக்கணிக்கப்பட்டதாக உணர்கிறார்கள். கருவியை முழுமையாக அகற்றிவிட்டு, பெற்றோர், ஆசிரியர் அல்லது நண்பரின் கண்களை அமைதியாகப் பார்த்து அவர்களின் சொற்களுக்குள் உள்ள உண்மை இதயத்தைக் கேட்கும்போது (திருக்குறள் 423), அவர்களின் முகம் அன்பால் மலரும். ஆழ்ந்த கவனமே செயல்வடிவ அன்பு.",
+        "ஆறாம் ஏழாம் வாரங்களில் உன் ஒருமுகச் சுடரை ஒரு ஆழமான படைப்புத் திறனில் விரிவாக்கு—இசைக்கருவி, ஓவியம், கணினி நிரல், மரவேலை, பாரம்பரிய சமையல் அல்லது கணித ஆழம். மெதுவான பொறுமையைப் போற்றும் ஒரு திறனைத் தேர்ந்தெடுத்து வாரம் மூன்று முறை தடையற்ற ஒரு மணி நேரம் அதில் ஆழ்ந்து மூழ்கு.",
+        "சிதறிய திரை ஓட்டத்தோடு ஒப்பிடும்போது ஆழ்ந்த 'லயிப்பு' (Flow) எவ்வளவு நிறைவானது என்பதை உணர். ஒரு மணி நேர முழு செவிசாய்ப்பிலிருந்தோ ஆழ்ந்த படைப்பிலிருந்தோ வெளிவரும்போது மனம் மங்கலாகவோ வெறுமையாகவோ இல்லாமல் புத்துணர்ச்சியோடும் நன்றியோடும் இருக்கும். அமைதியற்ற மூளை இறுதியாகத் தன் உண்மையான அமைதி இல்லத்தைக் கண்டறிந்துவிடும்."
+      ],
+      "practice_protocol_en": [
+        "Give at least one loved one 15 minutes of 100% screen-free, eye-contact listening every single day this fortnight.",
+        "Complete three 60-minute unbroken 'Deep Flow' craft or study sessions each week with phone powered off in another room.",
+        "Keep a daily 'Stillness Score' (1–5) each night noting how calm and unfragmented your attention felt."
+      ],
+      "practice_protocol_ta": [
+        "இந்த இரு வாரங்களும் தினமும் குறைந்தது ஒரு அன்புக்குரியவருக்கு 15 நிமிடங்கள் 100% திரையற்ற, முழுக் கவன செவிசாய்ப்பு வழங்கு.",
+        "கைபேசியை வேறு அறையில் அணைத்து வைத்து வாரம் மூன்று முறை தடையற்ற 60 நிமிட 'ஆழ்ந்த லயிப்பு' படைப்பு அல்லது படிப்பு அமர்வு செய்.",
+        "ஒவ்வொரு இரவும் உன் கவனம் எவ்வளவு அமைதியாகவும் சிதறாமலும் இருந்தது என்பதற்கு 1–5 'அமைதி மதிப்பெண்' குறி."
+      ],
+      "grace_reset_en": "If restlessness tries to pull you out of a conversation or deep craft session, pause for one quiet breath, anchor your eyes gently on the person or work before you, and whisper inwardly, 'Lord, let me love this single moment completely.'",
+      "grace_reset_ta": "உரையாடலின்போதோ ஆழ்ந்த படைப்பின்போதோ அமைதியின்மை உன்னை இழுக்க முயன்றால், ஒரு அமைதியான மூச்சு எடுத்து, உன் முன் உள்ள மனிதர் அல்லது பணியில் பார்வையை மென்மையாக நிலைநிறுத்தி, 'இறைவா, இந்த ஒரு கணத்தை முழுமையாக நேசிக்க அருள் செய்' என்று உள்ளத்தில் வேண்டு.",
+      "reflection_prompts_en": [
+        "How did loved ones react when I gave them 15 minutes of completely undivided, screen-free presence?",
+        "What did it feel like to immerse myself in a full 60-minute Deep Flow session?",
+        "How has my inner quietness grown compared to the buzzing mental noise of Week 1?"
+      ],
+      "reflection_prompts_ta": [
+        "முழுமையாகத் திரையின்றி 15 நிமிடங்கள் செவிசாய்த்தபோது என் அன்புக்குரியவர்களின் முகத்திலும் பேச்சிலும் என்ன மாற்றம் தெரிந்தது?",
+        "முழுமையான 60 நிமிட ஆழ்ந்த லயிப்பு அமர்வில் மூழ்கியது எப்படி உணரப்பட்டது?",
+        "முதல் வாரத்தின் இரைச்சலான மனதோடு ஒப்பிடும்போது இப்போது என் உள் அமைதி எவ்வளவு வளர்ந்துள்ளது?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Week 8",
+      "timeline_ta": "வாரம் 8",
+      "phase_en": "Dwelling in the Still Flame",
+      "phase_ta": "அசையா சுடரில் நிலைபெறுதல்",
+      "title_en": "Master of Your Own Attention: Earning the Still-Flame Ekagrata Crest",
+      "title_ta": "கவனத்தின் அரசன்: அசையா சுடர் ஒருமுகப் பதக்கம் பெறுதல்",
+      "opening_dialogue_en": "Sit in the stillness you yourself cultivated over these eight faithful weeks, dear traveler. Your mind is no longer a dry leaf blown about by every ping and whim—it has become a steady lamp sheltered inside calm discipline. Let us seal your graduation week with grace.",
+      "opening_dialogue_ta": "இந்த எட்டு நேர்மையான வாரங்களில் நீயே வளர்த்தெடுத்த அமைதியில் அமர், அன்புள்ள பயணியே. உன் மனம் இனி ஒவ்வொரு அறிவிப்பிலும் காற்றில் பறக்கும் காய்ந்த இலையல்ல—அமைதியான ஒழுக்கக் கூண்டில் ஒளிரும் நிலையான சுடராக மாறிவிட்டது. இறையருளோடு இறுதி வாரத்தை நிறைவு செய்வோம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 6.19 (The Unflickering Lamp in a Windless Place)",
+        "source_ta": "பகவத் கீதை 6.19 (காற்றில்லாத இடத்தில் அசையாது ஒளிரும் விளக்கு)",
+        "verse_ta": "யதா தீபோ நிவாதஸ்தோ நேங்கதே ஸோபமா ஸ்ம்ருதா\nயோகினோ யதசித்தஸ்ய யுஞ்ஜதோ யோகமாத்மன:.",
+        "translit": "Yathaa deepo nivaatastho nengate sopamaa smritaa\nYogino yatachittasya yunjato yogamaatmanah.",
+        "meaning_en": "Like a steady lamp flame burning cleanly in a windless sanctuary without flickering, such is the serene, self-governed mind of one united in inner calm.",
+        "meaning_ta": "காற்றில்லாத அமைதியான இடத்தில் அசையாமல் நேராக ஒளிரும் விளக்குச் சுடரைப் போல, தன்னாட்சி பெற்ற யோகியின் மனம் அமைதியாகவும் தெளிவாகவும் ஒளிர்கிறது."
+      },
+      "counseling_paragraphs_en": [
+        "Savor the timeless image of Bhagavad Gita 6.19: a steady lamp flame in a windless sanctuary. Over these two months, you did not force your brain into robotic rigidity; you lovingly removed the gusts of wind—constant tab-jumping, noisy background streams, cluttered worries, and rushed breaks—so your natural intelligence could shine upright and bright.",
+        "In a hyper-distracted century, the ability to sit calmly with one tough problem, one book, or one human being for a full hour is nothing less than a superpower. Yet remember: digital algorithms are engineered around the clock to splinter your flame again. Guard your daily anchors—single-tab work, morning breath and dot stillness, physical paper reading, evening mind-dumps, and screen-free human listening—as lifelong treasures.",
+        "Before claiming the Still-Flame Ekagrata Crest, thank the Almighty for the peace now humming quietly inside your chest, and share your 8-week transformation with a parent, teacher, or mentor. Wear this crest softly as a keeper of stillness in a noisy world."
+      ],
+      "counseling_paragraphs_ta": [
+        "பகவத் கீதை 6.19 தரும் அழியாத உவமையைச் சுவை: காற்றில்லாத சந்நிதியில் அசையாமல் நேராக எரியும் விளக்குச் சுடர். இந்த இரண்டு மாதங்களில் நீ உன் மூளையைக் கட்டாயப்படுத்தி இறுக்கவில்லை; அலைகழிக்கும் காற்றை—அடிக்கடி திரை மாறுவது, இடைவிடாத பின்னணி இரைச்சல், சிதறிய கவலைகள்—அன்போடு அகற்றி உன் இயல்பான அறிவு நேராக ஒளிர வழி செய்தாய்.",
+        "கவனச் சிதறல் நிறைந்த இந்த நூற்றாண்டில், ஒரு கடினமான கேள்வி, ஒரு புத்தகம் அல்லது ஒரு மனிதருடன் ஒரு முழு மணி நேரம் அமைதியாக நிலைத்திருக்கும் ஆற்றல் மாபெரும் வரம். ஆனால் இணைய வழிமுறைகள் மீண்டும் உன் சுடரைக் கலைக்க எப்போதும் முயலும் என்பதை நினைவில் கொள். ஒற்றை-திரை பணி, காலை மூச்சுப் பயிற்சி, அச்சுப் புத்தக வாசிப்பு, இரவு மனக் களைநீக்கம், திரையற்ற செவிசாய்ப்பு ஆகியவற்றை வாழ்நாள் பொக்கிஷமாகக் காத்துக்கொள்.",
+        "அசையா சுடர் ஒருமுகப் பதக்கத்தைப் பெறுவதற்கு முன், உன் நெஞ்சில் பிறந்துள்ள அமைதிக்காக இறைவனுக்கு நன்றி கூறி, பெற்றோர், ஆசிரியர் அல்லது வழிகாட்டியுடன் உன் எட்டு வார வளர்ச்சியைப் பகிர்ந்துகொள். இரைச்சலான உலகில் அமைதியின் காவலனாக இப் பதக்கத்தை அணிந்துகொள்."
+      ],
+      "practice_protocol_en": [
+        "Complete a 7-Day Still-Flame Mastery Week: daily Nadi Shodhana + Trataka, two single-tab deep blocks, 10 paper pages, and screen-free family listening.",
+        "Write your 'Windless Sanctuary Rules'—the 4 permanent environment boundaries that protect your focus every day.",
+        "Offer a brief gratitude prayer and review your 8-week Stillness Score journal with a mentor before claiming your crest."
+      ],
+      "practice_protocol_ta": [
+        "ஏழு நாள் அசையா சுடர் தேர்ச்சி வாரத்தை நிறைவு செய்: தினசரி நாடி சுத்தி + திராடகம், இரு ஒற்றை-திரை ஆழ்ந்த அமர்வுகள், 10 அச்சுப் பக்கங்கள் மற்றும் திரையற்ற குடும்ப செவிசாய்ப்பு.",
+        "உன் கவனத்தைத் தினமும் காக்கும் 4 நிரந்தரச் சூழல் விதிகளை 'காற்றில்லா சந்நிதி விதிகள்' என எழுதி வை.",
+        "பதக்கத்தைப் பெறுவதற்கு முன் நன்றி வழிபாடு செய்து உன் எட்டு வார அமைதி மதிப்பெண் குறிப்பேட்டை வழிகாட்டியுடன் பகிர்."
+      ],
+      "grace_reset_en": "Whenever life grows loud and scattered again, close your eyes for 60 seconds, picture the unflickering lamp inside your heart, breathe softly, and whisper, 'Lord, be the windless shelter around my mind.'",
+      "grace_reset_ta": "வாழ்க்கை மீண்டும் இரைச்சலாகவும் சிதறலாகவும் மாறும்போது 60 விநாடிகள் கண்களை மூடி, உன் இதயத்திற்குள் அசையாமல் எரியும் விளக்குச் சுடரை எண்ணி, 'இறைவா, என் மனதைச் சூழ்ந்த காற்றில்லாத புகலிடமாக இரு' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "How much longer can I read or study peacefully now compared to Day 1?",
+        "Which single daily stillness practice anchored my restless mind most reliably?",
+        "What big creative or academic dream can my newly gathered attention now accomplish?"
+      ],
+      "reflection_prompts_ta": [
+        "முதல் நாளோடு ஒப்பிடும்போது இப்போது எவ்வளவு அதிக நேரம் அமைதியாகப் படிக்கவும் சிந்திக்கவும் முடிகிறது?",
+        "என் அமைதியற்ற மனதை மிக உறுதியாக நிலைநிறுத்திய தினசரிப் பயிற்சி எது?",
+        "புதிதாகத் திரட்டிய என் ஒருமுகக் கவனத்தால் இனி எந்தப் பெரிய கல்வி அல்லது படைப்புக் கனவை நிறைவேற்றப் போகிறேன்?"
+      ]
+    }
+  ],
+  "recovery_image": "scene_forest_stream_clarity.jpg",
+  "gender": "male",
+  "speaker": "orion",
+  "voice_label_en": "Deep Male · Orion",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "scene_empty_desk_overwhelm.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "scene_forest_stream_clarity.jpg",
+    "scene_deep_focus_study.jpg",
+    "recovery_calm_waters.jpg"
+  ]
+}

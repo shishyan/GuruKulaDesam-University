@@ -1,8 +1,8 @@
 {
-  "title_en": "40 Vedic Life-Coaching, Addiction & Family Counseling Mini-Books (1–3 Months)",
-  "title_ta": "40 வேத வாழ்வியல், அடிமைத்தன மீட்பு & குடும்ப ஆலோசனைச் சிறுநூல்கள் (1–3 மாதங்கள்)",
-  "subtitle_en": "Complete 1–3 month Vedic counseling mini-books with collectible recovery badges—for students, youth overcoming addictions, couples & extended families, struggling parents, and businessmen. Every problem has a Vedic solution once you understand the Source of it all.",
-  "subtitle_ta": "மாணவர்கள், இளைஞர்கள், தம்பதியர் & கூட்டுக் குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள் மற்றும் வண்ண மீட்புப் பதக்கங்கள்.",
+  "title_en": "108 Vedic Counseling & Emotional Recovery Programs",
+  "title_ta": "108 வேத வாழ்வியல் & மனநல ஆலோசனைத் திட்டங்கள்",
+  "subtitle_en": "108 guided 1–3 month Vedic counseling journeys with paragraph-synced animated films, deep male/female narration, and 24/7 AI Guru support.",
+  "subtitle_ta": "ஒலி-காட்சி வழிகாட்டல் மற்றும் 24/7 AI குரு ஆலோசகருடன் கூடிய 108 வேத ஆலோசனைப் பயணங்கள்.",
   "courses": [
     {
       "id": "reduce-gaming-addiction",
@@ -1843,6 +1843,3134 @@
         "arc_temple_courtyard_peace.jpg",
         "recovery_family_embrace.jpg",
         "recovery_elderly_reverence.jpg"
+      ]
+    },
+    {
+      "id": "procrastination-chronic-delay",
+      "num": 41,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The Overwhelmed Procrastinator Waiting for 'Tomorrow's Mood'",
+      "pain_en": "Staring at blank pages for hours, cleaning the desk instead of starting, panic-cramming at 2 AM, and drowning in quiet self-reproach.",
+      "wish_en": "A calm, guilt-free daily rhythm that dissolves emotional avoidance and turns starting hard tasks into an effortless habit.",
+      "title_en": "Overcoming Procrastination & Chronic Delay",
+      "title_ta": "தள்ளிப்போடுதல் & காலந்தாழ்த்தலை வெல்லுதல்",
+      "badge_en": "Timely Action Crest",
+      "badge_ta": "காலநேர வெற்றிப் பதக்கம்",
+      "color": "#4F46E5",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 12–35",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Apply the 'Five-Minute First Brick' rule to your most avoided task before checking messages each morning.",
+        "Log the exact fear or discomfort hiding beneath each delay (imperfection, boredom, confusion) without self-insult.",
+        "Complete one daily 45-minute single-task block with phone placed in another room.",
+        "Finish one dreaded assignment 24 hours ahead of its deadline and record the peace of mind it brings."
+      ],
+      "missions_ta": [
+        "ஒவ்வொரு காலையும் செய்திகளைப் பார்ப்பதற்கு முன், தவிர்க்கும் பணியில் '5 நிமிட முதல் செங்கல்' விதியைப் பயன்படுத்துதல்.",
+        "தள்ளிப்போடுதலின் அடியில் மறைந்திருக்கும் அச்சம் அல்லது சலிப்பைத் தன்னைத் திட்டாமல் நேர்மையாகக் குறித்தல்.",
+        "கைபேசியை வேறொரு அறையில் வைத்து தினமும் 45 நிமிட ஒருமுகப் பணி அமர்வை நிறைவு செய்தல்.",
+        "கடினமான ஒரு பணியை இறுதி நேரத்திற்கு 24 மணி நேரம் முன்பே முடித்து மன அமைதியை உணர்தல்."
+      ],
+      "recovery_image": "scene_deep_focus_study.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_deep_focus_study.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "academic-perfectionism-fear-failure",
+      "num": 42,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The High-Achieving Student Terrified of One Imperfect Grade",
+      "pain_en": "Crying over a 94%, erasing neat pages repeatedly, tying entire self-worth to exam ranks, and panicking that one mistake ruins the future.",
+      "wish_en": "Healthy excellence rooted in joyful curiosity—where mistakes become stepping stones rather than verdicts on personal worth.",
+      "title_en": "Healing Academic Perfectionism & Fear of Failure",
+      "title_ta": "பரிபூரணப் பதற்றம் & தோல்வி அச்சத்திலிருந்து மீட்பு",
+      "badge_en": "Serene Excellence Crest",
+      "badge_ta": "அமைதிச் சிறப்புப் பதக்கம்",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 12–28",
+      "books": [
+        "2",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Separate 'my effort today' from 'my worth as a soul' by writing a daily 2-line self-worth reminder independent of marks.",
+        "Deliberately submit or share one clean 90%-complete practice draft without triple-obsessing over cosmetic details.",
+        "Keep a 'Sacred Mistake Notebook' turning every wrong test answer into one calm insight with zero self-insult.",
+        "Celebrate one peer's academic success wholeheartedly without secretly measuring yourself down."
+      ],
+      "missions_ta": [
+        "மதிப்பெண்களுக்கும் ஆன்ம மதிப்பிற்கும் உள்ள வேறுபாட்டை உணர்ந்து தினமும் 2 வரி சுய-மதிப்பு நினைவூட்டல் எழுதுதல்.",
+        "அழகுபடுத்தும் பிடிவாதமின்றி 90% நிறைவான ஒரு பயிற்சி வரைவைத் துணிந்து பகிர்தல்.",
+        "ஒவ்வொரு தவறான பதிலையும் சுய-நிந்தையின்றி அறிவுப் பாடமாக மாற்றும் 'புனிதத் தவறு குறிப்பேடு' பராமரித்தல்.",
+        "தன்னைத் தாழ்த்திக்கொள்ளாமல் ஒரு நண்பரின் கல்வி வெற்றியை முழு மனதோடு பாராட்டுதல்."
+      ],
+      "recovery_image": "scene_mirror_self_compassion.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_deep_focus_study.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "bullying-cyberbullying-dignity",
+      "num": 43,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The Targeted Student Carrying Silent School or Online Shame",
+      "pain_en": "Dreading school hallways or group-chat notifications, replaying cruel taunts at night, shrinking in silence, and doubting one's own dignity.",
+      "wish_en": "Unshakable inner dignity, calm boundary-setting, wise adult alliance, and courage that neither collapses nor turns bitter.",
+      "title_en": "Rising Above Bullying, Cyberbullying & School Shame",
+      "title_ta": "கேலி, இணையத் துன்புறுத்தல் & பள்ளி அவமானத்தை வெல்லுதல்",
+      "badge_en": "Unshakable Dignity Shield",
+      "badge_ta": "அசையா கண்ணியக் கேடயம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 10–22",
+      "books": [
+        "1",
+        "4",
+        "11"
+      ],
+      "missions_en": [
+        "Break secrecy immediately: share screenshots or hallway incidents with one trusted parent, counselor, or principal.",
+        "Practice the calm 'Unshaken Mountain' posture and steady voice so cruelty receives zero emotional fuel.",
+        "Block, mute, and screenshot cyber-harassment without ever replying at midnight or joining revenge rumors.",
+        "Build a real-world 'Ally Circle' of two kind peers or mentors and offer quiet kindness to another lonely student."
+      ],
+      "missions_ta": [
+        "ரகசியத்தை உடனே உடைத்து, இணையத் திரைப்பதிவுகள் அல்லது பள்ளி நிகழ்வுகளைப் பெற்றோர், ஆலோசகர் அல்லது தலைமையாசிரியரிடம் பகிர்தல்.",
+        "கொடுமைக்கு உணர்ச்சித் தீனி தராமல் அமைதியான 'அசையா மலை' தோற்றத்தையும் உறுதியான குரலையும் பழகுதல்.",
+        "நள்ளிரவில் பதில் சண்டையிடாமல் இணையத் துன்புறுத்தலைப் பதிவு செய்து தடுத்து நிறுத்துதல்.",
+        "அன்பான இரு நண்பர்கள் அல்லது வழிகாட்டிகளின் 'துணை வட்டம்' உருவாக்கி, தனிமையில் இருக்கும் மற்றொரு மாணவருக்கு ஆதரவு தருதல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_courage_standing_tall.jpg",
+        "scene_storm_clearing.jpg"
+      ]
+    },
+    {
+      "id": "body-image-beauty-filters-self-worth",
+      "num": 44,
+      "category": "Emotional Healing",
+      "category_ta": "மன நலம் & உணர்வு மீட்பு",
+      "archetype_en": "The Mirror-Weary Youth Trapped by Beauty Filters & Appearance Shame",
+      "pain_en": "Zooming into selfies for flaws, refusing photos without filters, starving or hating one's natural skin, height, or shape after scrolling curated feeds.",
+      "wish_en": "Deep gratitude for the living body-temple, freedom from artificial beauty standards, and radiant self-respect that shines from within.",
+      "title_en": "Freedom From Body Shame, Beauty Filters & Self-Hatred",
+      "title_ta": "உடல் அவமானம், அழகு வடிப்பான் & சுய-வெறுப்பிலிருந்து விடுதலை",
+      "badge_en": "Sacred Body-Temple Grace Badge",
+      "badge_ta": "உடற்கோயில் பெருமிதப் பதக்கம்",
+      "color": "#DB2777",
+      "tint": "#FDF2F8",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 13–35",
+      "books": [
+        "1",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Delete all face-reshaping beauty filter apps and unfollow every account that triggers appearance envy.",
+        "Replace mirror fault-finding with a 30-second daily gratitude blessing for what your body DOES (breathing, walking, hugging, creating).",
+        "Nourish yourself with three calm, unpunishing Sattvic meals daily—zero crash-starving or hateful scale-checking.",
+        "Take one unfiltered candid smile with loved ones and honor your real, living radiance."
+      ],
+      "missions_ta": [
+        "முகத்தை மாற்றியமைக்கும் அழகு வடிப்பான் செயலிகளை நீக்கி, தோற்றப் பொறாமை தூண்டும் கணக்குகளைப் பின்தொடர்வதை நிறுத்துதல்.",
+        "கண்ணாடியில் குறை தேடுவதற்குப் பதில் உன் உடல் செய்யும் அற்புதங்களுக்கு (மூச்சு, நடை, அன்பு, செயல்) தினமும் 30 விநாடி நன்றி கூறுதல்.",
+        "உடலைத் தண்டிக்கும் பட்டினியின்றி தினமும் மூன்று அமைதியான சத்துவ உணவுகளை அன்போடு உண்ணுதல்.",
+        "வடிப்பான் இன்றி அன்புக்குரியவர்களுடன் இயல்பான புன்னகையோடு ஒரு நிழற்படம் எடுத்து உன் நிஜ ஒளியைப் போற்றுதல்."
+      ],
+      "recovery_image": "scene_mirror_self_compassion.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "recovery_pure_prana.jpg"
+      ]
+    },
+    {
+      "id": "scattered-attention-restless-mind",
+      "num": 45,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The Tab-Jumping Learner Whose Mind Never Stops Buzzing",
+      "pain_en": "Twenty open browser tabs, reading one paragraph five times without retaining it, fidgeting in class, and feeling exhausted yet unfocused all day.",
+      "wish_en": "Calm, single-pointed Ekagrata—training a restless, racing mind to rest steadily on one page, one conversation, and one breath at a time.",
+      "title_en": "Calming Scattered Attention & Chronic Restlessness",
+      "title_ta": "சிதறிய கவனத்தையும் அமைதியற்ற மனதையும் நிலைநிறுத்துதல்",
+      "badge_en": "Still-Flame Ekagrata Crest",
+      "badge_ta": "அசையா சுடர் ஒருமுகப் பதக்கம்",
+      "color": "#0D9488",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 10–35",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Practice single-tab monofocus for two 25-minute blocks daily with all background audio and notifications turned off.",
+        "Spend 3 minutes daily on Trataka (steady candle/dot gaze) or slow Nadi Shodhana breath to calm restless Prana.",
+        "Read 10 physical paper pages daily without touching a phone, rebuilding deep linear attention.",
+        "Take one 15-minute silent walk without earphones each week so the mind remembers how to rest in stillness."
+      ],
+      "missions_ta": [
+        "அனைத்து அறிவிப்புகளையும் பின்னணி ஒலிகளையும் நிறுத்தி தினமும் இரு 25 நிமிட ஒற்றை-பணி கவன அமர்வுகள் செய்தல்.",
+        "அமைதியற்ற பிராணனைச் சாந்தப்படுத்த தினமும் 3 நிமிடம் திராடகம் அல்லது மெதுவான நாடி சுத்தி மூச்சுப் பழகுதல்.",
+        "கைபேசியைத் தொடாமல் தினமும் 10 அச்சுப் புத்தகப் பக்கங்களைப் படித்து ஆழ்ந்த கவனத்தை மீட்டெடுத்தல்.",
+        "காதணிகள் இன்றி வாரம் ஒருமுறை 15 நிமிடம் அமைதியாக நடந்து மனதை மௌனத்தில் இளைப்பாறச் செய்தல்."
+      ],
+      "recovery_image": "scene_forest_stream_clarity.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "scene_deep_focus_study.jpg",
+        "recovery_calm_waters.jpg"
+      ]
+    },
+    {
+      "id": "binge-watching-escapist-fantasy",
+      "num": 46,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Autoplay-Trapped Viewer Living Inside Fictional Worlds",
+      "pain_en": "Saying 'just one episode' and waking up at 3 AM six episodes later, living emotionally inside fictional dramas while real life feels grey and neglected.",
+      "wish_en": "Conscious, intentional leisure where stories inspire without hijacking sleep, vitality, or love for real-world living.",
+      "title_en": "Breaking Binge-Watching & Escapist Fantasy Loops",
+      "title_ta": "தொடர் காட்சி மூழ்கல் & கற்பனைத் தப்பிப்புச் சுழலை உடைத்தல்",
+      "badge_en": "Real-Life Awakening Crest",
+      "badge_ta": "நிஜ வாழ்வு விழிப்புப் பதக்கம்",
+      "color": "#4338CA",
+      "tint": "#EEF2FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 14–45",
+      "books": [
+        "2",
+        "12",
+        "15"
+      ],
+      "missions_en": [
+        "Disable 'Autoplay Next Episode' across every streaming app today and remove streaming shortcuts from your phone.",
+        "Log the emotional void (loneliness, boredom, stress) that precedes every binge urge for 5 honest days.",
+        "Watch stories only intentionally—maximum 1 planned episode in a common room, never alone in bed past 9:30 PM.",
+        "Replace two former binge evenings each week with real-world creation, outdoor motion, or warm family presence."
+      ],
+      "missions_ta": [
+        "அனைத்து ஒளிபரப்புச் செயலிகளிலும் 'அடுத்த அத்தியாயம் தானாக இயங்குதல்' (Autoplay) அமைப்பை இன்றே முடக்கி கைபேசி குறுக்குவழிகளை நீக்குதல்.",
+        "தொடர் காணொளி மூழ்கலுக்கு முன் எழும் உணர்வு வெறுமையை (தனிமை, சலிப்பு, அழுத்தம்) 5 நாட்கள் நேர்மையாகப் பதிவு செய்தல்.",
+        "தனிமையில் படுக்கையில் இரவு 9:30-க்கு மேல் பார்க்காமல், பொது அறையில் திட்டமிட்ட ஒரு அத்தியாயம் மட்டும் விழிப்புணர்வோடு பார்த்தல்.",
+        "வாரத்தில் இரு பழைய திரை மாலைகளை நிஜப் படைப்பு, வெளிநடை அல்லது குடும்ப உரையாடலாக மாற்றுதல்."
+      ],
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
+    },
+    {
+      "id": "ai-dependency-independent-thinking",
+      "num": 47,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The AI-Reliant Student or Professional Losing Original Thought",
+      "pain_en": "Prompting chatbots before even thinking for 30 seconds, copy-pasting essays and emails without understanding, and feeling panicky when asked to speak or write unaided.",
+      "wish_en": "Using AI as a wise apprentice tool while keeping one's own Buddhi (intellect), original voice, memory, and ethical judgment razor-sharp.",
+      "title_en": "Outgrowing AI Dependency & Reclaiming Independent Thinking",
+      "title_ta": "செயற்கை நுண்ணறிவு சார்ந்திருத்தலைக் கடந்து சுயசிந்தனையை மீட்டல்",
+      "badge_en": "Sovereign Intellect Crest",
+      "badge_ta": "சுயசிந்தனைத் திறன் பதக்கம்",
+      "color": "#0369A1",
+      "tint": "#F0F9FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 13–40",
+      "books": [
+        "2",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Follow the 'Human First Draft' rule: think on paper for 15 minutes before opening any AI chat window.",
+        "Write one complete essay, report, or heartfelt message 100% in your own unassisted words each week.",
+        "Use AI strictly as a Socratic challenger ('Quiz me on flaws in my argument') rather than a ghostwriter.",
+        "Verify every fact and citation independently so your Vivek (discernment) stays sharper than any algorithm."
+      ],
+      "missions_ta": [
+        "'மனித முதல் வரைவு' விதியைப் பின்பற்றி, எந்த AI கருவியையும் திறக்கும் முன் 15 நிமிடம் தாளில் சுயமாகச் சிந்தித்தல்.",
+        "வாரம் ஒருமுறை ஒரு கட்டுரை, அறிக்கை அல்லது அன்பான செய்தியை 100% உன் சொந்தச் சொற்களில் உதவியின்றி எழுதுதல்.",
+        "AI-ஐ உனக்காக எழுதும் பதிலாளாக அல்லாமல், 'என் வாதத்தின் குறைகளைக் கேள்வி கேள்' என்ற சாக்ரடீஸ் பயிற்சியாளராகப் பயன்படுத்துதல்.",
+        "எந்தத் தரவையும் மேற்கோளையும் சுயமாகச் சரிபார்த்து உன் பகுத்தறிவை (விவேகம்) கூர்மையாக வைத்தல்."
+      ],
+      "recovery_image": "scene_deep_focus_study.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_deep_focus_study.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "recovery_inner_flame.jpg"
+      ]
+    },
+    {
+      "id": "revenge-bedtime-procrastination",
+      "num": 48,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Exhausted Night-Owl Stealing 'Me-Time' at 1:30 AM",
+      "pain_en": "Bone-tired at 10 PM yet refusing to sleep, scrolling under the blanket until 2 AM just to feel free from daytime demands, then waking wrecked every morning.",
+      "wish_en": "Reclaiming calm, guilt-free daytime breathing room so night returns to deep, sacred, restorative slumber.",
+      "title_en": "Healing Revenge Bedtime Procrastination & Midnight Scrolling",
+      "title_ta": "இரவுத் தூக்கத் தள்ளிப்போடுதல் & நள்ளிரவுத் திரைப் பழக்கத்திலிருந்து மீட்பு",
+      "badge_en": "Sacred Slumber Sanctuary Badge",
+      "badge_ta": "அமைதித் துயில் புனிதப் பதக்கம்",
+      "color": "#1D4ED8",
+      "tint": "#EFF6FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 15–45",
+      "books": [
+        "7",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Claim one protected 20-minute 'Guilt-Free Daytime Oasis' before 6 PM so midnight no longer carries your whole need for freedom.",
+        "Park your smartphone at a hallway charging dock 45 minutes before target lights-out using a physical alarm clock instead.",
+        "Replace harsh blue midnight scrolling with a 15-minute warm wind-down ritual (warm water, dim lamp, paper page, gratitude prayer).",
+        "Track your morning energy for 14 days and witness how sacred sleep restores joy, focus, and emotional patience."
+      ],
+      "missions_ta": [
+        "நள்ளிரவில் சுதந்திரம் தேடும் பசியைத் தணிக்க மாலை 6 மணிக்கு முன்பே 20 நிமிட 'குற்றவுணர்வற்ற பகல் ஓய்வுத் தீவை' உருவாக்குதல்.",
+        "இயந்திர அலாரம் கடிகாரம் வைத்து, தூக்கத்திற்கு 45 நிமிடம் முன்பே கைபேசியை அறைக்கு வெளியே மின்னேற்றுதல்.",
+        "நீல ஒளி நள்ளிரவுத் திரைக்குப் பதில் 15 நிமிட மென்மையான இரவு நிறைவுப் பழக்கம் (வெதுவெதுப்பான நீர், மங்கலான விளக்கு, புத்தகம், நன்றி வழிபாடு) அமைத்தல்.",
+        "14 நாட்கள் காலை ஆற்றலைப் பதிவு செய்து, ஆழ்ந்த தூக்கம் மகிழ்ச்சியையும் கவனத்தையும் பொறுமையையும் மீட்பதை உணர்தல்."
+      ],
+      "recovery_image": "hero_sanctuary_dawn.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "hero_sanctuary_dawn.jpg"
+      ]
+    },
+    {
+      "id": "college-homesickness-first-year",
+      "num": 49,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The First-Year Hostel/Dorm Student Aching for Home",
+      "pain_en": "Quiet tears in a strange dorm room, eating alone in dining halls, feeling everyone else already found best friends, and wanting to quit and go home.",
+      "wish_en": "Carrying home warmly inside one's own heart while building steady campus roots, authentic friendships, and independent maturity.",
+      "title_en": "Finding Inner Anchor Through College Homesickness & Overwhelm",
+      "title_ta": "கல்லூரிப் பிரிவுத் துயரம் & புதிய சூழல் பதற்றத்தில் அக நங்கூரம் காணுதல்",
+      "badge_en": "Rooted Traveler Anchor Badge",
+      "badge_ta": "வேரூன்றிய பயணி நங்கூரப் பதக்கம்",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 17–24",
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Create a small 'Sacred Home Corner' on your dorm desk (family photo, small lamp/emblem, tidy books) so your room feels warm.",
+        "Set a balanced calling rhythm with parents (one joyful planned call daily/alternate day rather than 10 tearful panic checks).",
+        "Take one brave 2-minute social step every 48 hours—sitting beside a classmate, visiting a professor's office hour, or joining a club.",
+        "Explore one peaceful campus sanctuary (library corner, tree bench, temple/chapel) and claim it as your weekly grounding spot."
+      ],
+      "missions_ta": [
+        "விடுதி மேசையில் குடும்பப் படம், சிறு அடையாள விளக்கு, ஒழுங்கான புத்தகங்களுடன் அன்பான 'சிறு இல்ல மூலை' அமைத்தல்.",
+        "பத்து பதற்ற அழைப்புகளுக்குப் பதில் பெற்றோருடன் தினசரி அல்லது ஒருநாள் விட்டு ஒருநாள் மகிழ்ச்சியான திட்டமிட்ட அழைப்பு ஒழுங்கு வைத்தல்.",
+        "48 மணி நேரத்திற்கு ஒருமுறை 2 நிமிடத் துணிவான சமூக அடி எடுத்தல்—சக மாணவர் அருகே அமர்தல், பேராசிரியரைச் சந்தித்தல் அல்லது குழுவில் இணைதல்.",
+        "கல்லூரி வளாகத்தில் ஒரு அமைதியான இடத்தை (நூலக மூலை, மரநிழல் இருக்கை, வழிபாட்டு இடம்) உன் வாராந்திர மன அமைதி இடமாகத் தேர்ந்தெடுத்தல்."
+      ],
+      "recovery_image": "scene_lonely_city_dusk.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_team_trust_circle.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "arc_temple_courtyard_peace.jpg"
+      ]
+    },
+    {
+      "id": "career-confusion-parental-pressure",
+      "num": 50,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The Torn Young Adult Caught Between Personal Calling & Family Expectations",
+      "pain_en": "Paralyzed by major/career choices, fearing letting down sacrificing parents who insist on one prestigious track, yet feeling suffocated inside a path that doesn't fit.",
+      "wish_en": "Clear Swadharma discernment, grounded financial realism, and respectful, loving dialogue with parents that honors both duty and authentic calling.",
+      "title_en": "Navigating Career Confusion & Parental Major Pressure With Grace",
+      "title_ta": "தொழில் குழப்பம் & பெற்றோர் எதிர்பார்ப்பு அழுத்தத்தைப் பண்போடு கடத்தல்",
+      "badge_en": "Dharmic Calling Compass",
+      "badge_ta": "அறப்பணி திசைகாட்டிப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–28",
+      "books": [
+        "4",
+        "15",
+        "19"
+      ],
+      "missions_en": [
+        "Map your Vedic Swadharma Venn diagram: Natural Aptitudes (Swabhava) × Genuine Service Need × Practical Livelihood Viability.",
+        "Interview two real working professionals in fields you are curious about instead of guessing from online stereotypes.",
+        "Prepare a respectful, research-backed 'Career Bridge Proposal' addressing your parents' deepest safety fears with maturity.",
+        "Hold one calm, zero-shouting dialogue with parents rooted in gratitude for their sacrifice and clarity about your calling."
+      ],
+      "missions_ta": [
+        "உன் வேத சுதர்ம வரைபடத்தை உருவாக்குதல்: இயல்பான திறன் (சுபாவம்) × உண்மையான சமூகத் தேவை × வாழ்வாதார நிலைத்தன்மை.",
+        "இணையக் கற்பனைகளை நம்பாமல் நீ ஆர்வப்படும் துறைகளில் நிஜமாகப் பணியாற்றும் இரு நிபுணர்களிடம் நேர் உரையாடல் நடத்துதல்.",
+        "பெற்றோரின் பாதுகாப்பு அச்சத்திற்கு முதிர்ச்சியோடு பதிலளிக்கும் தரவு-ஆதார 'தொழில் பாலத் திட்டம்' தயாரித்தல்.",
+        "பெற்றோரின் தியாகத்திற்கு நன்றியோடும் உன் அழைப்பில் தெளிவோடும் சத்தமில்லாத பண்பான குடும்ப உரையாடல் நடத்துதல்."
+      ],
+      "recovery_image": "scene_ancient_banyan_wisdom.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_parent_child_bridge.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "competition-burnout-sore-losing",
+      "num": 51,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர் & கவன ஒழுக்கம்",
+      "archetype_en": "The Burnt-Out Competitor Crushed by Losing & Restless Even When Winning",
+      "pain_en": "Throwing controllers or slamming books after losing a match or rank, secretly resenting teammates who shine, and burning out from turning every joy into a scoreboard.",
+      "wish_en": "Sportsmanlike equanimity (Samatvam)—playing fiercely with joy, shaking hands sincerely in defeat, and staying humble in victory.",
+      "title_en": "Healing Competition Burnout & Winning/Losing With Equanimity",
+      "title_ta": "போட்டிச் சோர்வை ஆற்றி வெற்றியும் தோல்வியும் சமநிலையோடு ஏற்றல்",
+      "badge_en": "Noble Sportsman Equanimity Crest",
+      "badge_ta": "சமநிலை வீரர் பதக்கம்",
+      "color": "#C2410C",
+      "tint": "#FFF7ED",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 10–25",
+      "books": [
+        "1",
+        "4",
+        "11"
+      ],
+      "missions_en": [
+        "After any lost game, quiz, or match, practice the 'Graceful Handshake': genuinely congratulate the winner within 30 seconds without excuses.",
+        "Measure every contest by your internal Mastery Score (courage, focus, teamwork) before looking at the external rank.",
+        "Schedule one completely non-scored, non-competitive hour of play or sport each week purely for laughter and movement.",
+        "Applaud one rival's or teammate's excellence sincerely, transforming envy into noble admiration."
+      ],
+      "missions_ta": [
+        "எந்தப் போட்டி, விளையாட்டு அல்லது தேர்வில் தோற்றாலும் சாக்குப்போக்கு இன்றி 30 விநாடிகளுக்குள் வெற்றியாளரை மனமாரப் பாராட்டுதல்.",
+        "வெளித் தரவரிசையைப் பார்ப்பதற்கு முன் உன் உள் முயற்சி மதிப்பெண்ணை (துணிவு, கவனம், குழு உணர்வு) மதிப்பிடுதல்.",
+        "புள்ளிகளும் போட்டியும் இன்றி சிரிப்பிற்கும் இயக்கத்திற்குமாக வாரம் ஒரு மணி நேரம் விளையாடுதல்.",
+        "பொறாமையைப் போற்றுதலாக மாற்றி, ஒரு சக வீரர் அல்லது போட்டியாளரின் திறமையை இதயபூர்வமாகப் பாராட்டுதல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_courage_standing_tall.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "teen-heartbreak-emotional-boundaries",
+      "num": 52,
+      "category": "Emotional Healing",
+      "category_ta": "மன நலம் & உணர்வு மீட்பு",
+      "archetype_en": "The Heartbroken Youth Caught in Obsessive Crushes or Painful Breakup",
+      "pain_en": "Checking an ex's or crush's profile fifty times a day, losing appetite and focus, begging for mixed signals, and feeling empty without someone's text.",
+      "wish_en": "Gentle heart-healing, dignified emotional boundaries, self-respecting non-clinging, and rediscovering wholeness inside oneself.",
+      "title_en": "Healing Young Heartbreak, Obsessive Crushes & Boundaries",
+      "title_ta": "இளம் மனமுறிவு, அதீத ஈர்ப்பு & உணர்ச்சி எல்லைகளை ஆற்றுதல்",
+      "badge_en": "Whole-Heart Serenity Crest",
+      "badge_ta": "முழு இதய அமைதிப் பதக்கம்",
+      "color": "#BE123C",
+      "tint": "#FFF1F2",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 14–26",
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Enforce a clean 'Digital Healing Boundary': mute/unfollow your ex or obsessive crush and stop checking 'last seen' timestamps for 30 days.",
+        "Distinguish true mutual affection from limerence/obsession—refusing to chase crumbs or tolerate disrespectful mixed signals.",
+        "Pour your grieving heart safely into handwritten journaling, warm friendships, physical movement, and honest prayer rather than impulsive midnight texting.",
+        "Rebuild three pillars of your own joyful identity—study/craft, family warmth, and purposeful Seva."
+      ],
+      "missions_ta": [
+        "தூய்மையான 'இணைய குணமாதல் எல்லை' அமைத்தல்: பழைய காதல் அல்லது அதீத ஈர்ப்புக் கணக்குகளை 30 நாட்களுக்கு மௌனமாக்கி 'கடைசியாகப் பார்த்த நேரம்' தேடுவதை நிறுத்துதல்.",
+        "உண்மையான பரஸ்பர அன்பிற்கும் ஒருதலைப் பிடிவாத ஈர்ப்பிற்கும் உள்ள வேறுபாட்டை உணர்ந்து, கண்ணியமற்ற குழப்ப சமிக்ஞைகளைத் துரத்துவதை நிறுத்துதல்.",
+        "நள்ளிரவு அவசரச் செய்திகளுக்குப் பதில் கையெழுத்துக் குறிப்பேடு, அன்பான நட்பு, நடைப்பயிற்சி மற்றும் வழிபாட்டில் இதயத்தை ஆற்றுதல்.",
+        "கல்வி/திறன், குடும்ப வெப்பம், பயனுள்ள தொண்டு ஆகிய உன் மகிழ்ச்சியான அடையாளத்தின் மூன்று தூண்களை மீள்கட்டுதல்."
+      ],
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_grief_candle_shelter.jpg",
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "stage-fright-social-anxiety",
+      "num": 53,
+      "category": "Emotional Healing",
+      "category_ta": "மன நலம் & உணர்வு மீட்பு",
+      "archetype_en": "The Bright, Thoughtful Soul Frozen by Stage Fright & Social Fear",
+      "pain_en": "Heart pounding before class presentations, rehearsing simple phone calls ten times, blushing or going blank in group circles, and staying silent despite great ideas.",
+      "wish_en": "Calm, warm Abhayam (fearlessness)—shifting from anxious spotlight self-watching into service-hearted speaking and natural ease with people.",
+      "title_en": "Dissolving Stage Fright, Social Anxiety & Fear of Speaking Up",
+      "title_ta": "மேடை அச்சம், சமூகப் பதற்றம் & பேசத் தயங்குதலைக் கரைத்தல்",
+      "badge_en": "Fearless Voice & Presence Crest",
+      "badge_ta": "அச்சமற்ற குரல் & துணிவுப் பதக்கம்",
+      "color": "#047857",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 11–35",
+      "books": [
+        "1",
+        "4",
+        "11"
+      ],
+      "missions_en": [
+        "Practice the 4-2-6 Exhaling Breath before every classroom comment, phone call, or presentation to calm pounding adrenaline.",
+        "Climb a gentle 'Micro-Courage Ladder': speak one short sentence in a small group first, then build steadily to a full presentation.",
+        "Shift your focus from 'How am I being judged?' to 'How can my one idea or warm hello help someone in this room?'",
+        "End post-event rumination ('why did I say that?') within 5 minutes using compassionate humor and self-acceptance."
+      ],
+      "missions_ta": [
+        "வகுப்புக் கருத்து, தொலைபேசி அழைப்பு அல்லது மேடைப் பேச்சிற்கு முன் 4-2-6 மெதுவான மூச்சுப்பயிற்சி செய்து படபடப்பைத் தணித்தல்.",
+        "மென்மையான 'சிறு-துணிவு ஏணி' ஏறுதல்: முதலில் சிறிய குழுவில் ஒரு சுருக்கமான வாக்கியம் பேசிப் படிப்படியாக முழு உரைக்கு உயர்தல்.",
+        "'என்னை எப்படி எடைபோடுவார்கள்?' என்பதிலிருந்து 'என் ஒரு கருத்து இங்கே யாருக்குப் பயன்படும்?' என்ற தொண்டுப் பார்வைக்கு மாறுதல்.",
+        "'நான் ஏன் அப்படிப் பேசினேன்?' என்ற நிகழ்விற்குப் பிறகான மன அரிப்பை 5 நிமிடங்களுக்குள் நகைச்சுவையோடும் சுய-ஏற்போடும் நிறுத்துதல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_courage_standing_tall.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "sibling-rivalry-feeling-unfavored",
+      "num": 54,
+      "category": "Marriage & Family",
+      "category_ta": "குடும்பம் & உறவு நல்லிணக்கம்",
+      "archetype_en": "The Quietly Hurting Sibling Trapped in Family Comparison & Favoritism Pain",
+      "pain_en": "Hearing 'Why can't you be more like your brother/sister?', feeling invisible beside a 'golden child,' carrying bitter jealousy, or fighting constantly at home.",
+      "wish_en": "Healing the ache of family comparison, releasing rivalry poison, claiming one's own unique worth, and building dignified adult or sibling peace.",
+      "title_en": "Healing Sibling Rivalry, Comparison & Feeling Less Favored",
+      "title_ta": "உடன்பிறந்தோர் போட்டி, ஒப்பீடு & புறக்கணிப்பு வலியை ஆற்றுதல்",
+      "badge_en": "Family Peace & Self-Worth Crest",
+      "badge_ta": "குடும்ப நல்லிணக்க & சுயமதிப்புப் பதக்கம்",
+      "color": "#9333EA",
+      "tint": "#FAF5FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 10–35",
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Name and honor 5 distinct gifts you possess that are completely different from your sibling's strengths—exiting the copycat race.",
+        "Stop keeping a silent mental 'Fairness Ledger' counting every parental compliment or gift given to your brother or sister.",
+        "Express the sting of comparison respectfully once to parents ('I love my sibling, and direct comparisons hurt my confidence') without attacking your sibling.",
+        "Offer one genuine, unforced act of warmth or sincere praise to your sibling to dissolve years of defensive armor."
+      ],
+      "missions_ta": [
+        "உன் உடன்பிறந்தோரின் திறன்களிலிருந்து முற்றிலும் வேறுபட்ட உனது 5 தனித்துவமான கொடைகளைப் பட்டியலிட்டு நகல் போட்டியிலிருந்து வெளியேறுதல்.",
+        "உடன்பிறந்தோருக்குக் கிடைத்த ஒவ்வொரு பாராட்டையும் பரிசையும் எண்ணும் மௌன 'நியாயக் கணக்குப் பதிவேட்டை' நிறுத்துதல்.",
+        "உடன்பிறந்தோரைத் தாக்காமல் 'என் சகோதர/சகோதரியை நேசிக்கிறேன், ஆனால் நேரடி ஒப்பீடு என் தன்னம்பிக்கையைக் காயப்படுத்துகிறது' எனப் பெற்றோரிடம் பண்போடு பகிர்தல்.",
+        "பல ஆண்டு தற்காப்புக் கவசத்தைக் கரைக்க உடன்பிறந்தோருக்கு ஒரு நேர்மையான அன்புச் செயல் அல்லது மனமார்ந்த பாராட்டு வழங்குதல்."
+      ],
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_nest_verandah.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_family_embrace.jpg"
+      ]
+    },
+    {
+      "id": "caffeine-energy-drink-dependency",
+      "num": 55,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Over-Caffeinated Student or Worker Chasing Jittery Energy Drinks",
+      "pain_en": "Needing 4 cups of coffee or neon energy drinks just to feel awake, racing heart, afternoon crashes, anxious jitters, and broken nighttime sleep.",
+      "wish_en": "Clean, steady natural Ojas and Prana—gradually tapering off stimulant dependency so real sleep, hydration, and calm alertness power every day.",
+      "title_en": "Releasing Caffeine, Energy Drinks & Stimulant Exhaustion",
+      "title_ta": "காஃபின், ஆற்றல் பானம் & தூண்டுதல் சோர்விலிருந்து விடுதலை",
+      "badge_en": "Pure Natural Prana Crest",
+      "badge_ta": "தூய இயற்கை பிராணன் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 15–45",
+      "books": [
+        "7",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Eliminate high-sugar neon energy drinks completely on Day 1 and tally exact daily milligrams of caffeine honestly.",
+        "Taper caffeine smoothly over 21 days (avoiding harsh headaches) while holding a strict 12:00 PM / 1:00 PM cutoff.",
+        "Hydrate with 500 ml of pure warm water and 10 minutes of natural morning sunlight BEFORE any morning beverage.",
+        "Replace the 3 PM jittery stimulant hit with a 5-minute outdoor walk, cool water, and gentle Kapalabhati/deep breath reset."
+      ],
+      "missions_ta": [
+        "முதல் நாளே செயற்கை ஆற்றல் பானங்களை (Energy Drinks) முழுமையாக நிறுத்தி, தினசரி காஃபின் அளவை நேர்மையாகக் கணக்கிடுதல்.",
+        "கடும் தலைவலி வராமல் 21 நாட்களில் படிப்படியாகக் காஃபின் அளவைக் குறைத்து மதியம் 1 மணிக்கு மேல் முற்றிலும் தவிர்த்தல்.",
+        "காலை பானத்திற்கு முன்பே 500 மி.லி தூய வெதுவெதுப்பான நீரும் 10 நிமிட இயற்கை சூரிய ஒளியும் பெறுதல்.",
+        "மாலை 3 மணி தூண்டுதல் பானத்திற்குப் பதில் 5 நிமிட வெளிநடை, குளிர்ந்த நீர் மற்றும் ஆழ்ந்த மூச்சுப் புத்துணர்ச்சி செய்தல்."
+      ],
+      "recovery_image": "recovery_pure_prana.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_pure_prana.jpg"
+      ]
+    },
+    {
+      "id": "cannabis-escapism-clear-mind",
+      "num": 56,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Fog-Trapped Youth or Young Adult Numbing Stress & Ambition With Cannabis",
+      "pain_en": "Telling oneself 'it's harmless and natural' while motivation quietly evaporates, memory blurs, evenings dissolve into haze, and real dreams sit postponed for years.",
+      "wish_en": "Crystal-clear Buddhi, honest emotional coping without chemical haze, restored natural motivation, and a vibrant, awake life.",
+      "title_en": "Clearing Cannabis Escapism & Restoring Natural Motivation",
+      "title_ta": "கஞ்சா போதைத் தப்பிப்பைக் களைந்து தெளிந்த மனமும் ஊக்கமும் மீட்டல்",
+      "badge_en": "Crystal Clarity & Prana Crest",
+      "badge_ta": "படிகத் தெளிவு & உயிர்ப்புப் பதக்கம்",
+      "color": "#15803D",
+      "tint": "#F0FDF4",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–45",
+      "books": [
+        "2",
+        "7",
+        "12"
+      ],
+      "missions_en": [
+        "Clear all cannabis paraphernalia, vapes, edibles, and stashes out of your home cleanly—leaving zero 'just in case' backup.",
+        "Navigate the first 21 days of vivid dreams, evening irritability, and restlessness honestly with hydration, cardio sweat, and mentor check-ins.",
+        "Replace stoner hangout loops with clean, awake friendships and real physical or creative goals.",
+        "Track your sharpening memory, clear mornings, and returning ambition across 12 honest weeks."
+      ],
+      "missions_ta": [
+        "'தேவைப்பட்டால் இருக்கட்டும்' என்ற கையிருப்பின்றி வீட்டிலுள்ள அனைத்துப் போதைப் பொருட்களையும் கருவிகளையும் முழுமையாக அகற்றுதல்.",
+        "முதல் 21 நாட்களின் மாலை எரிச்சல், அமைதியின்மை மற்றும் கனவு மாற்றங்களை நீர், உடற்பயிற்சி மற்றும் வழிகாட்டித் துணையோடு நேர்மையாகக் கடத்தல்.",
+        "போதை நண்பர் சுழல்களுக்குப் பதில் தெளிவான விழிப்பான நட்புகளையும் நிஜ உடல்/படைப்பு இலக்குகளையும் உருவாக்குதல்.",
+        "12 நேர்மையான வாரங்களில் கூர்மையாகும் நினைவாற்றல், தெளிவான காலைகள் மற்றும் திரும்பும் வாழ்க்கை ஊக்கத்தைப் பதிவு செய்தல்."
+      ],
+      "recovery_image": "scene_forest_stream_clarity.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "recovery_pure_prana.jpg"
+      ]
+    },
+    {
+      "id": "compulsive-online-shopping-impulse",
+      "num": 57,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The One-Click Impulse Buyer Chasing Parcel Dopamine & Hiding Credit Bills",
+      "pain_en": "Late-night flash-sale carts, thrilling 'Order Placed!' clicks followed by cardboard-box guilt, cluttered closets with tags still on, and quiet credit-card anxiety.",
+      "wish_en": "Serene Aparigraha (non-hoarding contentment)—healing emotional spending, restoring financial peace, and savoring what one already owns.",
+      "title_en": "Healing Compulsive Online Shopping & Impulse Buying",
+      "title_ta": "அவசர இணைய ஷாப்பிங் & தூண்டுதல் கொள்முதல் பழக்கத்திலிருந்து மீட்பு",
+      "badge_en": "Contented Stewardship Crest",
+      "badge_ta": "நிறைவுப் பொருள்மேலாண்மைப் பதக்கம்",
+      "color": "#BE185D",
+      "tint": "#FDF2F8",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–55",
+      "books": [
+        "1",
+        "15",
+        "19"
+      ],
+      "missions_en": [
+        "Delete saved credit cards, disable 1-click checkout, and unsubscribe from all flash-sale promotional emails and app alerts today.",
+        "Enforce the ironclad '72-Hour Cooling-Off Cart Rule' for every single non-essential purchase.",
+        "Log the emotional trigger (loneliness, work stress, boredom, comparison) behind every shopping urge for 14 honest days.",
+        "Complete a 30-day 'No-Buy / Essentials-Only Challenge' and redirect saved money toward debt freedom, savings, or Seva."
+      ],
+      "missions_ta": [
+        "சேமிக்கப்பட்ட கடன் அட்டை விவரங்களை நீக்கி, ஒரே-கிளிக் கொள்முதலை முடக்கி, அனைத்துச் சலுகை விளம்பர மின்னஞ்சல்கள் மற்றும் அறிவிப்புகளை இன்றே நிறுத்துதல்.",
+        "அத்தியாவசியமற்ற ஒவ்வொரு பொருளுக்கும் உறுதியான '72-மணி நேர ஆறவைப்புக் கூடை விதியை' கடைப்பிடித்தல்.",
+        "கொள்முதல் ஏக்கத்தின் பின் உள்ள உணர்வுத் தூண்டுதலை (தனிமை, பணி அழுத்தம், சலிப்பு, ஒப்பீடு) 14 நாட்கள் நேர்மையாகப் பதிவு செய்தல்.",
+        "30-நாள் 'அத்தியாவசியம் மட்டும்' சவாலை நிறைவு செய்து, மிச்சமான பணத்தைக் கடன் விடுதலை, சேமிப்பு அல்லது தொண்டில் திருப்புதல்."
+      ],
+      "recovery_image": "scene_empty_wallet_calm.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "scene_empty_wallet_calm.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
+    },
+    {
+      "id": "crypto-daytrading-risk-addiction",
+      "num": 58,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Sleepless Chart-Watcher Chasing One Big Trade to Win It All Back",
+      "pain_en": "Checking 2 AM crypto and options candles, hiding leverage losses from family, revenge-trading dips, and finding normal work painfully slow.",
+      "wish_en": "A candid, ledger-honest three-month Vedic counseling path to exit speculative risk addiction and rebuild calm, ethical Artha.",
+      "title_en": "Breaking Speculative Trading, Crypto & Risk Addiction",
+      "title_ta": "கிரிப்டோ, ஆப்ஷன் & ஊக வர்த்தக அடிமைத்தன மீட்பு",
+      "badge_en": "Sovereign Stewardship Crest",
+      "badge_ta": "நேர்மைச் செல்வப் பதக்கம்",
+      "color": "#B91C1C",
+      "tint": "#FEF2F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–60",
+      "books": [
+        "10",
+        "15",
+        "12"
+      ],
+      "missions_en": [
+        "Write a 100% honest Daylight Ledger of all speculative gains/losses and share it openly with a spouse or mentor.",
+        "Uninstall leverage/options apps and observe a strict 14-day Zero-Peek rule with zero price-ticker checking.",
+        "Build a plain one-page 12-month Dharmic Budget & Debt Repair plan free of secret side accounts.",
+        "Channel 45 daily minutes formerly spent on charts into a real career skill plus one cheerful act of Dana."
+      ],
+      "missions_ta": [
+        "அனைத்து ஊக வர்த்தக லாப-நஷ்டங்களின் 100% நேர்மையான கணக்குப் பட்டியலைத் தயாரித்துத் துணை அல்லது வழிகாட்டியுடன் பகிர்தல்.",
+        "ஆப்ஷன்/கிரிப்டோ செயலிகளை நீக்கி 14 நாட்கள் விலை பார்க்காத விதியை உறுதியாகக் கடைப்பிடித்தல்.",
+        "ரகசியக் கணக்குகளற்ற எளிய 12-மாத தர்ம நிதி மற்றும் கடன் அடைப்புத் திட்டம் உருவாக்குதல்.",
+        "வரைபட நேரத்தை உண்மைத் தொழில் திறன் வளர்ப்பிலும் மகிழ்ச்சியான தானத்திலும் செலுத்துதல்."
+      ],
+      "recovery_image": "scene_empty_wallet_calm.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_empty_wallet_calm.jpg"
+      ]
+    },
+    {
+      "id": "news-outrage-doomscrolling",
+      "num": 59,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Exhausted Citizen Trapped in Breaking-News Fury & Comment Wars",
+      "pain_en": "Waking straight into political outrage reels, carrying borrowed anger to family dinner, sleepless global dread, and feeling helplessly agitated.",
+      "wish_en": "A practical one-month Vedic clarity fast to stay calmly informed without surrendering peace, sleep, or neighborly compassion to algorithms.",
+      "title_en": "Freedom From News Outrage & Political Doomscrolling",
+      "title_ta": "ஆவேசச் செய்தி & அரசியல் திரை அடிமைத்தன விடுதலை",
+      "badge_en": "Unshaken Clarity Crest",
+      "badge_ta": "தெளிவு மனப் பதக்கம்",
+      "color": "#334155",
+      "tint": "#F8FAFC",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 18–75",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Disable every breaking-news alert and restrict news to one calm 15-minute written midday summary.",
+        "Observe two full 24-hour News Sabbaths with zero headlines, zero shouting panels, and zero comment-section debates.",
+        "Begin each morning with a 2-minute Lokah Samastah prayer handing global anxieties cleanly to the Almighty.",
+        "Replace evening political scrolling with 20 minutes of timeless wisdom reading and one real act of local kindness."
+      ],
+      "missions_ta": [
+        "அனைத்து உடனடிச் செய்தி அறிவிப்புகளையும் முடக்கி, மதியம் 15 நிமிட அமைதியான எழுத்துச் செய்திக்கு மட்டும் கட்டுப்படுத்துதல்.",
+        "இரண்டு முழுமையான 24 மணி நேர 'செய்தி இல்லா அமைதி நாட்கள்' கடைப்பிடித்தல்.",
+        "ஒவ்வொரு காலையிலும் 2 நிமிட உலக அமைதிப் பிரார்த்தனையோடு கட்டுப்பாட்டிற்கு அப்பாற்பட்ட கவலைகளை இறைவனிடம் ஒப்படைத்தல்.",
+        "மாலை அரசியல் உருட்டலுக்குப் பதில் நிலையான ஞான நூல் வாசிப்பும் ஒரு நிஜ உள்ளூர் நற்செயலும் செய்தல்."
+      ],
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
+    },
+    {
+      "id": "toxic-gossip-drama-habit",
+      "num": 60,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Social Connector Hooked on Tea-Spilling, Side-Chats & Behind-the-Back Venting",
+      "pain_en": "Disguising backbiting as 'concern,' forwarding private screenshots, uneasy guilt after calls, and eroding trust in friend and family circles.",
+      "wish_en": "A graceful one-month Thirukkural speech transformation turning the tongue into a trustworthy, drama-free sanctuary.",
+      "title_en": "Releasing Toxic Gossip, Drama & Backbiting",
+      "title_ta": "புறங்கூறல், வதந்தி & வீண் நாடகப் பழக்க விடுதலை",
+      "badge_en": "Noble Speech Crest",
+      "badge_ta": "நல்வாக்குப் பதக்கம்",
+      "color": "#9D174D",
+      "tint": "#FDF2F8",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 14–65",
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Apply the 'Walked-In-The-Room Test' before sending any text, voice note, or remark about an absent person.",
+        "Master two warm, non-preachy Graceful Pivot sentences to redirect group conversations away from drama.",
+        "Complete a 48-hour Zero-Absent-Person-Criticism challenge, choosing either silent release or direct loving talk.",
+        "Practice daily 'Reverse Gossip': sincerely praise an absent person's real goodness behind their back."
+      ],
+      "missions_ta": [
+        "அறையில் இல்லாதவரைப் பற்றிப் பேசும் முன்பு 'அவர் உள்ளே வந்தால் சொல்வேனா?' என்ற சோதனையைச் செய்தல்.",
+        "உபதேசமின்றி நாடகப் பேச்சை அன்பாகத் திசைதிருப்பும் இரண்டு கண்ணிய வாக்கியங்களைப் பழகுதல்.",
+        "48 மணி நேரம் இல்லாதவரைக் குறை சொல்லாச் சவாலைக் கடைப்பிடித்தல்.",
+        "தினமும் 'நல்புறம்' பழகி இல்லாதவரின் உண்மையான நற்பண்பை மனதாரப் பாராட்டுதல்."
+      ],
+      "recovery_image": "scene_team_trust_circle.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_broken_trust_healing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_team_trust_circle.jpg"
+      ]
+    },
+    {
+      "id": "chronic-complaining-cynicism",
+      "num": 61,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Bruised Idealist Wearing Bitter Sarcasm & Constant Fault-Finding as Armor",
+      "pain_en": "Automatic daily grumbling about traffic, coworkers, and society, draining dinner-table warmth, and feeling helplessly cynical.",
+      "wish_en": "A clear-eyed two-month Pratipaksha Bhavana & Santosha guide turning helpless complaining into calm clarity and quiet building.",
+      "title_en": "Transforming Chronic Complaining & Cynicism Into Clarity",
+      "title_ta": "தொடர் புலம்பல் & அவநம்பிக்கையைத் தெளிவாக மாற்றுதல்",
+      "badge_en": "Clear Vision Crest",
+      "badge_ta": "தெளிவுப் பார்வைப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–70",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Track non-actionable complaints for 7 days using a wrist band or pocket card without self-judgment.",
+        "Practice the 'Door A or Door B Rule' for 14 days: take one calm constructive step or release silently without sarcasm.",
+        "Log 3 ultra-specific ordinary daily graces every night before sleep to awaken Santosha contentment.",
+        "Pick one recurring frustration at home or work and quietly improve it as a builder instead of criticizing from the sidelines."
+      ],
+      "missions_ta": [
+        "ஏழு நாட்களுக்கு மணிக்கட்டு வளையம் அல்லது குறிப்பேடு மூலம் பயனற்ற புலம்பல்களைக் கணக்கிடுதல்.",
+        "14 நாட்களுக்கு 'கதவு அ (தீர்வு அடி) அல்லது கதவு ஆ (அமைதி ஏற்பு)' விதியைக் கடைப்பிடித்தல்.",
+        "ஸந்தோஷம் வளர்க்க தினமும் இரவு 3 துல்லியமான சாதாரண அருட்கொடைகளை நன்றியோடு எழுதுதல்.",
+        "புலம்பி வந்த ஒரே ஒரு சிக்கலை விமர்சகராக இல்லாமல் அமைதியான உருவாக்குநராகச் சீரமைத்தல்."
+      ],
+      "recovery_image": "scene_forest_stream_clarity.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_hands_in_seva.jpg",
+        "scene_forest_stream_clarity.jpg"
+      ]
+    },
+    {
+      "id": "emotional-eating-guilt-cycles",
+      "num": 62,
+      "category": "Addictions & Habits",
+      "category_ta": "அடிமைத்தனம் & பழக்க மீட்பு",
+      "archetype_en": "The Stressed Heart Caught Between Late-Night Comfort Binges & Cruel Diet Shame",
+      "pain_en": "Secret standing-at-the-pantry eating during stress or loneliness, crushing body-shame afterward, and punishing crash-restriction rebounds.",
+      "wish_en": "A gentle, shame-free two-month Vedic Annam & Mitahara healing path to distinguish belly hunger from heart hunger and eat in peace.",
+      "title_en": "Healing Emotional Eating, Binge Cravings & Body Guilt",
+      "title_ta": "உணர்வுப்பசி, அளவற்ற உணவு & உடல் குற்றவுணர்வு மீட்பு",
+      "badge_en": "Sacred Nourishment Crest",
+      "badge_ta": "அன்னப் புனிதப் பதக்கம்",
+      "color": "#047857",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 15–60",
+      "books": [
+        "7",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Eat every bite seated at a table on a plate without screens, pausing 30 seconds to distinguish belly hunger from heart hunger.",
+        "Retire harsh crash-starvation punishments and practice the Next-Meal Grace Rule honoring the living body temple.",
+        "Tape a 5-item Non-Food Comfort Menu inside the pantry door and sit through a 10-minute emotion wave before unplanned snacking.",
+        "Offer a 10-second Vaishvanara gratitude pause before every meal and practice comfortable 80% Mitahara satisfaction."
+      ],
+      "missions_ta": [
+        "திரையின்றி மேசையில் அமர்ந்து உண்டு, வயிற்றுப் பசியையும் இதயப் பசியையும் 30 விநாடிகள் பிரித்தறிதல்.",
+        "பட்டினித் தண்டனையை நிறுத்தி உடற்கோயிலைப் போற்றும் 'அடுத்த வேளை கருணை விதி'யைக் கடைப்பிடித்தல்.",
+        "உணவற்ற 5 ஆறுதல் பட்டியலை அலமாரியில் ஒட்டி, உணர்வுப்பசி எழும்போது 10 நிமிட அலை அமர்வைப் பழகுதல்.",
+        "ஒவ்வொரு உணவுக்கு முன்பும் 10 விநாடி நன்றி வழிபாடும் இதமான 80% மிதாஹார நிறைவும் கடைப்பிடித்தல்."
+      ],
+      "recovery_image": "scene_mindful_kitchen_dawn.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "scene_mindful_kitchen_dawn.jpg"
+      ]
+    },
+    {
+      "id": "physique-obsession-vanity-peace",
+      "num": 63,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Driven Gym-Goer Trapped in Mirror Checking, Macro Fear & Over-Training",
+      "pain_en": "Constant mirror inspection, panic over missed workouts or un-weighed family dinners, training through joint pain, and endless online physique comparison.",
+      "wish_en": "A balanced two-month Pancha Kosha & Prana counseling guide trading mirror anxiety for lifelong functional strength and inner dignity.",
+      "title_en": "Beyond Physique Obsession, Over-Training & Mirror Vanity",
+      "title_ta": "உடல் தோற்ற வெறி, அளவற்ற பயிற்சி & கண்ணாடி அகந்தை மீட்பு",
+      "badge_en": "True Strength Crest",
+      "badge_ta": "மெய்வலிமைப் பதக்கம்",
+      "color": "#1D4ED8",
+      "tint": "#EFF6FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–45",
+      "books": [
+        "7",
+        "11",
+        "12"
+      ],
+      "missions_en": [
+        "Unfollow aesthetic-comparison feeds and limit mirror time strictly to 2 minutes of functional daily grooming.",
+        "Store the scale away for 14 days, take 2 guilt-free restorative rest days weekly, and share two relaxed un-tracked family meals.",
+        "Begin mornings with 5 minutes of calm Pranayama dedicating physical vitality to longevity rather than vanity.",
+        "Put your real strength into two concrete acts of physical Seva lifting real-world burdens for others."
+      ],
+      "missions_ta": [
+        "உடற்கட்டு ஒப்பீட்டுப் பக்கங்களை நிறுத்தி கண்ணாடிப் பார்வையைக் காலை 2 நிமிட நேர்த்திக்கு மட்டும் கட்டுப்படுத்துதல்.",
+        "14 நாட்களுக்கு எடை இயந்திரத்தை அகற்றி, வாரம் 2 தூய ஓய்வு நாட்களையும் அளவுக் கணக்கற்ற குடும்ப உணவுகளையும் ஏற்றல்.",
+        "தினமும் காலை 5 நிமிட அமைதியான பிராணாயாமத்தால் ஆரோக்கியத்தைத் தொண்டுக்கு அர்ப்பணித்தல்.",
+        "உடல் வலிமையைப் பிறருக்கு உதவும் இரண்டு உறுதியான உடலுழைப்புத் தொண்டுகளில் பயன்படுத்துதல்."
+      ],
+      "recovery_image": "scene_mirror_self_compassion.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_hands_in_seva.jpg",
+        "recovery_pure_prana.jpg"
+      ]
+    },
+    {
+      "id": "digital-clutter-chaotic-home",
+      "num": 64,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Overwhelmed Mind Buried Under 90 Browser Tabs & 'Just-In-Case' Piles",
+      "pain_en": "Constant background fatigue from messy desks, overflowing closets, thousands of unsorted screenshots, and guilt-inducing 'Read Later' clutter.",
+      "wish_en": "A serene one-month Shaucha & Aparigraha clearing guide creating sunlit breathing room on your desk, devices, and home.",
+      "title_en": "Clearing Digital Hoarding, Physical Clutter & Mental Noise",
+      "title_ta": "இணையக் குவியல், வீட்டுக் குழப்பம் & மன இரைச்சல் நீக்கம்",
+      "badge_en": "Sanctuary Order Crest",
+      "badge_ta": "தூய ஒழுங்குப் பதக்கம்",
+      "color": "#0D9488",
+      "tint": "#F0FDFA",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 16–70",
+      "books": [
+        "2",
+        "7",
+        "12"
+      ],
+      "missions_en": [
+        "Clear one anchor surface and your phone's first home screen cleanly, closing all week-old browser tabs.",
+        "Apply the 12-Month Truth Rule 15 minutes daily to donate unused items freely and unsubscribe from 15 noisy newsletters.",
+        "Practice 'Don't Put It Down—Put It Away' and establish a cheerful 10-minute Evening Sanctuary Reset.",
+        "Install the 48-Hour Pause and One-In-One-Out Aparigraha guardrails so clutter never rebuilds."
+      ],
+      "missions_ta": [
+        "ஒரே ஒரு முக்கிய மேசையையும் கைபேசி முகப்புத் திரையையும் தூய்மைப்படுத்திப் பழைய உலாவித் தாவல்களை மூடுதல்.",
+        "12 மாத உண்மை விதியால் தினமும் 15 நிமிடம் பயன்படுத்தாத பொருட்களைத் தானம் செய்து 15 தேவையற்ற மின்னஞ்சல் சந்தாக்களை ரத்து செய்தல்.",
+        "'கீழே போடாதே—அதன் இடத்தில் வை' விதியையும் 10 நிமிட மாலை ஒழுங்கையும் கடைப்பிடித்தல்.",
+        "48 மணி நேரக் கொள்முதல் இடைநிறுத்தமும் 'ஒன்று உள்ளே, ஒன்று வெளியே' அபரிக்ரஹ விதியும் அமைத்தல்."
+      ],
+      "recovery_image": "scene_quiet_office_release.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "scene_quiet_office_release.jpg"
+      ]
+    },
+    {
+      "id": "chronic-lateness-broken-word",
+      "num": 65,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Warm-Hearted Rusher Tired of Breathless Apologies & '5 Minutes Away' Lies",
+      "pain_en": "Underestimating real commute transitions, falling for 'just one more task' traps, white-lie ETAs, and quietly eroding family and career trust.",
+      "wish_en": "A practical one-month Satya & Kaalamaridhal program transforming frantic lateness into calm 10-minute-early reliability.",
+      "title_en": "Healing Chronic Lateness & Restoring Trust in Your Word",
+      "title_ta": "தொடர் தாமதம் நீக்கி வாக்கு நம்பிக்கையை மீட்டல்",
+      "badge_en": "Sacred Word Crest",
+      "badge_ta": "சொல் உறுதிப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 14–60",
+      "books": [
+        "1",
+        "4",
+        "15"
+      ],
+      "missions_en": [
+        "Time real door-to-seat commutes with a stopwatch and add a non-negotiable 15-minute Real-Earth Buffer plus Departure Alarm.",
+        "Eliminate all 'almost there' white-lie ETAs and keep a single trusted written Promise List.",
+        "Stage a 5-minute Night-Before Launchpad and enjoy arriving 10 minutes early with a calm pocket book.",
+        "Build 15 minutes of blank white space between commitments and offer one humble, excuse-free repair to someone you kept waiting."
+      ],
+      "missions_ta": [
+        "உண்மைப் பயண நேரத்தைக் கடிகாரத்தால் அளந்து 15 நிமிட இடைவெளியும் கிளம்பும் மணியும் அமைத்தல்.",
+        "'இதோ வந்துவிட்டேன்' என்ற பொய்களை முற்றிலும் நீக்கி ஒரே நம்பகமான வாக்குப் பட்டியலைப் பராமரித்தல்.",
+        "5 நிமிட இரவு முன்னேற்பாடு செய்து 10 நிமிடங்கள் முன்கூட்டியே சென்று அமைதியாகப் புத்தகம் வாசித்தல்.",
+        "பணிகளுக்கு இடையே 15 நிமிட இடைவெளி அமைத்து, காத்திருந்தவரிடம் பணிவான நேர்மை மன்னிப்பு கோருதல்."
+      ],
+      "recovery_image": "scene_broken_trust_healing.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_broken_trust_healing.jpg",
+        "scene_courage_standing_tall.jpg"
+      ]
+    },
+    {
+      "id": "escapist-daydreaming-real-duty",
+      "num": 66,
+      "category": "Students & Focus",
+      "category_ta": "மாணவர்கள் & கவனம்",
+      "archetype_en": "The Vivid Dreamer Losing Hours in Music-Pacing Fantasy Worlds While Real Life Waits",
+      "pain_en": "Compulsive inner-movie loops with headphones, rehearsing effortless imaginary glory, bedtime fantasy insomnia, and hollow regret afterward.",
+      "wish_en": "A gentle two-month Abhyasa & Svadharma guide bringing gifted imagination down to earth into real craft, study, and living presence.",
+      "title_en": "Returning From Escapist Daydreaming to Living Duty",
+      "title_ta": "தப்பிக்கும் பகற்கனவை விட்டு நிஜக் கடமைக்குத் திரும்புதல்",
+      "badge_en": "Living Presence Crest",
+      "badge_ta": "நிகழ்கால உறுதிப் பதக்கம்",
+      "color": "#4338CA",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 13–40",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Map Cloud-Cinema triggers (headphones, pacing, bed-staring) and ground instantly with the 5-sense Earth Anchor.",
+        "Translate one recurring fantasy theme into one clumsy, real 15-minute daily action in an open, bright study space.",
+        "Practice Mid-Scene Vairagya (dropping daydreams mid-plot without 'finishing the ending') and reclaim bedtime from inner movies.",
+        "Channel creative imagination into one tangible real-world project plus un-headphoned outdoor walks and real friendships."
+      ],
+      "missions_ta": [
+        "இசை-நடை போன்ற கற்பனைத் திரைத் தூண்டல்களைக் குறித்து 5-புலன் பூமி நங்கூரத்தால் உடனே நிகழ்காலத்திற்கு வருதல்.",
+        "ஒரு தொடர் கற்பனைக் கருவைத் திறந்த அறையில் 15 நிமிட நிஜ உலகச் செயலாக மாற்றுதல்.",
+        "'நடுக்காட்சி வைராக்யம்' மூலம் கற்பனைக் கதையை நடுவிலேயே விட்டு இரவு படுக்கையை மீட்டெடுத்தல்.",
+        "கற்பனை ஆற்றலைக் கண்ணுக்குத் தெரியும் நிஜப் படைப்பிலும் இசைக்கருவியற்ற வெளிநடையிலும் செலுத்துதல்."
+      ],
+      "recovery_image": "scene_deep_focus_study.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_hands_in_seva.jpg",
+        "scene_deep_focus_study.jpg"
+      ]
+    },
+    {
+      "id": "overthinking-3am-rumination",
+      "num": 67,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Exhausted Mind Trapped in a 3 AM Courtroom of 'What-If' Loops & Replays",
+      "pain_en": "Lying awake replaying old conversations, rehearsing catastrophic futures in the dark, waking drained, and feeling unable to switch off the brain.",
+      "wish_en": "A soothing two-month Vedic breath, brain-dump, and surrender program to quiet racing thoughts and restore deep peaceful sleep.",
+      "title_en": "Quieting Overthinking, Rumination & 3 AM Racing Thoughts",
+      "title_ta": "அளவற்ற சிந்தனை & அதிகாலை 3 மணி எண்ணச் சுழல் அமைதிப்படுத்தல்",
+      "badge_en": "Still Waters Crest",
+      "badge_ta": "அமைதி நீர்நிலைப் பதக்கம்",
+      "color": "#3730A3",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 15–70",
+      "books": [
+        "10",
+        "11",
+        "12"
+      ],
+      "missions_en": [
+        "Perform a 10-minute paper Sunset Brain-Dump two hours before bed so tired memory stops holding worries overnight.",
+        "Move all 'what-if' loops into one scheduled 15-minute daylight Worry Appointment and run a Past Worry Audit.",
+        "Charge smartphones outside the bedroom and practice slow 4-In/6-Out breathing with soft jaw relaxation at 3 AM.",
+        "Sync a soothing sacred mantra with your bedtime exhale and move outdoors 30 minutes daily so body and mind rest together."
+      ],
+      "missions_ta": [
+        "தூங்குவதற்கு 2 மணி நேரம் முன்பு 10 நிமிட 'மாலை எண்ண இறக்குதல்' செய்து கவலைகளைக் காகிதத்தில் இறக்கி வைத்தல்.",
+        "பகலில் ஒரே ஒரு 15 நிமிட 'கவலைச் சந்திப்பு நேரம்' அமைத்துப் பழைய கவலைத் தணிக்கை செய்தல்.",
+        "கைபேசியைப் படுக்கையறைக்கு வெளியே வைத்து, அதிகாலை 3 மணிக்கு 4–6 மெதுவான மூச்சும் தாடைத் தளர்வும் பழகுதல்.",
+        "இரவு மூச்சோடு அமைதி மந்திரம் இணைத்துப் பகலில் 30 நிமிட வெளிநடை செய்தல்."
+      ],
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_calm_waters.jpg"
+      ]
+    },
+    {
+      "id": "imposter-syndrome-self-doubt",
+      "num": 68,
+      "category": "Founders & Career",
+      "category_ta": "தொழில் & பணி மேம்பாடு",
+      "archetype_en": "The Capable Professional or Founder Secretly Terrified of Being 'Found Out'",
+      "pain_en": "Dismissing earned achievements as luck, burning out through midnight over-polishing, staying silent in key meetings, and dreading exposure.",
+      "wish_en": "An empowering two-month Shishya & Shraddha counseling path to replace secret fraud-fear with humble, grounded competence.",
+      "title_en": "Dissolving Imposter Syndrome & Secret Fear of Exposure",
+      "title_ta": "போலியானவன் என்ற அச்சம் & சுயசந்தேகம் கரைத்தல்",
+      "badge_en": "Grounded Competence Crest",
+      "badge_ta": "தன்னம்பிக்கை உறுதிப் பதக்கம்",
+      "color": "#0369A1",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–55",
+      "books": [
+        "10",
+        "15",
+        "12"
+      ],
+      "missions_en": [
+        "Build a written Earned Evidence Ledger of 10 real skills and 5 solved problems, accepting sincere praise simply with 'Thank you.'",
+        "Retire the Know-It-All mask by saying 'I don't know that yet—let me check and follow up' cleanly in real work.",
+        "End both midnight over-polishing and silent hiding: ship solid 90%-excellent work on time and speak within the first 15 minutes of meetings.",
+        "Practice the 15-second Flute Prayer before high-stakes rooms, shifting focus from ego-defense to serving the mission."
+      ],
+      "missions_ta": [
+        "10 நிஜத் திறமைகளும் 5 தீர்த்த சிக்கல்களும் அடங்கிய 'நேர்மை ஆதாரப் பதிவேடு' எழுதி, பாராட்டுகளை எளிய 'நன்றி'யோடு ஏற்றல்.",
+        "'எனக்கு இப்போது தெரியவில்லை—சரிபார்த்துச் சொல்கிறேன்' என்ற அச்சமற்ற சிஷ்யன் வாக்கியத்தைப் பணியில் பேசுதல்.",
+        "நள்ளிரவு அளவற்ற மெருகேற்றத்தையும் மௌன ஒளிதலையும் நிறுத்தி, உரிய நேரத்தில் தரமான பணியைச் சமர்ப்பித்துக் கூட்டத்தில் முன்வந்து பேசுதல்.",
+        "முக்கியக் கூட்டத்திற்கு முன் 15 விநாடி புல்லாங்குழல் பிரார்த்தனையால் அகங்காரத்திலிருந்து பணிச் சேவைக்குக் கவனத்தைத் திருப்புதல்."
+      ],
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "scene_courage_standing_tall.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
+    },
+    {
+      "id": "people-pleasing-saying-no",
+      "num": 69,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Overstretched Caregiver Saying 'Yes' Out of Guilt & Carrying Silent Resentment",
+      "pain_en": "Automatic smiling compliance while exhausted, inventing fake excuses to avoid frowns, hidden resentment scoreboards, and neglecting personal rest.",
+      "wish_en": "A warm, steady two-month Satya & Abhaya guide to speak kind, honest 'No's so every 'Yes' blooms from genuine joy.",
+      "title_en": "Healing People-Pleasing, Weak Boundaries & Silent Resentment",
+      "title_ta": "எல்லோரையும் திருப்திப்படுத்தல், தளர்ந்த எல்லைகள் & மௌனக் கசப்பு மீட்பு",
+      "badge_en": "Clear Boundaries Crest",
+      "badge_ta": "அன்பு எல்லைப் பதக்கம்",
+      "color": "#BE123C",
+      "tint": "#FFF1F2",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–65",
+      "books": [
+        "1",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Retire instant Yeses for 7 days using the calm pause: 'Let me check my schedule and energy and get back to you tonight.'",
+        "Deliver three Warm-Clean No's with zero fake excuses and zero over-explaining, sitting calmly through the 5-minute guilt wave.",
+        "Anchor daily self-worth in unconditional Divine Abhaya rather than trying to fix everyone's passing frowns.",
+        "Protect a weekly 2-hour restorative rest block and give one joyful, scoreboard-free 'Yes' strictly from clean overflow."
+      ],
+      "missions_ta": [
+        "உடனடி 'ஆம்' சொல்வதை நிறுத்தி 'என் அட்டவணையையும் ஆற்றலையும் பார்த்து மாலை சொல்கிறேன்' என்ற இடைநிறுத்தத்தைப் பழகுதல்.",
+        "பொய் சாக்கும் நீண்ட விளக்கமும் இன்றி மூன்று அன்பான-தெளிவான 'இல்லை' கூறி 5 நிமிடக் குற்றவுணர்வு அலையைத் தாங்குதல்.",
+        "பிறரின் முகச்சுளிப்புகளுக்குப் பதிலாக நிபந்தனையற்ற இறை அபயத்தில் சுயமதிப்பை நிலைநிறுத்துதல்.",
+        "வாரம் 2 மணி நேர ஓய்வைக் காத்து, தூய நிறைவிலிருந்து மட்டுமே மகிழ்ச்சியான 'ஆம்' வழங்குதல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_courage_standing_tall.jpg"
+      ]
+    },
+    {
+      "id": "holding-grudges-forgiveness",
+      "num": 70,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Wounded Heart Gripping an Old Betrayal While Bitterness Steals Today's Joy",
+      "pain_en": "Replaying years-old hurts daily, waiting for an apology that never comes, passive-aggressive coldness, and confusing forgiveness with weak boundaries.",
+      "wish_en": "A deeply compassionate, boundary-wise two-month Kshama & Thirukkural Poraiyudaimai path to set down the burning coal cleanly.",
+      "title_en": "Letting Go of Old Grudges, Bitterness & Resentment",
+      "title_ta": "பழைய பகை, கசப்பு & மனவடுவிலிருந்து மன்னிப்பு விடுதலை",
+      "badge_en": "Unburdened Heart Crest",
+      "badge_ta": "பொறை ஒளிப் பதக்கம்",
+      "color": "#047857",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–75",
+      "books": [
+        "1",
+        "6",
+        "10"
+      ],
+      "missions_en": [
+        "Write an honest Grievance & Cost Ledger separating the wise protective boundary you keep from the bitter poison you release.",
+        "Write and physically tear a private Unsent Truth Letter to empty raw grief cleanly without passive-aggressive digs or recruiting allies.",
+        "Perform a quiet 'Handing Over the Gavel' prayer entrusting final karmic justice to the Almighty.",
+        "Practice Thirukkural 108 by releasing everyday irritations before sunset and pouring renewed warmth into faithful loved ones."
+      ],
+      "missions_ta": [
+        "காக்க வேண்டிய விவேக எல்லையையும் விட வேண்டிய கசப்பு நஞ்சையும் பிரித்து நேர்மை விலை குறிப்பேடு எழுதுதல்.",
+        "மறைமுகக் குத்தலும் ஆதரவு திரட்டலும் இன்றி, தனிப்பட்ட 'அனுப்பாத உண்மைக் கடிதம்' எழுதி உணர்வுப் பாரத்தைக் கரைத்தல்.",
+        "இறுதி கர்ம நீதியை இறைவனிடம் ஒப்படைக்கும் 'நீதிபதிக் கோல் ஒப்படைப்பு' பிரார்த்தனை செய்தல்.",
+        "திருக்குறள் 108-ன்படி அன்றாடச் சிறு உராய்வுகளை அன்றே விடுவித்து உண்மையான அன்புக்குரியவர்களிடம் இதயம் திறத்தல்."
+      ],
+      "recovery_image": "scene_sunrise_ocean_horizon.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_storm_clearing.jpg",
+        "scene_broken_trust_healing.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "jealousy-envy-mudita-joy",
+      "num": 71,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Comparing Soul Pinched by Peers' Wins & Trapped in Scarcity Scrolling",
+      "pain_en": "Sour tightness at friends' or cousins' good news, hiding envy behind nitpicking or cold distance, and feeling perpetually behind everyone else.",
+      "wish_en": "A liberating two-month Patanjali Mudita & Thirukkural Azhukkaaraamai journey turning green fire into joyful, generous celebration.",
+      "title_en": "Turning Jealousy & Envy Into Quiet Sympathetic Joy (Mudita)",
+      "title_ta": "பொறாமையைப் பிறர் நல மகிழ்ச்சியாக (முதிதா) மாற்றுதல்",
+      "badge_en": "Mudita Joy Crest",
+      "badge_ta": "முதிதா மகிழ்ச்சிப் பதக்கம்",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 14–65",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Log comparison pinches honestly as a Compass without nitpicking, and mute highlight-reel comparison feeds for 30 days.",
+        "Run the Full-Swap Test and write a 7-item 'My Own Garden Inventory' honoring your unique Svadharma timeline.",
+        "Practice deliberate Mudita four times—sending clean, un-hedged congratulations plus a 2-minute nightly Mudita blessing.",
+        "Ask someone whose skill you once envied one humble learning question and actively uplift two peers' success."
+      ],
+      "missions_ta": [
+        "குறை காணலில் மறைக்காமல் பொறாமைச் சுருக்கைத் திசைகாட்டியாகப் பதிவிட்டு, 30 நாட்கள் ஒப்பீட்டுத் திரைகளை அமைதிப்படுத்துதல்.",
+        "முழு வாழ்க்கை மாற்றச் சோதனை செய்து உன் சொந்த ஸ்வதர்மத் தோட்டத்தின் 7 அருட்கொடைகளைப் பட்டியலிடுதல்.",
+        "நான்கு முறை குத்தலற்ற தூய முதிதா வாழ்த்து வழங்கி இரவு 2 நிமிட முதிதா தியானம் பழகுதல்.",
+        "முன்பு பொறாமைப்பட்ட ஒருவரிடம் பணிவான கற்றல் கேள்வி கேட்டு இரு நண்பர்களின் வெற்றிக்குத் துணை நிற்றல்."
+      ],
+      "recovery_image": "scene_child_wonder_garden.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_hands_in_seva.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_child_wonder_garden.jpg"
+      ]
+    },
+    {
+      "id": "chronic-guilt-past-regrets",
+      "num": 72,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Conscientious Soul Serving a Lifelong Self-Sentence for an Old Mistake",
+      "pain_en": "Tormenting replays of past errors, refusing joy or rest out of silent penance, harsh self-hatred, and feeling permanently unworthy of grace.",
+      "wish_en": "A deeply merciful two-month Prayashchitta & Gita 9.30 healing guide replacing endless self-punishment with clean amends and living wisdom.",
+      "title_en": "Healing Chronic Guilt, Past Regrets & Self-Punishment",
+      "title_ta": "தொடர் குற்றவுணர்வு, கடந்தகால வருத்தம் & சுயதண்டனை மீட்பு",
+      "badge_en": "Renewed Grace Crest",
+      "badge_ta": "புது அருள் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–75",
+      "books": [
+        "6",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Complete a Two-Box Truth Audit separating real personal responsibility from unfair hindsight self-condemnation.",
+        "Offer clean Prayashchitta—either one safe, excuse-free direct amend OR a concrete Living-Tribute Seva act.",
+        "Stop one subtle self-sabotage habit and share your hidden regret aloud with one safe, confidential mentor or counselor.",
+        "Embody the exact opposite virtue of your past mistake daily—turning old scars into a compassionate lantern for others."
+      ],
+      "missions_ta": [
+        "உண்மைப் பொறுப்பையும் பின்னோக்கிய அநியாயத் தீர்ப்பையும் பிரிக்கும் 'இரு-பெட்டி உண்மை ஆய்வு' எழுதுதல்.",
+        "பாதுகாப்பான நேர்மைத் திருத்தம் அல்லது உறுதியான 'வாழும் அஞ்சலி' சேவைப் பிராயச்சித்தம் செய்தல்.",
+        "ஒரு நுட்பமான சுயசதிப் பழக்கத்தை நிறுத்தி பாதுகாப்பான வழிகாட்டி அல்லது ஆலோசகரிடம் மனம் திறத்தல்.",
+        "பழைய தவறுக்கு நேரெதிரான நற்பண்பைத் தினமும் வாழ்ந்து பழைய தழும்பைப் பிறருக்கான விளக்காக மாற்றுதல்."
+      ],
+      "recovery_image": "hero_sanctuary_dawn.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_grief_candle_shelter.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "scene_hands_in_seva.jpg",
+        "hero_sanctuary_dawn.jpg"
+      ]
+    },
+    {
+      "id": "panic-waves-health-anxiety",
+      "num": 73,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Hypervigilant Heart Caught in Symptom-Googling & Sudden Panic Waves",
+      "pain_en": "Leaping from a harmless twinge to fatal catastrophe, midnight medical searching, compulsive pulse-checking, and avoiding normal life out of fear.",
+      "wish_en": "A steady, medically respectful two-month Vagus-breath & Gita Abhaya guide to quiet false alarms and feel safe in your body again.",
+      "title_en": "Calming Panic Waves, Catastrophizing & Health Anxiety",
+      "title_ta": "படபடப்பு அலைகள், பேரழிவு அச்சம் & உடல்நலப் பதற்ற அமைதிப்படுத்தல்",
+      "badge_en": "Abhaya Calm Crest",
+      "badge_ta": "அபய அமைதிப் பதக்கம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–70",
+      "books": [
+        "7",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Honor real licensed medical evaluations in daylight and enforce a strict 100% ban on midnight symptom-Googling and pulse-checking.",
+        "Apply the '3 Boring Explanations Rule' on paper whenever a medically cleared sensation triggers catastrophic leaping.",
+        "Practice slow 4-In/7-Out Vagus-Brake breathing twice daily while calm, then Stay & Float cleanly through panic waves without fleeing.",
+        "Practice 5 minutes of unstrained Nadi Shodhana each morning and shift daily attention outward into joyful movement and Seva."
+      ],
+      "missions_ta": [
+        "பகலில் தகுதிபெற்ற மருத்துவர் பரிசோதனையை மதித்து, நள்ளிரவு இணைய அறிகுறித் தேடலையும் நாடிப் பரிசோதனையையும் 100% நிறுத்துதல்.",
+        "பேரழிவு எண்ணம் வரும்போதெல்லாம் 3 சாதாரண அன்றாடக் காரணங்களைக் குறிப்பேட்டில் எழுதுதல்.",
+        "அமைதியாக இருக்கும்போதே 4–7 நீண்ட வெளிமூச்சு பழகி, அலை வரும்போது ஓடாமல் நிலைத்து மிதத்தல்.",
+        "காலை 5 நிமிட மென்மையான நாடி சுத்தி செய்து கவனத்தை மகிழ்ச்சியான நடை மற்றும் தொண்டில் வெளிநோக்கித் திருப்புதல்."
+      ],
+      "recovery_image": "scene_storm_clearing.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_pure_prana.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "scene_storm_clearing.jpg"
+      ]
+    },
+    {
+      "id": "emotional-numbness-apathy-joy",
+      "num": 74,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு ஆற்றுப்படுத்தல்",
+      "archetype_en": "The Burned-Out Soul Walking Through Grey, Flat Days on Autopilot",
+      "pain_en": "Feeling weirdly unmoved behind thick glass, zero joy from former passions, numbing apathy with passive screens, and feeling distant from life.",
+      "wish_en": "A gentle, medically aware two-month Vedic sunlight, curiosity, and Seva guide to thaw Tamasic frost and relight your living spark.",
+      "title_en": "Awakening From Emotional Numbness, Apathy & Grey Days",
+      "title_ta": "உணர்வு மரத்துப்போதல், அக்கறையின்மை & சாம்பல் நாட்களிலிருந்து விழிப்பு",
+      "badge_en": "Living Spark Crest",
+      "badge_ta": "உயிரொளிப் பதக்கம்",
+      "color": "#C2410C",
+      "tint": "#FFF7ED",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–65",
+      "books": [
+        "6",
+        "7",
+        "10"
+      ],
+      "missions_en": [
+        "Honor physical and clinical roots with a preventive doctor checkup while stepping into 10 minutes of real morning sunlight daily.",
+        "Practice '5-Minute Pedal Turns' twice daily before waiting for motivation, waking one real physical sense each morning.",
+        "Observe a 14-day Low-Noise Dawn (zero first-hour scrolling) paired with 20-minute outdoor Curiosity Walks.",
+        "Re-ignite warmth through low-pressure human connection, one weekly 30-minute playful hobby, hands-on Seva, and a nightly Micro-Spark log."
+      ],
+      "missions_ta": [
+        "மருத்துவர் அடிப்படைப் பரிசோதனையோடு தினமும் 10 நிமிட நிஜக் காலை சூரிய ஒளியில் நிற்றல்.",
+        "ஆர்வம் வரக் காத்திருக்காமல் தினமும் இருமுறை 5 நிமிட முதல் செயலையும் ஒரு புலன் விழிப்பையும் பழகுதல்.",
+        "14 நாட்களுக்குத் திரையற்ற விடியலையும் 20 நிமிட இயற்கை வியப்பு நடையையும் கடைப்பிடித்தல்.",
+        "அழுத்தமற்ற மனித இணைப்பு, வாரம் 30 நிமிட விளையாட்டு ஆர்வம், கைத்தொண்டு மற்றும் இரவு நுண்-ஒளிக் குறிப்பு எழுதுதல்."
+      ],
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "scene_grief_candle_shelter.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "scene_child_wonder_garden.jpg",
+        "recovery_inner_flame.jpg"
+      ]
+    },
+    {
+      "id": "fear-of-aging-mortality-peace",
+      "num": 75,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Thoughtful Adult Lying Awake Counting Years, Silver Hairs & Unspoken Mortality Fear",
+      "pain_en": "Sudden 3 a.m. dread of growing frail or disappearing, grief over fading youth, health-anxiety spirals, and panic about leaving loved ones behind.",
+      "wish_en": "Deep Gita and Thirukkural clarity that softens fear of time into calm gratitude, purposeful elders' wisdom, and fearless trust in the eternal Self.",
+      "title_en": "Fear of Aging, Mortality & Serene Acceptance",
+      "title_ta": "முதுமை அச்சம், நிலையாமையும் அமைதியான ஏற்பும்",
+      "badge_en": "Timeless Horizon Crest",
+      "badge_ta": "அழிவற்ற அமைதிப் பதக்கம்",
+      "color": "#6D28D9",
+      "tint": "#F5F3FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 35–85",
+      "books": [
+        "6",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Replace one anxious late-night age or health spiral each week with a 5-minute gratitude lamp and Bhagavad Gita 2.20 reflection.",
+        "Write a short 'Living Legacy Letter' naming three timeless values you wish to embody and pass on this season.",
+        "Practice gentle daily body stewardship (walk, stretching, nourishing food) out of reverence rather than panic.",
+        "Offer one unhurried act of mentoring or blessing to someone younger, transforming passing years into living shade."
+      ],
+      "missions_ta": [
+        "இரவு நேர முதுமை அல்லது உடல்நல அச்ச எண்ணம் எழும்போது 5 நிமிட தீப நன்றி மற்றும் பகவத் கீதை 2.20 சிந்தனையால் மனதை அமைதிப்படுத்துதல்.",
+        "இந்தப் பருவத்தில் வாழவும் பகிரவும் விரும்பும் மூன்று அழிவற்ற விழுமியங்களைக் கொண்ட 'வாழும் மரபுக் கடிதம்' எழுதுதல்.",
+        "பீதியால் அல்லாமல் நன்றியுணர்வோடு தினசரி எளிய உடற்பயிற்சி, நடை மற்றும் ஆரோக்கிய உணவுப் பழக்கத்தைப் பேணுதல்.",
+        "இளையவர் ஒருவருக்கு அன்பான வழிகாட்டல் அல்லது ஆசி வழங்கி, கடக்கும் ஆண்டுகளை நிழல் தரும் மரமாக மாற்றுதல்."
+      ],
+      "recovery_image": "scene_sunrise_ocean_horizon.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_grief_candle_shelter.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "recovery_elderly_reverence.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "trauma-echoes-gentle-grounding",
+      "num": 76,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு நலமாக்கல்",
+      "archetype_en": "The Resilient Survivor Still Bracing for Danger Years After the Storm Ended",
+      "pain_en": "Startling at sudden sounds, tight shoulders, scanning every room for threats, intrusive memories, and exhaustion from never feeling fully safe.",
+      "wish_en": "Slow, zero-pressure Vedic breath and sensory grounding—paired respectfully with professional L4 trauma care—to help the body trust today's safety.",
+      "title_en": "Calming Trauma Echoes & Hypervigilance (Gentle Vedic + L4 Bridge)",
+      "title_ta": "கடந்தகால அதிர்வுகளையும் விழிப்புப் பதற்றத்தையும் ஆற்றுதல் (வேத அமைதி + நிலை 4 துணை)",
+      "badge_en": "Sanctuary Grounding Crest",
+      "badge_ta": "அமைதி அடைக்கலப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–70",
+      "books": [
+        "6",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Practice one gentle eyes-open 5-sense grounding anchor daily so the body learns to distinguish 'then' from 'now.'",
+        "Create a cozy 'Sanctuary Corner' at home with soft light, warm water, and calming scent for evenings when vigilance spikes.",
+        "Keep a brief non-judgmental 'Echo vs. Present' note—never forcing yourself to relive details alone.",
+        "Connect warmly with a licensed trauma-informed therapist or doctor (L4 care) as a courageous partner in deeper healing."
+      ],
+      "missions_ta": [
+        "கண்களைத் திறந்த நிலையில் தினமும் ஐம்புலன் நிலைப்படுத்தும் பயிற்சி செய்து, 'அன்று' வேறு 'இன்று' வேறு என்பதை உடலுக்கு உணர்த்துதல்.",
+        "பதற்றம் எழும் மாலைகளுக்காக மெல்லிய ஒளி, வெதுவெதுப்பான நீர் மற்றும் அமைதியான சூழலுடன் வீட்டில் ஒரு 'அடைக்கல மூலை' அமைத்தல்.",
+        "கசப்பான விவரங்களைத் தனியே மீள நினைக்காமல், 'கடந்த அதிர்வு vs நிகழ்கால உண்மை' என்ற எளிய குறிப்பு வைத்தல்.",
+        "ஆழமான நலமடைதலுக்கு தகுதிவாய்ந்த மனநல ஆலோசகர் அல்லது மருத்துவரை (நிலை 4 உதவி) துணிச்சலான துணையாக இணைத்துக்கொள்ளுதல்."
+      ],
+      "recovery_image": "scene_storm_clearing.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_storm_clearing.jpg"
+      ]
+    },
+    {
+      "id": "home-perfectionism-controlling",
+      "num": 77,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Exhausted Caretaker Whose Love Accidentally Turned Into Micromanaging & Tension",
+      "pain_en": "Redoing chores after family tries, snapping over crooked cushions or messy plates, feeling responsible for everyone's mood, and secretly aching with loneliness.",
+      "wish_en": "Practical Vedic detachment and Swami Sivananda's 'Adapt, Adjust, Accommodate' grace to trade spotless tension for warm laughter and shared ownership.",
+      "title_en": "Releasing Controlling Habits & Perfectionism at Home",
+      "title_ta": "வீட்டில் அதிகக் கட்டுப்பாட்டையும் முழுமை வெறியையும் விடுவித்தல்",
+      "badge_en": "Open-Hands Home Crest",
+      "badge_ta": "அன்பு இல்லறப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–65",
+      "books": [
+        "4",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Practice the 'Leave It 80% Done' experiment twice weekly—allowing a spouse or child's imperfect effort to stand without quietly redoing it.",
+        "Replace three daily corrective remarks ('not like that!') with one warm word of appreciation for effort and presence.",
+        "Notice the hidden anxiety underneath every controlling urge using a 60-second breath pause before intervening.",
+        "Host one relaxed, imperfect family meal where warmth and laughter outrank spotless presentation."
+      ],
+      "missions_ta": [
+        "வாரத்திற்கு இருமுறை '80% போதும்' பயிற்சி செய்து, துணை அல்லது பிள்ளை செய்த சிறிய குறைவுள்ள வேலையை ரகசியமாகத் திருத்தாமல் அப்படியே ஏற்றுக்கொள்ளுதல்.",
+        "தினசரி மூன்று திருத்தும் சொற்களுக்குப் ('அப்படி இல்லை!') பதிலாக முயற்சியைப் பாராட்டும் ஒரு அன்புச் சொல்லைப் பேசுதல்.",
+        "கட்டுப்படுத்தத் தூண்டும் ஒவ்வொரு கணத்திலும் 60 விநாடி மூச்சு நிறுத்தம் செய்து அதன் அடியில் உள்ள அச்சத்தை அறிதல்.",
+        "குறைவற்ற ஒழுங்கைவிடச் சிரிப்பும் அன்பும் முதன்மை பெறும் ஒரு எளிய குடும்ப விருந்தை அமைத்தல்."
+      ],
+      "recovery_image": "scene_mindful_kitchen_dawn.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_mirror_self_compassion.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "scene_mindful_kitchen_dawn.jpg"
+      ]
+    },
+    {
+      "id": "anxious-attachment-abandonment",
+      "num": 78,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு நலமாக்கல்",
+      "archetype_en": "The Deeply Loving Soul Exhausted by Text-Checking, Reassurance Hunger & Fear of Being Left",
+      "pain_en": "Stomach-drop panic over a delayed reply or quiet tone, shrinking yourself to keep someone close, over-explaining, and feeling unlovable when alone.",
+      "wish_en": "Inner steadiness rooted in Atma-dignity and Divine belonging so love flows from wholeness rather than frantic fear of losing people.",
+      "title_en": "Healing Fear of Abandonment & Anxious Attachment",
+      "title_ta": "கைவிடப்படுதல் அச்சம் & பதற்றமான உறவுப் பற்றை நலமாக்கல்",
+      "badge_en": "Steady Anchor Heart Crest",
+      "badge_ta": "நிலைத்த அன்புப் பதக்கம்",
+      "color": "#BE123C",
+      "tint": "#FFF1F2",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–55",
+      "books": [
+        "6",
+        "7",
+        "10"
+      ],
+      "missions_en": [
+        "Practice a calm 20-minute 'Phone-Down Self-Soothing Pause' before sending follow-up texts when someone replies slowly.",
+        "Replace one anxious mind-reading story ('they are pulling away') weekly with one calm, clear, direct question.",
+        "Build one joyful solo weekly ritual you genuinely look forward to, proving to your nervous system that solitude is safe and nourishing.",
+        "Keep a daily 'Unshakeable Worth Anchor' rooted in Bhagavad Gita 6.5 and Divine belonging rather than others' shifting moods."
+      ],
+      "missions_ta": [
+        "பதில் தாமதமாகும்போது தொடர்ந்து செய்தி அனுப்புவதற்கு முன் 20 நிமிட 'கைபேசி கீழே வைத்துத் தன்னை ஆற்றும்' பயிற்சி செய்தல்.",
+        "வாரம் ஒருமுறை பதற்றமான ஊகத்திற்குப் ('அவர்கள் விலகுகிறார்கள்') பதிலாக அமைதியான, தெளிவான நேரடிக் கேள்வி கேட்பது.",
+        "தனிமையும் பாதுகாப்பானதும் நிறைவானதும்தான் என்பதை நரம்பு மண்டலத்திற்கு உணர்த்த வாரம் ஒரு மகிழ்ச்சியான தனிமை வழக்கத்தை வளர்த்தல்.",
+        "பிறரின் மாறும் மனநிலைகளைச் சாராமல் பகவத் கீதை 6.5 மற்றும் இறையருள் சொந்தத்தில் தினசரி 'அசையாத சுயமதிப்பு நங்கூரம்' பேணுதல்."
+      ],
+      "recovery_image": "scene_mirror_self_compassion.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_mirror_self_compassion.jpg"
+      ]
+    },
+    {
+      "id": "chronic-indecision-paralysis",
+      "num": 79,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு நலமாக்கல்",
+      "archetype_en": "The Brilliant Overthinker Stuck at Every Crossroads Researching Until Opportunities Pass",
+      "pain_en": "Exhausting mental tabs open at midnight, polling five friends and still hesitating, terror of choosing wrong, and watching life stall in limbo.",
+      "wish_en": "Crisp Thirukkural and Gita Buddhi tools to distinguish reversible from weighty choices, decide cleanly on time, and trust your ability to adapt.",
+      "title_en": "Overcoming Chronic Indecision & Paralysis of Choice",
+      "title_ta": "முடிவெடுக்கத் தயங்கும் சுழலையும் செயல் முடக்கத்தையும் வெல்லுதல்",
+      "badge_en": "Clear Compass Crest",
+      "badge_ta": "தெளிவுத் திசைகாட்டிப் பதக்கம்",
+      "color": "#1D4ED8",
+      "tint": "#EFF6FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 16–60",
+      "books": [
+        "2",
+        "10",
+        "12"
+      ],
+      "missions_en": [
+        "Make three small daily reversible choices (meals, errands, schedules) inside 60 seconds without polling anyone or re-checking reviews.",
+        "Apply the Thirukkural 461 'Three-Question Dharma Filter' to one postponed medium decision and commit to a clear deadline.",
+        "End post-decision regret looping: once a choice is made cleanly, close comparison tabs for 72 hours.",
+        "Offer your chosen step to the Almighty with Bhagavad Gita 2.47—knowing real wisdom grows through walking, not standing still."
+      ],
+      "missions_ta": [
+        "உணவு, நேர ஒழுங்கு போன்ற தினசரி மூன்று எளிய மாற்றியமைக்கக்கூடிய முடிவுகளை யாரையும் கேட்காமல் 60 விநாடிகளில் எடுத்தல்.",
+        "தள்ளிப்போட்ட ஒரு நடுத்தர முடிவிற்குத் திருக்குறள் 461 'மூன்று அறக் கேள்வி வடிகட்டி' பயன்படுத்தித் தெளிவான காலக்கெடு நிர்ணயித்தல்.",
+        "முடிவு எடுத்த பிறகு ஒப்பீட்டுத் திரைகளை 72 மணி நேரம் மூடிவைத்து, பின்னோக்கி வருந்தும் சுழலை நிறுத்துதல்.",
+        "நிற்காமல் நடப்பதன் மூலமே ஞானம் வளரும் என்ற புரிதலோடு பகவத் கீதை 2.47 ஒளியில் எடுத்த அடியை இறைவனிடம் அர்ப்பணித்தல்."
+      ],
+      "recovery_image": "scene_forest_stream_clarity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_courage_standing_tall.jpg",
+        "scene_forest_stream_clarity.jpg"
+      ]
+    },
+    {
+      "id": "healing-betrayal-rebuilding-trust",
+      "num": 80,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு நலமாக்கல்",
+      "archetype_en": "The Generous Heart Blindsided by Deception Who Now Doubts Both Others and Their Own Judgment",
+      "pain_en": "Replaying hidden lies, burning anger mixed with grief, asking 'How could I have been so blind?', and wanting to lock the heart behind iron walls forever.",
+      "wish_en": "Honest Vedic solace that separates forgiveness from naive access, heals wounded intuition, and restores dignified, discerning trust.",
+      "title_en": "Healing After Deep Betrayal & Rebuilding Self-Trust",
+      "title_ta": "ஆழமான நம்பிக்கைத் துரோகத்திலிருந்து மீண்டு சுயநம்பிக்கையைக் கட்டுதல்",
+      "badge_en": "Unbroken Discernment Crest",
+      "badge_ta": "உடையாத விவேகப் பதக்கம்",
+      "color": "#9F1239",
+      "tint": "#FFF1F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–70",
+      "books": [
+        "4",
+        "6",
+        "10"
+      ],
+      "missions_en": [
+        "Allow honest grief and anger on paper without pressuring yourself into premature fake forgiveness.",
+        "Release toxic self-blame: recognize that someone else's choice to deceive reflects their integrity, never your goodness.",
+        "Separate inner release (refusing to drink poison daily) from wise boundaries (earning trust through consistent action).",
+        "Reclaim self-trust through five small daily promises kept faithfully to yourself."
+      ],
+      "missions_ta": [
+        "அவசரமான போலி மன்னிப்பிற்கு உங்களைக் கட்டாயப்படுத்தாமல், உண்மையான துயரத்தையும் சினத்தையும் தாளில் நேர்மையாக வெளிப்படுத்துதல்.",
+        "நச்சு சுயபழியை விடுவித்தல்: பிறர் ஏமாற்றத் தேர்ந்தெடுத்தது அவர்களின் நேர்மைக் குறைவு, உங்கள் நல்ல மனதின் குற்றமல்ல என்பதை உணர்தல்.",
+        "அக விடுதலையையும் (தினமும் கசப்பு நஞ்சு குடிக்காமை) அறிவார்ந்த எல்லைகளையும் (தொடர் செயலால் நம்பிக்கை நிரூபணம்) தெளிவாகப் பிரித்துணர்தல்.",
+        "உங்களுக்கே அளிக்கும் ஐந்து சிறிய தினசரி வாக்குகளைத் தவறாமல் காத்து சுயநம்பிக்கையை மீட்டெடுத்தல்."
+      ],
+      "recovery_image": "scene_broken_trust_healing.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_grief_candle_shelter.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_storm_clearing.jpg",
+        "scene_broken_trust_healing.jpg"
+      ]
+    },
+    {
+      "id": "premarital-readiness-dharmic-partner",
+      "num": 81,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Thoughtful Young Adult Balancing Heart, Family Expectations & Fear of Choosing Wrong",
+      "pain_en": "Pressure from age timelines or relatives, confusion between chemistry and character, avoiding hard money/family talks, and fear of an unhappy marriage.",
+      "wish_en": "Timeless Vedic Illara Dharma clarity to heal personal readiness first and evaluate lifelong compatibility with calm, honest conversations.",
+      "title_en": "Pre-Marital Readiness & Choosing a Dharmic Life Partner",
+      "title_ta": "திருமணத் தயார்நிலையும் தர்ம வாழ்க்கைத் துணைத் தேர்வும்",
+      "badge_en": "Saptapadi Wisdom Crest",
+      "badge_ta": "சப்தபதி ஞானப் பதக்கம்",
+      "color": "#047857",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 21–40",
+      "books": [
+        "4",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Complete an honest 'Self-Readiness Mirror' naming three habits you are polishing before inviting a spouse into your daily life.",
+        "Draft your 'Five Non-Negotiable Character Pillars' (integrity, kindness under stress, financial honesty, family respect, shared growth) separate from superficial checklists.",
+        "Practice asking 5 courageous pre-marital alignment questions (money, in-laws, parenting, conflict repair, spiritual rhythm) cleanly and calmly.",
+        "Resist urgency pressure from age or relatives—choosing steady discernment over rushed compromise."
+      ],
+      "missions_ta": [
+        "வாழ்க்கைத் துணையை இல்லத்திற்கு அழைக்கும் முன் உங்களிடம் நீங்களே மெருகேற்றும் மூன்று பழக்கங்களைக் கொண்ட 'சுயத் தயார்நிலை கண்ணாடி' எழுதுதல்.",
+        "மேலோட்டமான பட்டியலைத் தாண்டி 'ஐந்து அசைக்க முடியாத பண்புத் தூண்களை' (நேர்மை, அழுத்தத்தில் கனிவு, நிதி வெளிப்படைத்தன்மை, குடும்ப மரியாதை, இணைந்த வளர்ச்சி) வரையறுத்தல்.",
+        "பணம், குடும்ப எல்லைகள், குழந்தை வளர்ப்பு, சண்டை தீர்க்கும் முறை, ஆன்மீக ஒழுங்கு குறித்த 5 துணிச்சலான திருமண-முன் கேள்விகளை அமைதியாகப் பேசுதல்.",
+        "வயது அல்லது உறவினர் அவசர அழுத்தத்திற்கு அடிபணியாமல், அமைதியான பகுத்தறிவோடு வாழ்க்கைத் துணைத் தேர்வை அணுகுதல்."
+      ],
+      "recovery_image": "hero_sanctuary_dawn.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_honest_journal_dawn.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "recovery_family_embrace.jpg",
+        "hero_sanctuary_dawn.jpg"
+      ]
+    },
+    {
+      "id": "infidelity-recovery-marital-healing",
+      "num": 82,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Devastated Spouse Standing Amid Discovery Shock Trying to Breathe & Discern Next Steps",
+      "pain_en": "Intrusive images, shattered reality, trickle-truth lies, sleepless nights, pressure from relatives to stay silent, and agonizing uncertainty about staying or leaving.",
+      "wish_en": "Steadfast, zero-shame Vedic solace and clear discernment that honors emotional safety, radical accountability, and dignified choice.",
+      "title_en": "Navigating Marital Infidelity: Honesty, Grief & Dignified Path",
+      "title_ta": "திருமண நம்பிக்கைத் துரோகத்தைக் கடத்தல்: நேர்மை, துயரம் & கண்ணியமான பாதை",
+      "badge_en": "Dignified Truth Crest",
+      "badge_ta": "கண்ணிய வாய்மைப் பதக்கம்",
+      "color": "#881337",
+      "tint": "#FFF1F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–65",
+      "books": [
+        "4",
+        "6",
+        "10"
+      ],
+      "missions_en": [
+        "Stabilize your body first during discovery shock—protecting sleep, hydration, physical health testing, and emotional safety before making permanent decisions.",
+        "Refuse both secret-keeping shame and trickle-truth gaslighting; name clearly that accountability belongs to the unfaithful choice.",
+        "Engage a skilled Level 4 couples or individual betrayal-trauma therapist so neither spouse navigates deep devastation alone.",
+        "Discern calmly over time whether transparent, sustained remorse makes rebuilding genuinely safe—or whether dignified separation honors Dharma and self-respect."
+      ],
+      "missions_ta": [
+        "அதிர்ச்சித் தருணத்தில் நிரந்தர முடிவுகளுக்கு அவசரப்படுவதற்கு முன் முதலில் உடல்நலம், தூக்கம், மருத்துவப் பாதுகாப்பு மற்றும் உணர்வு அமைதியை நிலைப்படுத்துதல்.",
+        "மறைத்து வைக்கும் அவமானத்தையும் அரைகுறை உண்மைகளையும் மறுத்து, பொறுப்பு தவறிய செயலே காரணம் என்பதைத் தெளிவாகப் பெயரிடுதல்.",
+        "ஆழமான மன உடைவைத் தனியே சுமக்காமல் தகுதிவாய்ந்த நிலை 4 தனிப்பட்ட அல்லது தம்பதி ஆலோசகரின் துணையை இணைத்துக்கொள்ளுதல்.",
+        "தொடர் வெளிப்படைத்தன்மையும் உண்மையான மனமாற்றமும் மீளமைப்பைப் பாதுகாப்பானதாக்குகிறதா, அல்லது கண்ணியமான பிரிவே அறமா என்பதைக் காலப்போக்கில் அமைதியாகப் பகுத்தறிதல்."
+      ],
+      "recovery_image": "scene_broken_trust_healing.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_grief_candle_shelter.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_storm_clearing.jpg",
+        "scene_broken_trust_healing.jpg"
+      ]
+    },
+    {
+      "id": "divorce-coparenting-dignity",
+      "num": 83,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Heartbroken Parent Navigating Separation Paperwork While Trying to Keep Children Feeling Safe",
+      "pain_en": "Grief mixed with relatives' whispers, tense child handoffs, stinging messages from an ex-spouse, financial fear, and worrying whether children will be okay.",
+      "wish_en": "Dignified Vedic steadiness that releases stigma, protects children's innocent love for both parents, and turns conflict into calm parallel or cooperative co-parenting.",
+      "title_en": "Walking Through Divorce & Co-Parenting With Dignity",
+      "title_ta": "விவாகரத்தைக் கடத்தலும் கண்ணியமான இணைப் பெற்றோர் வாழ்வும்",
+      "badge_en": "Graceful Bridge Crest",
+      "badge_ta": "கண்ணியப் பாலம் பதக்கம்",
+      "color": "#0369A1",
+      "tint": "#F0F9FF",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–65",
+      "books": [
+        "4",
+        "6",
+        "7"
+      ],
+      "missions_en": [
+        "Maintain a strict 'Zero-Badmouthing Shield': never criticize the other parent or share legal/financial conflict within children's earshot.",
+        "Adopt brief, polite, logistics-only messaging ('BIFF' calm tone) for scheduling and handoffs so old marital arguments never reignite.",
+        "Create two predictable, warm home rituals that reassure your children that love and stability remain unshakeable.",
+        "Release relatives' stigma and connect with steady legal, therapeutic (Level 4), and spiritual shelter during transition."
+      ],
+      "missions_ta": [
+        "'குறைகூறா பாதுகாப்புக் கவசம்' காத்து, குழந்தைகள் கேட்கும் தூரத்தில் மற்ற பெற்றோரை விமர்சிப்பதோ சட்ட/நிதி விவாதம் பேசுவதோ தவிர்த்தல்.",
+        "பழைய சண்டைகள் மீண்டும் பற்றி எரியாமல் இருக்க, சந்திப்பு நேரங்களுக்குச் சுருக்கமான, மரியாதையான தகவல் மட்டுமே உள்ள செய்தி முறையைக் கடைப்பிடித்தல்.",
+        "அன்பும் நிலைத்தன்மையும் அழியவில்லை என்பதைக் குழந்தைகளுக்கு உணர்த்தும் இரு சீரான, கதகதப்பான வீட்டுப் பழக்கங்களை உருவாக்குதல்.",
+        "உறவினர் அவமான அச்சத்தை விட்டுவிட்டு, இந்த மாற்றக் காலத்தில் தகுந்த சட்ட, நிலை 4 மனநல மற்றும் ஆன்மீகத் துணையைப் பெறுதல்."
+      ],
+      "recovery_image": "recovery_parent_child_bridge.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_storm_clearing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_sunrise_ocean_horizon.jpg",
+        "recovery_parent_child_bridge.jpg"
+      ]
+    },
+    {
+      "id": "single-parenting-quiet-strength",
+      "num": 84,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Bone-Tired Solo Parent Carrying Income, Meals, Homework & Bedtime Tears Alone",
+      "pain_en": "Zero backup when sick or exhausted, crushing guilt over not being two parents at once, snapping from fatigue then crying after kids sleep, and hidden loneliness.",
+      "wish_en": "Sustainable daily rhythms, guilt-free simplicity, trusted village support, and deep Divine replenishment so you thrive beside your children.",
+      "title_en": "Single Parenting Exhaustion & Unshakeable Inner Strength",
+      "title_ta": "தனிப் பெற்றோர் களைப்பும் அசையாத அக வலிமையும்",
+      "badge_en": "Steadfast Banyan Crest",
+      "badge_ta": "வலிமை ஆலமரப் பதக்கம்",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–60",
+      "books": [
+        "4",
+        "6",
+        "7"
+      ],
+      "missions_en": [
+        "Retire 'Superhuman Perfection'—simplify three draining weekly routines (batch meals, simpler chores) without a single drop of guilt.",
+        "Claim one sacred 15-minute daily 'Oxygen Window' strictly for your own breath, tea, or prayer so you pour from a replenished cup.",
+        "Ask for and accept ONE concrete piece of help weekly from a trusted friend, relative, or parent swap—breaking the myth that strong parents never lean.",
+        "Replace evening guilt over brief fatigue with swift warm repair and one unhurried 10-minute cuddle or laugh with your child."
+      ],
+      "missions_ta": [
+        "'அதிமனித முழுமை' அழுத்தத்தைக் கைவிட்டு, குற்றவுணர்வின்றி மூன்று சோர்வூட்டும் வாராந்திர வேலைகளை எளிமைப்படுத்துதல்.",
+        "நிறைந்த கோப்பையிலிருந்து அன்பு ஊற்ற, தினமும் 15 நிமிட 'உயிர்க்காற்று இடைவேளையை' உங்கள் மூச்சு, தேநீர் அல்லது பிரார்த்தனைக்கு ஒதுக்குதல்.",
+        "வலிமையான பெற்றோர் யாரையும் சாரக் கூடாது என்ற மாயையை உடைத்து, வாரம் ஒருமுறை நம்பிக்கையான நண்பர் அல்லது உறவினரின் நடைமுறை உதவியை ஏற்றுக்கொள்ளுதல்.",
+        "சோர்வான தருணத்தின் குற்றவுணர்வுக்குப் பதிலாக விரைவான அன்புச் சரிசெய்தலும் குழந்தையுடன் 10 நிமிட அவசரமற்ற சிரிப்பும் பேணுதல்."
+      ],
+      "recovery_image": "scene_single_parent_strength.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "recovery_parent_child_bridge.jpg",
+        "scene_single_parent_strength.jpg"
+      ]
+    },
+    {
+      "id": "blended-family-stepparent-harmony",
+      "num": 85,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Warm-Hearted Step-Parent & Remarried Couple Trying to Blend Two Worlds Without Friction",
+      "pain_en": "Feeling like an outsider in your own living room, 'You're not my real parent!' stings, spouse caught in loyalty tug-of-war, and clash of two family rulebooks.",
+      "wish_en": "Patient Vedic wisdom that takes pressure off forced closeness, aligns spouses privately, and builds genuine mentor-like warmth over years.",
+      "title_en": "Blended Families & Step-Parenting With Patient Grace",
+      "title_ta": "இணைந்த குடும்பங்களும் மாற்றாந்தாய்/தந்தை அன்புப் பொறுமையும்",
+      "badge_en": "Woven Hearth Crest",
+      "badge_ta": "இணைந்த இல்லறப் பதக்கம்",
+      "color": "#7C3AED",
+      "tint": "#F5F3FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 25–65",
+      "books": [
+        "4",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Shift from 'instant replacement parent' to 'steady, kind trusted adult mentor'—letting stepchildren set the pace of affection without pressure.",
+        "Keep primary discipline led calmly by the biological parent during early years while the step-parent focuses on warmth, fun, and shared courtesy.",
+        "Hold one private weekly 20-minute 'Couple Alignment Check-in' so house rules are decided together behind closed doors—never debated in front of kids.",
+        "Honor each child's biological parent and memories with zero jealousy, creating one joyful brand-new blended tradition together."
+      ],
+      "missions_ta": [
+        "'உடனடி மாற்றுப் பெற்றோர்' என்ற அழுத்தத்தை விட்டுவிட்டு 'நிலையான, கனிவான நம்பிக்கையான வழிகாட்டி'யாக மாறி, பாசத்தின் வேகத்தைக் குழந்தையே தீர்மானிக்க அனுமதித்தல்.",
+        "ஆரம்ப ஆண்டுகளில் முக்கிய ஒழுங்குத் திருத்தங்களைப் பெற்ற தாய்/தந்தையே அமைதியாக வழிநடத்த, வளர்ப்புப் பெற்றோர் அன்பிலும் நட்பிலும் கவனம் செலுத்துதல்.",
+        "வீட்டு விதிகளைக் குழந்தைகள் முன் விவாதிக்காமல், வாரம் ஒருமுறை 20 நிமிடத் 'தம்பதி ஒருங்கிணைப்பு உரையாடல்' மூலம் தனிமையில் இணைந்து முடிவெடுத்தல்.",
+        "பொறாமையின்றி குழந்தையின் பெற்ற தாய்/தந்தை நினைவுகளை மதித்து, இணைந்த குடும்பத்திற்கென ஒரு புதிய மகிழ்ச்சியான மரபைச் சேர்ந்து உருவாக்குதல்."
+      ],
+      "recovery_image": "arc_family_dinner_warmth.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_team_trust_circle.jpg",
+        "recovery_family_embrace.jpg",
+        "arc_family_dinner_warmth.jpg"
+      ]
+    },
+    {
+      "id": "parenting-sensitive-child-patience",
+      "num": 86,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Devoted Parent Navigating Sensory Overload, Public Stares & Fierce Love for a Unique Child",
+      "pain_en": "Exhausting sensory or emotional meltdowns, sharp unsolicited advice from relatives ('they just need strictness'), school friction, and aching worry about the future.",
+      "wish_en": "Calm co-regulation tools, deep Vedic reverence for unique Svabhava, skilled professional collaboration, and fierce peace in loving your child as they are.",
+      "title_en": "Parenting a Sensitive or Neurodivergent Child With Calm Love",
+      "title_ta": "உணர்வு நுட்பம் அல்லது நரம்பியல் தனித்துவக் குழந்தையை அமைதியான அன்போடு வளர்த்தல்",
+      "badge_en": "Gentle Orchid Crest",
+      "badge_ta": "அன்பு மலர் வளர்ப்புப் பதக்கம்",
+      "color": "#0D9488",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–55",
+      "books": [
+        "1",
+        "7",
+        "10"
+      ],
+      "missions_en": [
+        "Shift from seeing sensory/emotional meltdowns as 'defiance' to recognizing nervous-system overload—offering calm presence before words.",
+        "Design a cozy 'Sensory Calm Corner' and simple visual transition warnings (5-minute heads-up) to prevent daily friction.",
+        "Protect your child's spirit from relatives' comparisons with one confident, loving boundary sentence.",
+        "Partner warmly with pediatric, OT, speech, or developmental specialists (L4 care) while celebrating two unique strengths your child brings every week."
+      ],
+      "missions_ta": [
+        "புலன் அல்லது உணர்வு வெடிப்புகளை 'அடங்காப்பிடாரித்தனம்' என்று பார்க்காமல் நரம்பு மண்டல மிகை அழுத்தமாக உணர்ந்து, சொற்களுக்கு முன் அமைதியான இருப்பைத் தருதல்.",
+        "அன்றாட உரசல்களைத் தடுக்க வீட்டில் ஒரு 'புலன் அமைதி மூலை' மற்றும் எளிய 5-நிமிட மாற்ற முன்னறிவிப்புப் பழக்கத்தை உருவாக்குதல்.",
+        "உறவினர்களின் ஒப்பீடுகளிலிருந்து குழந்தையின் உள்ளத்தைக் காக்க ஒரு தன்னம்பிக்கையான அன்பு எல்லை வாக்கியத்தைப் பயன்படுத்துதல்.",
+        "குழந்தை நல/வளர்ச்சி நிபுணர்களுடன் (நிலை 4) இணைந்து செயல்பட்டுக்கொண்டே, வாரம் இருமுறை உங்கள் குழந்தையின் தனித்துவ பலங்களைக் கொண்டாடுதல்."
+      ],
+      "recovery_image": "scene_child_wonder_garden.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_quiet_breath_pause.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "recovery_parent_child_bridge.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_child_wonder_garden.jpg"
+      ]
+    },
+    {
+      "id": "empty-nest-new-purpose",
+      "num": 87,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Devoted Parent Standing in a Suddenly Quiet House After Children Leave for College or Marriage",
+      "pain_en": "Walking past empty bedrooms, aching silence at dinner, feeling unneeded after 20+ years of intense parenting, hovering anxiously over grown kids, or feeling like strangers with a spouse.",
+      "wish_en": "Joyful Vedic Vanaprastha renewal that honors the ache, lets grown children soar freely, rekindles marriage/friendships, and unveils a rich second calling.",
+      "title_en": "Empty Nest Transition & Rediscovering Sacred Second Chapter",
+      "title_ta": "வெறுமைக் கூடு மாற்றமும் புனித இரண்டாம் அத்தியாய நோக்கமும்",
+      "badge_en": "Golden Verandah Crest",
+      "badge_ta": "பொன்திண்ணை நோக்கப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 42–70",
+      "books": [
+        "4",
+        "6",
+        "11"
+      ],
+      "missions_en": [
+        "Honor the honest bittersweet grief of the quiet rooms without shaming yourself or clinging guiltily to your grown child's schedule.",
+        "Upgrade from 'Daily Manager Parent' to 'Warm Consultant & Cheerleader'—offering advice only when invited and delighting in their wings.",
+        "Rekindle adult intimacy and laughter with your spouse (or vibrant friendships) through one weekly fresh shared adventure.",
+        "Plant one vibrant 'Second-Chapter Seed'—mentoring, creative art, community seva, or lifelong learning—pouring your freed hours into meaningful light."
+      ],
+      "missions_ta": [
+        "வளர்ந்த பிள்ளைகளின் நேரத்தைப் பற்றிக்கொண்டு குற்றவுணர்வு தராமல், அமைதியான அறைகளின் இனிய-சோக ஏக்கத்தை நேர்மையாக மதித்தல்.",
+        "'தினசரி மேலாளர் பெற்றோர்' நிலையிலிருந்து 'அன்பான ஆலோசகர் & ஊக்குவிப்பாளர்' நிலைக்கு உயர்ந்து, அழைக்கப்படும்போது மட்டும் அறிவுரை வழங்கி அவர்களின் சிறகுகளைப் போற்றுதல்.",
+        "வாராந்திர புதிய கூட்டு அனுபவம் மூலம் வாழ்க்கைத் துணையுடன் (அல்லது இனிய நட்புகளுடன்) புதிய சிரிப்பையும் நெருக்கத்தையும் புதுப்பித்தல்.",
+        "வழிகாட்டல், கலை, சமூகத் தொண்டு அல்லது புதிய கல்வி என ஒரு உயிரோட்டமான 'இரண்டாம் அத்தியாய விதையை' நட்டு விடுவிக்கப்பட்ட நேரத்தை ஒளியாக்குதல்."
+      ],
+      "recovery_image": "scene_empty_nest_verandah.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_hands_in_seva.jpg",
+        "scene_sunrise_ocean_horizon.jpg",
+        "scene_empty_nest_verandah.jpg"
+      ]
+    },
+    {
+      "id": "toxic-friendships-boundaries",
+      "num": 88,
+      "category": "Emotional Healing",
+      "category_ta": "உணர்வு நலமாக்கல்",
+      "archetype_en": "The Loyal Friend Walking Away From Hangouts Feeling Drained, Mocked, or Quietly Used",
+      "pain_en": "Backhanded compliments, endless one-way drama, gossiping behind backs, guilt-tripping whenever you say 'no,' and staying solely out of shared history.",
+      "wish_en": "Clear Thirukkural friendship discernment to set kind, guilt-free limits, outgrow toxic circles gracefully, and invest in mutual, honest Satsanga.",
+      "title_en": "Outgrowing Toxic Friendships & Setting Kind Boundaries",
+      "title_ta": "நச்சு நட்புகளைக் கடத்தலும் கனிவான எல்லைகளும்",
+      "badge_en": "Satsanga Discernment Crest",
+      "badge_ta": "நல்லோர் நட்புப் பதக்கம்",
+      "color": "#4338CA",
+      "tint": "#EEF2FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 14–55",
+      "books": [
+        "1",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Run a quiet 7-day 'Post-Hangout Energy Check' noticing which friendships leave you energized and respected versus tight, mocked, or drained.",
+        "Practice one calm, polite, non-apologetic boundary ('I can't make it tonight' or 'I'd rather not gossip about them') without over-explaining.",
+        "Release the 'Shared History Trap': honor past years warmly while gently stepping back from chronically disrespectful circles.",
+        "Invest reclaimed hours into two uplifting Satsanga friendships built on honesty, humor, and mutual encouragement."
+      ],
+      "missions_ta": [
+        "ஏழு நாட்களுக்குச் சந்திப்புக்குப் பின் மனம் உற்சாகமும் மரியாதையும் பெறுகிறதா அல்லது சோர்வும் கேலியும் மிஞ்சுகிறதா என 'நட்பு ஆற்றல் ஆய்வு' செய்தல்.",
+        "அதிக விளக்கம் கொடுக்காமல் ஒரு அமைதியான, மரியாதையான எல்லையைப் ('இன்றிரவு வர இயலாது' அல்லது 'அவர்களைப் பற்றிப் புறம் பேச வேண்டாம்') பழகுதல்.",
+        "'பழைய நட்புக் கடன்' பொறியை விட்டுவிட்டு, தொடர் அவமரியாதை உள்ள வட்டத்திலிருந்து கசப்பின்றி மென்மையாக விலகுதல்.",
+        "மீட்டெடுத்த நேரத்தை நேர்மை, நகைச்சுவை மற்றும் பரஸ்பர ஊக்கம் கொண்ட இரு உயர்ந்த சத்ஸங்க நட்புகளில் முதலீடு செய்தல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_courage_standing_tall.jpg"
+      ]
+    },
+    {
+      "id": "family-estrangement-healing-distance",
+      "num": 89,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Quietly Heartbroken Parent, Adult Child, or Sibling Carrying Unspoken Family Estrangement",
+      "pain_en": "Aching silence during festivals and birthdays, ambiguous grief for a loved one still alive, painful judgment from outsiders, and torn longing between safety and reconciliation.",
+      "wish_en": "Zero-shame Vedic solace that honors both protective boundaries and quiet prayer, heals chronic holiday dread, and builds chosen-family warmth.",
+      "title_en": "Living With Family Estrangement & Healing Long Distance",
+      "title_ta": "குடும்பப் பிரிவுத் தனிமையைக் கடத்தலும் தூரத்திலிருந்து ஆறுதல் காணலும்",
+      "badge_en": "Quiet Sanctuary Lamp Crest",
+      "badge_ta": "அமைதி தீப அடைக்கலப் பதக்கம்",
+      "color": "#64748B",
+      "tint": "#F8FAFC",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–75",
+      "books": [
+        "4",
+        "6",
+        "10"
+      ],
+      "missions_en": [
+        "Name 'Ambiguous Grief' openly without shame—honoring the unique ache of mourning a relationship with someone still living.",
+        "Release outsiders' simplistic pressure ('just forgive/just forget') while discerning calmly whether distance protects real safety or leaves a wise, structured door ajar.",
+        "Create gentle, joyful 'Festival Anchor Plans' ahead of Diwali, birthdays, and holidays so painful dates no longer ambush your heart.",
+        "Nurture chosen-family warmth, meaningful seva, and Level 4 therapeutic support so estrangement never defines your whole life."
+      ],
+      "missions_ta": [
+        "உயிரோடு இருக்கும் உறவை இழந்த 'தெளிவற்ற துயரத்தை' அவமானமின்றி நேர்மையாகப் பெயரிட்டு மதித்தல்.",
+        "வெளியாட்களின் எளிமைப்படுத்தப்பட்ட அழுத்தங்களைக் ('உடனே சேர்ந்துவிடு/மறந்துவிடு') களைந்து, தூரம் பாதுகாப்பைக் காக்கிறதா அல்லது அமைதியான கதவு திறந்திருக்கலாமா என்பதை விவேகத்தோடு ஆராய்தல்.",
+        "தீபாவளி, பிறந்தநாள், பண்டிகை நாட்களில் மனம் திடீரென உடையாமல் முன்கூட்டியே இனிய 'விழா அடைக்கலத் திட்டம்' அமைத்தல்.",
+        "தேர்ந்தெடுத்த அன்பு வட்டம், பயனுள்ள தொண்டு மற்றும் நிலை 4 ஆலோசனைத் துணையை வளர்த்து, பிரிவு உங்கள் முழு வாழ்வையும் வரையறுக்க விடாமல் காத்தல்."
+      ],
+      "recovery_image": "scene_grief_candle_shelter.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "scene_storm_clearing.jpg",
+        "scene_grief_candle_shelter.jpg"
+      ]
+    },
+    {
+      "id": "spouse-money-arguments-trust",
+      "num": 90,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Loving Couple Whose Sweetest Evenings Explode Over Bills, Secret Purchases, or Relatives' Loans",
+      "pain_en": "Hidden credit cards or secret transfers to relatives, Saver criticizing Spender as reckless while Spender calls Saver controlling, and tense silence at bill time.",
+      "wish_en": "Calm, judgment-free Vedic financial transparency turning money from a marital battlefield into a united shared steward plan.",
+      "title_en": "Healing Financial Arguments Between Spouses With Transparency",
+      "title_ta": "தம்பதியருக்கு இடையிலான நிதி முரண்பாடுகளை வெளிப்படைத்தன்மையால் ஆற்றுதல்",
+      "badge_en": "Transparent Hearth Crest",
+      "badge_ta": "வெளிப்படை இல்லறப் பதக்கம்",
+      "color": "#15803D",
+      "tint": "#F0FDF4",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–65",
+      "books": [
+        "4",
+        "8",
+        "15"
+      ],
+      "missions_en": [
+        "Uncover each spouse's childhood 'Money Story' (security fear vs. freedom hunger) so arguments shift from blame to deep empathy.",
+        "End all financial secrecy cleanly with one calm 'Full Daylight Ledger' showing every income, account, debt, and recurring bill.",
+        "Adopt the 'Yours, Mine & Ours + Threshold Rule' giving both spouses guilt-free personal pocket money while agreeing jointly on larger expenses and relative gifts.",
+        "Hold a cheerful 20-minute monthly 'Tea & Budget Huddle' anchored in gratitude and shared goals—zero blaming or courtroom cross-examination."
+      ],
+      "missions_ta": [
+        "பழிகூறலிலிருந்து ஆழ்ந்த புரிதலுக்கு மாற, இரு தம்பதியரின் சிறுவயது 'பண வரலாற்றை' (பாதுகாப்பு அச்சம் vs சுதந்திர ஏக்கம்) அன்புடன் பகிர்தல்.",
+        "வருமானம், கணக்கு, கடன், மாதாந்திர செலவு அனைத்தையும் காட்டும் ஒரு அமைதியான 'பகல் வெளிச்சக் கணக்குப் புத்தகம்' மூலம் நிதி ரகசியங்களை முழுமையாக முடித்தல்.",
+        "இருவருக்கும் குற்றவுணர்வற்ற தனிப்பட்ட செலவுத் தொகையை அளித்து, பெரிய செலவுகள் மற்றும் உறவினர் உதவிகளில் இணைந்து முடிவெடுக்கும் 'நமது + எல்லை விதி'யை அமைத்தல்.",
+        "குற்றச்சாட்டு இன்றி நன்றியோடும் கூட்டு இலக்குகளோடும் மாதம் ஒருமுறை 20 நிமிட 'தேநீர் & நிதி உரையாடல்' நடத்துதல்."
+      ],
+      "recovery_image": "scene_empty_wallet_calm.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_team_trust_circle.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "scene_empty_wallet_calm.jpg"
+      ]
+    },
+    {
+      "id": "caregiver-burnout-compassion-fatigue",
+      "num": 91,
+      "category": "Marriage & Family",
+      "category_ta": "திருமணம் & குடும்ப வாழ்வு",
+      "archetype_en": "The Bone-Tired Family Caregiver Watching Over a Chronically Ill Spouse, Parent, or Child Day & Night",
+      "pain_en": "Sleepless medication schedules, secret resentment or numbness followed by crushing guilt, vanishing social life, uninvolved siblings, and feeling your own body breaking down.",
+      "wish_en": "Sacred Vedic gentleness that validates exhaustion without guilt, mobilizes real respite/medical support, and keeps the caregiver's own lamp nourished.",
+      "title_en": "Sustaining Yourself Through Caregiver Burnout & Illness",
+      "title_ta": "பராமரிப்பாளர் களைப்பு & நீண்ட நோய்ச்சேவையில் தன்னைத் தாங்குதல்",
+      "badge_en": "Sustained Seva Lamp Crest",
+      "badge_ta": "அணையா சேவை தீபப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 25–75",
+      "books": [
+        "4",
+        "6",
+        "10"
+      ],
+      "missions_en": [
+        "Name caregiver exhaustion, grief, and occasional resentment honestly without shaming yourself—knowing fatigue never cancels your devotion.",
+        "Guard your own basic health first (doctor visits, hydration, 20-minute daily quiet reset) so the caregiver does not become the second patient.",
+        "Make one clear, specific weekly delegation ask to siblings, relatives, or professional respite/home-health services (breaking silent martyrdom).",
+        "Anchor in anticipatory grief care, Level 4 medical/caregiver support groups, and Swami Sivananda's serene Karma Yoga surrender."
+      ],
+      "missions_ta": [
+        "களைப்பு ஒருபோதும் உங்கள் அன்பைக் குறைக்காது என்ற புரிதலோடு, பராமரிப்புச் சோர்வு, துயரம் மற்றும் அவ்வப்போது எழும் எரிச்சலை அவமானமின்றி நேர்மையாகப் பெயரிடுதல்.",
+        "பராமரிப்பாளரே இரண்டாவது நோயாளியாக மாறாமல் இருக்க, உங்கள் சொந்த மருத்துவப் பரிசோதனை, நீர் மற்றும் தினசரி 20 நிமிட அமைதி இடைவேளையைக் காத்தல்.",
+        "மௌனத் தியாகத்தை உடைத்து, உடன்பிறந்தோர், உறவினர் அல்லது தொழில்முறை ஓய்வு-பராமரிப்பு உதவியிடம் வாரம் ஒரு தெளிவான குறிப்பிட்ட உதவி கேட்டல்.",
+        "முன்-துயர ஆறுதல், நிலை 4 மருத்துவ/பராமரிப்பாளர் ஆதரவுக் குழுக்கள் மற்றும் சுவாமி சிவானந்தரின் அமைதியான கர்ம யோக சரணாகதியில் நிலைத்தல்."
+      ],
+      "recovery_image": "scene_hands_in_seva.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_elderly_reverence.jpg",
+        "recovery_calm_waters.jpg",
+        "scene_hands_in_seva.jpg"
+      ]
+    },
+    {
+      "id": "immigrant-dual-culture-belonging",
+      "num": 92,
+      "category": "Marriage & Family",
+      "category_ta": "இல்லறம் & குடும்ப அமைதி",
+      "archetype_en": "The Diaspora Child or Immigrant Torn Between Two Cultural Worlds",
+      "pain_en": "Feeling too traditional for peers yet too modern for elders back home, hiding half of yourself, and carrying unspoken guilt over parental sacrifice.",
+      "wish_en": "An undivided, guilt-free sense of belonging that honors ancestral roots warmly while walking confidently across modern global life.",
+      "title_en": "Immigrant & Diaspora Dual-Culture Identity Without Guilt",
+      "title_ta": "புலம்பெயர் & இரு பண்பாட்டு அடையாளம்: குற்றவுணர்வின்றி இணைந்து வாழ்தல்",
+      "badge_en": "Two-Worlds Bridge Crest",
+      "badge_ta": "இருஉலகப் பாலப் பதக்கம்",
+      "color": "#0284C7",
+      "tint": "#F0F9FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–55",
+      "books": [
+        "1",
+        "7",
+        "11"
+      ],
+      "missions_en": [
+        "Keep a 7-day Mask & Mirror Log spotting where you shrink or code-switch out of shame.",
+        "Write a Gratitude Without Guilt letter honoring parental sacrifice while naming one healthy boundary.",
+        "Apply Thirukkural 423's Essence Filter: name 3 timeless heritage values you cherish and 2 fear-based social pressures you lay down.",
+        "Act as a warm cultural bridge twice—sharing heritage hospitality with neighbors and translating modern realities gently to elders."
+      ],
+      "missions_ta": [
+        "வெட்கத்தால் முகமூடி அணியும் தருணங்களைக் காண 7-நாள் 'முகமூடி & கண்ணாடி குறிப்பேடு' எழுதுதல்.",
+        "பெற்றோரின் தியாகத்தைப் போற்றி ஆரோக்கிய எல்லையைக் குறிக்கும் குற்றவுணர்வற்ற நன்றிக் கடிதம் எழுதுதல்.",
+        "திருக்குறள் 423 மெய்ப்பொருள் வடிகட்டி: போற்றும் 3 அழியா மரபு விழுமியங்களையும் கைவிடும் 2 அச்ச அழுத்தங்களையும் எழுதுதல்.",
+        "பெரியவர்களுக்கும் அண்டை வீட்டாருக்கும் இடையே அன்புப் பண்பாட்டுப் பாலமாக இருமுறை செயல்படுதல்."
+      ],
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_family_embrace.jpg"
+      ]
+    },
+    {
+      "id": "intercultural-marriage-harmony",
+      "num": 93,
+      "category": "Marriage & Family",
+      "category_ta": "இல்லறம் & குடும்ப அமைதி",
+      "archetype_en": "The Interfaith or Intercultural Couple Navigating Family & Tradition Friction",
+      "pain_en": "Holiday scorekeeping, unspoken cultural assumptions, in-law tension, and quiet worry over raising children across two heritages.",
+      "wish_en": "A united, reverent home where both lineages feel warmly welcomed without either spouse shrinking or keeping score.",
+      "title_en": "Interfaith & Intercultural Marriage Respect & Family Peace",
+      "title_ta": "வெவ்வேறு சமய & பண்பாட்டுத் திருமண மரியாதை மற்றும் குடும்ப அமைதி",
+      "badge_en": "Sacred Harmony Bridge Badge",
+      "badge_ta": "இல்லற ஒற்றுமைப் பாலப் பதக்கம்",
+      "color": "#DB2777",
+      "tint": "#FDF2F8",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–60",
+      "books": [
+        "4",
+        "7",
+        "15"
+      ],
+      "missions_en": [
+        "Hold a calm 30-minute Blueprint Tea Talk translating each spouse's unspoken childhood rules of love and respect.",
+        "Adopt the Own-Side Shield covenant so each spouse gently communicates boundaries with their own extended family.",
+        "Begin a 30-second shared Gratitude Pause before dinner honoring both hearts' spiritual languages.",
+        "Draft a joyful Two-Rivers Yearly Calendar celebrating festivals, elders, and shared Dana from both lineages."
+      ],
+      "missions_ta": [
+        "இருவரின் சிறுவயது அன்பு மற்றும் மரியாதை வரைபடங்களைப் பகிர 30 நிமிட அமைதியான தேநீர் உரையாடல் நடத்துதல்.",
+        "ஒவ்வொரு துணையும் தன் தரப்பு உறவினர்களிடம் எல்லைகளை அன்புடன் பேசும் 'சொந்தத் தரப்புக் கவசம்' ஒப்பந்தம் செய்தல்.",
+        "இரவு உணவிற்கு முன் இரு உள்ளங்களின் மொழியிலும் 30 விநாடி கூட்டு நன்றி மௌனம் கடைப்பிடித்தல்.",
+        "இரு மரபுகளின் பண்டிகைகள் மற்றும் இணைந்த தானத்தை உள்ளடக்கிய 'இரு-நதி வருடாந்திர நாட்காட்டி' உருவாக்குதல்."
+      ],
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_broken_trust_healing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_calm_waters.jpg"
+      ]
+    },
+    {
+      "id": "rebuilding-sacred-family-rituals",
+      "num": 94,
+      "category": "Marriage & Family",
+      "category_ta": "இல்லறம் & குடும்ப அமைதி",
+      "archetype_en": "The Busy Modern Parent Watching Screens Quietly Hollow Out Family Evenings",
+      "pain_en": "Rushed dinners eaten beside glowing phones, scattered household schedules, and entire weeks passing without unhurried family warmth.",
+      "wish_en": "Simple, joyful tech-free dinners, a 5-minute twilight lamp ritual, and warm daily anchors children genuinely look forward to.",
+      "title_en": "Rebuilding Tech-Free Family Dinners & Sacred Daily Rituals",
+      "title_ta": "திரையில்லா குடும்ப இரவு உணவு & புனித அன்றாட வழக்கங்களை மீட்டெடுத்தல்",
+      "badge_en": "Sacred Hearth Keeper Crest",
+      "badge_ta": "புனித இல்லக் காவலர் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 22–65",
+      "books": [
+        "4",
+        "6",
+        "7"
+      ],
+      "missions_en": [
+        "Set up a hallway Device Resting Basket and place your own phone inside 15 minutes before dinner first.",
+        "Share small 5-minute dinner preparation roles across the family and open meals with a 15-second gratitude blessing.",
+        "Introduce a joyful 5-minute Twilight Lamp & One-Line Gratitude gathering before dinner without nagging.",
+        "Seal every evening with a Same-Day Peace Reset and one screen-free Sunday Hearth Hour together."
+      ],
+      "missions_ta": [
+        "உணவு அறைக்கு வெளியே 'கருவி ஓய்வுக் கூடை' வைத்து, உணவிற்கு 15 நிமிடம் முன்பே முதலில் உன் கைபேசியை அதில் வைத்தல்.",
+        "சமையல் மற்றும் மேசைப் பொறுப்புகளைக் குடும்பம் முழுவதும் பகிர்ந்து 15 விநாடி நன்றி வாழ்த்தோடு உணவைத் தொடங்குதல்.",
+        "நச்சரிப்பின்றி 5 நிமிட 'மாலை விளக்கு & ஒரு வரி நன்றி' கூடுகையை மகிழ்ச்சியுடன் தொடங்குதல்.",
+        "இரவில் அன்றே மன்னிப்பு அமைதியையும் திரையில்லா 'ஞாயிறு இல்லக் கூடலையும்' கடைப்பிடித்தல்."
+      ],
+      "recovery_image": "arc_family_dinner_warmth.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "recovery_sacred_mantra.jpg",
+        "recovery_parent_child_bridge.jpg",
+        "arc_family_dinner_warmth.jpg"
+      ]
+    },
+    {
+      "id": "toxic-workplace-keeping-integrity",
+      "num": 95,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Principled Professional Trapped Inside Office Politics & Credit-Stealing",
+      "pain_en": "Sunday-night dread, manipulative managers, hallway gossip pressure, and feeling forced to choose between survival and conscience.",
+      "wish_en": "Calm Chanakya-like clarity, clean documentation, firm boundaries, and a dignified strategy that keeps your integrity 100% spotless.",
+      "title_en": "Surviving a Toxic Workplace & Office Politics With Integrity",
+      "title_ta": "நச்சுப் பணியிடம் & அலுவலக அரசியலை நேர்மையை இழக்காமல் கடத்தல்",
+      "badge_en": "Unstained Integrity Shield",
+      "badge_ta": "கறையற்ற நேர்மைக் கவசப் பதக்கம்",
+      "color": "#334155",
+      "tint": "#F8FAFC",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–60",
+      "books": [
+        "8",
+        "10",
+        "16"
+      ],
+      "missions_en": [
+        "Keep a neutral home-only Fact Ledger and take a 7-day Zero Hallway Gossip Fast.",
+        "Protect your work cleanly by sending brief, polite written recaps after every verbal assignment.",
+        "Apply the 3-Second Low-Voice Rule during tense meetings—refusing every retaliatory political bait.",
+        "Run Thirukkural 471's Four-Strength Audit to execute a calm Boundary Reset, Internal Move, or Dignified Exit."
+      ],
+      "missions_ta": [
+        "வீட்டில் மட்டும் வைக்கும் நடுநிலை 'உண்மைக் குறிப்பேடு' பராமரித்து 7-நாள் நடைபாதை வதந்தி விரதம் கடைப்பிடித்தல்.",
+        "ஒவ்வொரு வாய்மொழிப் பணி ஒப்படைப்பிற்கும் பின் நாகரிகமான 3-வரி எழுத்துச் சுருக்கம் அனுப்பி உழைப்பைக் காத்தல்.",
+        "இறுக்கமான கூட்டங்களில் '3-விநாடி அமைதிக் குரல் விதி' கடைப்பிடித்துப் பழிவாங்கும் தூண்டிலை மறுத்தல்.",
+        "திருக்குறள் 471 நால்வகை வலிமை ஆய்வு மூலம் எல்லை சீரமைப்பு, இடமாற்றம் அல்லது கண்ணிய வெளியேற்றத் திட்டம் வகுத்தல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_quiet_office_release.jpg",
+        "scene_courage_standing_tall.jpg"
+      ]
+    },
+    {
+      "id": "layoff-job-loss-rebuilding-dignity",
+      "num": 96,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Capable Earner Shaken by Sudden Layoff, Rejection & Silent Shame",
+      "pain_en": "3 a.m. financial anxiety, automated interview rejections, hiding job loss from friends, and feeling stripped of worth without a badge.",
+      "wish_en": "Unbroken self-respect, a dignified daily workday rhythm, warm fellowship, and clear momentum toward a truer next role.",
+      "title_en": "Rising After Layoff, Job Loss & Career Rejection With Dignity",
+      "title_ta": "பணிநீக்கம், வேலையிழப்பு & நிராகரிப்புக்குப் பின் கண்ணியத்துடன் எழுதல்",
+      "badge_en": "Unbroken Dignity Crest",
+      "badge_ta": "உடையாத கண்ணியப் பதக்கம்",
+      "color": "#047857",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–60",
+      "books": [
+        "3",
+        "8",
+        "10"
+      ],
+      "missions_en": [
+        "End hidden shame by sharing plainly with 2 trusted allies and writing a clear 1-page Calm Runway Map.",
+        "Follow a fixed Dignity Workday Schedule (clean sunrise dress, 3 focused search hours, 6 p.m. portal shutdown).",
+        "Shift 60% of effort to warm human outreach and practice a 5-Minute Neutral Debrief after every rejection.",
+        "Create one tangible craft showcase and perform 2 hours of hands-on Seva to feel your living usefulness right now."
+      ],
+      "missions_ta": [
+        "மறைந்த அவமானத்தை முடித்து நம்பிக்கைக்குரிய இருவரிடம் உண்மையைப் பகிர்ந்து 1 பக்க அமைதி நிதி வரைபடம் எழுதுதல்.",
+        "நிலையான கண்ணியப் பணி அட்டவணை (தூய காலை உடை, 3 மணிநேரத் தேடல், மாலை 6 மணி மூடல்) கடைப்பிடித்தல்.",
+        "முயற்சியில் 60%-ஐ மனித உரையாடல்களுக்கு மாற்றி ஒவ்வொரு நிராகரிப்பிற்கும் 5-நிமிட நடுநிலை ஆய்வு செய்தல்.",
+        "இன்றே உன் பயனை உணர ஒரு திறன் படைப்பை உருவாக்கி 2 மணி நேர நேரடிச் சேவை செய்தல்."
+      ],
+      "recovery_image": "scene_sunrise_ocean_horizon.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_wallet_calm.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "career-boredom-rekindling-craft",
+      "num": 97,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Mid-Career Professional Trapped in Quiet Quitting & Gray Autopilot",
+      "pain_en": "Counting minutes until 5 p.m., mindless tab-switching between calls, shrinking pride in your craft, and feeling your bright mind slowly rust.",
+      "wish_en": "Reawakened artisan curiosity, genuine flow during work hours, and clear architectural ownership over your vocational next step.",
+      "title_en": "Healing Quiet Quitting, Career Boredom & Rekindling Craft",
+      "title_ta": "பணிச் சலிப்பு & உள்ளக விலகலை ஆற்றி கைவினைச் சுடரை மீள ஏற்றுதல்",
+      "badge_en": "Master Craft Flame Badge",
+      "badge_ta": "திறன் சுடர் மீட்புப் பதக்கம்",
+      "color": "#4F46E5",
+      "tint": "#EEF2FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–55",
+      "books": [
+        "2",
+        "8",
+        "12"
+      ],
+      "missions_en": [
+        "Track a 7-day Spark & Drain Map to diagnose whether apathy stems from exhaustion, plateau, or misaligned calling.",
+        "Reclaim excellence for your own soul with a daily 60-minute distraction-free Studio Block on one core deliverable.",
+        "Commit to one Frontier Skill (four 45-minute hands-on sessions/week), pushing cleanly past beginner awkwardness.",
+        "Connect directly with one real beneficiary of your work and draft either a Job-Crafting proposal or a 6-month bridge plan."
+      ],
+      "missions_ta": [
+        "சலிப்புக்குக் காரணம் களைப்பா, தேக்கமா, பொருந்தாத பாதையா என அறிய 7-நாள் 'ஒளி & சோர்வு வரைபடம்' எழுதுதல்.",
+        "தினமும் 60 நிமிட கவனச் சிதறலற்ற 'கலைக்கூடக் கவன நேரம்' ஒதுக்கி உனக்காகவே நேர்த்தியை மீட்டெடுத்தல்.",
+        "ஒரு புதிய திறன் எல்லையைத் தேர்ந்தெடுத்து வாரத்திற்கு நான்கு 45-நிமிட நேரடிப் பயிற்சி செய்தல்.",
+        "உன் பணியால் பயனடையும் ஒருவருடன் நேரடியாகப் பேசி பணி மேம்பாட்டுத் திட்டம் அல்லது 6-மாதப் பாலத் திட்டம் வகுத்தல்."
+      ],
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_deep_focus_study.jpg",
+        "scene_forest_stream_clarity.jpg",
+        "recovery_inner_flame.jpg"
+      ]
+    },
+    {
+      "id": "micromanagement-trusting-your-team",
+      "num": 98,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Exhausted Founder or Manager Acting as the Bottleneck on Every Detail",
+      "pain_en": "Rewriting teammates' emails at 11 p.m., anxious status pings, passive staff waiting for permission, and crushing leadership exhaustion.",
+      "wish_en": "Calm, trust-first delegation anchored in Thirukkural 517 that multiplies confident owners and frees you for true vision.",
+      "title_en": "Releasing Micromanagement, Control & Leading Through Trust",
+      "title_ta": "நுணுக்கக் கட்டுப்பாட்டை விட்டு நம்பிக்கையால் குழுவை வழிநடத்துதல்",
+      "badge_en": "Empowering Leader Crest",
+      "badge_ta": "நம்பிக்கைத் தலைமைப் பதக்கம்",
+      "color": "#0F766E",
+      "tint": "#F0FDFA",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 26–65",
+      "books": [
+        "8",
+        "10",
+        "16"
+      ],
+      "missions_en": [
+        "Run a 7-day Hovering Audit separating Critical Risk edits from harmless Style Preference rewrites—and drop 100% of style rewrites.",
+        "Use the 4-Part Clean Handoff (Why, Outcome, Guardrails, 1 Check-In) and leave methods fully to teammates.",
+        "Apply the 85% Good Enough to Ship rule twice and coach one safe, reversible mistake with blame-free curiosity.",
+        "Reclaim 4 weekly hours for Balcony Stewardship and take one full disconnected day trusting your team cleanly."
+      ],
+      "missions_ta": [
+        "7-நாள் கண்காணிப்பு ஆய்வில் முக்கிய ஆபத்துத் திருத்தத்தையும் நடை விருப்பத் திருத்தத்தையும் பிரித்து நடைத் திருத்தங்களை நிறுத்துதல்.",
+        "4-அம்ச தூய ஒப்படைப்பு (நோக்கம், விளைவு, எல்லை, 1 ஆய்வு) வழங்கி செய்முறையைக் குழுவினரிடம் முழுமையாக விடுதல்.",
+        "85% நேர்த்தி போதுமானது விதியை இருமுறை கடைப்பிடித்து திருத்தக்கூடிய சிறு தவறைக் குற்றம் சாட்டாமல் வழிகாட்டுதல்.",
+        "வாரத்திற்கு 4 மணிநேரம் தொலைநோக்குப் பொறுப்பிற்கு ஒதுக்கி செய்திகளற்ற ஒரு முழு ஓய்வு நாள் எடுத்து நம்பிக்கையை நிரூபித்தல்."
+      ],
+      "recovery_image": "scene_team_trust_circle.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_desk_overwhelm.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_quiet_office_release.jpg",
+        "scene_team_trust_circle.jpg"
+      ]
+    },
+    {
+      "id": "hustle-culture-status-addiction",
+      "num": 99,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The High-Achiever Burning Out on Comparison Feeds & Impatient Ambition",
+      "pain_en": "Chest tightness checking peers' milestones, guilt for resting on Sunday, wearing exhaustion as a trophy, and emptiness right after every win.",
+      "wish_en": "Unhurried, Sattvic mastery that produces deeper multi-year craft while restoring sleep, health, contentment, and warm presence.",
+      "title_en": "Breaking Hustle Culture, Impatient Ambition & Status Fever",
+      "title_ta": "பரபரப்புக் கலாச்சாரம், பொறுமையற்ற லட்சியம் & அந்தஸ்து வெறியை வெல்லுதல்",
+      "badge_en": "Serene Mastery Crest",
+      "badge_ta": "அமைதிச் சாதனைப் பதக்கம்",
+      "color": "#C2410C",
+      "tint": "#FFF7ED",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 20–55",
+      "books": [
+        "2",
+        "8",
+        "12"
+      ],
+      "missions_en": [
+        "Log comparison triggers for 7 days and remove status-bragging feeds from your phone home screen.",
+        "Run a Sattvic vs. Status Audit: keep 2 deeply worthwhile crafts and prune 3 applause-driven commitments.",
+        "Guard a true 24-hour Zero-Hustle Sabbath weekly and two headphone-free walks—outlasting every guilt wave cleanly.",
+        "Shift to 3 deep morning craft hours, a humane evening shutdown, and one completely anonymous act of kindness."
+      ],
+      "missions_ta": [
+        "7 நாட்களுக்கு அந்தஸ்து ஒப்பீட்டுத் தூண்டல்களைப் பதிவு செய்து கைபேசி முகப்பிலிருந்து ஒப்பீட்டு ஊடகங்களை அகற்றுதல்.",
+        "சாத்வீகத் திறன் எதிர் அந்தஸ்து ஆய்வு செய்து 2 ஆழமான பணிகளை வைத்து 3 கைதட்டல் பணிகளை நீக்குதல்.",
+        "வாராந்திர 24 மணி நேரப் பரபரப்பில்லா ஓய்வு நாளும் காதணி இல்லாத இரு நடைப்பயிற்சிகளும் கடைப்பிடித்தல்.",
+        "காலை 3 ஆழ்ந்த படைப்பு மணிநேரங்கள், மாலை பணி மூடல் மற்றும் ஒரு முழுமையான ரகசிய உதவி செய்தல்."
+      ],
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
+    },
+    {
+      "id": "business-partner-conflict-dharma",
+      "num": 100,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Co-Founder Caught in Equity, Workload or Vision Friction With a Partner",
+      "pain_en": "Cold boardroom tension, unspoken inequities turning into bitter suspicion, staff feeling the rift, and fear of destructive legal war.",
+      "wish_en": "Clean financial daylight, non-violent truthful dialogue, neutral wisdom, and either renewed trust or a fair, handshake-clean separation.",
+      "title_en": "Resolving Co-Founder & Business Partnership Conflict Ethically",
+      "title_ta": "இணை-நிறுவனர் & தொழில் கூட்டாளர் முரண்பாட்டை அறவழியில் தீர்த்தல்",
+      "badge_en": "Dharmic Partnership Seal",
+      "badge_ta": "அறக் கூட்டாண்மை முத்திரைப் பதக்கம்",
+      "color": "#1E40AF",
+      "tint": "#EFF6FF",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 24–65",
+      "books": [
+        "3",
+        "8",
+        "16"
+      ],
+      "missions_en": [
+        "Write a Balanced Scale Audit (including your own 20% contribution) and enforce a strict Zero Staff Triangulation rule.",
+        "Hold a structured 60-minute Reset & Fairness Dialogue grounded in Bhagavad Gita 17.15's non-agitating truthful speech.",
+        "Put 100% of accounts, decision rights, and governance agreements in clean daylight with zero hidden black boxes.",
+        "Invite one respected neutral mediator and execute either a 90-day Renewal Charter or a fair, poison-free separation."
+      ],
+      "missions_ta": [
+        "உன் தரப்பு 20% பங்களிப்பையும் சேர்த்து 'சமநிலைத் துலாக்கோல் ஆய்வு' எழுதி ஊழியர் பிளவுத் தடை விதி அமைத்தல்.",
+        "பகவத் கீதை 17.15 வாங்மய தவத்தோடு 60 நிமிட அமைதியான 'மறுசீரமைப்பு & நியாய உரையாடல்' நடத்துதல்.",
+        "அனைத்து வங்கிக் கணக்குகள், முடிவு உரிமைகள் மற்றும் ஒப்பந்தங்களை 100% பகல் வெளிச்சத்திற்குக் கொண்டு வருதல்.",
+        "மதிக்கப்படும் நடுநிலை மத்தியஸ்தரை அழைத்து 90-நாள் புதுப்பிப்பு அல்லது நஞ்சற்ற கண்ணியப் பிரிவை நிறைவேற்றுதல்."
+      ],
+      "recovery_image": "scene_broken_trust_healing.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_team_trust_circle.jpg",
+        "scene_broken_trust_healing.jpg"
+      ]
+    },
+    {
+      "id": "fear-public-criticism-shame",
+      "num": 101,
+      "category": "Emotional Healing",
+      "category_ta": "மன ஆறுதல் & உணர்வு மீட்பு",
+      "archetype_en": "The Sensitive Soul Paralyzed by 'What Will People Say?' or Public Ridicule",
+      "pain_en": "Sleepless nights after harsh remarks or online comments, hiding your honest voice to avoid judgment, and drowning in social shame.",
+      "wish_en": "Granite inner steadiness anchored in Truth and the Audience of One—sorting real feedback cleanly from cruel passing noise.",
+      "title_en": "Standing Steady Through Public Criticism & Social Shame",
+      "title_ta": "பொது விமர்சனம் & சமூக அவமான அச்சத்தில் கலங்காமல் நிற்றல்",
+      "badge_en": "Unshaken Mountain Crest",
+      "badge_ta": "அசையா மலை உறுதிப் பதக்கம்",
+      "color": "#9F1239",
+      "tint": "#FFF1F2",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 16–65",
+      "books": [
+        "9",
+        "10",
+        "15"
+      ],
+      "missions_en": [
+        "Create your 3–5 person Sacred Jury Card and stop obsessing over anonymous comments or distant gossip.",
+        "Apply the 3-Step Clean Repair Formula to honest slips while refusing toxic self-shaming completely.",
+        "Practice the 48-Hour Calm Weathering Rule—stating truth once cleanly if needed and never stooping to bitter comment brawls.",
+        "Begin mornings with a 3-minute Audience of One conscience check and take 2 bold, useful public steps fearlessly."
+      ],
+      "missions_ta": [
+        "3–5 நேர்மையான அன்பர்கள் கொண்ட 'புனித ஆலோசனை வட்ட அட்டை' அமைத்து முகம் தெரியாத கருத்துத் தேடலை நிறுத்துதல்.",
+        "உண்மைத் தவறுகளுக்கு 3-படி தூய திருத்த சூத்திரத்தைப் பயன்படுத்தி நச்சு சுயஅவமானத்தை முற்றிலும் மறுத்தல்.",
+        "48-மணி நேர அமைதித் தாங்கல் விதியால் கசப்பான வாதப் போர்களுக்குள் விழாமல் கண்ணியமாகக் கடத்தல்.",
+        "காலை 3-நிமிட 'ஒரே இறைச் சாட்சி ஆய்வு' செய்து பயனுள்ள 2 பொது அடிகளை அச்சமின்றி எடுத்து வைத்தல்."
+      ],
+      "recovery_image": "scene_courage_standing_tall.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_mirror_self_compassion.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "scene_courage_standing_tall.jpg"
+      ]
+    },
+    {
+      "id": "retirement-second-innings-seva",
+      "num": 102,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Newly Retired Elder Searching for Vitality & Purpose After Forty Years of Duty",
+      "pain_en": "Post-retirement invisibility, shapeless days drifting into endless TV news, loneliness, and worrying over busy adult children.",
+      "wish_en": "A radiant Vanaprastha golden season filled with daily vitality, loving non-interference, spiritual depth, and joyful Seva.",
+      "title_en": "Meaningful Retirement & Entering Your Second-Innings Seva",
+      "title_ta": "அர்த்தமுள்ள பணி ஓய்வும் இரண்டாம் அத்தியாயத் தொண்டும்",
+      "badge_en": "Golden Banyan Seva Crest",
+      "badge_ta": "பொன் ஆலமரத் தொண்டுப் பதக்கம்",
+      "color": "#059669",
+      "tint": "#ECFDF5",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 55–85",
+      "books": [
+        "4",
+        "6",
+        "11"
+      ],
+      "missions_en": [
+        "Write a First-Innings Gratitude Letter honoring your working decades and list 5 timeless non-title gifts you still carry.",
+        "Establish a joyful 4-Pillar Golden Dinacharya (morning walk, fresh study, connection, peaceful dusk) while capping TV news to 15 min/day.",
+        "Practice Ripe Fruit Greetings and Ask-Before-Advising with adult children while nurturing 2 peer friendships of your own.",
+        "Launch one energy-appropriate Second-Innings Seva Mission (3–5 hours/week) alongside 20 minutes of daily sacred study."
+      ],
+      "missions_ta": [
+        "உழைப்புப் பத்தாண்டுகளைப் போற்றும் 'முதல் அத்தியாய நன்றிக் கடிதம்' எழுதி பதவி சாரா 5 அழியாத் திறமைகளைப் பட்டியலிடுதல்.",
+        "செய்தித் திரையை 15 நிமிடத்திற்குள் சுருக்கி 4-தூண் பொற்கால தினசரி ஒழுங்கை (காலை நடை, கற்றல், நட்பு, மாலை அமைதி) அமைத்தல்.",
+        "வளர்ந்த பிள்ளைகளிடம் புகாரற்ற இனிய கனி வரவேற்பையும் கேட்ட பின் ஆலோசனையையும் கடைப்பிடித்து 2 சமவயது நட்புகளை வளர்த்தல்.",
+        "தினசரி 20 நிமிடப் புனித நூல் ஆய்வோடு வாரம் 3–5 மணிநேர மகிழ்ச்சியான இரண்டாம் அத்தியாயத் தொண்டுப் பணியைத் தொடங்குதல்."
+      ],
+      "recovery_image": "scene_hands_in_seva.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_nest_verandah.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "scene_ancient_banyan_wisdom.jpg",
+        "recovery_elderly_reverence.jpg",
+        "scene_hands_in_seva.jpg"
+      ]
+    },
+    {
+      "id": "wealth-guilt-hoarding-joyful-dana",
+      "num": 103,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Successful Saver Trapped Between Childhood Scarcity Fear & Wealth Guilt",
+      "pain_en": "Obsessive balance-checking despite safe reserves, tight-fisted anxiety over giving, postponing charity to 'someday,' or guilt over honest prosperity.",
+      "wish_en": "Serene Isha Upanishad trustee consciousness—combining prudent family safety with rhythmic, ego-free, deeply joyful Dana.",
+      "title_en": "Healing Scarcity Hoarding & Discovering Joyful Dana (Generosity)",
+      "title_ta": "பற்றாக்குறைப் பதுக்கலை ஆற்றி மகிழ்ச்சியான தானத்தை (ஈகை) உணர்தல்",
+      "badge_en": "Joyful Dana Steward Crest",
+      "badge_ta": "மகிழ்ச்சித் தானப் பொறுப்பாளர் பதக்கம்",
+      "color": "#15803D",
+      "tint": "#F0FDF4",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 25–75",
+      "books": [
+        "4",
+        "8",
+        "11"
+      ],
+      "missions_en": [
+        "Write a Money Memory Audit, cap balance-checking to once weekly, and define your clear Prudent Safety Floor on paper.",
+        "Build a Four-Jar Vedic Stewardship Plan with an automated monthly Joyful Dana account.",
+        "Execute 2 acts of pure Sattvic Dana (Bhagavad Gita 17.20)—one vetted cause and one quiet anonymous personal gift—noticing the lightness after.",
+        "Pair financial giving with hands-on Annadana or Vidyadana and a warm Family Generosity Council."
+      ],
+      "missions_ta": [
+        "பண நினைவு ஆய்வு எழுதி, வங்கி ஆய்வை வாரம் ஒருமுறையாகக் குறைத்துத் தெளிவான விவேகப் பாதுகாப்பு எல்லையை வரையறுத்தல்.",
+        "தானியங்கி 'மகிழ்ச்சித் தானக் கணக்கு' கொண்ட நான்கு-குட வேத அறக்காவல் திட்டம் அமைத்தல்.",
+        "பகவத் கீதை 17.20 சாத்வீக தானமாக ஒரு தகுந்த அறப்பணியும் ஒரு ரகசிய தனிநபர் உதவியும் செய்து அக லேசான தன்மையை உணர்தல்.",
+        "குடும்பத் தான ஆலோசனை நடத்தி பணத் தானத்தோடு நேரடி அன்னதானம் அல்லது வித்யாதானத்தை இணைத்தல்."
+      ],
+      "recovery_image": "scene_hands_in_seva.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_empty_wallet_calm.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "recovery_founder_serenity.jpg",
+        "scene_hands_in_seva.jpg"
+      ]
+    },
+    {
+      "id": "remote-work-isolation-rhythm",
+      "num": 104,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Remote Professional Blurring Bed, Desk & Lonely Screen Days Together",
+      "pain_en": "Working from bed in pajamas, eating over spreadsheets, days without sunlight or real laughter, and feeling simultaneously connected and lonely.",
+      "wish_en": "Crisp dawn-and-dusk thresholds, 90-minute prana resets, living in-person community, and a peaceful home workspace sanctuary.",
+      "title_en": "Healing Remote Work Isolation & Building Sacred Daily Rhythm",
+      "title_ta": "வீட்டிலிருந்து பணிபுரியும் தனிமையை ஆற்றிப் புனித தினசரி ஒழுங்கைக் கட்டுதல்",
+      "badge_en": "Sacred Rhythm Keeper Crest",
+      "badge_ta": "புனித தினசரி ஒழுங்குப் பதக்கம்",
+      "color": "#0D9488",
+      "tint": "#F0FDFA",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 22–55",
+      "books": [
+        "7",
+        "12",
+        "22"
+      ],
+      "missions_en": [
+        "Dress cleanly before work, keep laptops out of bed, and walk a 10-minute Morning & Evening Outdoor Commute.",
+        "Honor 90-minute 5-minute prana breaks, 15 minutes of morning sunlight, and a 25-minute screen-free table lunch.",
+        "Break screen isolation weekly with 2 real in-person social anchors and 1 work session at a library or cafe.",
+        "Declutter your workspace with living greenery, guard two 90-minute Deep Focus Blocks, and reinvest saved commute hours into embodied evening joy."
+      ],
+      "missions_ta": [
+        "படுக்கையில் மடிக்கணினியைத் தவிர்த்து, தூய உடை அணிந்து காலை-மாலை 10 நிமிட வெளிநடைப் பயண எல்லையை உருவாக்குதல்.",
+        "90 நிமிடத்திற்கு 5 நிமிடப் பிராண ஓய்வு, 15 நிமிடக் காலை சூரிய ஒளி, 25 நிமிடத் திரையில்லா மதிய உணவு கடைப்பிடித்தல்.",
+        "வாரம் 2 நேரடி மனிதச் சந்திப்புகளும் 1 நூலகம் அல்லது பொது இடப் பணி அமர்வும் கொண்டு தனிமையை உடைத்தல்.",
+        "பசுமையோடு மேசையை அழகுபடுத்தி, இரு 90-நிமிட ஆழ்ந்த கவனத் தொகுதிகளைக் காத்து மிச்சமான நேரத்தை மாலை நிஜ வாழ்வில் விதைத்தல்."
+      ],
+      "recovery_image": "arc_sunlit_walk_freedom.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_lonely_city_dusk.jpg",
+        "scene_empty_desk_overwhelm.jpg",
+        "scene_mindful_kitchen_dawn.jpg",
+        "scene_quiet_office_release.jpg",
+        "arc_sunlit_walk_freedom.jpg"
+      ]
+    },
+    {
+      "id": "ethical-ai-stewardship-work",
+      "num": 105,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Modern Builder Navigating AI Speed, Obsolescence Fear & Integrity",
+      "pain_en": "Anxiety about becoming obsolete, temptation to outsource critical thinking and personal care to prompts, and synthetic noise eroding trust.",
+      "wish_en": "Sharp independent Viveka, spotless truthfulness and privacy ethics, and conscious technological mastery aimed at human dignity.",
+      "title_en": "Ethical AI & Technology Stewardship Without Losing Humanity",
+      "title_ta": "மனிதம் இழக்காமல் அறவழி செயற்கை நுண்ணறிவு & தொழில்நுட்பப் பொறுப்புணர்வு",
+      "badge_en": "Conscious Technologist Crest",
+      "badge_ta": "விழிப்புணர்வுத் தொழில்நுட்பப் பதக்கம்",
+      "color": "#3730A3",
+      "tint": "#EEF2FF",
+      "duration": "1 Month · 6 Counseling Sessions",
+      "ages": "Ages 18–60",
+      "books": [
+        "8",
+        "10",
+        "11"
+      ],
+      "missions_en": [
+        "Keep a 5-day AI Augmentation vs. Atrophy Log and enforce the Zero Unverified Paste Rule on everything bearing your name.",
+        "Adopt a clean 3-line Transparency & Privacy Standard protecting human consent, creators, and confidential data.",
+        "Declare a permanent 100% Human-Heart Zone: zero AI drafting for apologies, condolences, gratitude letters, or heartfelt love.",
+        "Aim modern AI deliberately at one verified Lokasangraha (common good) project and reinvest saved hours into human mentoring."
+      ],
+      "missions_ta": [
+        "5-நாள் அறிவு வளர்ச்சி எதிர் மழுங்கல் குறிப்பேடு வைத்து, சரிபார்க்காத எந்த இயந்திரத் தகவலிலும் பெயரிடாத விதியைக் கடைப்பிடித்தல்.",
+        "தனிநபர் ரகசியம், அனுமதி மற்றும் வெளிப்படைத்தன்மையைக் காக்கும் 3-வரி அற நெறிமுறை அமைத்தல்.",
+        "மன்னிப்பு, ஆறுதல், நன்றி மற்றும் அன்புச் செய்திகளில் இயந்திரம் இல்லாத '100% மனித இதய எல்லை' அறிவித்தல்.",
+        "முழு மனிதச் சரிபார்ப்புடன் ஒரு பொது நல (லோகசங்கிரகம்) சேவைக்குக் கருவியைப் பயன்படுத்தி மிச்ச நேரத்தை மனித வழிகாட்டலில் விதைத்தல்."
+      ],
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "scene_deep_focus_study.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_team_trust_circle.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
+    },
+    {
+      "id": "sudden-success-fame-humility",
+      "num": 106,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Rising Winner Navigating Sudden Wealth, Acclaim & Flatterers",
+      "pain_en": "Subtle ego intoxication, new sycophants replacing honest mentors, lifestyle inflation traps, and drifting away from loved ones.",
+      "wish_en": "Rajaraja Chola-like rooted humility where rising fortune deepens gratitude, simplicity, sharp judgment, and silent service.",
+      "title_en": "Staying Grounded Through Sudden Success, Wealth or Praise",
+      "title_ta": "திடீர் வெற்றி, செல்வம் அல்லது புகழில் பணிவோடும் சமநிலையோடும் நிலைத்தல்",
+      "badge_en": "Rooted Banyan Humility Crest",
+      "badge_ta": "வேரூன்றிய பணிவுப் பதக்கம்",
+      "color": "#B45309",
+      "tint": "#FFFBEB",
+      "duration": "2 Months · 6 Counseling Sessions",
+      "ages": "Ages 20–65",
+      "books": [
+        "1",
+        "8",
+        "16"
+      ],
+      "missions_en": [
+        "Keep a 7-day Humility Mirror Log, limit praise-checking to once daily, and perform one ordinary home chore with your own hands daily.",
+        "Name and empower your 3 Grounded Pre-Success Truth-Tellers (Thirukkural 448) who can challenge your ego freely.",
+        "Enforce a 90-Day Cooling Rule on flashy lifestyle upgrades and politely decline 3 distracting VIP invitations.",
+        "Thank 3 Hidden Hands personally, share credit aloud publicly, and perform one completely anonymous scholarship or gift."
+      ],
+      "missions_ta": [
+        "7-நாள் பணிவுக் கண்ணாடிக் குறிப்பேடு வைத்து, பாராட்டுப் பார்வையைத் தினம் ஒருமுறையாகக் குறைத்து, தினமும் ஒரு எளிய வீட்டுப் பணியைச் செய்தல்.",
+        "வெற்றிக்கு முன்பே உன்னை நேசித்த 3 வேரூன்றிய உண்மைத் துணைவர்களுக்கு (திருக்குறள் 448) உன்னைத் திருத்தும் முழு உரிமை வழங்குதல்.",
+        "ஆடம்பர உயர்வுகளுக்கு 90-நாள் காத்திருப்பு விதி அமைத்து கவனத்தைச் சிதறடிக்கும் 3 பளபளப்பான அழைப்புகளைப் பணிவுடன் மறுத்தல்.",
+        "மறைந்திருந்த 3 துணைவர்களுக்கு நேரில் நன்றி கூறி, பொதுப் பெருமையைப் பகிர்ந்து, ஒரு முழுமையான ரகசியத் தானம் செய்தல்."
+      ],
+      "recovery_image": "scene_ancient_banyan_wisdom.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_scroll_trap_glow.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "scene_hands_in_seva.jpg",
+        "scene_ancient_banyan_wisdom.jpg"
+      ]
+    },
+    {
+      "id": "starting-over-after-major-failure",
+      "num": 107,
+      "category": "Founders & Career",
+      "category_ta": "தொழில், பணி & தலைமைத்துவம்",
+      "archetype_en": "The Battle-Scarred Builder Rising From Venture Collapse or Major Life Loss",
+      "pain_en": "Devastating business or financial collapse, dread of facing creditors or relatives, haunting 'what-if' regret, and fear of starting from zero.",
+      "wish_en": "Clean honor in closing the old wreckage, blame-free gold lessons, deep self-forgiveness, and sturdy, ego-free rebuilding from ashes.",
+      "title_en": "Starting Over Clean After Major Business or Life Failure",
+      "title_ta": "பெரும் தொழில் அல்லது வாழ்வியல் வீழ்ச்சிக்குப் பின் தூய்மையாக மீளத் தொடங்குதல்",
+      "badge_en": "Phoenix Dharma Crest",
+      "badge_ta": "மீளெழுச்சி அறப் பதக்கம்",
+      "color": "#0369A1",
+      "tint": "#F0F9FF",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 22–65",
+      "books": [
+        "3",
+        "8",
+        "10"
+      ],
+      "missions_en": [
+        "Stop every financial bleed immediately, write a 100% honest Ground-Zero Reality Sheet, and end secrecy with your closest loved one.",
+        "Face every creditor, vendor, and stakeholder cleanly with Thirukkural 295 truthfulness—zero ghosting and a realistic settlement plan.",
+        "Write a Blame-Free Aviation Post-Mortem distilling 5 ironclad guardrails for all future endeavors with a veteran mentor.",
+        "Release the What-If ghost in prayer (Bhagavad Gita 18.66) and launch a humble, cash-flow-clean First Brick 90-Day Plan."
+      ],
+      "missions_ta": [
+        "எல்லா நிதிக் கசிவையும் உடனே நிறுத்தி, 100% நேர்மையான பூஜ்ஜிய-நிலை உண்மைத் தாள் எழுதி அன்பரிடம் முழு உண்மையைப் பகிர்தல்.",
+        "ஓடி ஒளியாமல் திருக்குறள் 295 வாய்மையோடு அனைத்துக் கடனாளிகள் மற்றும் பங்குதாரர்களை எதிர்கொண்டு நடைமுறைத் தீர்வு அமைத்தல்.",
+        "அனுபவ வழிகாட்டியுடன் பழிச்சொல்லற்ற பின்னாய்வு எழுதி எதிர்காலத்திற்கான 5 உறுதியான பாதுகாப்பு விதிகளை வடித்தெடுத்தல்.",
+        "பகவத் கீதை 18.66 அருளில் பழைய நிழலை விடுவித்து அகங்காரமற்ற, தூய 'முதல் செங்கல் 90-நாள் திட்டம்' தொடங்குதல்."
+      ],
+      "recovery_image": "scene_sunrise_ocean_horizon.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "scene_grief_candle_shelter.jpg",
+        "scene_storm_clearing.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "scene_courage_standing_tall.jpg",
+        "scene_sunrise_ocean_horizon.jpg"
+      ]
+    },
+    {
+      "id": "living-swadharma-work-family-moksha",
+      "num": 108,
+      "category": "Inner Peace & Character",
+      "category_ta": "அக அமைதி & நற்பண்பு",
+      "archetype_en": "The Mature Seeker Uniting Calling, Family Love, Seva & Liberation Into One Life",
+      "pain_en": "Feeling split between secular career, busy family obligations, and deep spiritual longing for lasting inner freedom.",
+      "wish_en": "Seamless integration of all Four Purusharthas (Dharma, Artha, Kama, Moksha)—living awakened Jivanmukti right inside everyday home and work.",
+      "title_en": "The 108th Crown Path: Integrating Swadharma, Family & Moksha",
+      "title_ta": "108-ஆம் மணிமகுடப் பாதை: சுவதர்மம், குடும்ப அன்பு & முக்தியை இணைத்து வாழ்தல்",
+      "badge_en": "108th Crown Swadharma Seal",
+      "badge_ta": "108-ஆம் சுவதர்ம மணிமகுட முத்திரை",
+      "color": "#9F1239",
+      "tint": "#FFF1F2",
+      "duration": "3 Months · 6 Counseling Sessions",
+      "ages": "Ages 18–85",
+      "books": [
+        "4",
+        "11",
+        "12"
+      ],
+      "missions_en": [
+        "Draw your 3-Circle Swadharma Compass and step cleanly out of 2 borrowed Paradharma costumes.",
+        "Audit and rebalance all Four Purusharthas (Dharma, Artha, Kama, Moksha) so work, home, and silence nourish one another.",
+        "Live the 3-Bell Karma Yoga workday rhythm alongside daily Living Darshan in ordinary family interactions.",
+        "Guard a daily 15-minute Dawn Silence & Witness anchor and seal your lifelong 108th Crown Swadharma Covenant."
+      ],
+      "missions_ta": [
+        "3-வட்ட சுவதர்மத் திசைகாட்டி வரைந்து கடன் வாங்கிய 2 பரதர்ம வேடங்களிலிருந்து அமைதியாக வெளியேறுதல்.",
+        "அறம், பொருள், இன்பம், வீடுபேறு ஆகிய நான்கு புருஷார்த்தங்களையும் ஆய்வு செய்து ஒரே இணக்கமாகச் சமநிலைப்படுத்துதல்.",
+        "பணியிடத்தில் 3-மணி கர்ம யோக ஒழுங்கையும் இல்லத்தில் அன்றாட உயிருள்ள இறை தரிசனத்தையும் வாழ்தல்.",
+        "தினசரி 15-நிமிட வைகறை மௌன நங்கூரத்தைக் காத்து வாழ்நாள் 108-ஆம் சுவதர்ம மணிமகுடப் பத்திரத்தை முத்திரையிடுதல்."
+      ],
+      "recovery_image": "hero_sanctuary_dawn.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Warm Female · Athena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_temple_courtyard_peace.jpg",
+        "recovery_family_embrace.jpg",
+        "scene_hands_in_seva.jpg",
+        "recovery_cosmic_wonder.jpg",
+        "hero_sanctuary_dawn.jpg"
       ]
     }
   ]

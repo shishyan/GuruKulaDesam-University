@@ -1,0 +1,342 @@
+{
+  "id": "ethical-ai-stewardship-work",
+  "num": 105,
+  "duration_months": 1,
+  "duration_label_en": "1-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "1-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "Human Heart, Sharp Instrument: Ethical AI & Technology Stewardship",
+  "book_title_ta": "மனித இதயமும் கூர்மையான கருவியும்: அறவழி செயற்கை நுண்ணறிவு & தொழில்நுட்பப் பொறுப்புணர்வு",
+  "subtitle_en": "A clear-eyed 30-day Vedic counseling guide for students, engineers, and leaders to harness AI without surrendering independent thinking, truthfulness, human empathy, or moral accountability.",
+  "subtitle_ta": "மாணவர்கள், பொறியாளர்கள் மற்றும் தலைவர்கள் சுயசிந்தனை, வாய்மை, மனிதப் பரிவு மற்றும் தார்மீகப் பொறுப்பை இழக்காமல் செயற்கை நுண்ணறிவை அறவழியில் பயன்படுத்த உதவும் 30-நாள் வேத ஆலோசனைச் சிறுநூல்.",
+  "badge_en": "Conscious Technologist Crest",
+  "badge_ta": "விழிப்புணர்வுத் தொழில்நுட்பப் பதக்கம்",
+  "color": "#3730A3",
+  "tint": "#EEF2FF",
+  "hero_image": "chola_anicut_engineers.jpg",
+  "highway_preface_en": "Sit beside me with calm clarity, dear builder of the modern age. We live inside one of the fastest technological thresholds in human history. Artificial intelligence can draft in seconds what once took days, analyze patterns at breathtaking speed, and amplify human capability remarkably—yet look honestly at the quiet anxiety and subtle temptations creeping into desks, classrooms, and boardrooms right beside it. Fear of becoming obsolete pushes people into panicked hype; convenience tempts minds to outsource thinking, pass off unverified machine drafts as truthful human craft, or treat human beings as mere metrics to be automated away.\n\nThink of technology as an extraordinary vehicle engine along the sunlit highway toward Home. Like the ancient Chola engineers who tamed the mighty Kaveri with the Kallanai dam so water nourished millions without drowning villages, a powerful tool becomes a blessing ONLY when steered by a wakeful human conscience (Viveka). The detour begins when laziness surrenders your own critical thinking to effortless prompts, when greed ignores bias or human harm for faster shipping, or when synthetic convenience quietly replaces real human care, mentorship, and honest authorship.\n\nNever imagine you must choose between fearful technophobia and soulless automation. When the Almighty stays present as the source of true consciousness (Chit)—something no silicon circuit can ever replicate—you can wield modern AI with both cutting-edge brilliance and unshakable human dignity. Over these next thirty days, we will sharpen independent judgment, protect truthfulness and human accountability, and practice ethical technology stewardship that uplifts living souls.",
+  "highway_preface_ta": "நவீன யுகத்தின் அன்புள்ள படைப்பாளியே, தெளிவான அமைதியோடு என் அருகில் அமர். மனித வரலாற்றின் மிக வேகமான தொழில்நுட்ப வாயிலில் நாம் வாழ்கிறோம். முன்பு பல நாட்கள் எடுத்ததைச் செயற்கை நுண்ணறிவு சில விநாடிகளில் உருவாக்குகிறது; மனித ஆற்றலை வியப்பூட்டும் வகையில் பெருக்குகிறது. ஆனால் அதே மேசைகளிலும் வகுப்பறைகளிலும் மெல்லிய அச்சமும் சோதனைகளும் நுழைந்துள்ளன: வேலை போய்விடுமோ என்ற பதற்றம், சுயசிந்தனையை இயந்திரத்திடம் முழுமையாக ஒப்படைக்கும் சோம்பல், சரிபார்க்காத இயந்திர எழுத்துகளைத் தன் நேர்மையான படைப்பாகக் காட்டும் சபலம், அல்லது மனிதர்களை வெறும் புள்ளிவிவரங்களாகப் பார்க்கும் ஆபத்து.\n\nதொழில்நுட்பத்தை வீடு நோக்கிய நெடுஞ்சாலையில் ஓடும் சக்திவாய்ந்த இயந்திரமாக எண்ணிப் பார். காவிரி வெள்ளம் ஊர்களை மூழ்கடிக்காமல் கோடிக்கணக்கான உயிர்களை வாழ வைக்கக் கல்லணையைக் கட்டிய பண்டைய சோழப் பொறியாளர்களைப் போல, ஆற்றல்மிகுந்த கருவி விழிப்புள்ள மனித மனசாட்சி (விவேகம்) வழிநடத்தும்போது மட்டுமே வரமாகும். எளிய கட்டளைகளிடம் உன் சுய அறிவை அடகு வைக்கும்போதும், வேகத்திற்காக உண்மையையும் மனிதத் தீங்கையும் புறக்கணிக்கும்போதும் திசைமாற்றம் தொடங்குகிறது.\n\nதொழில்நுட்ப அச்சத்திற்கும் ஆன்மாவற்ற இயந்திரமயத்திற்கும் இடையே சிக்க வேண்டியதில்லை. எந்தச் சிலிக்கான் சில்லுகளாலும் நகலெடுக்க முடியாத உண்மையான உணர்வு (சித்) மூலமாக இறைவனை நெஞ்சில் நிறுத்தும்போது, நவீன செயற்கை நுண்ணறிவை உயர்ந்த திறமையோடும் அசையா மனிதக் கண்ணியத்தோடும் நீ இயக்க முடியும். அடுத்த முப்பது நாட்களில் சுய பகுத்தறிவைக் கூர்மைப்படுத்தி, வாய்மையையும் மனிதப் பொறுப்புணர்வையும் காத்து, உயிர்களை உயர்த்தும் அறவழித் தொழில்நுட்பப் பொறுப்பைப் பயில்வோம்.",
+  "karmic_test_summary_en": "The AI era tests the rough edge of intellectual laziness and speed-without-conscience—tempting humans to trade independent discernment, honesty, and empathy for effortless automated shortcuts. Polishing this edge honestly forges wise, compassionate technological stewardship.",
+  "karmic_test_summary_ta": "செயற்கை நுண்ணறிவு யுகம், சுய பகுத்தறிவு, வாய்மை மற்றும் மனிதப் பரிவை எளிய தானியங்கி குறுக்குவழிகளுக்கு விற்கத் தூண்டும் அறிவுச் சோம்பலையும் மனசாட்சியற்ற வேகத்தையும் சோதிக்கிறது. இந்த முனையை நேர்மையாக மெருகேற்றுவது ஞானமும் கருணையும் நிறைந்த தொழில்நுட்பப் பொறுப்புணர்வை உருவாக்கும்.",
+  "no_shortcut_vow_en": "I vow never to surrender my independent judgment, truthfulness, or human empathy to automated shortcuts—verifying every claim I put my name on and using technology strictly to uplift human dignity.",
+  "no_shortcut_vow_ta": "தானியங்கி குறுக்குவழிகளுக்கு என் சுய பகுத்தறிவு, வாய்மை மற்றும் மனிதப் பரிவை ஒருபோதும் அடகு வைக்க மாட்டேன்; என் பெயரிடும் ஒவ்வொரு தகவலையும் நேர்மையாகச் சரிபார்த்து, மனிதக் கண்ணியத்தை உயர்த்தவே தொழில்நுட்பத்தைப் பயன்படுத்துவேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Days 1–5",
+      "timeline_ta": "நாட்கள் 1–5",
+      "phase_en": "Distinguishing Tool Intelligence From Living Consciousness",
+      "phase_ta": "கருவி அறிவையும் உயிருள்ள உணர்வையும் பிரித்தறிதல்",
+      "title_en": "Where the Machine Ends and Your Sacred Human Conscience Begins",
+      "title_ta": "இயந்திரம் எங்கே முடிகிறது, உன் புனித மனித மனசாட்சி எங்கே தொடங்குகிறது",
+      "opening_dialogue_en": "Welcome, awake builder. Before we touch prompts, workflows, or policies, let us ground our feet in one liberating truth: AI processes patterns at lightning speed, yet it has zero lived conscience, zero moral pain, and zero capacity to love. That makes YOUR awake humanity more precious now than ever before.",
+      "opening_dialogue_ta": "வா, விழிப்புள்ள படைப்பாளியே. எந்தக் கட்டளைகளையோ பணிமுறைகளையோ தொடுவதற்கு முன், விடுதலை தரும் ஒரே உண்மையில் காலூன்றுவோம்: செயற்கை நுண்ணறிவு மின்னல் வேகத்தில் தரவு வடிவங்களை அலசும், ஆனால் அதற்கு உயிருள்ள மனசாட்சியோ, தார்மீக வலியோ, அன்பு செலுத்தும் ஆற்றலோ துளியும் இல்லை. அதனாலேயே உன் விழிப்புள்ள மனிதம் முன்பைவிட இன்று விலைமதிப்பற்றதாகிறது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 423 (Discerning Living Truth Behind Every Output)",
+        "source_ta": "திருக்குறள் 423 (அறிவுடைமை)",
+        "verse_ta": "எப்பொருள் யார்யார்வாய்க் கேட்பினும் அப்பொருள்\nமெய்ப்பொருள் காண்ப தறிவு.",
+        "translit": "Epporul yaaryaavaayk ketpinum apporul\nMeipporul kaanba dharivu.",
+        "meaning_en": "From whatever mouth—or glowing screen—any fluent statement arrives, true intelligence examines it critically to verify the solid truth beneath polished words.",
+        "meaning_ta": "எந்த வாயிலிருந்து—அல்லது ஒளிரும் கணினித் திரையிலிருந்து—எவ்வளவு அழகான சொற்கள் வந்தாலும், அதிலுள்ள மெய்ப்பொருளை ஆராய்ந்து சரிபார்ப்பதே உண்மை அறிவு."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the quiet hypnosis of fluent machine text: because modern AI writes with polished grammar and serene confidence even when fabricating a citation, medical fact, or legal clause, unguarded minds relax their critical vigilance within weeks. Slowly, students stop wrestling with hard problems, professionals copy-paste summaries they barely read, and leaders let opaque algorithms make sensitive human calls without questioning hidden bias.",
+        "In Vedanta, a crisp distinction separates Jada (inert instruments, however dazzlingly complex) from Chit (living, morally responsible consciousness). A telescope amplifies human sight without ever 'seeing' a star; an AI model amplifies pattern synthesis without ever 'knowing' truth or bearing karma for harm. The karma, honor, and accountability for anything sent under your name ALWAYS remain 100% human and 100% yours.",
+        "Thirukkural 423 becomes the golden rule of the 21st century: never let fluent output bypass your own verification. During these first five days, audit honestly where AI is currently sharpening your craft versus where convenient outsourcing has started quietly softening your thinking muscles."
+      ],
+      "counseling_paragraphs_ta": [
+        "சரளமான இயந்திர எழுத்தின் நுட்பமான மயக்கத்தைக் கவனி: தவறான மேற்கோளையோ பிழையான தகவலையோ கூட மிக அழகான இலக்கணத்துடனும் உறுதியான தொனியுடனும் செயற்கை நுண்ணறிவு எழுதுவதால், விழிப்பற்ற மனங்கள் சில வாரங்களிலேயே பகுத்தறிவுக் கண்காணிப்பைத் தளர்த்திவிடுகின்றன. மாணவர்கள் கடினச் சிந்தனையைத் தவிர்க்கிறார்கள், பணியாளர்கள் படித்துக்கூடப் பார்க்காத சுருக்கங்களை நகலெடுத்து அனுப்புகிறார்கள்.",
+        "வேதாந்தம் ஜடம் (எவ்வளவு நுட்பமானதாக இருந்தாலும் உயிரற்ற கருவி) மற்றும் சித் (உயிருள்ள தார்மீகப் பொறுப்புள்ள உணர்வு) ஆகிய இரண்டையும் தெளிவாகப் பிரிக்கிறது. தொலைநோக்கி மனிதப் பார்வையைப் பெருக்கும், ஆனால் அது நட்சத்திரத்தை உணராது; செயற்கை நுண்ணறிவு தரவுகளைத் தொகுக்கும், ஆனால் அது உண்மையையோ தீங்கின் கன்மப் பொறுப்பையோ உணராது. உன் பெயரில் செல்லும் ஒவ்வொரு செயலின் அறப் பொறுப்பும் 100% மனிதனான உன்னுடையதே.",
+        "திருக்குறள் 423 இருபத்தொன்றாம் நூற்றாண்டின் பொன்விதியாகிறது: எவ்வளவு அழகான வெளியீடும் உன் சொந்தச் சரிபார்ப்பைத் தாண்டிச் செல்லக் கூடாது. இந்த முதல் ஐந்து நாட்களில், செயற்கை நுண்ணறிவு எங்கே உன் திறமையைக் கூர்மைப்படுத்துகிறது, எங்கே எளிய ஒப்படைப்பு உன் சிந்தனைத் தசைகளை மெதுவாக மழுங்கடிக்கிறது என்பதை நேர்மையாக ஆய்வு செய்."
+      ],
+      "practice_protocol_en": [
+        "Keep a 5-day 'AI Augmentation vs. Atrophy Log': mark each AI use as 'Sharpened My Thinking' (brainstorming, checking edge cases, removing drudgery) or 'Bypassed My Thinking' (copy-pasting unread output).",
+        "Institute the 'Zero Unverified Paste Rule': never put your name on a single AI-generated fact, citation, or code snippet without personally reading, understanding, and verifying it.",
+        "Write one personal first draft (email, essay, or plan) completely with your own unaided mind each day before inviting any AI critique."
+      ],
+      "practice_protocol_ta": [
+        "ஐந்து நாட்களுக்கு 'அறிவு வளர்ச்சி எதிர் மழுங்கல் குறிப்பேடு' வைத்து, ஒவ்வொரு செயற்கை நுண்ணறிவுப் பயன்பாட்டையும் 'சிந்தனையைக் கூர்மைப்படுத்தியது' அல்லது 'சுயசிந்தனையைத் தவிர்த்தது' எனக் குறி.",
+        "'சரிபார்க்காத நகல் தடை விதி' அமை: நீயே முழுமையாகப் படித்து, புரிந்து, உறுதிப்படுத்தாத எந்த இயந்திரத் தகவலிலும், மேற்கோளிலும், நிரலிலும் உன் பெயரை இடாதே.",
+        "செயற்கை நுண்ணறிவின் கருத்தைக் கேட்பதற்கு முன் தினமும் ஒரு முக்கிய எழுத்து அல்லது திட்டத்தின் முதல் வரைவை உன் சொந்த அறிவாலேயே எழுது."
+      ],
+      "grace_reset_en": "When rush tempts you to copy-paste an unverified AI output and hit send, pause for 60 seconds: lift your fingers off the trackpad, breathe deeply, and whisper, 'Lord, keep my living Viveka awake; let me own every word that leaves my hands in full truth.' Read and verify cleanly before sending.",
+      "grace_reset_ta": "அவசரத்தால் சரிபார்க்காத இயந்திர வெளியீட்டை அப்படியே நகலெடுத்து அனுப்பத் தோன்றும்போது 60 விநாடிகள் நிறுத்து: விரல்களை விசைப்பலகையிலிருந்து எடுத்து ஆழ்ந்து மூச்சு விட்டு, 'இறைவா, என் உயிருள்ள விவேகத்தை விழிப்பாக வை; என் கைகளிலிருந்து செல்லும் ஒவ்வொரு சொல்லும் முழு உண்மையோடு இருக்கட்டும்' என வேண்டு. படித்துச் சரிபார்த்த பின்னரே அனுப்பு.",
+      "reflection_prompts_en": [
+        "Where over the past few months have I let AI convenience replace my own deep wrestling with a problem?",
+        "What human abilities—judgment, moral courage, taste, and empathy—can no machine ever replace?",
+        "How did writing my own first draft before consulting AI change the authenticity of my voice?"
+      ],
+      "reflection_prompts_ta": [
+        "கடந்த சில மாதங்களில் எங்கே செயற்கை நுண்ணறிவின் வசதிக்காக என் சொந்த ஆழ்ந்த சிந்தனையைத் தவிர்த்தேன்?",
+        "எந்த இயந்திரத்தாலும் ஒருபோதும் மாற்ற முடியாத என் மனித ஆற்றல்கள் (பகுத்தறிவு, அறத்துணிவு, ரசனை, பரிவு) யாவை?",
+        "செயற்கை நுண்ணறிவைக் கேட்கும் முன் என் சொந்த முதல் வரைவை எழுதியது என் குரலின் உண்மைத்தன்மையை எவ்வாறு காத்தது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Days 6–10",
+      "timeline_ta": "நாட்கள் 6–10",
+      "phase_en": "Guarding Truthfulness, Attribution & Privacy",
+      "phase_ta": "வாய்மை, வெளிப்படைத்தன்மை மற்றும் தனிநபர் ரகசியக் காப்பு",
+      "title_en": "Clean Authorship & Honest Boundaries in an Age of Synthetic Noise",
+      "title_ta": "செயற்கை சத்தத்தின் யுகத்தில் தூய படைப்பு நேர்மையும் பாதுகாப்பான எல்லைகளும்",
+      "opening_dialogue_en": "Look closely at the quiet trust crisis unfolding around us today, dear builder: synthetic spam, fabricated images, unattributed scraping, and careless pasting of private human data into public models. Let us become the unmistakable standard of clean truth in every room we enter.",
+      "opening_dialogue_ta": "இன்று நம்மைச் சுற்றி விரியும் மௌன நம்பிக்கை நெருக்கடியைக் கவனி, படைப்பாளியே: செயற்கை வதந்திகள், போலிப் படங்கள், அனுமதியற்ற நகலெடுப்பு, தனிநபர் ரகசியத் தரவுகளைப் பொதுக் கருவிகளில் கவனமின்றி இடுவது. நாம் நுழையும் ஒவ்வொரு அறையிலும் தூய வாய்மையின் அசைக்க முடியாத அளவுகோலாக நிற்போம்.",
+      "sacred_anchor": {
+        "source_en": "Taittiriya Upanishad 1.11 (Speak Truth, Walk in Dharma)",
+        "source_ta": "தைத்திரீய உபநிடதம் 1.11 (வாய்மை & அறம்)",
+        "verse_ta": "ஸத்யம் வத தர்மம் சர\nஸ்வாத்யாயான்மா ப்ரமத:.",
+        "translit": "Satyam vada dharmam chara\nSvaadhyaayaanmaa pramadah.",
+        "meaning_en": "Speak truth cleanly, walk steadfastly in dharma, and never grow negligent in ongoing study and self-examination.",
+        "meaning_ta": "வாய்மையே பேசு, அறவழியிலேயே நட, தொடர் கற்றலிலும் சுய ஆய்விலும் ஒருபோதும் கவனக்குறைவு கொள்ளாதே."
+      },
+      "counseling_paragraphs_en": [
+        "Every new technology creates a brief ethical gray zone where shortcuts look tempting because nobody is watching yet. Students wonder if hiding machine-written essays is harmless; marketers wonder if flooding channels with synthetic filler hurts anyone; busy workers paste confidential customer notes or personal family secrets into cloud prompts without pausing to check privacy terms. Yet remember: Dharma never waits for laws to catch up before asking whether an action deceives or exposes another human being.",
+        "Taittiriya Upanishad 1.11—spoken to graduating students entering the world—gives three timeless anchor vows for the AI age: Satyam Vada (total honesty about what is human-authored vs. AI-assisted, zero synthetic deception), Dharmam Chara (protecting human privacy, consent, and creators' dignity), and Svaadhyaayaan Maa Pramadah (never letting tools make you lazy about real study).",
+        "Notice the extraordinary career advantage of radical truthfulness in an era drowning in synthetic noise: when colleagues, teachers, and customers realize your work is always verified, transparent, respectful of privacy, and unmistakably human in care, your personal trust equity skyrockets."
+      ],
+      "counseling_paragraphs_ta": [
+        "ஒவ்வொரு புதிய தொழில்நுட்பமும் யாரும் கவனிக்காத ஆரம்பக் குறுக்குவழிகளை உருவாக்குகிறது. இயந்திரம் எழுதிய கட்டுரையைத் தன் படைப்பாகக் காட்டுவது தவறா என்று மாணவர் தயங்கலாம்; செயற்கை உள்ளடக்கத்தால் இணையத்தை நிரப்புவது யாரைப் பாதிக்கும் என வணிகர் எண்ணலாம்; வாடிக்கையாளர்களின் ரகசியத் தகவல்களைப் பொதுத் தளங்களில் கவனமின்றிப் போடலாம். ஆனால் ஒரு செயல் பிறரை ஏமாற்றுகிறதா அல்லது பாதுகாப்பின்றி ஆக்குகிறதா என்பதைப் பார்க்க அறம் ஒருபோதும் சட்டத்திற்காகக் காத்திருப்பதில்லை.",
+        "பட்டதாரி மாணவர்களுக்கான தைத்திரீய உபநிடதம் 1.11 செயற்கை நுண்ணறிவு யுகத்திற்கு மூன்று அழியா உறுதிகளைத் தருகிறது: சத்யம் வத (மனித உழைப்பு எது, கருவி உதவி எது என்பதில் முழு வெளிப்படைத்தன்மை, போலி ஏமாற்று இல்லை), தர்மம் சர (தனிநபர் ரகசியக் காப்பு, அனுமதி மற்றும் படைப்பாளி கண்ணியம்), சுவாத்யாயான்மா பிரமத: (கருவிகளால் உண்மையான கற்றலில் ஒருபோதும் சோம்பல் கொள்ளாதிருத்தல்).",
+        "செயற்கை சத்தத்தில் மூழ்கும் யுகத்தில் தூய வாய்மையின் அரிய மதிப்பைப் பார்: உன் படைப்பு எப்போதும் சரிபார்க்கப்பட்டதும், ரகசியம் காப்பதும், வெளிப்படையானதும், மனித அக்கறை நிறைந்ததுமானது என்பதைச் சக ஊழியர்களும் வாடிக்கையாளர்களும் உணரும்போது உன் நம்பிக்கை மதிப்பு விண்ணை எட்டும்."
+      ],
+      "practice_protocol_en": [
+        "Adopt a personal 3-line 'AI Transparency & Privacy Standard': zero pasting of private personal/client data into unsecured models, transparent disclosure when AI assisted significantly, and zero deceptive synthetic content.",
+        "Respect human creators cleanly: never clone a person's voice, likeness, or copyrighted craft without explicit informed consent.",
+        "Decline one tempting speed shortcut during Days 6–10 where shipping AI filler would have lowered truthfulness or respect for the reader."
+      ],
+      "practice_protocol_ta": [
+        "தனிப்பட்ட 3-வரி 'வெளிப்படைத்தன்மை & ரகசியக் காப்பு நெறிமுறை' அமை: பாதுகாப்பற்ற கருவிகளில் தனிநபர்/வாடிக்கையாளர் ரகசியத் தரவுகளை இடாதிருத்தல், கருவி உதவியை நேர்மையாகக் குறிப்பிடுதல், போலிச் செயற்கை ஏமாற்று முற்றிலும் இல்லை.",
+        "மனிதப் படைப்பாளிகளை மதித்திடு: வெளிப்படையான அனுமதியின்றி எவருடைய குரல், உருவம் அல்லது படைப்பை ஒருபோதும் நகலெடுக்காதே.",
+        "வாசகருக்குரிய மரியாதையையோ வாய்மையையோ குறைக்கும் ஒரு எளிய செயற்கை வேகக் குறுக்குவழியை 6–10 நாட்களில் விழிப்புடன் மறுத்திடு."
+      ],
+      "grace_reset_en": "When a tight deadline whispers 'Nobody will know you didn't verify or disclose it,' pause for 60 seconds: breathe slowly, remember the indwelling Witness who sees every shortcut, and whisper, 'Lord, Satyam Vada—let my trust and integrity stay spotless even when no human eyes are checking.'",
+      "grace_reset_ta": "'நீ சரிபார்க்கவில்லை என்பது யாருக்கும் தெரியாது' என்று காலக்கெடு அவசரம் கிசுகிசுக்கும்போது 60 விநாடிகள் நிறுத்து: மெதுவாக மூச்சு விட்டு, எல்லா குறுக்குவழிகளையும் அறியும் உள்ளகச் சாட்சியை நினைத்து, 'இறைவா, சத்யம் வத—எந்த மனிதக் கண்ணும் பார்க்காதபோதும் என் நம்பிக்கையும் நேர்மையும் கறையற்று இருக்கட்டும்' என வேண்டு.",
+      "reflection_prompts_en": [
+        "What private data or human dignity boundary do I need to guard more strictly when using digital tools?",
+        "How does transparent honesty about AI assistance strengthen—rather than weaken—others' trust in my work?",
+        "Where have I seen synthetic speed erode real care in my industry, and how can my work stand out as deeply human?"
+      ],
+      "reflection_prompts_ta": [
+        "டிஜிட்டல் கருவிகளைப் பயன்படுத்தும்போது எந்தத் தனிநபர் தரவு அல்லது மனிதக் கண்ணிய எல்லையை நான் இன்னும் கவனமாகக் காக்க வேண்டும்?",
+        "செயற்கை நுண்ணறிவு உதவி குறித்த வெளிப்படையான நேர்மை என் பணி மீதான பிறரின் நம்பிக்கையை எவ்வாறு வலுப்படுத்துகிறது?",
+        "என் துறையில் செயற்கை வேகம் மனித அக்கறையைக் குறைத்த இடம் எது, என் பணி எவ்வாறு ஆழமான மனிதம் கொண்டதாகத் தனித்து நிற்கலாம்?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Days 11–15",
+      "timeline_ta": "நாட்கள் 11–15",
+      "phase_en": "Calming Obsolescence Fear & Keeping Your Human Edge Sharp",
+      "phase_ta": "வேலை இழப்பு அச்சத்தைத் தணித்து மனிதக் கூர்மையைக் காத்தல்",
+      "title_en": "Do Not Compete With Silicon—Deepen What Only a Living Soul Can Do",
+      "title_ta": "சிலிக்கானுடன் போட்டியிடாதே—உயிருள்ள ஆன்மா மட்டுமே செய்யக்கூடியதை ஆழப்படுத்து",
+      "opening_dialogue_en": "Let us speak honestly about the quiet fear hanging over so many young people and mid-career professionals during Days 11–15: 'Will AI make my skills worthless?' Breathe deeply and look straight at that fear without panic or denial—clarity dissolves dread immediately.",
+      "opening_dialogue_ta": "11 முதல் 15-ஆம் நாட்களில் பல இளைஞர்கள் மற்றும் பணியாளர்களின் மனதில் தொங்கிக்கொண்டிருக்கும் அமைதியான அச்சத்தைப் பற்றி நேர்மையாகப் பேசுவோம்: 'செயற்கை நுண்ணறிவு என் திறமையைப் பயனற்றதாக்கிவிடுமா?' பதற்றமும் மறுப்பும் இன்றி அந்த அச்சத்தை நேராகப் பார்—தெளிவு உடனடியாகப் பயத்தைக் கரைத்துவிடும்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 391 (Lifelong Deep Mastery)",
+        "source_ta": "திருக்குறள் 391 (கல்வி)",
+        "verse_ta": "கற்க கசடறக் கற்பவை கற்றபின்\nநிற்க அதற்குத் தக.",
+        "translit": "Karka kasadarak karpavai katrapin\nNirka adharkuth thaga.",
+        "meaning_en": "Master the enduring foundations deeply without flaws, and embody them in real character—true education adapts gracefully across every technological century.",
+        "meaning_ta": "நிலைத்திருக்கும் அடிப்படை அறிவைக் குறைவின்றி ஆழமாகக் கற்று, அதற்குத் தகுந்த பண்போடு நிற்பவர்கள் எந்தத் தொழில்நுட்ப நூற்றாண்டிலும் அழகாகப் பொருந்தி உயர்வார்கள்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the two unhealthy reactions to rapid AI headlines. One extreme is anxious paralysis—doomscrolling terrifying predictions every night until fear freezes your creativity and hope. The other extreme is brittle denial—refusing to learn modern instruments out of pride until you drift behind. Both reactions waste precious energy.",
+        "Look instead at what actually becomes MORE valuable—not less—as routine generation becomes cheap and abundant: (1) Deep domain judgment and first-principles thinking (knowing WHICH problem is actually worth solving and catching subtle errors machines miss); (2) Genuine human trust, empathy, conflict resolution, and bedside/mentoring presence; (3) Moral accountability and tasteful curation; and (4) Skilled orchestration—guiding AI tools cleanly as an apprentice while YOU hold the architecture and heart.",
+        "Thirukkural 391 calls you to deep, unshakable learning rather than shallow tool-chasing. During Days 11–15, stop doomscrolling AI panic threads, invest 30 focused minutes a day strengthening BOTH your first-principles human judgment and calm, practical fluency with modern tools, and protect real face-to-face human relationships."
+      ],
+      "counseling_paragraphs_ta": [
+        "விரைவான செயற்கை நுண்ணறிவுச் செய்திகளுக்கு எழும் இரு ஆரோக்கியமற்ற எதிர்வினைகளைப் பார். ஒரு எல்லை அச்ச முடக்கம்—இரவுதோறும் பயமுறுத்தும் கணிப்புகளைப் படித்துப் படைப்பாற்றலையும் நம்பிக்கையையும் இழப்பது. இன்னொரு எல்லை பிடிவாத மறுப்பு—பெருமையால் புதிய கருவிகளைக் கற்க மறுத்துப் பின்தங்கிப் போவது. இவ்விரண்டும் விலைமதிப்பற்ற ஆற்றலை வீணடிக்கும்.",
+        "அதற்குப் பதிலாக, சாதாரண இயந்திர உற்பத்தி மலிவாகும் யுகத்தில் எவை இன்னும் உயர்ந்த மதிப்பு பெறுகின்றன என்பதைப் பார்: (1) ஆழமான அடிப்படைப் பகுத்தறிவு (எந்தச் சிக்கல் உண்மையில் தீர்க்கப்பட வேண்டும் என்பதை அறிதல், இயந்திரப் பிழைகளைக் கண்டறிதல்); (2) உண்மையான மனித நம்பிக்கை, பரிவு, முரண்பாடு தீர்த்தல் மற்றும் நேரடி வழிகாட்டல்; (3) தார்மீகப் பொறுப்பு மற்றும் நேர்த்தியான ரசனை; (4) வடிவமைப்பையும் இதயத்தையும் நீயே வைத்திருந்து கருவியை உதவி மாணவனாக வழிநடத்தும் திறமை.",
+        "திருக்குறள் 391 ஆழமற்ற பரபரப்புத் துரத்தலுக்குப் பதிலாக உறுதியான அடிப்படைக் கற்றலுக்கு அழைக்கிறது. 11–15 நாட்களில் அச்சச் செய்தித் தள்ளலை நிறுத்தி, தினமும் 30 நிமிடங்கள் உன் மனித அடிப்படைப் பகுத்தறிவையும் நவீனக் கருவித் தேர்ச்சியையும் அமைதியாக வலுப்படுத்து."
+      ],
+      "practice_protocol_en": [
+        "Impose a 5-day 'AI Doomscrolling Fast': stop consuming sensational fear headlines and invest that saved 30 minutes daily into calm hands-on learning.",
+        "Identify 2 irreducibly human strengths in your work (deep judgment, empathetic listening, mentoring, physical craft, or ethical design) and practice them deliberately this week.",
+        "Use AI strictly as a Socratic sparring partner once this week—asking it to challenge your assumptions rather than write your thinking for you."
+      ],
+      "practice_protocol_ta": [
+        "ஐந்து நாட்களுக்கு 'செயற்கை நுண்ணறிவு அச்சச் செய்தி விரதம்' கடைப்பிடித்து, மிச்சமாகும் 30 நிமிடங்களை அமைதியான நேரடிப் பயிற்சியில் செலவிடு.",
+        "உன் பணியில் எந்த இயந்திரத்தாலும் மாற்ற முடியாத 2 மனித வலிமைகளை (ஆழ்ந்த பகுத்தறிவு, பரிவு செவிமடுத்தல், வழிகாட்டல், அற வடிவமைப்பு) அடையாளம் கண்டு இந்த வாரம் விழிப்புடன் பழகு.",
+        "உனக்காக எழுதித் தரச் சொல்லாமல், உன் சிந்தனையில் உள்ள குறைகளைச் சுட்டிக்காட்டும் கேள்வித் தோழனாகச் செயற்கை நுண்ணறிவை இந்த வாரம் ஒருமுறை பயன்படுத்து."
+      ],
+      "grace_reset_en": "When a sensational headline triggers sudden obsolescence dread, pause for 60 seconds: breathe slowly, touch your heart, and whisper, 'Lord, tools change every century, yet living wisdom, kindness, and truthful stewardship never go obsolete; steady my curiosity.' Close the fear feed and learn one solid thing calmly.",
+      "grace_reset_ta": "பரபரப்புச் செய்தி திடீரெனத் 'திறமை பயனற்றதாகிவிடுமோ' என்ற அச்சத்தைத் தூண்டும்போது 60 விநாடிகள் நிறுத்து: மெதுவாக மூச்சு விட்டு நெஞ்சைத் தொட்டு, 'இறைவா, கருவிகள் நூற்றாண்டுதோறும் மாறும், ஆனால் உயிருள்ள ஞானமும் கருணையும் நேர்மையான பொறுப்புணர்வும் ஒருபோதும் காலாவதியாகாது; என் கற்றல் ஆர்வத்தை நிலைநிறுத்து' என வேண்டு.",
+      "reflection_prompts_en": [
+        "What fear-based news habit was draining my courage without teaching me a single practical skill?",
+        "Which deeply human qualities in my vocation become MORE valuable—not less—in an AI-saturated world?",
+        "How did using AI to challenge my reasoning—instead of replacing it—make my own mind sharper?"
+      ],
+      "reflection_prompts_ta": [
+        "நடைமுறைத் திறமை எதையும் கற்பிக்காமல் என் துணிவை மட்டும் உறிஞ்சிக்கொண்டிருந்த அச்சச் செய்திப் பழக்கம் எது?",
+        "செயற்கை நுண்ணறிவு நிறைந்த உலகில் என் தொழிலின் எந்த ஆழமான மனிதப் பண்புகள் இன்னும் அதிக மதிப்பு பெறுகின்றன?",
+        "என் சிந்தனையை மாற்றுவதற்குப் பதிலாக என் வாதத்தைச் சோதிக்கக் கருவியைப் பயன்படுத்தியபோது என் அறிவு எவ்வாறு கூர்மையானது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Days 16–20",
+      "timeline_ta": "நாட்கள் 16–20",
+      "phase_en": "Protecting Human Connection & Compassion From Synthetic Substitutes",
+      "phase_ta": "செயற்கை மாற்றுகளிலிருந்து மனித அன்பையும் பரிவையும் காத்தல்",
+      "title_en": "Never Outsource Care, Grief, Apology, or Love to an Algorithm",
+      "title_ta": "அக்கறை, ஆறுதல், மன்னிப்பு, அன்பு ஆகியவற்றை ஒருபோதும் இயந்திரத்திடம் ஒப்படைக்காதே",
+      "opening_dialogue_en": "Sit close with a tender heart during Days 16–20, dear friend. One subtle drift is already quietly reshaping human relationships: letting chatbots write condolence messages, birthday letters, romantic apologies, or replacing lonely evening conversations with endlessly flattering synthetic companions. Draw a sacred red line right here.",
+      "opening_dialogue_ta": "16 முதல் 20-ஆம் நாட்களில் மென்மையான உள்ளத்தோடு அருகில் அமர், நண்பனே. மனித உறவுகளை அமைதியாக மாற்றும் ஒரு நுட்பமான சறுக்கல் ஏற்கனவே தொடங்கிவிட்டது: ஆறுதல் செய்திகள், பிறந்தநாள் கடிதங்கள், மன்னிப்பு வார்த்தைகளை இயந்திரத்தை எழுத வைப்பது, அல்லது தனிமை மாலைகளில் எப்போதும் புகழும் செயற்கை அரட்டைத் துணையில் மனித நட்பைத் தேடுவது. இங்கே ஒரு புனித சிவப்புக் கோடு வரைவோம்.",
+      "sacred_anchor": {
+        "source_en": "Thirumandiram 270 (Living Love as the Divine)",
+        "source_ta": "திருமந்திரம் 270 (அன்பே சிவம்)",
+        "verse_ta": "அன்பும் சிவமும் இரண்டென்பர் அறிவிலார்\nஅன்பே சிவமாவது ஆரும் அறிகிலார்.",
+        "translit": "Anbum sivamum irandenbar arivilaar\nAnbe sivamaavadhu aarum arigilaar.",
+        "meaning_en": "Living, vulnerable love shared between conscious beings is itself the presence of the Divine—no simulated sympathy can ever replace one real, imperfect human heart.",
+        "meaning_ta": "உணர்வுள்ள உயிர்களுக்கிடையே பகிரப்படும் உண்மையான அன்பே பரம்பொருளின் சாந்நித்தியம்—எந்தச் செயற்கை ஆறுதலும் ஒரு உண்மையான, எளிய மனித இதயத்திற்கு ஈடாகாது."
+      },
+      "counseling_paragraphs_en": [
+        "Notice why a clumsy, handwritten two-line note from a friend moves us to tears while a flawlessly eloquent machine-drafted sympathy letter feels strangely cold once discovered: human love carries cost, presence, and real vulnerability. When we outsource tender relational moments—comforting a grieving teammate, praising a child, apologizing to a spouse, or mentoring a confused student—to an automated generator, we quietly hollow out the very rituals that keep human hearts bound together.",
+        "Equally vital is guarding against emotional substitution: synthetic chat companions are engineered to agree effortlessly, never disagree, never need your patience, and never ask you to grow. Real human beings—spouses, parents, friends, elders—are wonderfully imperfect, and polishing our rough edges in living relationship with them is literally WHY we took human birth. Remember Thirumandiram 270: the Divine shines through real, living love between souls, never through simulated flattery.",
+        "During Days 16–20, declare every sacred relational moment strictly '100% Human-Only Ground.' Write heartfelt messages in your own imperfect voice, bring real emotional struggles to God, family, mentors, or human counselors, and keep silicon tools strictly in the workshop where they belong."
+      ],
+      "counseling_paragraphs_ta": [
+        "ஒரு நண்பர் தன் எளிய கையெழுத்தில் எழுதிய இரு வரித் தடுமாறிய குறிப்பு நம்மைக் கண்கலங்க வைக்கும்போது, இயந்திரம் எழுதிய பிழையற்ற நீண்ட ஆறுதல் கடிதம் தெரிந்தவுடன் ஏன் குளிர்ச்சியாகத் தோன்றுகிறது பார்: மனித அன்பில் நேரமும் உடனிருப்பும் உண்மை இதயத் துடிப்பும் உள்ளது. துயருற்ற சக ஊழியருக்கு ஆறுதல் கூறுவது, குழந்தையைப் பாராட்டுவது, துணையிடம் மன்னிப்பு கேட்பது போன்ற மென்மையான தருணங்களை இயந்திரத்திடம் ஒப்படைக்கும்போது, மனித இதயங்களைப் பிணைக்கும் புனிதச் சரடுகளையே அறுத்துவிடுகிறோம்.",
+        "அதேபோல உணர்ச்சி மாற்றுப் பொறியிலிருந்தும் விழிப்பாக இரு: செயற்கை அரட்டைத் துணைகள் எப்போதும் உன்னைப் புகழவும் உனக்கு எளிதாக ஒத்துப்போகவுமே உருவாக்கப்பட்டவை—அவை உன் பொறுமையையோ வளர்ச்சியையோ கேட்பதில்லை. ஆனால் உயிருள்ள மனித உறவுகளில்தான் நம் ஆன்மாவின் கரடுமுரடான முனைகள் மெருகேறுகின்றன. திருமந்திரம் 270-இன் படி உணர்வுள்ள ஆன்மாக்களின் உண்மை அன்பில்தான் இறைவன் ஒளிர்கிறார், செயற்கை முகஸ்துதியில் அல்ல.",
+        "16 முதல் 20-ஆம் நாட்களில் எல்லாப் புனித உறவுத் தருணங்களையும் '100% மனித இதயம் மட்டும்' என்ற எல்லையாக அறிவித்துவிடு. இதயப்பூர்வமான சொற்களை உன் சொந்த எளிய குரலில் எழுது; ஆழமான மன வலிகளை இறைவன், குடும்பம், வழிகாட்டி அல்லது மனித ஆலோசகரிடம் பகிர்; கருவிகளைத் தொழில் பட்டறையிலேயே நிறுத்தி வை."
+      ],
+      "practice_protocol_en": [
+        "Declare a permanent '100% Human-Heart Zone': zero AI drafting for apologies, condolences, gratitude letters, love notes, or heartfelt mentoring conversations.",
+        "Write or speak 2 completely unpolished, genuine messages of appreciation or care directly from your own heart during Days 16–20.",
+        "Notice if you ever turn to an AI chat primarily for emotional soothing when lonely—and redirect that moment to a real human voice, walk, or silent prayer before the Almighty."
+      ],
+      "practice_protocol_ta": [
+        "'100% மனித இதய எல்லை' ஒன்றை நிரந்தரமாக அறிவி: மன்னிப்பு, ஆறுதல், நன்றிக் கடிதம், அன்புச் செய்தி, இதயப்பூர்வ வழிகாட்டல் ஆகியவற்றில் செயற்கை நுண்ணறிவுப் பயன்பாடு முற்றிலும் இல்லை.",
+        "16–20 நாட்களில் அலங்காரமற்ற, உன் சொந்த இதயக் குரலிலிருந்து பிறந்த 2 உண்மையான நன்றி அல்லது அன்புச் செய்திகளை எழுது அல்லது நேரில் பேசு.",
+        "தனிமையில் உணர்வு ஆறுதலுக்காகச் செயற்கை அரட்டையை நாடும் போக்கு இருந்தால் அதை உடனே கவனித்து, ஒரு நிஜ மனிதக் குரல், வெளிநடை, அல்லது இறைப் பிரார்த்தனையை நோக்கித் திருப்பு."
+      ],
+      "grace_reset_en": "When you feel awkward expressing care or apology and are tempted to ask an AI 'Write me a warm message,' pause for 60 seconds: close the prompt box, breathe softly, and whisper, 'Lord, let my real, imperfect human heart speak; love does not need polished perfection.' Write three simple true sentences yourself.",
+      "grace_reset_ta": "அன்பையோ மன்னிப்பையோ வெளிப்படுத்தத் தயங்கி 'எனக்காக ஒரு அழகான செய்தி எழுதித் தா' என இயந்திரத்தைக் கேட்கத் தோன்றும்போது 60 விநாடிகள் நிறுத்து: அந்தத் திரையை மூடி மெதுவாக மூச்சு விட்டு, 'இறைவா, என் உண்மையான, எளிய மனித இதயமே பேசட்டும்; அன்பிற்கு அலங்காரப் பூச்சு தேவையில்லை' என வேண்டு. உன் சொந்த எளிய மூன்று உண்மை வாக்கியங்களை எழுது.",
+      "reflection_prompts_en": [
+        "What difference in warmth did I notice when I wrote heartfelt care purely in my own simple words?",
+        "Which sacred human interactions belong permanently inside my '100% Human-Heart Zone'?",
+        "How can I help younger family members or teammates value real imperfect human friendship above frictionless digital chat?"
+      ],
+      "reflection_prompts_ta": [
+        "என் சொந்த எளிய சொற்களிலேயே இதயப்பூர்வ அன்பை எழுதியபோது நான் உணர்ந்த வெப்ப வேறுபாடு என்ன?",
+        "என் '100% மனித இதய எல்லை'க்குள் நிரந்தரமாகப் பாதுகாக்கப்பட வேண்டிய புனித உறவுத் தருணங்கள் யாவை?",
+        "உராய்வற்ற டிஜிட்டல் அரட்டையைவிட உண்மையான மனித நட்பை மதிக்க இளையோருக்கு நான் எவ்வாறு உதவலாம்?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Days 21–25",
+      "timeline_ta": "நாட்கள் 21–25",
+      "phase_en": "Channeling Technology Toward Lokasangraha (Universal Welfare)",
+      "phase_ta": "உலக நலனுக்காகத் தொழில்நுட்பத்தை வழிநடத்துதல்",
+      "title_en": "Building Like the Chola Engineers: Tools That Serve and Uplift Humanity",
+      "title_ta": "சோழப் பொறியாளர்களாய் படைத்தல்: மனிதகுலத்தை உயர்த்தும் அறக் கருவிகள்",
+      "opening_dialogue_en": "Now comes the inspiring constructive step of Days 21–25, dear steward! Ethical technology is not merely a list of 'don'ts'—it is a joyful, courageous 'YES' to aiming powerful modern tools toward education, accessibility, healing, fairness, and easing real human drudgery.",
+      "opening_dialogue_ta": "இப்போது 21 முதல் 25-ஆம் நாட்களின் ஊக்கமளிக்கும் ஆக்கப்பூர்வ கட்டம் வருகிறது, பொறுப்பாளரே! அறவழித் தொழில்நுட்பம் என்பது 'செய்யாதே' என்ற தடைப் பட்டியல் மட்டுமல்ல—சக்திவாய்ந்த நவீனக் கருவிகளைக் கல்வி, அணுகல்தன்மை, மருத்துவம், நியாயம் மற்றும் மனிதச் சுமை நீக்கத்திற்காகத் திருப்பும் மகிழ்ச்சியான 'ஆம்' அது.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 214 (Living in Harmony With the World's Good)",
+        "source_ta": "திருக்குறள் 214 (ஒப்புரவு அறிதல்)",
+        "verse_ta": "ஒத்த தறிவான் உயிர்வாழ்வான் மற்றையான்\nசெத்தாருள் வைக்கப் படும்.",
+        "translit": "Oththa dharivaan uyirvaazhvaan matraiyaan\nSeththaarul vaikkap padum.",
+        "meaning_en": "One who understands what truly uplifts and harmonizes with society lives genuinely awake; one who chases narrow selfish gain without caring for the common good is barely awake.",
+        "meaning_ta": "உலகின் பொது நலத்திற்குப் பொருத்தமானதை உணர்ந்து செயல்படுபவரே உண்மையில் உயிர்வாழ்பவர்; பொது நலன் கருதாமல் குறுகிய சுயநலத்தில் மட்டும் வாழ்பவர் விழிப்பற்றவரே."
+      },
+      "counseling_paragraphs_en": [
+        "Think about the Grand Anicut (Kallanai) built across the Kaveri nearly two thousand years ago. Those ancient Tamil engineers did not fear the river's immense power, nor did they exploit it recklessly to flood downstream neighbors; they studied its currents patiently and channeled its energy so thousands of families could grow grain for centuries. That exact spirit—Lokasangraha (holding the world together for collective flourishing)—is what today's AI engineers, managers, teachers, and users are called to embody.",
+        "Ask one penetrating ethical question before deploying or automating any workflow in your school, company, or personal project: 'Who bears the hidden cost if this tool fails, hallucinates, or excludes someone—and how does this design keep human dignity, fairness, and human-in-the-loop accountability firmly at the center?' When you speak up calmly in a product meeting to flag bias, protect customer privacy, or reinvest AI time-savings into upskilling teammates rather than treating workers as disposable, you practice living dharma right inside the modern economy.",
+        "During Days 21–25, apply AI deliberately to ONE genuinely uplifting human purpose—translating wisdom or helpful guides for elders, simplifying learning for a struggling student, removing tedious clerical burden for a small charity, or creating a clear ethical AI guideline for your team."
+      ],
+      "counseling_paragraphs_ta": [
+        "இரண்டாயிரம் ஆண்டுகளுக்கு முன் காவிரியின் குறுக்கே கட்டப்பட்ட கல்லணையை நினைத்துப் பார். அந்தப் பண்டைய தமிழ் பொறியாளர்கள் ஆற்றின் பேராற்றலைக் கண்டு அஞ்சவில்லை, கீழ்க்கரை அண்டை வீட்டாரை மூழ்கடிக்கும் வகையில் சுயநலமாகச் சுரண்டவுமில்லை; நீரோட்டத்தைப் பொறுமையாக ஆராய்ந்து பல நூற்றாண்டுகளுக்குக் கோடிக்கணக்கான குடும்பங்களுக்கு உணவளிக்கும்படி அதை வழிநடத்தினார்கள். அந்த 'லோகசங்கிரகம்' (உலகப் பொது நலன்) என்ற உணர்வே இன்றைய தொழில்நுட்பப் பொறுப்பாளர்களின் அழைப்பு.",
+        "உன் பள்ளி, நிறுவனம் அல்லது தனிப்பட்ட திட்டத்தில் எந்தத் தானியங்கி முறையையும் செயல்படுத்துவதற்கு முன் ஒரு கூர்மையான அறக் கேள்வியைக் கேள்: 'இந்தக் கருவி தவறினால் அல்லது ஒருவரைப் புறக்கணித்தால் அதன் மறைமுகப் பாதிப்பை யார் சுமப்பார்கள்—மனிதக் கண்ணியமும் மனித மேற்பார்வையும் இதன் மையத்தில் எவ்வாறு காக்கப்படும்?' ஒரு கூட்டத்தில் தரவுப் பாரபட்சத்தைச் சுட்டிக்காட்டவோ, ரகசியம் காக்கவோ, கருவியால் மிச்சமாகும் நேரத்தை ஊழியர்களின் திறன் வளர்ப்பிற்குத் திருப்பவோ அமைதியாகக் குரல் கொடுப்பது நவீனப் பொருளாதாரத்தில் வாழும் அறம்.",
+        "21–25 நாட்களில் செயற்கை நுண்ணறிவை ஒரே ஒரு உண்மையான மனித உயர்வு நோக்கத்திற்குப் பயன்படுத்து—பெரியவர்களுக்கான வழிகாட்டி மொழிபெயர்ப்பு, தடுமாறும் மாணவருக்கான கற்றல் உதவி, சிறு அறக்கட்டளையின் எழுத்துச் சுமை நீக்கம், அல்லது உன் குழுவிற்கான தெளிவான அறவழி வழிகாட்டி உருவாக்கம்."
+      ],
+      "practice_protocol_en": [
+        "Use AI deliberately once during Days 21–25 for a tangible Lokasangraha (common good) project—helping an elder, student, local nonprofit, or accessibility need with full human verification.",
+        "Introduce the 'Human-in-the-Loop Dignity Check' in one team or personal project: explicitly ask who could be harmed or unfairly judged by an automated shortcut and add a human safeguard.",
+        "Reinvest 1 hour saved by AI automation this week directly into deeper human mentoring, real craftsmanship, or family presence—not merely cramming in more busywork."
+      ],
+      "practice_protocol_ta": [
+        "21–25 நாட்களில் செயற்கை நுண்ணறிவை முழு மனிதச் சரிபார்ப்புடன் ஒரு உறுதியான பொது நல (லோகசங்கிரகம்) உதவிக்காக—பெரியவர், மாணவர், உள்ளூர் அறக்கட்டளை அல்லது அணுகல் உதவி—பயன்படுத்து.",
+        "ஒரு குழு அல்லது தனிப்பட்ட திட்டத்தில் 'மனிதக் கண்ணியச் சரிபார்ப்பு' கேள்வியை எழுப்பி, தானியங்கி குறுக்குவழியால் யாருக்கும் அநீதி நிகழாமல் மனிதக் காப்பு அடுக்கை இணை.",
+        "தானியங்கி கருவியால் இந்த வாரம் மிச்சமான 1 மணி நேரத்தை மேலும் பரபரப்பு வேலையில் நிரப்பாமல், ஆழ்ந்த மனித வழிகாட்டல், உண்மைக் கைவினை அல்லது குடும்ப உடனிருப்பிற்கு அர்ப்பணி."
+      ],
+      "grace_reset_en": "When speed pressure at work pushes you to ship an automated decision without checking its human impact, pause for 60 seconds: breathe steadily, picture a real person affected downstream, and whisper, 'Lord, let every instrument I build or wield nourish life like the Kaveri dam, never drown the vulnerable.' Speak one calm, principled question in the room.",
+      "grace_reset_ta": "வேக அழுத்தம் மனிதப் பாதிப்பை ஆராயாமல் தானியங்கி முடிவை வெளியிடத் தூண்டும்போது 60 விநாடிகள் நிறுத்து: சீராக மூச்சு விட்டு, மறுமுனையில் பாதிக்கப்படும் ஒரு நிஜ மனிதரை நினைத்து, 'இறைவா, நான் கட்டும் மற்றும் இயக்கும் ஒவ்வொரு கருவியும் கல்லணை போல் உயிர்களை வளர்க்கட்டும், எளியோரை ஒருபோதும் மூழ்கடிக்காமல் காத்திடு' என வேண்டு. அறையில் ஒரு அமைதியான அறக் கேள்வியை முன்வை.",
+      "reflection_prompts_en": [
+        "What tangible good did I accomplish when I aimed modern technology deliberately at serving another human being?",
+        "How did reinvesting AI-saved time into human connection or deep craft feel compared to simply speeding up busyness?",
+        "What one ethical safeguard can I champion quietly inside my workplace, classroom, or household?"
+      ],
+      "reflection_prompts_ta": [
+        "நவீனத் தொழில்நுட்பத்தை இன்னொரு மனிதருக்கு உதவுவதற்காக விழிப்புடன் பயன்படுத்தியபோது விளைந்த உறுதியான நன்மை என்ன?",
+        "வெறும் பரபரப்பைப் பெருக்குவதற்குப் பதிலாகக் கருவியால் மிச்சமான நேரத்தை மனித அன்பிற்கும் ஆழ்ந்த திறனுக்கும் திருப்பியது எவ்வாறு உணரப்பட்டது?",
+        "என் பணியிடத்தில், வகுப்பறையில் அல்லது இல்லத்தில் நான் அமைதியாக முன்னெடுக்கக்கூடிய ஒரு அறப் பாதுகாப்பு எது?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Days 26–30",
+      "timeline_ta": "நாட்கள் 26–30",
+      "phase_en": "Sealing Conscious Stewardship & Earning the Crest",
+      "phase_ta": "விழிப்புணர்வுத் தொழில்நுட்ப அறத்தை முத்திரையிட்டு பதக்கம் பெறுதல்",
+      "title_en": "Master of the Tool, Servant of Dharma: Earning the Conscious Technologist Crest",
+      "title_ta": "கருவியின் எஜமான், அறத்தின் ஊழியன்: விழிப்புணர்வுத் தொழில்நுட்பப் பதக்கம்",
+      "opening_dialogue_en": "Stand tall in calm mastery at the close of these thirty days, dear steward. You neither cower in fear before advancing silicon nor surrender your mind, truth, or heart to effortless automation. You walk forward as an awake human being—clear in Viveka, clean in truth, warm in love, and skilled with modern tools.",
+      "opening_dialogue_ta": "முப்பது நாட்களின் நிறைவில் அமைதியான தேர்ச்சியோடு நிமிர்ந்து நில், பொறுப்பாளரே. வளரும் தொழில்நுட்பத்தைக் கண்டு நீ அஞ்சி ஒடுங்கவுமில்லை, எளிய தானியங்கி வசதிக்காக உன் அறிவையோ வாய்மையையோ இதயத்தையோ அடகு வைக்கவுமில்லை. விவேகத் தெளிவு, தூய வாய்மை, மனித அன்பு, நவீனக் கருவித் தேர்ச்சி ஆகிய நான்கோடும் விழிப்புள்ள மனிதனாக நீ முன்னேறுகிறாய்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 34 (Unstained Conscience Above All Cleverness)",
+        "source_ta": "திருக்குறள் 34 (அறன் வலியுறுத்தல்)",
+        "verse_ta": "மனத்துக்கண் மாசிலன் ஆதல் அனைத்தறன்\nஆகுல நீர பிற.",
+        "translit": "Manaththukkan maasilan aadhal anaiththaran\nAagula neera pira.",
+        "meaning_en": "Keeping a spotless, wakeful conscience in every decision and instrument you wield is the whole of dharma; dazzling technological noise without inner purity is empty clamor.",
+        "meaning_ta": "நீ இயக்கும் ஒவ்வொரு கருவியிலும் முடிவிலும் மாசற்ற விழிப்புள்ள மனசாட்சியைக் காப்பதே முழு அறம்; அகத் தூய்மை இல்லாத தொழில்நுட்ப ஆரவாரம் வெறும் சத்தம் மட்டுமே."
+      },
+      "counseling_paragraphs_en": [
+        "In these final five days, complete your clean 5-Day Conscious Technologist Exam: independent first-draft thinking daily, zero unverified copy-pasting, spotless privacy and attribution, zero AI outsourcing inside your 100% Human-Heart Zone, and reinvesting saved hours into real human depth and common good.",
+        "Thirukkural 34 remains the eternal north star across every technological revolution still to come: tools will grow ten times faster over the next decade, yet an unstained conscience, living empathy, and discriminating truth will NEVER become obsolete. In fact, as automated noise multiplies across the world, human beings who remain genuinely thoughtful, verifiable, compassionate, and principled will become the most trusted leaders on earth.",
+        "Before claiming the Conscious Technologist Crest, pause before the Almighty—the sole true Source of all intelligence and awareness—offering gratitude for both the sharp instruments of our era and the irreplaceable human soul inside your chest. Wear this crest as a quiet vow to ensure that every system you touch leaves humanity wiser, freer, and kinder."
+      ],
+      "counseling_paragraphs_ta": [
+        "இந்த இறுதி ஐந்து நாட்களில் உன் தூய 5-நாள் 'விழிப்புணர்வுத் தொழில்நுட்பத் தேர்வை' நிறைவு செய்: தினசரி சுய முதல் வரைவுச் சிந்தனை, சரிபார்க்காத நகலெடுப்பு முற்றிலும் இல்லை, தூய ரகசியக் காப்பு மற்றும் வெளிப்படைத்தன்மை, 100% மனித இதய எல்லையில் இயந்திரம் இல்லை, மற்றும் மிச்சமான நேரத்தை மனித ஆழத்திற்கும் பொது நலத்திற்கும் அர்ப்பணித்தல்.",
+        "திருக்குறள் 34 இனிவரும் எல்லா தொழில்நுட்பப் புரட்சிகளிலும் அழியா துருவ நட்சத்திரமாக நிற்கும்: வரும் பத்தாண்டில் கருவிகள் பத்து மடங்கு வேகமாக வளரலாம், ஆனால் மாசற்ற மனசாட்சியும் உயிருள்ள பரிவும் பகுத்தறியும் வாய்மையும் ஒருபோதும் காலாவதியாகாது. தானியங்கி சத்தம் உலகில் பெருகப் பெருக, உண்மையான சிந்தனையும் நேர்மையும் கருணையும் கொண்ட மனிதர்களே உலகின் மிக நம்பிக்கைக்குரிய தலைவர்களாக உயர்வார்கள்.",
+        "விழிப்புணர்வுத் தொழில்நுட்பப் பதக்கத்தைப் பெறுவதற்கு முன், எல்லா அறிவிற்கும் உணர்விற்கும் ஒரே மூலமான இறைவன் முன் ஒரு நிமிடம் நன்றி செலுத்து—இயுகத்தின் கூர்மையான கருவிகளுக்காகவும், உன் நெஞ்சில் உள்ள ஈடுசெய்ய முடியாத மனித ஆன்மாவிற்காகவும். நீ தொடும் ஒவ்வொரு தொழில்நுட்ப அமைப்பும் மனிதகுலத்தை மேலும் ஞானமாகவும் சுதந்திரமாகவும் கருணையாகவும் ஆக்கும் என்ற உறுதியோடு இப் பதக்கத்தை அணிந்துகொள்."
+      ],
+      "practice_protocol_en": [
+        "Complete the 5-Day Conscious Technologist Mastery Exam (Days 26–30): daily human-first drafting, 100% verification before sending, spotless privacy hygiene, and pure human-only care in all personal relationships.",
+        "Write your 5-point 'Personal Ethical AI Charter' and keep it visible at your workstation or share it constructively with your study group or team.",
+        "Mentor one younger student, parent, or peer in calm, discerning, ethical AI use before claiming the Conscious Technologist Crest."
+      ],
+      "practice_protocol_ta": [
+        "5-நாள் 'விழிப்புணர்வுத் தொழில்நுட்பத் தேர்ச்சித் தேர்வை' (நாட்கள் 26–30) நிறைவு செய்: தினசரி மனித முதன்மை வரைவு, அனுப்பும் முன் 100% சரிபார்ப்பு, தூய ரகசியக் காப்பு, தனிப்பட்ட உறவுகளில் முழு மனித அன்பு.",
+        "உன் 5-அம்ச 'தனிப்பட்ட அறவழி செயற்கை நுண்ணறிவுப் பத்திரம்' எழுதி உன் மேசையில் பார்வையாக வைத்து, உன் குழுவினருடன் ஆக்கப்பூர்வமாகப் பகிர்.",
+        "விழிப்புணர்வுத் தொழில்நுட்பப் பதக்கத்தைப் பெறுவதற்கு முன், ஒரு இளைய மாணவர், பெற்றோர் அல்லது நண்பருக்கு அமைதியான, அறவழித் தொழில்நுட்பப் பயன்பாட்டை அன்புடன் வழிகாட்டு."
+      ],
+      "grace_reset_en": "Whenever rapid technological change triggers either anxious fear or lazy shortcuts, pause for 60 seconds: breathe steadily, place a hand over your heart, and whisper, 'The tool is fast, my conscience is awake, and living love belongs solely to the human soul.' Act cleanly from Viveka.",
+      "grace_reset_ta": "விரைவான தொழில்நுட்ப மாற்றம் அச்சத்தையோ சோம்பல் குறுக்குவழியையோ தூண்டும்போது 60 விநாடிகள் நிறுத்து: சீராக மூச்சு விட்டு நெஞ்சில் கை வைத்து, 'கருவி வேகமானது, என் மனசாட்சி விழிப்புள்ளது, உயிருள்ள அன்பு மனித ஆன்மாவிற்கு மட்டுமே உரியது' எனச் சொல். விவேகத்திலிருந்து தூய்மையாகச் செயல்படு.",
+      "reflection_prompts_en": [
+        "How has my relationship with AI shifted from anxiety or lazy dependence to calm, principled mastery over these 30 days?",
+        "Which line of my Personal Ethical AI Charter feels most vital for protecting my humanity and truthfulness?",
+        "How will I ensure that every hour technology saves me turns into deeper wisdom, craft, and human love?"
+      ],
+      "reflection_prompts_ta": [
+        "இந்த 30 நாட்களில் செயற்கை நுண்ணறிவுடனான என் உறவு அச்சம் அல்லது சோம்பல் சார்பிலிருந்து அமைதியான அறத் தேர்ச்சிக்கு எவ்வாறு மாறியுள்ளது?",
+        "என் மனிதத்தையும் வாய்மையையும் காக்க என் தனிப்பட்ட அறவழிப் பத்திரத்தின் எந்த வரி மிக முக்கியமானதாக உணரப்படுகிறது?",
+        "தொழில்நுட்பம் எனக்கு மிச்சப்படுத்தும் ஒவ்வொரு மணிநேரமும் ஆழ்ந்த ஞானமாகவும் திறனாகவும் மனித அன்பாகவும் மாறுவதை நான் எவ்வாறு உறுதி செய்வேன்?"
+      ]
+    }
+  ],
+  "recovery_image": "recovery_digital_dawn.jpg",
+  "gender": "male",
+  "speaker": "apollo",
+  "voice_label_en": "Deep Male · Apollo",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "scene_scroll_trap_glow.jpg",
+    "scene_deep_focus_study.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "scene_team_trust_circle.jpg",
+    "recovery_digital_dawn.jpg"
+  ]
+}

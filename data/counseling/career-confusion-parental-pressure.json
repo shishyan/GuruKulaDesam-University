@@ -1,0 +1,342 @@
+{
+  "id": "career-confusion-parental-pressure",
+  "num": 50,
+  "duration_months": 2,
+  "duration_label_en": "2-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "2-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "Honoring Your Roots While Finding Your Road: Career Clarity & Family Grace",
+  "book_title_ta": "வேர்களைப் போற்றியபடி உன் பாதை காணல்: தொழில் தெளிவும் குடும்ப நல்லிணக்கமும்",
+  "subtitle_en": "A wise two-month Vedic guide to discover your Swadharma, dissolve career paralysis, and speak with parents with love and maturity.",
+  "subtitle_ta": "உன் சுதர்மத்தைக் கண்டறிந்து, தொழில் குழப்பத்தைக் கரைத்து, பெற்றோருடன் அன்போடும் முதிர்ச்சியோடும் உரையாட வழிகாட்டும் இருமாத வேத ஆலோசனைச் சிறுநூல்.",
+  "badge_en": "Dharmic Calling Compass",
+  "badge_ta": "அறப்பணி திசைகாட்டிப் பதக்கம்",
+  "color": "#B45309",
+  "tint": "#FFFBEB",
+  "hero_image": "wise_counsel_nobility.jpg",
+  "highway_preface_en": "Sit quietly beneath the shade of this banyan tree, dear young traveler, and lay down the heavy rope pulling you in two directions at once. On one side stand parents who worked tirelessly, sacrificed luxuries, and prayed for your security—naturally terrified that stepping off the familiar safe track of medicine, engineering, or finance might leave you struggling. On the other side beats your own honest heart, quietly aching with confusion or longing for a different craft where your natural gifts come alive.\n\nLook clearly at the false trap that ruins so many young lives: believing you have only two tragic choices—either silent bitter obedience that empties your soul, or angry rebellion that breaks your parents' hearts. Vedic wisdom refuses both extremes! There exists a third, far nobler road: discovering your authentic Swadharma through honest self-study and real-world research, understanding the tender fear hiding behind parental pressure, and building a respectful, financially grounded bridge together.\n\nRemember too that a career is not a single irreversible stone carved at age eighteen—it is a living river guided by the Almighty as you walk faithfully step by step. Over the next two months, we will lift the fog of confusion, test real paths with clear eyes, and prepare you for the most mature, loving conversation of your young adulthood.",
+  "highway_preface_ta": "அன்புள்ள இளம் பயணியே, இந்த ஆலமர நிழலில் அமைதியாக அமர்ந்து இரு திசைகளில் உன்னை இழுக்கும் கனமான கயிற்றைக் கீழே வை. ஒரு பக்கம், உன் பாதுகாப்பிற்காகத் தங்கள் வசதிகளைத் தியாகம் செய்து அயராது உழைத்த பெற்றோர்—மருத்துவம், பொறியியல் போன்ற பழகிய பாதுகாப்பான பாதையை விட்டு விலகினால் நீ கஷ்டப்படுவாயோ என்று அன்பின் அச்சத்தால் தவிக்கிறார்கள். மறுபக்கம், குழப்பத்தாலோ உன் இயல்பான திறன் மலரும் வேறொரு பாதையின் ஏக்கத்தாலோ அமைதியாகத் துடிக்கும் உன் நேர்மையான இதயம்.\n\nபல இளைஞர்களின் வாழ்வைச் சிதைக்கும் பொய்யான இருமுனை வலையைத் தெளிவாகப் பார்: உள்ளே கசப்போடு மௌனமாக அடிபணிவது அல்லது பெற்றோரின் இதயத்தை உடைக்கும் கோபக் கிளர்ச்சி செய்வது என்ற இரண்டே வழிகள் இருப்பதாக எண்ணுவது. வேத ஞானம் இவ்விரண்டையும் மறுக்கிறது! மூன்றாவது உயர்ந்த வழி உள்ளது: சுய-ஆய்வாலும் நிஜ உலகத் தேடலாலும் உன் சுதர்மத்தைக் கண்டறிந்து, பெற்றோரின் அழுத்தத்திற்குப் பின் உள்ள பாச அச்சத்தைப் புரிந்து, பொருளாதாரப் பொறுப்புணர்வோடு அன்பான பாலம் அமைப்பது.\n\nபத்தெட்டு வயதில் செதுக்கப்படும் மாற்ற முடியாத கல்லல்ல தொழில்—இறைவன் வழிநடத்த நீ நேர்மையாக நடக்க நடக்க விரியும் உயிரோட்டமான நதி அது. அடுத்த இரண்டு மாதங்களில் குழப்பப் பனிமூட்டத்தை விலக்கி, நிஜப் பாதைகளை ஆராய்ந்து, பெற்றோருடனான மிக முதிர்ந்த அன்பான உரையாடலுக்கு உன்னைத் தயார்படுத்துவோம்.",
+  "karmic_test_summary_en": "Career confusion under parental pressure tests the delicate edge between fearful conformity and disrespectful rebellion. Polishing this edge yields clear Swadharma discernment, practical responsibility, and compassionate courage.",
+  "karmic_test_summary_ta": "பெற்றோர் அழுத்தத்தின் கீழ் எழும் தொழில் குழப்பம், அச்சமான அடிபணிதலுக்கும் மரியாதையற்ற கிளர்ச்சிக்கும் இடையிலான நுட்பமான முனையைச் சோதிக்கிறது. இதை மெருகேற்றுவது தெளிவான சுதர்ம அறிவு, நடைமுறைப் பொறுப்பு மற்றும் கருணைத் துணிவைத் தரும்.",
+  "no_shortcut_vow_en": "I vow to research my calling with real-world honesty rather than daydreaming or hiding in fear, to honor my parents' love without losing my truth, and to walk step by step into useful Dharmic livelihood.",
+  "no_shortcut_vow_ta": "பகற்கனவிலோ அச்சத்திலோ ஒளியாமல் நிஜ உலக நேர்மையோடு என் அழைப்பை ஆராய்வேன்; என் உண்மையை இழக்காமல் பெற்றோரின் அன்பைப் போற்றுவேன்; பயனுள்ள அற வாழ்வாதாரப் பாதையில் அடி எடுத்து வைப்பேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Week 1",
+      "timeline_ta": "வாரம் 1",
+      "phase_en": "Translating Parental Pressure Into Love & Fear",
+      "phase_ta": "பெற்றோர் அழுத்தத்திற்குள் உள்ள அன்பையும் அச்சத்தையும் புரிதல்",
+      "title_en": "Hearing the Protective Fear Beneath Your Parents' Insistence",
+      "title_ta": "பெற்றோரின் பிடிவாதத்திற்கு அடியிலுள்ள பாதுகாப்பு அச்சத்தை உணர்தல்",
+      "opening_dialogue_en": "Welcome, dear friend. Before we map majors or salaries, let us pause and look with mature compassion at the people pressing you hardest. When a parent says 'Only medicine or computer science has a safe future,' what is the unspoken heartbeat underneath that stern sentence?",
+      "opening_dialogue_ta": "வா, அன்புள்ள நண்பனே. பட்டப் படிப்புகளையும் வருமானத்தையும் ஆராயும் முன், உனக்கு அதிக அழுத்தம் தரும் மனிதர்களை முதிர்ந்த கருணையோடு பார்ப்போம். 'மருத்துவம் அல்லது கணினித் துறைதான் பாதுகாப்பான எதிர்காலம்' என்று பெற்றோர் கண்டிப்பாகச் சொல்லும்போது, அந்த வாக்கியத்தின் அடியில் துடிக்கும் சொல்லப்படாத இதயத்துடிப்பு என்ன?",
+      "sacred_anchor": {
+        "source_en": "Taittiriya Upanishad 1.11 (Matru Devo Bhava, Pitru Devo Bhava — Reverence Paired With Truth)",
+        "source_ta": "தைத்திரீய உபநிடதம் 1.11 (மாத்ரு தேவோ பவ, பித்ரு தேவோ பவ — மரியாதையும் வாய்மையும்)",
+        "verse_ta": "ஸத்யம் வத | தர்மம் சர |\nமாத்ரு தேவோ பவ | பித்ரு தேவோ பவ.",
+        "translit": "Satyam vada, dharmam chara\nMaatru devo bhava, pitru devo bhava.",
+        "meaning_en": "Speak truth, walk in Dharma, and revere your mother and father as sacred guardians—notice that honoring parents and honoring truth stand side by side, never at war.",
+        "meaning_ta": "உண்மை பேசு, அறத்தில் நட, தாயையும் தந்தையையும் தெய்வமாகப் போற்று—பெற்றோரை மதிப்பதும் உன் உண்மையைப் போற்றுவதும் எதிரிகள் அல்ல, இணைந்து நடக்கும் அறங்கள்."
+      },
+      "counseling_paragraphs_en": [
+        "Read Taittiriya Upanishad 1.11 carefully—spoken by the ancient Guru to graduating youth entering adulthood! Right next to 'Revere your mother and father,' the Upanishad places 'Speak truth and walk in your Dharma.' You never have to betray your parents' dignity to find your truth, and you never have to crush your soul into resentment to honor your parents.",
+        "Look gently at the world your parents grew up in. Many parents lived through economic scarcity, fierce competition, or immigration struggles where one narrow credential was the only visible lifeboat against poverty. When they push you toward a familiar prestigious track, 90% of that pressure is NOT control for control's sake—it is terrified love praying you never suffer financial insecurity! And sometimes, gently, it also carries social prestige anxiety ('What will relatives say?').",
+        "This first week, drop the defensive battlefield posture. Instead of arguing back with heat ('You never let me live my life!'), sit quietly and write down every fear your parents genuinely hold for your future. When you understand their fears better than they can express them, you stop feeling like an angry child fighting wardens and step into the calm shoes of a responsible adult ready to reassure them."
+      ],
+      "counseling_paragraphs_ta": [
+        "பட்டம் பெற்று வாழ்வில் நுழையும் இளைஞர்களுக்குப் பழங்கால குரு வழங்கிய தைத்திரீய உபநிடதம் 1.11-ஐக் கூர்ந்து படி! 'தாயையும் தந்தையையும் போற்று' என்பதற்குப் பக்கத்திலேயே 'உண்மை பேசு, அறத்தில் நட' என்பதை உபநிடதம் வைக்கிறது. உன் உண்மையைக் காண பெற்றோரின் கண்ணியத்தைக் காயப்படுத்த வேண்டியதில்லை; பெற்றோரை மதிக்க உன் ஆன்மாவை வெறுப்பில் நசுக்கவும் வேண்டியதில்லை.",
+        "உன் பெற்றோர் வளர்ந்த சூழலை மென்மையாகப் பார். பல பெற்றோர்கள் பொருளாதார நெருக்கடி, கடும் போட்டி அல்லது புலம்பெயர் போராட்டங்களைக் கடந்து வந்தவர்கள்—அவர்கள் காலத்தில் குறிப்பிட்ட ஓரிரு பட்டங்கள் மட்டுமே வறுமையிலிருந்து காக்கும் ஒரே உயிர்காப்புப் படகாக இருந்தன. அவர்கள் ஒரு பாதையை வலியுறுத்தும்போது அதன் 90% ஆதிக்கம் அல்ல—நீ ஒருபோதும் பொருளாதாரத் துன்பம் அனுபவிக்கக் கூடாது என்ற பயம் கலந்த பாசமே!",
+        "இந்த முதல் வாரத்தில் தற்காப்புச் சண்டை மனநிலையைக் கீழே வை. 'என்னை என் இஷ்டப்படி வாழ விடுவதில்லை' என்று சூடாக வாதிடுவதற்குப் பதில், உன் எதிர்காலம் குறித்து உன் பெற்றோர் உள்ளுக்குள் கொண்டிருக்கும் அச்சங்களை அமைதியாகப் பட்டியலிடு. அவர்களின் அச்சத்தை நீ ஆழமாகப் புரிந்துகொள்ளும் கணத்திலேயே, கோபப்படும் குழந்தையிலிருந்து நம்பிக்கை தரும் முதிர்ந்த இளைஞராக உயர்ந்துவிடுவாய்."
+      ],
+      "practice_protocol_en": [
+        "Write a two-column 'Parent Lens vs. My Lens' reflection listing 3 real fears your parents carry for you alongside 3 genuine hopes you carry for yourself.",
+        "Ask a parent one calm, curious question this week about their OWN youth: 'When you were nineteen, what career dream did you have, and what felt scary back then?'",
+        "Pause all heated dinner-table career arguments for 14 days while you gather calm self-knowledge and real data."
+      ],
+      "practice_protocol_ta": [
+        "'பெற்றோர் பார்வை எதிர் என் பார்வை' என்ற இரு-வரிசை குறிப்பு எழுதி, உன் எதிர்காலம் குறித்த அவர்களின் 3 அச்சங்களையும் உனது 3 உண்மை விருப்பங்களையும் பதிவு செய்.",
+        "இந்த வாரம் பெற்றோரிடம் அமைதியாக ஒரு அன்பான கேள்வி கேள்: 'உங்களுக்குப் பத்தொன்பது வயதானபோது உங்கள் கனவு என்னவாக இருந்தது, அன்று எது பயமாக இருந்தது?'",
+        "தெளிவான சுய-ஆய்வும் நிஜத் தரவுகளும் திரட்டும் வரை அடுத்த 14 நாட்களுக்கு உணவு மேசையில் சூடான தொழில் வாதங்களை நிறுத்தி வை."
+      ],
+      "grace_reset_en": "When a well-meaning relative or parent asks 'Why aren't you choosing the safe track?' and tension rises in your throat, pause for 60 seconds: breathe slowly, feel gratitude for their care, and say calmly, 'I deeply value your concern for my future; I am doing serious research right now and look forward to sharing my full plan with you soon.'",
+      "grace_reset_ta": "'பாதுகாப்பான பாதையை ஏன் தேர்ந்தெடுக்கவில்லை?' என்று பெற்றோரோ உறவினரோ கேட்கும்போது தொண்டையில் பதற்றம் ஏறினால் 60 விநாடிகள் நிறுத்து: மெதுவாக மூச்சு எடுத்து அவர்களின் அக்கறைக்கு நன்றி உணர்ந்து, 'என் எதிர்காலம் மீதான உங்கள் அக்கறையைப் பெரிதும் மதிக்கிறேன்; இப்போது ஆழமாக ஆராய்ந்து வருகிறேன், விரைவில் முழுத் திட்டத்தோடு உங்களிடம் பேசுகிறேன்' என்று அமைதியாகச் சொல்.",
+      "reflection_prompts_en": [
+        "What new empathy surfaced when I asked my parent about their own nineteen-year-old fears and dreams?",
+        "Which of my parents' worries about stability are actually wise and worth taking seriously?",
+        "How much calmer does my chest feel when I view my parents as anxious protectors rather than enemies?"
+      ],
+      "reflection_prompts_ta": [
+        "பெற்றோரின் பத்தொன்பது வயது கனவுகளையும் அச்சங்களையும் கேட்டபோது என்னுள் பிறந்த புதிய புரிதல் என்ன?",
+        "என் நிலைத்தன்மை குறித்த பெற்றோரின் எந்தக் கவலைகள் உண்மையிலேயே அறிவார்ந்தவை மற்றும் கவனிக்கத்தக்கவை?",
+        "பெற்றோரை எதிரிகளாக அல்லாமல் பதற்றமான பாதுகாவலர்களாகப் பார்க்கும்போது என் நெஞ்சு எவ்வளவு அமைதியாகிறது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Week 2",
+      "timeline_ta": "வாரம் 2",
+      "phase_en": "Discovering Your True Swabhava & Swadharma",
+      "phase_ta": "உன் இயல்பான சுபாவமும் சுதர்மமும் அறிதல்",
+      "title_en": "Finding Where Your Natural Gifts Meet the World's Real Needs",
+      "title_ta": "உன் இயற்கைத் திறனும் உலகின் நிஜத் தேவையும் சந்திக்கும் இடம்",
+      "opening_dialogue_en": "Now let us shine a clear lantern inward, dear traveler. Career confusion often grows because modern advice says only 'Follow your vague passion!'—which leaves thoughtful young people panicked when they don't feel one lightning-bolt obsession. Vedic wisdom gives a far clearer, steadier compass: Swabhava (innate temperament) plus Lokasangraha (useful service).",
+      "opening_dialogue_ta": "இப்போது தெளிவான விளக்கை உள்நோக்கித் திருப்புவோம், அன்புள்ள பயணியே. 'உன் ஆசையைப் பின்பற்று' என்ற தெளிவற்ற நவீன அறிவுரை பல சிந்திக்கும் இளைஞர்களைக் குழப்புகிறது. வேத ஞானம் மிகத் தெளிவான உறுதியான திசைகாட்டியைத் தருகிறது: சுபாவம் (இயல்பான திறன்-இயல்பு) மற்றும் லோகசங்க்ரஹம் (உலகிற்குப் பயனுள்ள தொண்டு).",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 18.45 (Perfection Through Work Aligned With One's Nature)",
+        "source_ta": "பகவத் கீதை 18.45 (சுய இயல்பிற்கு ஏற்ற பணியால் சித்தி)",
+        "verse_ta": "ஸ்வே ஸ்வே கர்மண்யபிரத: ஸம்ஸித்திம் லபதே நர:\nஸ்வகர்மநிரத: ஸித்திம் யதா விந்ததி தச்ச்ருணு.",
+        "translit": "Sve sve karmanyabhiratah samsiddhim labhate narah\nSvakarmaniratah siddhim yathaa vindati tachchhrinu.",
+        "meaning_en": "Devoted wholeheartedly to work aligned with one's own authentic nature and abilities, a human being naturally attains excellence, fulfillment, and spiritual growth.",
+        "meaning_ta": "தனது இயல்பிற்கும் திறனுக்கும் பொருந்திய கடமையில் முழு மனதோடு ஈடுபடும் மனிதர் இயல்பாகவே செயல்திறனையும் நிறைவையும் உயர் சித்தியையும் அடைகிறார்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the profound realism of Bhagavad Gita 18.45: every soul arrives wired with a distinct 'Swabhava'—specific ways of thinking, creating, organizing, healing, teaching, or building where effort feels deeply absorbing rather than soul-crushing. You do not need to wait for a mystical voice from the clouds to spot your Swabhava; simply audit your lived clues! What kinds of problems make you lose track of time? Do people naturally come to you for clear explanations, calm troubleshooting, creative design, careful analysis, or warm care?",
+        "Pair your Swabhava with two equally vital Vedic pillars: (1) Useful Service (what real pain in society does this skill relieve?), and (2) Honorable Artha (does this craft build honest, self-reliant financial stability so you can support yourself and serve family?). A dream with zero skill or livelihood plan is wishful fantasy; a high salary with zero alignment to your Swabhava becomes a golden cage. Your sweet spot—your Swadharma—lives where all three circles overlap!",
+        "And remember one huge stress-reliever: you do not have to discover your 'only job for the next fifty years' this Tuesday! You only need to identify the best 2 or 3 honest directions for the NEXT chapter so you can test them in real daylight."
+      ],
+      "counseling_paragraphs_ta": [
+        "பகவத் கீதை 18.45-இன் ஆழமான யதார்த்தத்தைப் பார்: ஒவ்வொரு ஆன்மாவும் தனித்துவமான 'சுபாவத்தோடு' பிறக்கிறது—சிந்திப்பது, உருவாக்குவது, ஒழுங்கமைப்பது, ஆற்றுவது, கற்பிப்பது அல்லது கட்டமைப்பது என உழைப்பு உன்னை நசுக்காமல் உற்சாகப்படுத்தும் இயல்பு. வானிலிருந்து அசரீரி கேட்கக் காத்திருக்க வேண்டாம்; உன் வாழ்க்கை அடையாளங்களையே பார்! எந்தச் சிக்கல்களைத் தீர்க்கும்போது நேரம் போவதே தெரியாமல் ஆழ்ந்து போகிறாய்? மக்கள் எதற்காக இயல்பாக உன்னைத் தேடி வருகிறார்கள்?",
+        "உன் சுபாவத்தோடு மேலும் இரு முக்கிய வேத தூண்களை இணை: (1) பயனுள்ள தொண்டு (சமூகத்தின் எந்த நிஜத் தேவையை இத்திறன் தீர்க்கிறது?), (2) அறப் பொருளியல் (குடும்பத்தையும் உன்னையும் சுயசார்போடு தாங்கும் நேர்மையான வாழ்வாதாரம் இதில் உள்ளதா?). வாழ்வாதாரத் திட்டமற்ற கனவு வெறும் கற்பனை; சுபாவத்திற்கு முற்றிலும் முரணான அதிக சம்பளம் பொற்கூண்டு. மூன்றும் சந்திக்கும் மையமே உன் சுதர்மம்!",
+        "மிகப் பெரிய மன நிம்மதி தரும் உண்மை: அடுத்த ஐம்பது ஆண்டுகளுக்கான ஒரே வேலையை இந்தச் செவ்வாய்க்கிழமையே தீர்மானிக்கத் தேவையில்லை! அடுத்த கட்டத்திற்குச் சோதித்துப் பார்க்க 2 அல்லது 3 நேர்மையான திசைகளைத் தெளிவுபடுத்தினால் போதும்."
+      ],
+      "practice_protocol_en": [
+        "Draw your 3-Circle 'Swadharma Map' on a full sheet of paper: (1) Activities where I feel absorbed & capable, (2) Real problems I want to help solve, (3) Viable income paths.",
+        "Ask three people who know you well (a teacher, a friend, an elder) one question: 'What natural strength do you see come effortlessly through me?'",
+        "Narrow your fog down to 2 or 3 concrete candidate fields to investigate with real-world facts next week."
+      ],
+      "practice_protocol_ta": [
+        "ஒரு முழுத் தாளில் உன் 3-வட்ட 'சுதர்ம வரைபடம்' வரை: (1) நான் ஆழ்ந்து திறமையாகச் செய்யும் செயல்கள், (2) தீர்க்க விரும்பும் நிஜ சமூகத் தேவைகள், (3) நிலைத்த வாழ்வாதார வழிகள்.",
+        "உன்னை நன்கு அறிந்த மூவரிடம் (ஆசிரியர், நண்பர், பெரியவர்) கேள்: 'என்னிடம் இயல்பாக வெளிப்படும் முக்கியத் திறன் எது?'",
+        "குழப்பத்தைச் சுருக்கி, அடுத்த வாரம் நிஜத் தரவுகளோடு ஆராய 2 அல்லது 3 உறுதியான துறைகளைத் தேர்ந்தெடு."
+      ],
+      "grace_reset_en": "When endless options make your mind freeze in anxiety, pause for 60 seconds: place your hand over your Swadharma Map, breathe calmly, and whisper, 'Lord, You know the exact gifts You placed inside me; show me clearly just the next faithful step.'",
+      "grace_reset_ta": "முடிவற்ற தேர்வுகள் மனதை உறைய வைக்கும்போது 60 விநாடிகள் நிறுத்து: உன் சுதர்ம வரைபடத்தில் கை வைத்து அமைதியாக மூச்சு எடுத்து, 'இறைவா, நீ என்னுள் வைத்த திறன்களை நன்கறிவாய்; அடுத்த நேர்மையான ஒரு அடியை மட்டும் தெளிவாகக் காட்டு' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "What consistent strength did three different people independently notice in me?",
+        "Where do my natural temperament, real social usefulness, and practical livelihood overlap most clearly?",
+        "How much lighter does career planning feel when I focus on the next chapter rather than locking in 50 years at once?"
+      ],
+      "reflection_prompts_ta": [
+        "மூன்று வெவ்வேறு மனிதர்கள் என்னிடம் ஒருமித்துச் சுட்டிக்காட்டிய இயல்பான திறன் எது?",
+        "என் சுபாவம், சமூகப் பயன் மற்றும் நடைமுறை வாழ்வாதாரம் ஆகிய மூன்றும் மிகத் தெளிவாக எங்கே சந்திக்கின்றன?",
+        "ஐம்பது ஆண்டுகளை ஒரே நேரத்தில் பூட்டாமல் அடுத்த கட்டத்தில் மட்டும் கவனம் செலுத்தும்போது எவ்வளவு லேசாக உணர்கிறேன்?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரம் 3–4",
+      "phase_en": "Testing Paths in Real Daylight",
+      "phase_ta": "நிஜ பகலில் பாதைகளைச் சோதித்தல்",
+      "title_en": "Replacing Guesswork With Real Conversations and Mini-Experiments",
+      "title_ta": "ஊகங்களை விட்டு நிஜ உரையாடல்களாலும் சிறு சோதனைகளாலும் தெளிதல்",
+      "opening_dialogue_en": "Now we step out of overthinking and into real daylight during Weeks 3 and 4, dear traveler! You cannot decide whether you love swimming by staring at brochures about pools—you dip your feet in the water and speak with real swimmers.",
+      "opening_dialogue_ta": "மூன்றாம் நான்காம் வாரங்களில் அதீத சிந்தனையிலிருந்து வெளியேறி நிஜ உலக வெளிச்சத்திற்கு வருவோம், அன்புள்ள பயணியே! நீச்சல் குளத்தின் விளம்பரப் புத்தகத்தைப் பார்த்துக்கொண்டே நீச்சல் பிடிக்குமா என்று முடிவு செய்ய முடியாது—தண்ணீரில் காலை நனைத்து நிஜ நீச்சல் வீரர்களிடம் பேச வேண்டும்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 467 (Think Deeply, Test Realities, Then Commit Boldly)",
+        "source_ta": "திருக்குறள் 467 (தெரிந்து செயல்வகை)",
+        "verse_ta": "எண்ணித் துணிக கருமம் துணிந்தபின்\nஎண்ணுவம் என்பது இழுக்கு.",
+        "translit": "Ennith thuniga karumam thunindhapin\nEnnuvam enbadhu izhukku.",
+        "meaning_en": "Investigate and weigh a major undertaking thoroughly before leaping; jumping blindly on fantasy—or dithering forever without testing—brings regret.",
+        "meaning_ta": "ஒரு முக்கியச் செயலைத் தொடங்கும் முன்பு நன்கு ஆராய்ந்து துணிவுடன் இறங்கு; ஆராயாமல் குதிப்பதும் ஆராய்ந்த பின்னும் தயங்குவதும் இழுக்கு."
+      },
+      "counseling_paragraphs_en": [
+        "Notice how young people fall into career traps from BOTH sides: either obeying a prestigious degree blindly without ever shadowing a doctor or engineer for one day, OR romanticizing an artistic/startup field from YouTube highlight reels without seeing its daily grind and real income math! Thirukkural 467 urges thorough investigation before committing.",
+        "During Weeks 3 and 4, run two grounded real-world tests. First, conduct two polite 15-minute 'Informational Interviews' with real professionals (3 to 10 years ahead of you) in your top candidate paths—asking: 'What does an ordinary Tuesday actually look like? What skills get hired today? What is the hardest part nobody mentions?' Second, run one 5-hour 'Mini-Prototype'—shadow a workplace, build a tiny project, take an introductory free module, or volunteer for one afternoon in that field.",
+        "Watch what happens when you bring real-world facts, salary ranges, growth pathways, and mentor quotes to the table: not only does your own fog evaporate instantly, your parents immediately see that you are NOT rebelling impulsively—you are thinking like a serious, capable professional!"
+      ],
+      "counseling_paragraphs_ta": [
+        "இரு பக்கங்களிலிருந்தும் இளைஞர்கள் எவ்வாறு தொழில் வலையில் விழுகிறார்கள் என்பதைக் கவனி: ஒருநாள் கூட நிஜ மருத்துவரையோ பொறியாளரையோ நேரில் பார்க்காமல் புகழ்மிக்க பட்டத்தில் குருட்டுத்தனமாகச் சேர்வது—அல்லது நிஜ உழைப்பையும் வருமானக் கணக்கையும் பார்க்காமல் இணைய ஒளிப்படங்களை நம்பி கலை அல்லது புதிய துறையைக் கற்பனை செய்வது! திருக்குறள் 467 'எண்ணித் துணிக'—ஆழமாக ஆராய்ந்து துணிந்திடு என்கிறது.",
+        "மூன்றாம் நான்காம் வாரங்களில் இரு நிஜ உலகச் சோதனைகளைச் செய். முதலாவது, நீ ஆர்வப்படும் துறைகளில் 3–10 ஆண்டு அனுபவம் உள்ள இரு நிபுணர்களிடம் 15 நிமிடப் பண்பான நேர் உரையாடல் நடத்து: 'ஒரு சாதாரண செவ்வாய்க்கிழமை எப்படி இருக்கும்? இன்று எந்தத் திறன்கள் உண்மையாக வேலை தருகின்றன? யாரும் சொல்லாத கடினமான பகுதி எது?' இரண்டாவது, 5 மணி நேர 'சிறு நிஜ முன்னோட்டம்' செய்—சிறு திட்டம் உருவாக்கு, ஒரு பணிச் சூழலைப் பார்வையிடு அல்லது அறிமுகப் பயிற்சி செய்.",
+        "நிஜ உலகத் தரவுகள், வருமான எல்லைகள், வளர்ச்சிப் பாதைகள் மற்றும் துறை நிபுணர்களின் கருத்துக்களை நீ திரட்டி வரும்போது ஒரு அற்புதம் நிகழும்: உன் குழப்பம் நீங்குவதோடு, நீ அவசரக் கிளர்ச்சி செய்யவில்லை—பொறுப்புள்ள முதிர்ந்த நிபுணரைப் போலச் சிந்திக்கிறாய் என்பதை உன் பெற்றோரும் உடனே உணர்வார்கள்!"
+      ],
+      "practice_protocol_en": [
+        "Reach out politely and complete two 15-minute informational interviews with real people working in your top 2 candidate fields.",
+        "Complete one hands-on 5-hour 'Mini-Prototype' (a small project, job shadow, or free skill module) to taste the actual daily craft.",
+        "Research concrete entry requirements, realistic starting income, and 5-year career trajectories for your chosen direction."
+      ],
+      "practice_protocol_ta": [
+        "நீ தேர்ந்தெடுத்த 2 துறைகளில் பணியாற்றும் இரு நிபுணர்களிடம் பண்போடு தொடர்புகொண்டு தலா 15 நிமிடத் தகவல் உரையாடல் நடத்து.",
+        "அந்தத் துறையின் நிஜ தினசரி வேலையைச் சுவைத்துப் பார்க்க 5 மணி நேர 'சிறு நிஜ முன்னோட்டப் பயிற்சி' செய்.",
+        "உன் தேர்விற்கான தகுதிகள், நிஜ தொடக்க வருமானம் மற்றும் 5-ஆண்டு வளர்ச்சிப் பாதையைத் தரவுகளோடு குறிப்பெடு."
+      ],
+      "grace_reset_en": "If fear of reaching out to strangers or finding out a dream is harder than expected makes you hesitate, pause for 60 seconds: breathe steadily and whisper, 'Lord, truth in daylight is always kinder than fantasy in the dark; guide me to honest mentors.'",
+      "grace_reset_ta": "நிபுணர்களிடம் பேசத் தயக்கமோ அல்லது கனவு எதிர்பார்த்ததைவிடக் கடினமாக இருக்குமோ என்ற அச்சமோ எழும்போது 60 விநாடிகள் நிறுத்து: அமைதியாக மூச்சு எடுத்து, 'இறைவா, இருண்ட கற்பனையைவிடப் பகல் வெளிச்சத்தின் உண்மை எப்போதும் கருணையானது; நேர்மையான வழிகாட்டிகளிடம் என்னை நடத்து' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "What surprising reality about a career did I learn from real professionals that I never knew before?",
+        "During my 5-hour Mini-Prototype, did the actual work energize my mind or drain it?",
+        "How has gathering real-world facts changed my own inner certainty?"
+      ],
+      "reflection_prompts_ta": [
+        "துறை நிபுணர்களிடம் பேசியதில் இதுவரை நான் அறியாதிருந்த எந்த நிஜ உண்மை எனக்குப் புலப்பட்டது?",
+        "5 மணி நேர சிறு முன்னோட்டப் பயிற்சியில் அந்த நிஜ வேலை என் மனதிற்கு ஆற்றல் தந்ததா அல்லது சோர்வாக்கியதா?",
+        "நிஜ உலகத் தரவுகளைத் திரட்டியது என் அகத் தெளிவை எவ்வாறு உயர்த்தியது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Week 5",
+      "timeline_ta": "வாரம் 5",
+      "phase_en": "The Respectful Family Bridge Conversation",
+      "phase_ta": "பண்பான குடும்பப் பால உரையாடல்",
+      "title_en": "Presenting Your Calling to Parents With Gratitude, Data & Maturity",
+      "title_ta": "நன்றி, தரவு மற்றும் முதிர்ச்சியோடு பெற்றோரிடம் உன் பாதையைப் பகிர்தல்",
+      "opening_dialogue_en": "Come sit calmly in Week 5, dear courageous soul. This is the week you prepare and hold the honest, respectful family conversation you have dreaded for months—not as a shouting match at midnight, but as a dignified, warm meeting of hearts.",
+      "opening_dialogue_ta": "ஐந்தாம் வாரத்தில் அமைதியாக அமர், துணிவான ஆன்மாவே. பல மாதங்களாக நீ அஞ்சிக்கொண்டிருந்த அந்த நேர்மையான, பண்பான குடும்ப உரையாடலைத் திட்டமிட்டு நடத்தும் வாரம் இது—நள்ளிரவுக் கூச்சல் சண்டையாக அல்ல, இதயங்கள் சந்திக்கும் கண்ணியமான அன்புக் கூட்டமாக.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 642 (Gentle, Clear Speech Wins Hearts and Solutions)",
+        "source_ta": "திருக்குறள் 642 (சொல்வன்மை)",
+        "verse_ta": "ஆக்கமுங் கேடும் அதனால் வருதலால்\nகாத்தோம்பல் சொல்லின்கண் சோர்வு.",
+        "translit": "Aakkamung kedum adhanaal varudhalaal\nKaaththompal sollinkan sorvu.",
+        "meaning_en": "Because harmony and ruin alike spring from how we speak at pivotal moments, guard your words with extreme tenderness, clarity, and restraint.",
+        "meaning_ta": "முக்கியத் தருணங்களில் நாம் பேசும் விதத்திலிருந்தே நன்மையும் கெடுதியும் பிறப்பதால், சொற்களில் கடுமையோ சோர்வோ இன்றித் தெளிவோடும் கனிவோடும் பேசு."
+      },
+      "counseling_paragraphs_en": [
+        "Look at why most parent-student career talks explode in ten minutes: the student opens defensively ('You are ruining my life!'), which triggers the parent's protective panic ('You have no idea how hard the real world is!'). Now see how Thirukkural 642 transforms the entire room when you prepare a calm one-page 'Career Bridge Proposal' and open with sincere gratitude: 'Amma and Appa, I know how deeply you sacrificed so I could have a secure, dignified life, and I am grateful. I want to share the real research, mentor advice, and financial plan I put together so we can evaluate this together.'",
+        "Also explore creative 'Both-And Hybrid Bridges' whenever wise! Many modern careers blend stability with passion—computational biology, healthcare management, UX design plus engineering, financial journalism, environmental law, or a sturdy major paired with a minor or portfolio in your creative craft. Showing you have a clear Plan A, a responsible financial Plan B, and measurable 12-month milestones reassures anxious parents far more than angry tears ever could.",
+        "And if your parents still need time after the first talk—do NOT demand instant agreement in one evening! Leave your written plan gently on the table, say 'Please take a week to think and ask me any tough questions; I love you both,' and pray quietly to the Almighty to soften hearts and reveal the wisest way forward."
+      ],
+      "counseling_paragraphs_ta": [
+        "பெரும்பாலான பெற்றோர்-மாணவர் தொழில் பேச்சுவார்த்தைகள் ஏன் பத்து நிமிடங்களில் வெடிக்கின்றன? மாணவர் தற்காப்புக் கோபத்தோடு தொடங்குவதும், அது பெற்றோரின் பாதுகாப்பு அச்சத்தைத் தூண்டுவதுமே காரணம். திருக்குறள் 642-இன் சொல்வன்மையோடு ஒரு பக்க 'தொழில் பாலத் திட்டத்தை' உருவாக்கி அன்பான நன்றியோடு தொடங்கு: 'அம்மா, அப்பா, எனக்குப் பாதுகாப்பான கண்ணியமான வாழ்க்கை அமைய நீங்கள் செய்த தியாகங்களுக்கு என் நன்றி. நான் சேகரித்த நிஜத் தரவுகள், நிபுணர் ஆலோசனைகள், பொருளாதாரத் திட்டத்தை உங்களோடு பகிர்ந்து உங்கள் வழிகாட்டலைப் பெற விரும்புகிறேன்.'",
+        "அறிவார்ந்த 'இணைப்புப் பாலப் பாதைகளையும்' (Hybrid Bridges) ஆராய்! இன்றைய உலகில் நிலைத்தன்மையும் ஆர்வமும் இணைந்த பல உயர்ந்த துறைகள் உள்ளன—உயிர்-கணினித் துறை, வடிவமைப்பு-பொறியியல், மருத்துவ மேலாண்மை, சுற்றுச்சூழல் சட்டம், அல்லது உறுதியான முதன்மைப் பட்டத்தோடு விருப்பத் துறையின் இணைப் பயிற்சி. தெளிவான திட்டம் A, பொறுப்பான மாற்றுத் திட்டம் B மற்றும் 12-மாத அளவுகோல்களைக் காட்டும்போது பெற்றோரின் அச்சம் பெருமளவு தணியும்.",
+        "முதல் பேச்சிலேயே உடனடி சம்மதம் கிடைக்காவிட்டால் பதறாதே! திட்டத்தை மேசையில் அன்போடு வைத்து, 'ஒரு வாரம் பொறுமையாக யோசித்து உங்கள் எல்லாக் கேள்விகளையும் கேளுங்கள்; நான் உங்களை நேசிக்கிறேன்' என்று கூறி இறைவனிடம் அமைதியாக வேண்டு."
+      ],
+      "practice_protocol_en": [
+        "Write a crisp 1-page 'Career Bridge Proposal' covering: your Swadharma fit, 2 real mentor takeaways, concrete financial stability plan, and 12-month milestones.",
+        "Invite your parents to a calm, unhurried 30-minute conversation over tea (not late at night or during stress) and open with sincere gratitude.",
+        "Listen without interrupting to every single worry they voice, writing their questions down respectfully to answer with facts."
+      ],
+      "practice_protocol_ta": [
+        "உன் சுதர்மப் பொருத்தம், 2 நிபுணர் கருத்துக்கள், பொருளாதார நிலைத்தன்மைத் திட்டம் மற்றும் 12-மாத மைல்கற்களைக் கொண்ட ஒரு பக்க 'தொழில் பாலத் திட்டம்' எழுது.",
+        "அழுத்தமான நேரத்தில் அல்லாமல் அமைதியான தேநீர் நேரத்தில் 30 நிமிட உரையாடலுக்குப் பெற்றோரை அழைத்து நெஞ்சார்ந்த நன்றியோடு தொடங்கு.",
+        "குறுக்கிடாமல் அவர்களின் ஒவ்வொரு கவலையையும் மதிப்போடு கேட்டுக் குறித்துக்கொண்டு, தரவுகளோடு பதிலளி."
+      ],
+      "grace_reset_en": "If voices begin rising during the family talk, pause for 60 seconds: lower your own tone, soften your eyes, and say gently, 'I love you too much to argue angrily; let's take a ten-minute tea break and come back calmly because we are on the same team.'",
+      "grace_reset_ta": "குடும்ப உரையாடலில் குரல்கள் உயரத் தொடங்கினால் 60 விநாடிகள் நிறுத்து: உன் குரலைத் தாழ்த்தி கண்களை மென்மையாக்கி, 'கோபமாகச் சண்டையிட முடியாத அளவுக்கு உங்களை நேசிக்கிறேன்; நாம் ஒரே அணிதான்—பத்து நிமிடம் தேநீர் இடைவேளை எடுத்துவிட்டு அமைதியாகத் தொடர்வோம்' என்று அன்போடு சொல்.",
+      "reflection_prompts_en": [
+        "How did opening with genuine gratitude and a written research plan change the atmosphere with my parents?",
+        "What thoughtful question did my parents raise that actually strengthened my plan?",
+        "How did keeping my own voice calm and respectful increase my inner maturity?"
+      ],
+      "reflection_prompts_ta": [
+        "நன்றியோடும் எழுத்துபூர்வ ஆய்வுத் திட்டத்தோடும் தொடங்கியது பெற்றோருடனான சூழலை எவ்வாறு மாற்றியது?",
+        "என் திட்டத்தை உண்மையிலேயே வலுப்படுத்திய எந்த அறிவார்ந்த கேள்வியைப் பெற்றோர் எழுப்பினர்?",
+        "என் குரலை அமைதியாகவும் மரியாதையாகவும் வைத்தது என் அக முதிர்ச்சியை எவ்வாறு உயர்த்தியது?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Weeks 6–7",
+      "timeline_ta": "வாரம் 6–7",
+      "phase_en": "Proving Commitment Through Real Craft",
+      "phase_ta": "நேர்மையான உழைப்பால் உறுதியை நிரூபித்தல்",
+      "title_en": "Letting Disciplined Daily Proof Quiet Every Doubt",
+      "title_ta": "ஒழுக்கமான தினசரி உழைப்பால் எல்லா ஐயங்களையும் கரைத்தல்",
+      "opening_dialogue_en": "Here is the most persuasive argument in the entire universe during Weeks 6 and 7, dear traveler: visible, disciplined excellence! Words alone rarely convince worried elders—watching you wake early, work steadily, and produce tangible real skill melts skepticism like morning sun melting frost.",
+      "opening_dialogue_ta": "ஆறாம் ஏழாம் வாரங்களில் பிரபஞ்சத்தின் மிக வலிமையான வாதம் இதுதான், அன்புள்ள பயணியே: கண்ணால் காணக்கூடிய ஒழுக்கமான திறமை! வெறும் சொற்கள் கவலைப்படும் பெரியவர்களை எளிதில் நம்ப வைக்காது—நீ அதிகாலையில் எழுந்து சீராக உழைத்து உண்மையான படைப்புகளையும் திறனையும் உருவாக்குவதைப் பார்க்கும்போது எல்லா ஐயங்களும் காலை வெயிலில் பனி போலக் கரையும்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 666 (Unwavering Will Turns Resolution Into Reality)",
+        "source_ta": "திருக்குறள் 666 (வினைத்திட்பம்)",
+        "verse_ta": "எண்ணிய எண்ணியாங்கு எய்துப எண்ணியார்\nதிண்ணியர் ஆகப் பெறின்.",
+        "translit": "Enniya enniyaangu eidhubar enniyaar\nThinniyar aagap perin.",
+        "meaning_en": "Those who pair a well-examined goal with steady, unshakable daily follow-through surely achieve what they set out to build.",
+        "meaning_ta": "நன்கு ஆராய்ந்த இலக்கைத் தளராத உறுதியான தினசரி உழைப்போடு தொடர்பவர்கள், எண்ணியபடியே அதை நிச்சயம் எய்துவார்கள்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice the quiet truth behind parental hesitation: many parents have watched young people declare passionate dreams on Monday and abandon them for video games by Thursday! Showing steady daily discipline (Thirukkural 666's 'thinniyar'—firm steadiness) proves beyond words that your chosen path is a real vocation, not a passing mood.",
+        "During Weeks 6 and 7, build one visible 'Proof-of-Work Artifact'—a portfolio project, research essay, certified skill module, competition entry, or small paid/volunteer internship step—and also keep your current academic grades clean and honorable! Neglecting present duties while dreaming of a future calling erodes trust; excelling right where you stand earns you the freedom to steer your own ship.",
+        "Even if circumstances require you to complete an existing degree first before pivoting toward your calling, refuse bitterness! Countless great authors, entrepreneurs, designers, and public servants completed a practical foundation degree with dignity while quietly building their calling in the evenings until it could support them cleanly. Nothing learned honestly is ever wasted by the Almighty."
+      ],
+      "counseling_paragraphs_ta": [
+        "பெற்றோரின் தயக்கத்திற்குப் பின் உள்ள அமைதியான உண்மையைக் கவனி: திங்கட்கிழமை உணர்ச்சிவசப்பட்டுப் பெரிய கனவு சொல்லி, வியாழக்கிழமைக்குள் அதைக் கைவிட்டுப் பொழுதுபோக்கில் மூழ்கும் பலரை அவர்கள் பார்த்திருக்கிறார்கள்! திருக்குறள் 666 போற்றும் 'திண்ணியர்'—அசையா தினசரி ஒழுக்கம்—உன் பாதை கணநேர ஆசை அல்ல, உண்மையான வாழ்வியல் அழைப்பு என்பதைச் சொற்களின்றி நிரூபிக்கும்.",
+        "ஆறாம் ஏழாம் வாரங்களில் கண்ணால் காணக்கூடிய ஒரு 'திறன் சான்று படைப்பை' உருவாக்கு—ஒரு மாதிரித் திட்டம், ஆய்வுக் கட்டுரை, சான்றிதழ் பயிற்சி அல்லது கள அனுபவம்—அதேநேரம் உன் தற்போதைய கல்வி மதிப்பெண்களையும் கண்ணியமாகக் காத்துக்கொள்! இருக்கும் கடமையைப் புறக்கணிப்பது நம்பிக்கையைச் சிதைக்கும்; இருக்கும் இடத்தில் சிறப்பது உன் கப்பலை நீயே செலுத்தும் சுதந்திரத்தைத் தரும்.",
+        "சூழ்நிலையால் தற்போதைய பட்டத்தை முதலில் முடித்துவிட்டுப் பிறகு விரும்பிய துறைக்கு மாற வேண்டியிருந்தாலும் கசப்பு கொள்ளாதே! எத்தனையோ மாமேதைகளும் தொழில்முனைவோரும் நடைமுறைப் பட்டத்தைக் கண்ணியமாக முடித்தபடியே மாலை நேரங்களில் தங்கள் அழைப்பைக் கட்டி உயர்ந்தனர். நேர்மையாகக் கற்ற எதுவும் இறைவன் திட்டத்தில் ஒருபோதும் வீணாவதில்லை."
+      ],
+      "practice_protocol_en": [
+        "Dedicate 5 focused hours weekly to building one tangible 'Proof-of-Work' artifact in your chosen direction.",
+        "Keep all current school/college coursework completely up to date so responsibility speaks louder than speeches.",
+        "Find one real mentor in your desired field to review your work and guide your next 6-month roadmap."
+      ],
+      "practice_protocol_ta": [
+        "நீ தேர்ந்தெடுத்த திசையில் கண்ணால் காணக்கூடிய ஒரு 'திறன் சான்று படைப்பை' உருவாக்க வாரம் 5 ஒருமுக மணிநேரங்கள் ஒதுக்கு.",
+        "பேச்சைவிடப் பொறுப்புணர்வு உரக்கப் பேச, தற்போதைய பள்ளி/கல்லூரிப் பாடங்கள் அனைத்தையும் ஒழுங்காக நிறைவு செய்.",
+        "உன் படைப்பை ஆய்வு செய்து அடுத்த 6-மாத வழியைக் காட்ட உன் விரும்பிய துறையில் ஒரு நிஜ வழிகாட்டியை இணை."
+      ],
+      "grace_reset_en": "When uncertainty whispers 'What if I choose wrong?', pause for 60 seconds: rest your eyes on the work in your hands, breathe calmly, and whisper, 'Lord, steer me as I move faithfully; no honest craft built in Dharma is ever wasted.'",
+      "grace_reset_ta": "'தவறான பாதையைத் தேர்ந்தெடுத்துவிட்டால் என்ன செய்வது?' என்ற ஐயம் கிசுகிசுக்கும்போது 60 விநாடிகள் நிறுத்து: கைகளில் உள்ள உழைப்பைப் பார்த்து அமைதியாக மூச்சு எடுத்து, 'இறைவா, நான் நேர்மையாக நகர நகர என்னை வழிநடத்து; அறத்தில் கட்டும் எந்த உழைப்பும் ஒருபோதும் வீணாகாது' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "What tangible Proof-of-Work did I create over Weeks 6–7 that made both me and my family proud?",
+        "How did honoring my current duties strengthen my credibility with my parents?",
+        "What did I learn about myself by actually practicing my chosen field rather than only thinking about it?"
+      ],
+      "reflection_prompts_ta": [
+        "ஆறாம் ஏழாம் வாரங்களில் நானும் என் குடும்பமும் பெருமைப்படத்தக்க எந்தத் 'திறன் சான்று படைப்பை' உருவாக்கினேன்?",
+        "தற்போதைய கடமைகளை நேர்மையாக நிறைவேற்றியது பெற்றோரிடம் என் நம்பகத்தன்மையை எவ்வாறு உயர்த்தியது?",
+        "சிந்திப்பதை மட்டும் விட்டு நிஜமாக அத்துறையில் உழைத்தபோது என்னைப் பற்றி நான் கற்றது என்ன?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Week 8",
+      "timeline_ta": "வாரம் 8",
+      "phase_en": "Walking Boldly in Dharmic Livelihood",
+      "phase_ta": "அற வாழ்வாதாரத்தில் துணிந்து நடத்தல்",
+      "title_en": "Trusted by Family, Anchored in Calling: Earning the Dharmic Calling Compass",
+      "title_ta": "குடும்ப நம்பிக்கையும் சுதர்மத் தெளிவும்: அறப்பணி திசைகாட்டிப் பதக்கம் பெறுதல்",
+      "opening_dialogue_en": "Look at the quiet authority in your eyes today, dear traveler! Eight weeks ago, career confusion felt like a locked cage between guilt and fear. Today, you hold a tested Swadharma map, real mentor insights, respectful family harmony, and tangible proof of your own disciplined work.",
+      "opening_dialogue_ta": "இன்று உன் கண்களில் ஒளிரும் அமைதியான தெளிவைப் பார், அன்புள்ள பயணியே! எட்டு வாரங்களுக்கு முன்பு தொழில் குழப்பம் குற்றவுணர்வுக்கும் அச்சத்திற்கும் இடையே பூட்டப்பட்ட கூண்டாகத் தோன்றியது. இன்று சோதிக்கப்பட்ட சுதர்ம வரைபடம், நிஜ நிபுணர் வழிகாட்டல், பண்பான குடும்ப நல்லிணக்கம் மற்றும் உன் உழைப்பின் உறுதியான சான்று அனைத்தும் உன்னிடம் உள்ளன.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 18.46 (Worshipping the Almighty Through One's Own Work)",
+        "source_ta": "பகவத் கீதை 18.46 (தன் கடமையால் இறைவனை வழிபடுதல்)",
+        "verse_ta": "யத: ப்ரவ்ருத்திர்பூதானாம் யேன ஸர்வமிதம் ததம்\nஸ்வகர்மணா தமப்யர்ச்ய ஸித்திம் விந்ததி மானவ:.",
+        "translit": "Yatah pravrittirbhootaanaam yena sarvamidam tatam\nSvakarmanaa tamabhyarchya siddhim vindati maanavah.",
+        "meaning_en": "By offering one's own honest, suited work as a flower of worship to the Almighty from whom all beings spring, a human being attains highest fulfillment.",
+        "meaning_ta": "எல்லா உயிர்களும் எவரிடமிருந்து தோன்றினவோ அந்த இறைவனுக்கு, தனது இயல்பிற்கேற்ற நேர்மையான பணியை வழிபாட்டு மலராக அர்ப்பணிப்பதால் மனிதர் உயர்ந்த நிறைவை அடைகிறார்."
+      },
+      "counseling_paragraphs_en": [
+        "Hold Bhagavad Gita 18.46 as the golden hallmark of your working life: EVERY honest, useful craft—whether healing patients, designing bridges, teaching children, composing art, coding tools, farming cleanly, or leading ethical enterprise—becomes sacred worship when offered with skill, integrity, and compassion. Prestige does not sanctify a career; pure intention and real usefulness do!",
+        "Remember too that a healthy career unfolds across seasons. You will continue adjusting your sails at twenty-two, thirty, and forty as the world shifts and your skills deepen. Carrying the compass you forged these two months—listening to loved ones with empathy, testing realities before leaping, proving commitment through steady craft, and trusting Divine guidance—ensures you will never feel helplessly trapped again.",
+        "Before claiming the Dharmic Calling Compass, sit with your parents or guardians, thank them warmly for walking through this decision with you, share your tangible Proof-of-Work artifact, and receive their blessing. Step onto your path with a grateful heart, clear eyes, and steady hands."
+      ],
+      "counseling_paragraphs_ta": [
+        "பகவத் கீதை 18.46-ஐ உன் தொழில் வாழ்வின் பொன் முத்திரையாகக் கொள்: மருத்துவம், பொறியியல், கற்பித்தல், கலை, கணினி, வேளாண்மை அல்லது அற வணிகம் என எந்த நேர்மையான பயனுள்ள பணியும், திறமையோடும் நேர்மையோடும் கருணையோடும் செய்யப்படும்போது இறை வழிபாடாகவே மாறுகிறது. வெளிப் புகழ் அல்ல—தூய நோக்கமும் உலகப் பயனுமே ஒரு தொழிலைப் புனிதமாக்குகின்றன!",
+        "வாழ்க்கைப் பயணம் பருவங்களுக்கு ஏற்ப விரியும் என்பதை நினைவில் கொள். இருபத்திரண்டு, முப்பது, நாற்பது வயதுகளிலும் உலகம் மாற மாற உன் பாய்மரத்தை அறிவோடு சரிசெய்துகொண்டே செல்வாய். இந்த இரு மாதங்களில் நீ செதுக்கிய திசைகாட்டி—அன்புக்குரியோரின் அச்சத்தைப் புரிதல், நிஜத்தை ஆராய்தல், உழைப்பால் நிரூபித்தல், இறையருளை நம்புதல்—என்றும் உன்னைக் காக்கும்.",
+        "அறப்பணி திசைகாட்டிப் பதக்கத்தைப் பெறுவதற்கு முன், பெற்றோருடன் அமர்ந்து உன் திறன் சான்று படைப்பைக் காட்டி, இந்த முடிவில் உன்னோடு பயணித்ததற்கு நன்றி கூறி அவர்களின் ஆசியைப் பெறு. நன்றியுள்ள இதயம், தெளிவான கண்கள், உறுதியான கைகளோடு உன் பாதையில் நட."
+      ],
+      "practice_protocol_en": [
+        "Finalize your 12-Month Action Roadmap with concrete quarterly skill, academic, and mentorship milestones.",
+        "Present your Proof-of-Work artifact to your parents/guardians with gratitude and ask for their heartfelt blessing on your path.",
+        "Offer your upcoming studies and career work to the Almighty as sacred service before claiming the Dharmic Calling Compass."
+      ],
+      "practice_protocol_ta": [
+        "காலாண்டுத் திறன், கல்வி மற்றும் வழிகாட்டல் மைல்கற்களோடு உன் 12-மாத செயல் வரைபடத்தை இறுதி செய்.",
+        "உன் திறன் சான்று படைப்பைப் பெற்றோரிடம் நன்றியோடு காட்டி உன் பாதைக்கு அவர்களின் மனமார்ந்த ஆசியைப் பெறு.",
+        "அறப்பணி திசைகாட்டிப் பதக்கத்தைப் பெறுவதற்கு முன் உன் வருங்காலக் கல்வியையும் தொழிலையும் இறைத் தொண்டாக அர்ப்பணி."
+      ],
+      "grace_reset_en": "Whenever future career crossroads stir up doubt or comparison, pause for 60 seconds, breathe deeply, and whisper, 'Lord, I offer my honest craft as worship to You; guide my footsteps cleanly where I can serve best.'",
+      "grace_reset_ta": "எதிர்காலத் தொழில் திருப்பங்களில் ஐயமோ ஒப்பீடோ எழும்போது 60 விநாடிகள் நிறுத்தி ஆழமாக மூச்சு எடுத்து, 'இறைவா, என் நேர்மையான திறனை உனக்கு வழிபாடாக அர்ப்பணிக்கிறேன்; நான் மிகச் சிறப்பாகத் தொண்டு செய்யக்கூடிய இடத்திற்கு என் காலடிகளை நடத்து' என்று வேண்டு.",
+      "reflection_prompts_en": [
+        "How did my relationship with my parents evolve across these eight weeks of respectful dialogue?",
+        "What single truth brought me the greatest relief from career paralysis?",
+        "How do I hope my future work will serve the world as an offering of Dharma?"
+      ],
+      "reflection_prompts_ta": [
+        "இந்த எட்டு வாரப் பண்பான உரையாடலில் பெற்றோருடனான என் உறவு எவ்வாறு முதிர்ந்தது?",
+        "தொழில் குழப்பத்திலிருந்து எனக்கு மிகப் பெரிய நிம்மதியைத் தந்த ஒரே உண்மை எது?",
+        "என் வருங்காலப் பணி உலகிற்கு அறத் தொண்டாக எவ்வாறு பயனளிக்க வேண்டும் என விரும்புகிறேன்?"
+      ]
+    }
+  ],
+  "recovery_image": "scene_ancient_banyan_wisdom.jpg",
+  "gender": "male",
+  "speaker": "apollo",
+  "voice_label_en": "Deep Male · Apollo",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "scene_empty_desk_overwhelm.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "recovery_parent_child_bridge.jpg",
+    "scene_ancient_banyan_wisdom.jpg",
+    "scene_sunrise_ocean_horizon.jpg"
+  ]
+}

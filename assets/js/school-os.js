@@ -88,10 +88,10 @@
     const base = window.VWA_ROOT || "..";
     let data = null;
     try {
-      const cRes = await fetch(`${base}/data/character_courses.json?v=9.0`);
+      const cRes = await fetch(`${base}/data/character_courses.json?v=10.0`);
       data = await cRes.json();
     } catch {
-      root.innerHTML = `<div class="vwa-card">Unable to load recovery journeys.</div>`;
+      root.innerHTML = `<div class="vwa-card">Unable to load counseling programs.</div>`;
       return;
     }
 
@@ -149,12 +149,13 @@
     const COUNSEL_KEY = "vwa_counseling_v1";
 
     const GROUP_DEFS = [
-      { id: "all", en: "All 40 Recovery Paths", ta: "அனைத்து 40 பாதைகள்" },
-      { id: "addiction", en: "Addictions & Digital Detox", ta: "அடிமைத்தன மீட்பு", match: (c) => /addiction|digital|focus|substance|alcohol|vaping|gambling|pornography|junk-food|fomo|lying/i.test(`${c.id} ${c.category}`) },
-      { id: "family", en: "Marriage & Family Peace", ta: "குடும்ப & இல்லற அமைதி", match: (c) => /family|marital|inlaws|parent|sibling|elderly|respect|grief|bridge/i.test(`${c.id} ${c.category}`) },
-      { id: "youth", en: "Students & Character", ta: "மாணவர் & நற்பண்பு", match: (c) => /student|exam|study|peer|teen|physical|sleep|character|gratitude|guru|karma|virtue|cosmos|diaspora/i.test(`${c.id} ${c.category}`) },
-      { id: "founders", en: "Founders, Money & Stress", ta: "தொழில் & மன அமைதி", match: (c) => /entrepreneur|workaholism|debt|leadership|money|midlife/i.test(`${c.id} ${c.category}`) },
-      { id: "peace", en: "Inner Peace & Devotion", ta: "உள்ளமைதி & பக்தி", match: (c) => /anger|compassionate|loneliness|mantra|cosmos|midlife|emotional/i.test(`${c.id} ${c.category}`) },
+      { id: "all", en: `All ${data.courses.length} Counseling`, ta: `அனைத்து ${data.courses.length} ஆலோசனைகள்` },
+      { id: "addiction", en: "Addictions & Habits", ta: "அடிமைத்தன மீட்பு", match: (c) => /addiction|digital|focus|substance|alcohol|vaping|gambling|pornography|junk-food|fomo|lying|binge|caffeine|cannabis|shopping|crypto|news|eating|bedtime/i.test(`${c.id} ${c.category}`) },
+      { id: "emotional", en: "Emotional Healing", ta: "மனநல & உணர்வு மீட்பு", match: (c) => /emotional|anger|loneliness|overthinking|imposter|people-pleasing|grudge|jealous|guilt|panic|numb|trauma|abandon|indecision|betrayal|heartbreak|anxiety|body-image|criticism|complaining|physique|friendships/i.test(`${c.id} ${c.category}`) },
+      { id: "family", en: "Marriage & Family", ta: "குடும்ப & இல்லறம்", match: (c) => /family|marital|inlaws|parent|sibling|elderly|respect|grief|bridge|premarital|infidelity|divorce|blended|empty-nest|estrangement|spouse|caregiver|immigrant|intercultural|rituals/i.test(`${c.id} ${c.category}`) },
+      { id: "youth", en: "Students & Focus", ta: "மாணவர் & கவனம்", match: (c) => /student|exam|study|peer|teen|physical|sleep|character|gratitude|guru|karma|virtue|cosmos|diaspora|procrastination|perfectionism|bullying|scattered|ai-dependency|homesick|career-confusion|competition|daydream/i.test(`${c.id} ${c.category}`) },
+      { id: "founders", en: "Founders & Career", ta: "தொழில் & தலைமை", match: (c) => /entrepreneur|workaholism|debt|leadership|money|midlife|workplace|layoff|career-boredom|micromanage|hustle|business-partner|retirement|wealth-guilt|remote-work|ethical-ai|sudden-success|starting-over/i.test(`${c.id} ${c.category}`) },
+      { id: "peace", en: "Inner Peace & Dharma", ta: "உள்ளமைதி & தர்மம்", match: (c) => /mantra|cosmos|midlife|aging|clutter|lateness|gossip|swadharma|compassionate|inner peace/i.test(`${c.id} ${c.category}`) },
     ];
 
     let activeGroup = "all";
@@ -205,8 +206,8 @@
             ${GROUP_DEFS.map((g) => `<button type="button" class="vwa-pill ${g.id === activeGroup ? "active" : ""}" data-cgroup="${esc(g.id)}">${bi(esc(g.en), esc(g.ta))}</button>`).join("")}
           </div>
           <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-            <span style="font-size:.8rem;font-weight:700;color:var(--emerald);">${earnedCount}/${data.courses.length} ${bi("Crests Earned", "பதக்கங்கள்")}</span>
-            <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search gaming, alcohol, anger, marriage, debt...">
+            <span style="font-size:.8rem;font-weight:700;color:var(--emerald);">${earnedCount}/${data.courses.length} ${bi("Completed", "நிறைவு")}</span>
+            <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search 108 topics: gaming, overthinking, burnout, marriage, layoff...">
           </div>
         </div>
 
@@ -223,7 +224,7 @@
                   <div class="vwa-rg-scrim"></div>
                   <span class="vwa-rg-dur">▶ ${bi("Narrated Film", "ஒலி-காட்சி")} · ${esc(c.duration)}</span>
                   <div class="vwa-rg-medallion-badge">
-                    <img src="${base}/assets/badges/${esc(c.id)}.png?v=8.0" alt="${esc(c.badge_en)}" loading="lazy">
+                    <img src="${base}/assets/badges/${esc(c.id)}.png?v=10.0" alt="${esc(c.badge_en)}" loading="lazy">
                     <div class="vwa-rg-crest-lbl">${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
                   </div>
                 </div>

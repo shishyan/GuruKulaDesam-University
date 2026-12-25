@@ -540,7 +540,7 @@
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
           </div>
-          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/courses/">← ${t("All 40 Recovery Paths", "அனைத்து 40 மீட்புப் பாதைகள்")}</a>
+          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/counseling/">← ${t("All 108 Counseling Programs", "அனைத்து 108 ஆலோசனைகள்")}</a>
         </div>
       </section>
 
@@ -799,7 +799,7 @@
     const cid = root.dataset.courseId;
     const base = window.VWA_ROOT || "../..";
     try {
-      const resp = await fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=9.0`);
+      const resp = await fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=10.0`);
       activeBook = await resp.json();
     } catch {
       root.innerHTML = `<div class="vwa-card">Unable to load counseling sanctuary.</div>`;

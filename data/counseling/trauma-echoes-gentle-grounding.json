@@ -1,0 +1,342 @@
+{
+  "id": "trauma-echoes-gentle-grounding",
+  "num": 76,
+  "duration_months": 3,
+  "duration_label_en": "3-Month Counseling Mini-Book · 6 Sessions",
+  "duration_label_ta": "3-மாத ஆலோசனைச் சிறுநூல் · 6 அமர்வுகள்",
+  "book_title_en": "After the Thunder Passes: Gentle Grounding & Sacred Refuge From Trauma Echoes",
+  "book_title_ta": "இடி ஓய்ந்த பின்: கடந்தகால அதிர்வுகளிலிருந்து மென்மையான நிலைத்தலும் புனித அடைக்கலமும்",
+  "subtitle_en": "A compassionate, non-diagnostic three-month Vedic grounding companion—paired clearly with Level 4 licensed trauma therapy—to soothe hypervigilance and restore bodily safety.",
+  "subtitle_ta": "கடந்தகாலக் காயங்களின் அதிர்வுகளையும் தொடர் பதற்றத்தையும் மென்மையாக ஆற்ற, நிலை 4 மருத்துவ/மனநல ஆலோசனைப் பாலத்தோடு இணைந்து வழங்கப்படும் மும்மாத வேத அமைதிச் சிறுநூல்.",
+  "badge_en": "Sanctuary Grounding Crest",
+  "badge_ta": "அமைதி அடைக்கலப் பதக்கம்",
+  "color": "#0F766E",
+  "tint": "#F0FDFA",
+  "hero_image": "gurukulam_sacred_refuge.jpg",
+  "highway_preface_en": "Take a slow, unhurried breath, dear friend, and notice first that nothing in this room is demanding that you rush. If you have lived through frightening events, harsh instability, loss, or painful violations in the past, your nervous system learned a fierce, loyal habit: stay on guard so you are never blindsided again. Years after the storm moved on, a slammed door, a sharp tone of voice, or a quiet evening can still send your pulse racing as though danger returned this very second.\n\nPlease hear this with complete clarity before we take a single step: trauma echoes and hypervigilance are NOT signs of spiritual weakness, lack of faith, or moral failure. They are protective alarms stamped into a body that worked very hard to help you survive. And because deep trauma lives in both memory and physiology, this Vedic counseling mini-book is strictly a gentle, non-diagnostic spiritual grounding companion—never a replacement for licensed trauma-informed clinical care (Level 4 counseling, EMDR, somatic therapy, or medical support). In Gurukulam wisdom, seeking a skilled doctor or therapist when the body's alarm stays stuck is highest discernment.\n\nOver the next three months, we will never push you to relive painful memories alone or force closed-eye meditation if stillness feels unsafe. Instead, we will walk at the pace of safety: eyes-open sensory grounding, soft lengthening of the exhale, distinguishing past echoes from present reality, building a compassionate Level 4 support bridge, and gently reclaiming peaceful rest under the Almighty's tender shelter.",
+  "highway_preface_ta": "மெதுவாக, அவசரமின்றி ஒரு மூச்சு விடுங்கள், அன்புள்ள நண்பரே; இந்த அறையில் எதுவும் உங்களை அவசரப்படுத்தவில்லை என்பதை முதலில் உணருங்கள். கடந்த காலத்தில் அச்சுறுத்தும் நிகழ்வுகள், கடுமையான நிலையற்ற சூழல், இழப்பு அல்லது காயப்படுத்தும் அனுபவங்களைக் கடந்திருந்தால், உங்கள் நரம்பு மண்டலம் ஒரு விசுவாசமான பாதுகாப்புப் பழக்கத்தைக் கற்றிருக்கும்: மீண்டும் எதிர்பாராமல் காயப்படாமல் இருக்க எப்போதும் விழிப்புடன் இருப்பது. புயல் ஓய்ந்து பல ஆண்டுகள் கழித்தும், ஒரு கதவு சத்தமோ, கடுமையான குரலோ, அமைதியான மாலையோ ஆபத்து மீண்டும் வந்துவிட்டது போல இதயத்தை வேகமாகத் துடிக்கச் செய்யலாம்.\n\nஒரே ஒரு அடி எடுத்து வைப்பதற்கு முன்பு இதைத் தெளிவாகக் கேளுங்கள்: கடந்தகால அதிர்வுகளும் தொடர் விழிப்புப் பதற்றமும் ஆன்மீகப் பலவீனமோ, நம்பிக்கைக் குறைவோ, ஒழுக்கக் குறைவோ அல்ல. உங்களை உயிர்வாழக் காப்பாற்ற உடல் கடுமையாக உழைத்ததன் பாதுகாப்பு எச்சரிக்கை ஒலிகள் அவை. ஆழமான அதிர்வுகள் நினைவிலும் உடலிலும் பதிந்திருப்பதால், இந்த வேத ஆலோசனைச் சிறுநூல் நோய் நிர்ணயமற்ற ஒரு மென்மையான ஆன்மீக நிலைப்படுத்தும் துணை மட்டுமே—தகுதிவாய்ந்த நிலை 4 மனநல மற்றும் அதிர்ச்சி சிகிச்சை ஆலோசகருக்கு (மருத்துவம் / உளவியல் சிகிச்சை) மாற்றாகாது. உடலின் எச்சரிக்கை மணி நிற்காதபோது தகுந்த மருத்துவரை நாடுவது குருகுலப் பார்வையில் மிக உயர்ந்த பகுத்தறிவாகும்.\n\nஅடுத்த மூன்று மாதங்களில், கசப்பான நினைவுகளைத் தனியாக மீள நினைக்கவோ, கண்களை மூடி அமர அசௌகரியமாக இருந்தால் வலுக்கட்டாயமாகத் தியானிக்கவோ நாங்கள் ஒருபோதும் வலியுறுத்த மாட்டோம். பாதுகாப்பின் வேகத்தில் நடப்போம்: கண் திறந்த ஐம்புலன் நிலைப்படுத்தல், மென்மையான நீண்ட வெளிமூச்சு, கடந்தகால அதிர்வையும் நிகழ்காலப் பாதுகாப்பையும் பிரித்துணர்தல், நிலை 4 மருத்துவ/ஆலோசனைப் பாலம் அமைத்தல் மற்றும் இறைவனின் மென்மையான அடைக்கலத்தில் அமைதியான ஓய்வை மீட்டெடுத்தல்.",
+  "karmic_test_summary_en": "Trauma echoes are not a punishment; they are an over-alert guard dog inside the nervous system that has not yet heard the storm is over. Meeting this alarm with patient grounding, Divine shelter, and skilled Level 4 support gently teaches body and heart to trust safety again.",
+  "karmic_test_summary_ta": "கடந்தகால அதிர்வுகள் தண்டனை அல்ல; புயல் ஓய்ந்துவிட்டது என்பதை இன்னும் அறியாமல் விழித்திருக்கும் நரம்பு மண்டலத்தின் காவல் எச்சரிக்கை அவை. பொறுமையான நிலைப்படுத்தல், இறை அடைக்கலம் மற்றும் தகுந்த நிலை 4 மனிதத் துணையோடு இதை அணுகும்போது உடலும் உள்ளமும் மீண்டும் பாதுகாப்பை நம்பக் கற்கின்றன.",
+  "no_shortcut_vow_en": "I vow to honor my pace of safety without shaming my body's alarms, never forcing myself through overwhelming memories alone, and welcoming both Divine grace and qualified human care whenever the waves grow steep.",
+  "no_shortcut_vow_ta": "என் உடலின் பாதுகாப்பு எச்சரிக்கைகளை வெட்கப்படாமல் மதித்து, தாங்க முடியாத நினைவுகளைத் தனியே கிளறாமல், அலைகள் உயரும்போதெல்லாம் இறையருளையும் தகுதிவாய்ந்த மனித உதவியையும் வரவேற்றுப் பாதுகாப்பின் வேகத்தில் நடப்பேன் என்று உறுதியளிக்கிறேன்.",
+  "sessions": [
+    {
+      "session_num": 1,
+      "timeline_en": "Weeks 1–2",
+      "timeline_ta": "வாரங்கள் 1–2",
+      "phase_en": "Recognizing the Body's Alarm With Kindness",
+      "phase_ta": "உடலின் எச்சரிக்கையைப் பரிவுடன் அறிதல்",
+      "title_en": "Understanding Why the Watchtower Still Stays Lit After the Storm",
+      "title_ta": "புயல் ஓய்ந்த பிறகும் காவல் கோபுரம் ஏன் விழித்திருக்கிறது என்பதை உணர்தல்",
+      "opening_dialogue_en": "Welcome to a gentle, quiet space, dear friend. Today you do not have to explain your whole past or open any painful door. We simply sit in the present room and learn why your body's alarm rings so loudly—and why you are not broken for hearing it.",
+      "opening_dialogue_ta": "மென்மையான, அமைதியான இந்த இடத்திற்கு வாருங்கள், அன்புள்ள நண்பரே. இன்று உங்கள் கடந்தகாலம் முழுவதையும் விவரிக்கவோ காயமான கதவுகளைத் திறக்கவோ தேவையில்லை. இந்த நிகழ்கால அறையில் அமைதியாக அமர்ந்து, உங்கள் உடலின் எச்சரிக்கை மணி ஏன் இவ்வளவு சத்தமாக ஒலிக்கிறது என்பதையும், அதனால் நீங்கள் உடைந்தவர் அல்ல என்பதையும் புரிந்துகொள்வோம்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 7 (Praise of God — Soothing Deep Anxiety)",
+        "source_ta": "திருக்குறள் 7 (கடவுள் வாழ்த்து — மனக்கவலை நீக்கம்)",
+        "verse_ta": "தனக்குவமை இல்லாதான் தாள்சேர்ந்தார்க் கல்லால்\nமனக்கவலை மாற்றல் அரிது.",
+        "translit": "Thanakkuvamai illaadhaan thaalserndhaark kallaal\nManakkavalai maatral aridhu.",
+        "meaning_en": "Deep anxiety that grips the mind loosens truly when the heart rests in the incomparable shelter of the Almighty, who stands above every earthly storm.",
+        "meaning_ta": "மனதை இறுக்கும் ஆழமான கவலையும் பதற்றமும், எல்லா உலகப் புயல்களுக்கும் மேலான ஒப்பற்ற இறைவனின் அடைக்கலத்தில் நெஞ்சு இளைப்பாறும்போது மென்மையாக விலகும்."
+      },
+      "counseling_paragraphs_en": [
+        "Imagine a devoted village watchman who stayed awake through a terrifying flood years ago. Even after the river retreated and sunshine returned, every rustle of wind in the palm leaves still makes him grab his lantern and run to the embankment. That watchman is your nervous system's hypervigilance. When your shoulders knot at a loud voice, when you sit facing every doorway in a restaurant, or when calm silence itself feels suspicious, your body is trying—clumsily yet loyally—to protect you.",
+        "Because hypervigilance operates faster than rational thought, scolding yourself with 'Why can't I just relax?' only makes the watchman panic harder. In Vedic psychology, we meet Rajasic agitation not with harsh force, but with steady Sattvic warmth and grounded physical reality. Remember also: if you ever experience severe flashbacks, thoughts of self-harm, or feel unsafe in your current home, please treat that as an immediate Level 4 priority—reach out right away to a licensed clinician, local emergency line, or trusted helpline (such as 988 in the US/Canada or Tele-MANAS 14416 in India).",
+        "For these first two weeks, our only goal is befriending the present room. You will practice simple eyes-open orientation—looking around at colors, textures, and solid surfaces—so the watchman inside begins seeing fresh evidence with his own eyes that right here, right now, the flood has passed."
+      ],
+      "counseling_paragraphs_ta": [
+        "பல ஆண்டுகளுக்கு முன்பு பயங்கரமான வெள்ளத்தில் விழித்திருந்த ஒரு விசுவாசமான கிராமக் காவலரைக் கற்பனை செய்யுங்கள். ஆறு வடிந்து வெயில் திரும்பிய பிறகும், பனை ஓலையில் காற்று அசையும் ஒவ்வொரு சத்தத்திற்கும் அவர் விளக்கை எடுத்துக்கொண்டு கரைக்கு ஓடுகிறார். அந்தக் காவலர்தான் உங்கள் நரம்பு மண்டலத்தின் தொடர் விழிப்புப் பதற்றம். உரத்த குரலில் தோள்கள் இறுகுவதும், உணவகத்தில் வாசலைப் பார்த்தே அமர்வதும், அமைதி கூட சந்தேகமாகத் தோன்றுவதும் உங்களைக் காப்பாற்ற உடல் செய்யும் விசுவாசமான முயற்சியே.",
+        "இந்த எச்சரிக்கை அறிவுச் சிந்தனையைவிட வேகமாக இயங்குவதால், 'ஏன் என்னால் சாதாரணமாக அமைதியாக இருக்க முடியவில்லை?' என்று உங்களைத் திட்டினால் காவலர் இன்னும் பதறுவார். வேத உளவியலில், ரஜோ குணப் பதற்றத்தைக் கடுமையான கட்டாயத்தால் அல்லாமல், மென்மையான சத்வ அரவணைப்பாலும் நேரடி நிகழ்கால உணர்வாலும் ஆற்றுகிறோம். மேலும் ஒரு முக்கிய பாதுகாப்பு நினைவூட்டல்: தீவிர பழைய காட்சி அதிர்வுகள், தன்னைக் காயப்படுத்தும் எண்ணங்கள் அல்லது தற்போதைய சூழலில் பாதுகாப்பு அச்சுறுத்தல் இருந்தால், உடனடியாக நிலை 4 மருத்துவ/அவசர உதவி எண்களை (இந்தியாவில் Tele-MANAS 14416, அமெரிக்கா/கனடாவில் 988) அல்லது தகுதிவாய்ந்த மருத்துவரைத் தொடர்புகொள்ளுங்கள்.",
+        "இந்த முதல் இரண்டு வாரங்களில் நமது ஒரே நோக்கம் நிகழ்கால அறையோடு நட்பு கொள்வதே. கண்களைத் திறந்தபடியே சுற்றியுள்ள நிறங்கள், திடமான தரை, அமைதியான பொருட்களைக் கவனிக்கும் எளிய பயிற்சியைச் செய்வோம்; அப்போதுதான் புயல் கடந்துவிட்டது என்ற புதிய சான்றை உள்ளிருக்கும் காவலர் தன் கண்களாலேயே காணத் தொடங்குவார்."
+      ],
+      "practice_protocol_en": [
+        "Practice 'Eyes-Open Room Orientation' twice daily for 60 seconds: slowly turn your head left and right, naming 4 calm objects you see, 3 solid surfaces supporting your body, and 2 soft sounds in the present room.",
+        "Keep a gentle 2-line daily check-in noting only body weather ('shoulders tight at 4 p.m., softened after warm tea')—never forcing yourself to write painful trauma memories.",
+        "Save one trusted emergency/L4 clinician number and one calming friend's contact in an easy-to-reach note so safety support is always one tap away."
+      ],
+      "practice_protocol_ta": [
+        "தினமும் இருமுறை 60 விநாடிகள் 'கண் திறந்த அறை அறிதல்' பயிற்சி செய்யுங்கள்: தலையை மெதுவாக இடமும் வலமும் திருப்பி, கண்ணில் படும் 4 அமைதியான பொருட்கள், உடலைத் தாங்கும் 3 திடமான தளங்கள், காதில் விழும் 2 மென்மையான ஒலிகளைக் கூறுங்கள்.",
+        "கசப்பான நினைவுகளை எழுத வற்புறுத்தாமல், தினமும் இரண்டு வரிகளில் உடலின் வானிலையை மட்டும் குறியுங்கள் ('மாலை 4 மணிக்கு தோள் இறுக்கம், வெதுவெதுப்பான தேநீருக்குப் பின் தளர்ந்தது').",
+        "பாதுகாப்புத் துணை எப்போதும் எளிதில் கிடைக்க, ஒரு தகுதிவாய்ந்த நிலை 4 ஆலோசகர்/உதவி எண்ணையும் ஒரு அமைதியான நண்பரின் எண்ணையும் எளிதில் தெரியும் இடத்தில் சேமியுங்கள்."
+      ],
+      "grace_reset_en": "When a sudden sound or memory startles your chest, pause for 60 seconds with eyes OPEN: press both heels firmly into the floor, name today's date and city aloud softly, exhale slowly like blowing across warm tea, and whisper, 'That was then; this is now. Lord, steady my body in today's safe ground.'",
+      "grace_reset_ta": "திடீர் சத்தமோ நினைவோ நெஞ்சைத் திடுக்கிடச் செய்தால், கண்களைத் திறந்தபடியே 60 விநாடிகள் நிறுத்துங்கள்: இரு குதிகால்களையும் தரையில் உறுதியாக அழுத்தி, இன்றைய தேதியையும் ஊரையும் மென்மையாகச் சொல்லி, சூடான தேநீரை ஊதுவது போல மெதுவாக மூச்சு விட்டு, 'அது அன்று; இது இன்று. இறைவா, இன்றைய பாதுகாப்பான தரையில் என் உடலை நிலைநிறுத்து' என வேண்டுங்கள்.",
+      "reflection_prompts_en": [
+        "What physical clue (jaw clenching, shallow breath, scanning eyes) first tells me my watchman has turned on?",
+        "How did my shoulders or heartbeat respond when I tried eyes-open grounding instead of forcing myself to 'just calm down'?",
+        "What one small detail in my home makes me feel noticeably safer and warmer?"
+      ],
+      "reflection_prompts_ta": [
+        "என் உள்ளிருக்கும் காவலர் விழித்துவிட்டார் என்பதை முதலில் காட்டும் உடல் அறிகுறி (தாடை இறுக்கம், குறுகிய மூச்சு, சுற்றிப் பார்த்தல்) எது?",
+        "'அமைதியாக இரு' என்று கட்டாயப்படுத்தாமல் கண் திறந்த நிலைப்படுத்தல் செய்தபோது என் தோள்களும் இதயத் துடிப்பும் எவ்வாறு எதிர்வினையாற்றின?",
+        "என் வீட்டில் உள்ள எந்த ஒரு சிறிய அம்சம் எனக்குக் கூடுதல் பாதுகாப்பையும் கதகதப்பையும் தருகிறது?"
+      ]
+    },
+    {
+      "session_num": 2,
+      "timeline_en": "Weeks 3–4",
+      "timeline_ta": "வாரங்கள் 3–4",
+      "phase_en": "Distinguishing Echoes From Present Reality",
+      "phase_ta": "கடந்தகால அதிர்வும் நிகழ்கால உண்மையும்",
+      "title_en": "Separating Old Thunder From Today's Quiet Sky",
+      "title_ta": "பழைய இடி ஓசையையும் இன்றைய அமைதியான வானத்தையும் பிரித்துணர்தல்",
+      "opening_dialogue_en": "You are doing gentle, brave work just by showing up today, dear friend. In Weeks 3 and 4, we learn one of the most freeing skills in trauma recovery: recognizing an emotional echo as an echo, rather than mistaking it for an active emergency happening today.",
+      "opening_dialogue_ta": "இன்று இங்கே வந்திருப்பதே மென்மையான, துணிச்சலான முன்னேற்றம், அன்புள்ள நண்பரே. மூன்றாம் நான்காம் வாரங்களில் அதிர்ச்சி மீட்சியின் மிக விடுதலையான ஒரு திறனைக் கற்போம்: உணர்வு அதிர்வை இன்றைய பேராபத்தாகத் தவறாக எண்ணாமல், அது ஒரு பழைய எதிரொலி மட்டுமே என்பதை அடையாளம் காணுதல்.",
+      "sacred_anchor": {
+        "source_en": "Thirukkural 355 (Discerning True Reality)",
+        "source_ta": "திருக்குறள் 355 (மெய்யுணர்தல்)",
+        "verse_ta": "எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள்\nமெய்ப்பொருள் காண்ப தறிவு.",
+        "translit": "Epporul eththanmaith thaayinum apporul\nMeipporul kaanba dharivu.",
+        "meaning_en": "Whatever form an experience or fear takes on the surface, true wisdom gently looks through the appearance to perceive the actual truth standing here.",
+        "meaning_ta": "ஒரு உணர்வோ அச்சமோ மேலோட்டமாக எந்த வடிவில் தோன்றினாலும், அதன் உண்மையான நிலையைத் தெளிவாகப் பிரித்துப் பார்ப்பதே மெய்யறிவு."
+      },
+      "counseling_paragraphs_en": [
+        "Have you ever noticed how an echo bouncing off a canyon wall sounds almost identical to the original shout, even though nobody is shouting anymore? Trauma echoes behave in the exact same way. A colleague's slightly curt email, a neutral silence from a loved one, or the smell of rain in a certain season can awaken an old wave of dread, shame, or helplessness that feels 100% present—even when today's actual situation is mild and safe.",
+        "Thirukkural 355 invites us to look past the intense surface appearance to the quiet truth underneath. When a sudden surge of vigilance arrives, ask two gentle reality-check questions: 'Is there an actual threat in this room right now?' and 'How much of this 10-out-of-10 alarm belongs to an older chapter?' Simply whispering 'This is an echo, not a repeat' creates a precious inch of breathing space between stimulus and panic.",
+        "Be extra tender with yourself if an echo catches you off guard. Healing is never a straight upward line; some weeks feel wonderfully calm and then an anniversary or tired evening brings back a ripple. Every time you pause, verify present safety, and soothe your body with slow breath instead of spiraling into self-blame, you lay down a brand-new pathway of peace inside your nervous system."
+      ],
+      "counseling_paragraphs_ta": [
+        "மலைப் பள்ளத்தாக்கில் எதிரொலிக்கும் சத்தம், இப்போது யாரும் கத்தவில்லை என்றாலும் பழைய கூச்சலைப் போலவே துல்லியமாகக் கேட்பதைக் கவனித்திருக்கிறீர்களா? கடந்தகால அதிர்வுகளும் அப்படித்தான் செயல்படுகின்றன. சக பணியாளரின் சுருக்கமான மின்னஞ்சலோ, அன்புக்குரியவரின் சாதாரண மௌனமோ, ஒரு குறிப்பிட்ட மழைக்கால வாசனையோ—இன்றைய சூழல் பாதுகாப்பாக இருந்தாலும்—பழைய அச்சத்தையும் உதவியற்ற உணர்வையும் 100% நிஜம் போல் எழுப்பிவிடும்.",
+        "திருக்குறள் 355 மேலோட்டமான தோற்றத்தைத் தாண்டி உள்ளிருக்கும் உண்மையைத் தெளிவாகப் பார்க்க அழைக்கிறது. திடீர் பதற்ற அலை எழும்போது இரு மென்மையான கேள்விகளைக் கேளுங்கள்: 'இந்த அறையில் இப்போது உண்மையான ஆபத்து உள்ளதா?' மற்றும் 'பத்தில் பத்து அளவுள்ள இந்த எச்சரிக்கையில் எவ்வளவு பழைய அத்தியாயத்திற்குரியது?' 'இது ஒரு எதிரொலி மட்டுமே, மீண்டும் நிகழும் ஆபத்து அல்ல' என்று மென்மையாகச் சொல்வதே பதற்றத்திற்கும் உங்களுக்கும் இடையே ஆசுவாசமான இடைவெளியை உருவாக்கும்.",
+        "எதிர்பாராத நேரத்தில் ஒரு அதிர்வு வந்தால் உங்களை நீங்களே குறைகூறாதீர்கள். நலமடைதல் என்பது எப்போதும் நேர்கோடாக ஏறுவதல்ல; அமைதியான வாரங்களுக்குப் பிறகு ஒரு நினைவு நாளோ சோர்வான மாலையோ சிறிய அலையைக் கொண்டு வரலாம். சுயபழியில் சிக்காமல், நிகழ்காலப் பாதுகாப்பை உறுதிசெய்து மெதுவான மூச்சால் உடலை ஆற்றும் ஒவ்வொரு முறையும் நரம்பு மண்டலத்தில் அமைதியின் புதிய பாதையை உருவாக்குகிறீர்கள்."
+      ],
+      "practice_protocol_en": [
+        "Practice the 'Echo Tag' whenever disproportionate dread hits: place a warm palm on your sternum and say gently, 'My body is remembering an old storm, yet right now I am safe in [year] in [room].'",
+        "Build a simple 'Sensory Anchor Kit' (a smooth stone, soothing cardamom or sandalwood scent, warm herbal tea, or soft shawl) to help your senses verify present comfort quickly.",
+        "Keep your evenings predictable and unhurried during Weeks 3–4—dim harsh overhead lights 60 minutes before bed and avoid intense violent news or thrillers."
+      ],
+      "practice_protocol_ta": [
+        "சூழலுக்கு மீறிய பதற்றம் எழும்போதெல்லாம் 'எதிரொலி அடையாளம்' செய்யுங்கள்: நெஞ்சில் வெதுவெதுப்பான உள்ளங்கையை வைத்து, 'என் உடல் பழைய புயலை நினைவுகூர்கிறது; ஆனால் இப்போது நான் பாதுகாப்பாக இந்த அறையில் உள்ளேன்' என மென்மையாகக் கூறுங்கள்.",
+        "நிகழ்கால சுகத்தை ஐம்புலன்களும் விரைவாக உணர ஒரு எளிய 'புலன் அடைக்கலப் பெட்டி' (மென்மையான கல், ஏலக்காய்/சந்தன மணம், வெதுவெதுப்பான மூலிகைத் தேநீர் அல்லது மெல்லிய சால்வை) அருகில் வையுங்கள்.",
+        "மூன்றாம் நான்காம் வாரங்களில் மாலைப் பொழுதை அமைதியாக அமைத்துக்கொள்ளுங்கள்—தூங்குவதற்கு 60 நிமிடம் முன்பு பிரகாச விளக்குகளைக் குறைத்து, வன்முறைச் செய்திகள் மற்றும் பரபரப்புத் திரைகளைத் தவிர்க்கவும்."
+      ],
+      "grace_reset_en": "When an unexpected trigger makes your heart pound, pause for 60 seconds: hold a cool glass of water or warm mug between both hands, feel its real temperature against your palms, exhale slowly for six counts, and pray, 'Lord of truth, help my body know the difference between yesterday's shadow and today's safe light.'",
+      "grace_reset_ta": "எதிர்பாராத தூண்டுதல் இதயத்தை வேகமாகத் துடிக்கச் செய்தால் 60 விநாடிகள் நிறுத்துங்கள்: குளிர்ந்த நீர் கோப்பை அல்லது வெதுவெதுப்பான தேநீர் கோப்பையை இரு கைகளிலும் பிடித்து, அதன் நிஜ வெப்பத்தை உள்ளங்கையில் உணர்ந்து, ஆறு எண்ணிக்கை மெதுவாக மூச்சு விட்டு, 'மெய்ப்பொருளான இறைவா, நேற்றைய நிழலுக்கும் இன்றைய பாதுகாப்பான ஒளிக்கும் உள்ள வேறுபாட்டை என் உடலுக்கு உணர்த்து' என வேண்டுங்கள்.",
+      "reflection_prompts_en": [
+        "What ordinary everyday cue (tone of voice, silence, time of day) most commonly wakes an old echo in me?",
+        "What happened to the intensity of the wave when I labeled it 'an echo, not a repeat'?",
+        "Which sensory comfort—warmth, scent, soft light, or steady sound—grounds my body fastest?"
+      ],
+      "reflection_prompts_ta": [
+        "எந்தச் சாதாரண அன்றாடத் தூண்டுதல் (குரல் தொனி, மௌனம், நாளின் நேரம்) என்னுள் பழைய அதிர்வை அடிக்கடி எழுப்புகிறது?",
+        "'இது எதிரொலி மட்டுமே, மீண்டும் நடக்கும் ஆபத்து அல்ல' என்று பெயரிட்டபோது அலையின் வேகம் எவ்வாறு மாறியது?",
+        "வெப்பம், நறுமணம், மெல்லிய ஒளி, அமைதியான ஒலி ஆகியவற்றில் எது என் உடலை மிக விரைவாக நிலைப்படுத்துகிறது?"
+      ]
+    },
+    {
+      "session_num": 3,
+      "timeline_en": "Weeks 5–6",
+      "timeline_ta": "வாரங்கள் 5–6",
+      "phase_en": "Softening the Nervous System Through Gentle Prana",
+      "phase_ta": "மென்மையான பிராணனால் நரம்புகளை ஆற்றுதல்",
+      "title_en": "Releasing Stored Tension Without Forcing Breath or Stillness",
+      "title_ta": "மூச்சையோ மௌனத்தையோ கட்டாயப்படுத்தாமல் தேங்கிய இறுக்கத்தைக் கரைத்தல்",
+      "opening_dialogue_en": "Welcome back, dear friend. Many survivors tell me that forceful breath-holding or rigid cross-legged meditation actually increased their panic. Today we practice trauma-sensitive Vedic Prana—gentle, slow, choice-led breathing and movement that respects every boundary of your body.",
+      "opening_dialogue_ta": "மீண்டும் வாருங்கள் அன்புள்ள நண்பரே. கடுமையான மூச்சு அடக்கமோ, அசையாமல் அமரும் கட்டாயத் தியானமோ தங்களுக்குப் பதற்றத்தை அதிகரித்ததாகப் பலர் சொல்கிறார்கள். இன்று உங்கள் உடலின் ஒவ்வொரு எல்லையையும் மதிக்கும் மென்மையான, விருப்பம் சார்ந்த வேதப் பிராணப் பயிற்சியைச் செய்வோம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 2.14 (Gentle Endurance of Passing Waves)",
+        "source_ta": "பகவத் கீதை 2.14 (வந்து நீங்கும் உணர்வு அலைகள்)",
+        "verse_ta": "மாத்ராஸ்பர்ஶாஸ்து கௌந்தேய ஶீதோஷ்ணஸுகதுஃகதாஃ |\nஆகமாபாயினோऽநித்யாஸ்தாம்ஸ்திதிக்ஷஸ்வ பாரத ||",
+        "translit": "Maatraasparshaastu kaunteya sheetoshnasukhadukhadaah;\nAagamaapaayino'nityaastaamstitikshasva bhaarata.",
+        "meaning_en": "Sensory waves of heat and cold, comfort and distress come and go like passing seasons; they are impermanent—meet them with gentle steadiness until they pass.",
+        "meaning_ta": "வெப்பமும் குளிரும் சுகமும் துக்கமும் போன்ற உணர்வு அலைகள் பருவங்களைப் போல வந்து மறையும் நிலையற்றவை; அவை கடக்கும் வரை மென்மையான உறுதியோடு தாங்கு."
+      },
+      "counseling_paragraphs_en": [
+        "In classical Yoga, breath is the bridge between the conscious mind and the involuntary nervous system. Yet for a body carrying hypervigilance, intense breath retention (Kumbhaka) or rapid breathing can accidentally mimic panic. That is why Swami Sivananda always reminded sensitive seekers to begin with the softest, most natural exhalation—never straining, never competing, and stopping immediately whenever dizziness or tightness appears.",
+        "Notice how a gentle extended exhale—inhaling comfortably for four counts and exhaling smoothly for six counts, or softly humming on the exhale (gentle Bhramari)—signals safety directly to the heart and vagus nerve. Pairing soft breath with small, rhythmic movement such as slow walking, swaying shoulders, or watering plants helps discharge trapped fight-or-flight adrenaline far more comfortably than sitting frozen on a cushion.",
+        "Bhagavad Gita 2.14 reassures us that every somatic storm—whether a racing pulse, trembling hands, or sudden fatigue—is an 'aagama-apaayin,' something that rises and inevitably recedes. You do not need to wrestle the wave into submission; you simply stay anchored on the shore with slow exhales, letting the body complete its release at its own dignified rhythm."
+      ],
+      "counseling_paragraphs_ta": [
+        "மரபுவழி யோகத்தில் மூச்சு என்பது விழிப்பு மனதிற்கும் தானியங்கி நரம்பு மண்டலத்திற்கும் இடையிலான பாலம். ஆனால் தொடர் பதற்றம் கொண்ட உடலுக்குக் கடுமையான மூச்சு அடக்கமோ (கும்பகம்), வேகமான மூச்சுப் பயிற்சியோ தற்செயலாகப் பீதியைத் தூண்டக்கூடும். அதனால்தான் சுவாமி சிவானந்தர் மென்மையான சாதகர்களை எவ்வித அழுத்தமும் போட்டியும் இன்றி, மிகவும் இயல்பான மென்மையான வெளிமூச்சோடு தொடங்க அறிவுறுத்தினார்; தலைச்சுற்றலோ இறுக்கமோ தோன்றினால் உடனே நிறுத்த வேண்டும்.",
+        "நான்கு எண்ணிக்கை எளிதாக உள்ளிழுத்து ஆறு எண்ணிக்கை மென்மையாக வெளிவிடுவது, அல்லது வெளிமூச்சில் மெல்லிய தேனீ ரீங்காரம் (மென்மையான பிராமரி) எழுப்புவது ஆகியவை இதயத்திற்கும் நரம்புகளுக்கும் நேரடியாகப் பாதுகாப்புச் செய்தியை அனுப்புகின்றன. அசையாமல் உறைந்து அமர்வதைவிட, மெதுவான நடை, தோள்களை மென்மையாக அசைத்தல், செடிகளுக்கு நீர் ஊற்றுதல் போன்ற சிறிய தாள அசைவுகளோடு மென்மையான மூச்சை இணைப்பது உடலில் தேங்கிய பதற்ற ஆற்றலை எளிதாக வெளியேற்றும்.",
+        "பகவத் கீதை 2.14 உறுதியளிப்பது போல, இதயத் துடிப்பு, கை நடுக்கம், திடீர் சோர்வு என ஒவ்வொரு உடல் அலையும் 'ஆகமாபாயின:'—வந்து நிச்சயம் கடந்து செல்லும் இயல்புடையவை. அலையோடு மல்யுத்தம் செய்யத் தேவையில்லை; மெதுவான வெளிமூச்சோடு கரையில் நிலைத்திருந்தால் உடல் தன் வேகத்தில் தானாகவே அமைதி அடையும்."
+      ],
+      "practice_protocol_en": [
+        "Practice 5 rounds of 'Soft 4–6 Breathing' twice a day (comfortable 4-count inhale through the nose, smooth unforced 6-count exhale)—always seated comfortably with your back supported and eyes open or softly lowered.",
+        "Take one 15-minute unhurried 'Release Walk' outdoors or along a quiet hallway whenever restlessness builds, noticing the steady rhythm of left foot, right foot.",
+        "Before sleep, gently tense and softly release your shoulders, hands, and jaw three times while exhaling, inviting the body to put down its armor for the night."
+      ],
+      "practice_protocol_ta": [
+        "தினமும் இருமுறை 5 சுற்றுகள் 'மென்மையான 4–6 மூச்சு' செய்யுங்கள் (மூக்கின் வழியே எளிதாக 4 எண்ணிக்கை உள்ளிழுத்து, அழுத்தமின்றி 6 எண்ணிக்கை மெதுவாக வெளிவிடுதல்)—முதுகுக்கு ஆதரவுடன் கண்கள் திறந்தோ மென்மையாகத் தாழ்த்தியோ அமரவும்.",
+        "பதற்றம் கூடும்போது 15 நிமிட அவசரமற்ற 'விடுவிப்பு நடை' நடந்து, இடது கால் வலது கால் என்ற சீரான தாளத்தை மட்டும் கவனியுங்கள்.",
+        "தூங்குவதற்கு முன் தோள்கள், கைகள் மற்றும் தாடையை மென்மையாக இறுக்கி வெளிமூச்சோடு மூன்று முறை தளர்த்தி, இரவுக்காகக் கவசத்தைக் கீழே வைக்க உடலை அன்போடு அழையுங்கள்."
+      ],
+      "grace_reset_en": "When tightness rises in your throat or chest, pause for 60 seconds: drop your shoulders two inches away from your ears, let out three soft humming exhales like a quiet temple bell fading, and whisper, 'Every wave rises and passes; Lord, soften my breath into Your peace.'",
+      "grace_reset_ta": "தொண்டையிலோ நெஞ்சிலோ இறுக்கம் ஏறினால் 60 விநாடிகள் நிறுத்துங்கள்: காதுகளிலிருந்து தோள்களைக் கீழே தளர்த்தி, கோயில் மணி ஓசை மெதுவாக அடங்குவது போல் மூன்று மென்மையான ரீங்கார வெளிமூச்சு விட்டு, 'ஒவ்வொரு அலையும் வந்து கடந்துவிடும்; இறைவா, என் மூச்சை உன் அமைதியில் மென்மையாக்கு' என வேண்டுங்கள்.",
+      "reflection_prompts_en": [
+        "How did my body respond to choice-led, gentle 4–6 breathing compared to earlier attempts to force stillness?",
+        "Which gentle physical movement (walking, stretching, humming) helps my tight shoulders soften most naturally?",
+        "What small sign this fortnight showed me that my nervous system can settle faster than it used to?"
+      ],
+      "reflection_prompts_ta": [
+        "கட்டாய மௌனத்தைவிட விருப்பம் சார்ந்த மென்மையான 4–6 மூச்சிற்கு என் உடல் எவ்வாறு இணங்கியது?",
+        "நடை, நீட்சி, மென்மையான ரீங்காரம் ஆகியவற்றில் எது என் இறுக்கமான தோள்களை இயல்பாகத் தளர்த்த உதவுகிறது?",
+        "முன்பைவிட என் நரம்பு மண்டலம் விரைவாக அமைதியடைய முடிகிறது என்பதைக் காட்டிய ஒரு சிறிய அறிகுறி இந்த இரு வாரங்களில் எது?"
+      ]
+    },
+    {
+      "session_num": 4,
+      "timeline_en": "Weeks 7–8",
+      "timeline_ta": "வாரங்கள் 7–8",
+      "phase_en": "Building the Sacred Level 4 Support Bridge",
+      "phase_ta": "நிலை 4 மனிதத் துணைப் பாலம் அமைத்தல்",
+      "title_en": "Welcoming Divine Grace & Skilled Trauma-Informed Care Together",
+      "title_ta": "இறையருளையும் தகுதிவாய்ந்த மனநலத் துணையையும் இணைந்து வரவேற்றல்",
+      "opening_dialogue_en": "Sit comfortably beside me today, dear friend. One of the loneliest myths survivors carry is that they must either heal completely alone in silence, or choose between spiritual devotion and clinical therapy. Today we gently dismantle that myth forever.",
+      "opening_dialogue_ta": "இன்று வசதியாக என் அருகில் அமருங்கள், அன்புள்ள நண்பரே. காயங்களைக் கடந்த பலர் சுமக்கும் தனிமையான தவறான எண்ணம் ஒன்று உண்டு: ஒன்று தனிமையில் மௌனமாகத் தாங்க வேண்டும், அல்லது ஆன்மீகத்திற்கும் மருத்துவ ஆலோசனைக்கும் இடையே ஒன்றை மட்டுமே தேர்ந்தெடுக்க வேண்டும். இன்று அந்தத் தவறான எண்ணத்தை நிரந்தரமாகக் களைவோம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 9.22 (Divine Sustenance & Shelter)",
+        "source_ta": "பகவத் கீதை 9.22 (யோகக்ஷேமம் — இறைவனின் காப்பு)",
+        "verse_ta": "அனன்யாஶ்சிந்தயந்தோ மாம் யே ஜனாஃ பர்யுபாஸதே |\nதேஷாம் நித்யாபியுக்தானாம் யோகக்ஷேமம் வஹாம்யஹம் ||",
+        "translit": "Ananyaashchintayanto maam ye janaah paryupaasate;\nTeshaam nityaabhiyuktaanaam yogakshemam vahaamyaham.",
+        "meaning_en": "For those who turn their hearts steadfastly toward the Almighty, the Lord lovingly carries what is needed for their protection, healing, and well-being.",
+        "meaning_ta": "உள்ளத்தில் உறுதியாக என்னை நினைத்துச் சரணடைபவர்களுக்கு, அவர்களின் நலனுக்கும் பாதுகாப்பிற்கும் தேவையான அனைத்தையும் நானே அன்புடன் தாங்கி நடத்துகிறேன்."
+      },
+      "counseling_paragraphs_en": [
+        "If your arm fractured in a storm years ago and healed crooked, no wise Guru would tell you to pray harder while refusing an orthopedic doctor. In the exact same spirit, the Vedic Gurukulam tradition honors both inner spiritual refuge and skilled Level 4 human clinical care. Trauma-informed therapists—trained in evidence-based modalities like EMDR, somatic experiencing, or trauma-focused CBT—are not rivals to devotion; they are compassionate instruments through whom Divine Yogakshema (protective care in Bhagavad Gita 9.22) reaches a bruised nervous system.",
+        "Notice also the power of safe, ordinary human boundaries. After past hurt, trusting people can feel terrifying, leading either to total walls or to over-pleasing everyone to keep peace. Here we start small: identify one or two steady, predictable people in your life who respect a calm 'no,' speak kindly, and keep confidences. Healing relational trust happens in teaspoon-sized safe moments, never by leaping blindly.",
+        "Take a courageous, practical step during Weeks 7 and 8. Whether you already work with a therapist or have hesitated for years out of stigma or fear of being judged, remember: asking for skilled Level 4 guidance honors the sacred gift of your life. Walk into that care holding the Almighty's hand—letting prayer warm your spirit while trained clinical support helps gently untangle deeper memories safely."
+      ],
+      "counseling_paragraphs_ta": [
+        "பல ஆண்டுகளுக்கு முன்பு புயலில் கை எலும்பு முறிந்து கோணலாக இணைந்திருந்தால், எந்த ஞான குருவும் மருத்துவரை மறுத்து வெறும் பிரார்த்தனை மட்டும் செய் என்று சொல்ல மாட்டார். அதே உணர்வில், வேத குருகுல மரபு அக ஆன்மீக அடைக்கலத்தையும் தகுதிவாய்ந்த நிலை 4 மருத்துவ/மனநல ஆலோசனையையும் இணைத்தே போற்றுகிறது. அதிர்ச்சி சிகிச்சைப் பயிற்சி பெற்ற மனநல ஆலோசகர்கள் பக்திக்கு எதிரானவர்கள் அல்ல; காயப்பட்ட நரம்பு மண்டலத்திற்குப் பகவத் கீதை 9.22 கூறும் இறைவனின் 'யோகக்ஷேமம்' (பாதுகாப்புக் காப்பு) சென்றடையும் அன்பான கருவிகளே அவர்கள்.",
+        "பாதுகாப்பான மனித எல்லைகளின் ஆற்றலையும் கவனியுங்கள். பழைய காயங்களுக்குப் பின் மற்றவர்களை நம்புவது அச்சமாக இருக்கும்—அதனால் முழுமையான சுவர் எழுப்புவதோ, அமைதியைக் காக்க அனைவரையும் அளவுக்கு மீறித் திருப்திப்படுத்த முயல்வதோ நிகழலாம். இங்கே சிறிய அடியாகத் தொடங்குங்கள்: உங்கள் அமைதியான 'இல்லை' என்ற சொல்லை மதிக்கும், கனிவாகப் பேசும், நம்பிக்கையைக் காக்கும் ஒன்று அல்லது இரண்டு நிலையான மனிதர்களை அடையாளம் காணுங்கள். உறவு நம்பிக்கை என்பது ஒரு கரண்டி அளவான பாதுகாப்பான தருணங்களில் மெதுவாகவே வளரும்.",
+        "ஏழாம் எட்டாம் வாரங்களில் துணிச்சலான நடைமுறை அடி எடுத்து வையுங்கள். நீங்கள் ஏற்கனவே ஆலோசகருடன் இணைந்திருந்தாலும் சரி, அல்லது தயக்கத்தால் பல ஆண்டுகள் தள்ளிப்போட்டிருந்தாலும் சரி—தகுதிவாய்ந்த நிலை 4 உதவியை நாடுவது உங்கள் உயிரின் புனிதத்தைப் போற்றும் செயலாகும். இறைவனின் கையைப் பிடித்தபடி அந்த உதவியை நாடுங்கள்; பிரார்த்தனை உங்கள் ஆன்மாவை அரவணைக்க, பயிற்சி பெற்ற மருத்துவத் துணை ஆழமான நினைவுகளைப் பாதுகாப்பாக அவிழ்க்க உதவும்."
+      ],
+      "practice_protocol_en": [
+        "Research or reach out to one licensed trauma-informed counselor, physician, or vetted helpline (Level 4 bridge) if deep flashbacks, chronic nightmares, or panic persist—or bring one grounding insight from this guide to your current therapist.",
+        "Practice one tiny, safe boundary this week with a trustworthy person (for example, 'I need a quiet hour to rest before we talk') and notice how safe respect feels.",
+        "End each evening with 2 minutes of quiet Yogakshema surrender before sleep, thanking the Almighty for guarding the room while you rest."
+      ],
+      "practice_protocol_ta": [
+        "தீவிர பழைய காட்சிகள், தொடர் துர்சொப்பனங்கள் அல்லது பதற்றம் நீடித்தால் தகுதிவாய்ந்த நிலை 4 மனநல ஆலோசகர் அல்லது மருத்துவரைத் தொடர்புகொள்ளுங்கள்—அல்லது ஏற்கனவே இருக்கும் ஆலோசகருடன் இந்த நிலைப்படுத்தும் பயிற்சிகளைப் பகிருங்கள்.",
+        "நம்பிக்கையான ஒருவரிடம் இந்த வாரம் ஒரு சிறிய பாதுகாப்பான எல்லையைக் கனிவாகக் கூறுங்கள் (உதாரணம்: 'பேசுவதற்கு முன் எனக்கு ஒரு மணி நேரம் அமைதியான ஓய்வு தேவை')—மரியாதையான எல்லை எவ்வளவு பாதுகாப்பானது என்பதை உணருங்கள்.",
+        "இரவு தூங்கும் முன் 2 நிமிடம் அமைதியாக இறைவனிடம் சரணடைந்து, நீங்கள் ஓய்வெடுக்கும்போது அறை முழுவதும் இறையருள் காவலாக இருப்பதற்கு நன்றி சொல்லுங்கள்."
+      ],
+      "grace_reset_en": "When old shame whispers that you should be able to fix everything alone, pause for 60 seconds: place one hand on your cheek or shoulder with gentle warmth, breathe out slowly, and say, 'Asking for wise help is courage, not weakness; Lord, guide me to safe hands and steady hearts.'",
+      "grace_reset_ta": "'எல்லாவற்றையும் நானே தனியாகச் சரிசெய்ய வேண்டும்' என்று பழைய வெட்கம் கிசுகிசுக்கும்போது 60 விநாடிகள் நிறுத்துங்கள்: கன்னத்திலோ தோளிலோ மென்மையாகக் கை வைத்து மூச்சு விட்டு, 'அறிவார்ந்த உதவி கேட்பது பலவீனமல்ல, துணிவு; இறைவா, பாதுகாப்பான கைகளுக்கும் அமைதியான உள்ளங்களுக்கும் என்னை வழிநடத்து' என வேண்டுங்கள்.",
+      "reflection_prompts_en": [
+        "What hesitation or old story kept me from welcoming skilled Level 4 care or safe human companionship earlier?",
+        "Who are the one or two people whose calm presence consistently helps my shoulders drop?",
+        "How does viewing skilled healers as channels of Divine care soften any shame around asking for help?"
+      ],
+      "reflection_prompts_ta": [
+        "தகுதிவாய்ந்த நிலை 4 உதவி அல்லது பாதுகாப்பான மனிதத் துணையை முன்பே வரவேற்பதைத் தடுத்த தயக்கம் எது?",
+        "எந்த ஒன்று அல்லது இரண்டு மனிதர்களின் அமைதியான அருகாமை என் தோள்களின் இறுக்கத்தை இயல்பாகக் குறைக்கிறது?",
+        "தகுந்த ஆலோசகர்களை இறையருளின் கருவிகளாகப் பார்ப்பது உதவி கேட்பதிலுள்ள தயக்கத்தை எவ்வாறு நீக்குகிறது?"
+      ]
+    },
+    {
+      "session_num": 5,
+      "timeline_en": "Weeks 9–10",
+      "timeline_ta": "வாரங்கள் 9–10",
+      "phase_en": "Reclaiming Calm Joy & Everyday Safety",
+      "phase_ta": "அன்றாடப் பாதுகாப்பையும் அமைதியான மகிழ்ச்சியையும் மீட்டல்",
+      "title_en": "Letting Pleasure, Rest & Creative Life Return Without Guilt",
+      "title_ta": "குற்றவுணர்வின்றி ஓய்வு, படைப்பு மற்றும் இனிய வாழ்வை மீண்டும் வரவேற்றல்",
+      "opening_dialogue_en": "Look how gently your footing has steadied over these months, dear friend. Many hypervigilant souls become so skilled at surviving storms that calm joy itself feels unfamiliar—even slightly suspicious. In Weeks 9 and 10, we practice receiving small, ordinary goodness safely.",
+      "opening_dialogue_ta": "இந்த மாதங்களில் உங்கள் காலடிகள் எவ்வளவு மென்மையாக நிலைத்துவிட்டன பாருங்கள், அன்புள்ள நண்பரே. புயல்களைத் தாங்கிப் பழகிய பல உள்ளங்களுக்கு அமைதியான மகிழ்ச்சியே புதிதாகவும் சற்று சந்தேகமாகவும் தோன்றும். ஒன்பதாம் பத்தாம் வாரங்களில் சிறிய, சாதாரண நன்மைகளைப் பாதுகாப்பாக ஏற்றுக்கொள்ளப் பழகுவோம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 6.17 (The Healing Rhythm of Balanced Living)",
+        "source_ta": "பகவத் கீதை 6.17 (சமநிலை வாழ்வின் யோகம்)",
+        "verse_ta": "யுக்தாஹாரவிஹாரஸ்ய யுக்தசேஷ்டஸ்ய கர்மஸு |\nயுக்தஸ்வப்னாவபோதஸ்ய யோகோ பவதி துஃகஹா ||",
+        "translit": "Yuktaahaaravihaarasya yuktacheshtasya karmasu;\nYuktasvapnaavabodhasya yogo bhavati duhkhahaa.",
+        "meaning_en": "For one who cultivates gentle balance in nourishment, recreation, daily action, sleep, and waking, balanced living itself becomes the destroyer of sorrow.",
+        "meaning_ta": "உணவு, ஓய்வு, செயல், தூக்கம் மற்றும் விழிப்பில் மென்மையான சமநிலையை வளர்ப்பவருக்கு, அந்த ஒழுங்கான வாழ்வே துயரத்தைப் போக்கும் யோகமாக மாறும்."
+      },
+      "counseling_paragraphs_en": [
+        "Notice a surprising habit of hypervigilance: when a peaceful afternoon finally arrives, a quiet voice whispers, 'Don't relax too much—something bad always happens right after things feel good.' That superstition kept you braced for years, yet it never once prevented a storm; it only prevented you from tasting the sunshine in between. Today you begin retraining the heart to hold small doses of ease—five minutes of sunlight, music, cooking a favorite dish, or tending a plant—without waiting for disaster.",
+        "Bhagavad Gita 6.17 teaches that predictable, loving daily rhythm is one of the deepest medicines for a weary nervous system. Regular warm meals, steady waking and sleeping hours, gentle daylight movement, and quiet creative expression tell the body hour by hour: 'Life here has order, care, and kindness.' You do not need dramatic transformations; small, repeatable islands of comfort rebuild inner safety more reliably than grand gestures.",
+        "As safety widens, you may also feel a quiet spark of curiosity returning—wanting to paint, garden, learn a skill, or offer gentle kindness to others. Follow that spark lightly without pressuring yourself to achieve. You are not merely someone who survived a hard chapter; you are a living soul with a bright, unhurried future ahead."
+      ],
+      "counseling_paragraphs_ta": [
+        "தொடர் விழிப்புப் பதற்றத்தின் ஒரு வியப்பான பழக்கத்தைக் கவனியுங்கள்: அமைதியான ஒரு பிற்பகல் கிடைக்கும்போது, 'அதிகம் நிம்மதியாக இருக்காதே—நல்லது நடந்தவுடனே ஏதோ கெட்டது வரும்' என்று ஒரு குரல் கிசுகிசுக்கும். அந்த எண்ணம் பல ஆண்டுகள் உங்களை இறுக்கமாக வைத்திருந்ததே தவிர ஒரு புயலைக்கூடத் தடுக்கவில்லை; இடையில் இருந்த வெயிலை ரசிப்பதை மட்டுமே தடுத்தது. இன்று ஐந்து நிமிட வெயில், இசை, பிடித்த சமையல், செடி வளர்த்தல் எனச் சிறிய அளவிலான இனிமையை அச்சமின்றி ஏற்க உள்ளத்தைப் பழக்குவோம்.",
+        "பகவத் கீதை 6.17 கூறுவது போல, சீரான, அன்பான அன்றாட ஒழுங்கே களைத்த நரம்பு மண்டலத்திற்கு மிக ஆழமான மருந்து. நேரத்திற்கு வெதுவெதுப்பான உணவு, சீரான தூக்கம்-விழிப்பு, மென்மையான பகல் அசைவு, அமைதியான படைப்பு ஆகியவை மணிநேரந்தோறும் உடலுக்குச் சொல்கின்றன: 'இங்கே ஒழுங்கும் அன்பும் பாதுகாப்பும் உள்ளன.' பெரிய மாற்றங்கள் தேவையில்லை; மீண்டும் மீண்டும் நிகழும் சிறிய ஆறுதல் தீவுகளே அகப் பாதுகாப்பை உறுதியாகக் கட்டியெழுப்பும்.",
+        "பாதுகாப்பு விரியும்போது, ஓவியம், தோட்டம், புதிய திறன் அல்லது பிறருக்குச் சிறிய உதவி செய்யும் ஆர்வம் மெதுவாகத் துளிர்விடுவதை உணர்வீர்கள். சாதனை அழுத்தம் இல்லாமல் அந்த ஆர்வத்தை லேசாகப் பின்தொடருங்கள். நீங்கள் வெறும் கடினமான அத்தியாயத்தைத் தாண்டியவர் மட்டுமல்ல; ஒளிமயமான, அவசரமற்ற எதிர்காலம் கொண்ட உயிரோட்டமான ஆன்மா."
+      ],
+      "practice_protocol_en": [
+        "Anchor three predictable 'Safety Pillars' daily (consistent warm breakfast, midday 10-minute breath/sunlight pause, and calm wind-down routine before sleep).",
+        "Enjoy one guilt-free 20-minute creative or nature activity three times a week (gardening, sketching, music, baking, or walking near trees), letting yourself smile softly for even ten seconds.",
+        "When the voice 'don't relax yet' whispers, answer calmly: 'Receiving five minutes of peace today strengthens me; it never invites harm.'"
+      ],
+      "practice_protocol_ta": [
+        "தினமும் மூன்று சீரான 'பாதுகாப்புத் தூண்களை' நிலைநிறுத்துங்கள் (வெதுவெதுப்பான காலை உணவு, மதியம் 10 நிமிட வெயில்/மூச்சு இடைவேளை, தூங்கும் முன் அமைதியான ஒழுங்கு).",
+        "வாரத்திற்கு மூன்று முறை குற்றவுணர்வின்றி 20 நிமிடம் இயற்கை அல்லது படைப்புச் செயலில் (தோட்டம், ஓவியம், இசை, மரங்களின் அருகே நடை) ஈடுபட்டு, பத்து விநாடிகளாவது மென்மையாகப் புன்னகையுங்கள்.",
+        "'இன்னும் நிம்மதியாக இருக்காதே' என்ற குரல் எழுந்தால், 'இன்று ஐந்து நிமிட அமைதியைப் பெறுவது என்னை வலிமையாக்கும்; அது ஒருபோதும் தீங்கை அழைக்காது' என அமைதியாகப் பதிலளியுங்கள்."
+      ],
+      "grace_reset_en": "When enjoying a quiet moment triggers sudden guilt or unease, pause for 60 seconds: look at one living green leaf or warm patch of sunlight, exhale gently, and whisper, 'Lord, thank You for this safe pocket of today; I receive Your kindness without fear.'",
+      "grace_reset_ta": "அமைதியான தருணத்தை ரசிக்கும்போது திடீர் குற்றவுணர்வோ தயக்கமோ வந்தால் 60 விநாடிகள் நிறுத்துங்கள்: ஒரு பச்சை இலையையோ வெதுவெதுப்பான வெயிலையோ பார்த்து மெதுவாக மூச்சு விட்டு, 'இறைவா, இன்றைய இந்தப் பாதுகாப்பான இனிமைக்கு நன்றி; உன் கருணையை அச்சமின்றி ஏற்கிறேன்' என வேண்டுங்கள்.",
+      "reflection_prompts_en": [
+        "Which daily pillar of rhythm (meals, sleep, sunlight, or creative pause) steadied my mood the most in Weeks 9–10?",
+        "What tiny moment of genuine ease or laughter visited me this fortnight without feeling forced?",
+        "How does allowing myself gentle joy change the atmosphere of my home?"
+      ],
+      "reflection_prompts_ta": [
+        "உணவு, தூக்கம், வெயில், படைப்பு ஓய்வு ஆகியவற்றில் எந்த அன்றாடத் தூண் ஒன்பதாம் பத்தாம் வாரங்களில் என் மனநிலையை அதிகம் நிலைப்படுத்தியது?",
+        "வலுக்கட்டாயமின்றி இந்த இரு வாரங்களில் எனக்குள் வந்த ஒரு சிறிய நிம்மதி அல்லது புன்னகைத் தருணம் எது?",
+        "எனக்கு நானே மென்மையான மகிழ்ச்சியை அனுமதிப்பது என் வீட்டின் சூழலை எவ்வாறு மாற்றுகிறது?"
+      ]
+    },
+    {
+      "session_num": 6,
+      "timeline_en": "Weeks 11–12",
+      "timeline_ta": "வாரங்கள் 11–12",
+      "phase_en": "Standing in Grounded Sanctuary",
+      "phase_ta": "நிலைத்த அடைக்கலத்தில் நிற்றல்",
+      "title_en": "Carrying Your Inner Sanctuary Forward With Compassion & Courage",
+      "title_ta": "பரிவோடும் துணிவோடும் அக அடைக்கலத்தை முன்னெடுத்துச் செல்லுதல்",
+      "opening_dialogue_en": "Pause and honor yourself today, dear friend. Three months of slow, honest, gentle grounding is quiet heroism. Today we gather the tools that worked best for your unique body so you carry an unshakeable sanctuary map wherever life leads next.",
+      "opening_dialogue_ta": "இன்று ஒரு கணம் நின்று உங்களை நீங்களே போற்றிக்கொள்ளுங்கள், அன்புள்ள நண்பரே. மூன்று மாதங்கள் மென்மையாகவும் நேர்மையாகவும் நிலைப்படுத்தும் பயிற்சியில் நடந்தது ஒரு அமைதியான வீரம். இன்று உங்கள் உடலுக்கு மிக நன்றாகப் பொருந்திய கருவிகளைத் தொகுத்து, வாழ்க்கை எங்கு அழைத்தாலும் எடுத்துச் செல்லக்கூடிய அடைக்கல வரைபடத்தை நிறைவு செய்வோம்.",
+      "sacred_anchor": {
+        "source_en": "Bhagavad Gita 2.70 (The Still Ocean of Peace)",
+        "source_ta": "பகவத் கீதை 2.70 (அமைதியான பெருங்கடல்)",
+        "verse_ta": "ஆபூர்யமாணமசலப்ரதிஷ்டம் ஸமுத்ரமாப: ப்ரவிசந்தி யத்வத் |\nதத்வத் காமா யம் ப்ரவிசந்தி ஸர்வே ஸ சாந்திமாப்னோதி ந காமகாமீ ||",
+        "translit": "Aapooryamaanam achalapratishtham samudramaapah pravishanti yadvat;\nTadvat kaamaa yam pravishanti sarve sa shaantimaapnoti na kaamakaamee.",
+        "meaning_en": "Just as rivers flow into the vast, steady ocean without disturbing its deep stillness, one grounded in inner refuge attains lasting peace even when waves of life arrive.",
+        "meaning_ta": "பல ஆறுகள் வந்து கலந்தாலும் அசையாமல் அமைதியாக இருக்கும் பெருங்கடல் போல, அக அடைக்கலத்தில் நிலைத்தவர் வாழ்வின் அலைகள் வந்தாலும் நிலையான அமைதியை அடைவார்."
+      },
+      "counseling_paragraphs_en": [
+        "Look gently back across these twelve weeks. Healing trauma echoes does not mean you will never feel startled again or never remember a difficult past. True healing means that when a startle or old wave visits, it no longer hijacks your whole week or convinces you that you are helpless. Like the vast ocean in Bhagavad Gita 2.70, your inner ground has grown wider and deeper than the sudden ripples on the surface.",
+        "Gather your personal 'Sanctuary Playbook' on one calm page today: your favorite eyes-open grounding exercise, your gentlest breathing rhythm, your sensory comfort items, your trusted friends, your Level 4 clinical support contacts, and the sacred anchor that warms your heart most deeply. Keeping this playbook visible turns future rough evenings into navigable passages rather than frightening ambushes.",
+        "Accept the Sanctuary Grounding Crest with deep self-respect. You walked out of hypervigilance not by fighting yourself, but by treating your bruised nervous system with patience, wisdom, honest human support, and Divine shelter. May every room you enter ahead feel steadily safer, warmer, and truly yours."
+      ],
+      "counseling_paragraphs_ta": [
+        "இந்தப் பன்னிரண்டு வாரங்களை மென்மையாகத் திரும்பிப் பாருங்கள். கடந்தகால அதிர்வுகளிலிருந்து நலமடைவது என்பது இனி ஒருபோதும் திடுக்கிட மாட்டீர்கள் என்றோ, கடினமான கடந்தகாலம் முற்றிலும் மறந்துவிடும் என்றோ பொருளல்ல. ஒரு திடீர் அதிர்வோ பழைய அலையோ வந்தாலும், அது உங்கள் முழு வாரத்தையும் ஆக்கிரமிக்காமல், உங்களை உதவியற்றவராக உணர வைக்காமல் கையாளும் வலிமை பிறப்பதே உண்மையான நலமடைதல். பகவத் கீதை 2.70 கூறும் பெருங்கடல் போல, மேலுள்ள அலைகளைவிட உங்கள் அக நிலம் இப்போது அகலமாகவும் ஆழமாகவும் வளர்ந்துவிட்டது.",
+        "இன்று ஒரு அமைதியான தாளில் உங்கள் தனிப்பட்ட 'அடைக்கலக் கையேட்டை' எழுதுங்கள்: உங்களுக்குப் பிடித்த கண் திறந்த நிலைப்படுத்தல், மென்மையான மூச்சுத் தாளம், புலன் ஆறுதல் பொருட்கள், நம்பிக்கையான நண்பர்கள், நிலை 4 மருத்துவ/ஆலோசனைத் தொடர்புகள் மற்றும் உங்கள் நெஞ்சை அரவணைக்கும் வேத நங்கூரம். இதைக் கண்ணில் படும் இடத்தில் வைத்தால் எதிர்காலக் கடின மாலைகளும் பயமுறுத்தும் சூழலாக அல்லாமல் கடக்கக்கூடிய பாதையாக மாறும்.",
+        "ஆழ்ந்த சுயமரியாதையோடு இன்று 'அமைதி அடைக்கலப் பதக்கத்தை' ஏற்றுக்கொள்ளுங்கள். உங்களோடு சண்டையிட்டு அல்லாமல், காயப்பட்ட நரம்பு மண்டலத்தை பொறுமை, அறிவு, பாதுகாப்பான மனிதத் துணை மற்றும் இறையருளால் அரவணைத்தே விழிப்புப் பதற்றத்திலிருந்து வெளியே வந்தீர்கள். இனி நீங்கள் நுழையும் ஒவ்வொரு அறையும் மேலும் பாதுகாப்பாகவும் கதகதப்பாகவும் உங்களுடையதாகவும் மலரட்டும்."
+      ],
+      "practice_protocol_en": [
+        "Write your one-page 'Personal Sanctuary Playbook' combining your top 3 grounding tools, Level 4 care contacts, and favorite sacred verse, keeping it beside your bedside or journal.",
+        "Honor your continuing pace: maintain regular check-ins with your counselor or support circle during anniversaries or high-stress seasons without waiting for overwhelm.",
+        "Celebrate your three-month journey with one quiet, nourishing ritual—lighting a lamp, walking in fresh morning air, and thanking your resilient body for carrying you into peace."
+      ],
+      "practice_protocol_ta": [
+        "உங்களுக்கு மிகவும் உதவிய 3 நிலைப்படுத்தும் கருவிகள், நிலை 4 தொடர்புகள் மற்றும் பிடித்த வேத வாக்கியம் கொண்ட ஒரு பக்க 'தனிப்பட்ட அடைக்கலக் கையேட்டை' எழுதிப் படுக்கைக்கு அருகிலோ குறிப்பேட்டிலோ வையுங்கள்.",
+        "நினைவு நாட்கள் அல்லது அதிக அழுத்தக் காலங்களில், மிகையாகும் வரை காத்திராமல் உங்கள் ஆலோசகர் அல்லது துணை வட்டத்தோடு வழக்கமான உரையாடலைத் தொடருங்கள்.",
+        "தீபம் ஏற்றி, காலைத் தூய காற்றில் நடந்து, உங்களை அமைதிக்குள் கொண்டு வந்த வலிமையான உடலுக்கு நன்றி கூறி இந்த மூன்று மாதப் பயணத்தை அமைதியாகக் கொண்டாடுங்கள்."
+      ],
+      "grace_reset_en": "In any future season when an old thunder echo surprises you, pause for 60 seconds: feel your feet on solid earth, open your personal Sanctuary Playbook, breathe out softly six counts, and whisper, 'The storm passed; I am safe in today, held by Grace, and never alone.'",
+      "grace_reset_ta": "எதிர்காலத்தில் எப்போதாவது பழைய இடி எதிரொலி உங்களைத் திடுக்கிடச் செய்தால் 60 விநாடிகள் நிறுத்துங்கள்: திடமான தரையில் பாதங்களை உணர்ந்து, உங்கள் அடைக்கலக் கையேட்டை நினைத்து ஆறு எண்ணிக்கை மெதுவாக மூச்சு விட்டு, 'புயல் ஓய்ந்துவிட்டது; இன்று நான் பாதுகாப்பாக உள்ளேன், இறையருளால் தாங்கப்பட்டுள்ளேன், ஒருபோதும் தனியனல்ல' என மென்மையாகச் சொல்லுங்கள்.",
+      "reflection_prompts_en": [
+        "Looking back to Week 1, what unmistakable sign shows me my nervous system trusts today more than it used to?",
+        "Which grounding tool and human support connection belong at the very top of my Personal Sanctuary Playbook?",
+        "What gentle kindness do I promise to offer myself whenever a difficult anniversary or stressful week arrives?"
+      ],
+      "reflection_prompts_ta": [
+        "முதல் வாரத்தோடு ஒப்பிடும்போது, என் நரம்பு மண்டலம் முன்பைவிட இன்றைய நாளை அதிகம் நம்புகிறது என்பதைக் காட்டும் தெளிவான அறிகுறி எது?",
+        "என் தனிப்பட்ட அடைக்கலக் கையேட்டின் உச்சியில் இடம்பெற வேண்டிய நிலைப்படுத்தும் கருவியும் மனிதத் துணையும் எவை?",
+        "கடினமான நினைவு நாளோ அழுத்தமான வாரமோ வரும்போது எனக்கே நான் வழங்கிக்கொள்ளும் மென்மையான கருணை என்ன?"
+      ]
+    }
+  ],
+  "recovery_image": "scene_storm_clearing.jpg",
+  "gender": "female",
+  "speaker": "helena",
+  "voice_label_en": "Warm Female · Helena",
+  "voice_label_ta": "அன்பான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "scene_forest_stream_clarity.jpg",
+    "recovery_calm_waters.jpg",
+    "scene_storm_clearing.jpg"
+  ]
+}
