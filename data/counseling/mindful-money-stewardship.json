@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_founder_serenity.jpg"
+  "recovery_image": "recovery_founder_serenity.jpg",
+  "gender": "male",
+  "speaker": "apollo",
+  "voice_label_en": "Deep Male · Apollo",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "recovery_calm_waters.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "recovery_sacred_mantra.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "recovery_founder_serenity.jpg"
+  ]
 }

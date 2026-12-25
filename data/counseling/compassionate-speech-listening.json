@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_calm_waters.jpg"
+  "recovery_image": "recovery_calm_waters.jpg",
+  "gender": "female",
+  "speaker": "hera",
+  "voice_label_en": "Warm Female · Hera",
+  "voice_label_ta": "அன்பான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "recovery_sacred_mantra.jpg",
+    "arc_family_dinner_warmth.jpg",
+    "recovery_calm_waters.jpg"
+  ]
 }

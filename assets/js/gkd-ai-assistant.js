@@ -313,16 +313,51 @@
     if (currentAudio) currentAudio.playbackRate = ttsRate;
   }
 
-  async function fetchNeuralTtsBlob(chunkText, speaker) {
+  const MALE_SPEAKERS = new Set(["orion", "zeus", "apollo"]);
+
+  function resolveTtsOpts(cleanText, optsOrSpeaker) {
+    const opts = typeof optsOrSpeaker === "string"
+      ? { speaker: optsOrSpeaker }
+      : (optsOrSpeaker || {});
+    const hasTamil = /[\u0B80-\u0BFF]/.test(cleanText);
+    const rawLang = String(opts.lang || "").toLowerCase();
+    const lang = rawLang.startsWith("ta")
+      ? "ta"
+      : (rawLang.startsWith("en") ? "en" : (hasTamil ? "ta" : "en"));
+    const speaker = String(
+      opts.speaker || (opts.gender === "male" ? "orion" : "helena")
+    ).toLowerCase();
+    const gender = opts.gender
+      ? String(opts.gender).toLowerCase()
+      : (MALE_SPEAKERS.has(speaker) ? "male" : "female");
+    return { lang, gender, speaker };
+  }
+
+  async function fetchNeuralTtsBlob(chunkText, opts) {
+    const clean = String(chunkText || "").trim();
+    if (!clean) throw new Error("Empty TTS text");
+    const { lang, gender, speaker } = resolveTtsOpts(clean, opts);
     const resp = await fetch(TTS_API, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: chunkText, speaker: speaker || "helena" }),
+      body: JSON.stringify({ text: clean, lang, gender, speaker }),
     });
     if (!resp.ok) throw new Error(`TTS HTTP ${resp.status}`);
     const ct = resp.headers.get("content-type") || "";
     if (!ct.includes("audio")) throw new Error("Non-audio TTS response");
     return await resp.blob();
+  }
+
+  async function fetchChunkUrl(text, opts) {
+    const clean = stripForSpeech(text);
+    if (!clean) return null;
+    try {
+      const blob = await fetchNeuralTtsBlob(clean, opts);
+      if (!blob || blob.size < 200) return null;
+      return URL.createObjectURL(blob);
+    } catch {
+      return null;
+    }
   }
 
   function speakBrowserFallback(chunks, seq, hasTamil, onDone) {
@@ -367,26 +402,16 @@
     const cfg = loadCfg();
     ttsRate = Math.max(0.75, Math.min(1.25, Number(opts.rate || cfg.voiceRate || 0.96)));
     const seq = ++ttsSessionSeq;
-    const hasTamil = /[\u0B80-\u0BFF]/.test(clean);
-    const chunks = chunkForSpeech(clean, 560);
+    const ttsOpts = resolveTtsOpts(clean, opts);
+    const isTamil = ttsOpts.lang === "ta";
+    const speakChunks = chunkForSpeech(clean, isTamil ? 360 : 560);
     const label = opts.label || "";
-
-    // If pure Tamil & OS has a real Tamil voice, use browser Tamil voice chunk-by-chunk;
-    // otherwise use Studio Neural Deepgram Aura-2 MP3 audio (works on 100% of browsers/OSes!)
-    if (hasTamil && pickBrowserVoice(true)) {
-      emitTtsState({ active: true, paused: false, loading: false, chunk: 1, total: chunks.length, label });
-      speakBrowserFallback(chunks, seq, true, opts.onDone);
-      return;
-    }
-
-    // If Tamil text on OS without Tamil voice and an English fallback text was provided, narrate it warmly via Neural Audio!
-    const speakChunks = (hasTamil && opts.englishFallback) ? chunkForSpeech(stripForSpeech(opts.englishFallback), 560) : chunks;
-    const speaker = opts.speaker || "helena";
 
     emitTtsState({ active: true, paused: false, loading: true, chunk: 1, total: speakChunks.length, label });
 
     // Pre-fetch next chunk while current chunk plays for gapless studio narration
-    let nextPromise = fetchNeuralTtsBlob(speakChunks[0], speaker).catch(() => null);
+    // (English via Deep Male/Female Aura-2 + Tamil via Free Google Tamil TTS MP3 on /api/tts)
+    let nextPromise = fetchNeuralTtsBlob(speakChunks[0], ttsOpts).catch(() => null);
 
     for (let i = 0; i < speakChunks.length; i++) {
       if (seq !== ttsSessionSeq) return;
@@ -394,11 +419,11 @@
       const blob = await nextPromise;
       if (seq !== ttsSessionSeq) return;
       if (i + 1 < speakChunks.length) {
-        nextPromise = fetchNeuralTtsBlob(speakChunks[i + 1], speaker).catch(() => null);
+        nextPromise = fetchNeuralTtsBlob(speakChunks[i + 1], ttsOpts).catch(() => null);
       }
       if (!blob || blob.size < 200) {
-        // Fallback cleanly to chunked browser speech if available
-        speakBrowserFallback(speakChunks.slice(i), seq, false, opts.onDone);
+        // Offline emergency fallback to chunked browser speech if /api/tts is unreachable
+        speakBrowserFallback(speakChunks.slice(i), seq, isTamil, opts.onDone);
         return;
       }
 
@@ -420,7 +445,7 @@
       if (currentAudio === audio) currentAudio = null;
       if (seq !== ttsSessionSeq) return;
       if (!played) {
-        speakBrowserFallback(speakChunks.slice(i), seq, false, opts.onDone);
+        speakBrowserFallback(speakChunks.slice(i), seq, isTamil, opts.onDone);
         return;
       }
     }
@@ -554,6 +579,7 @@
     stop: stopSpeaking,
     pauseOrResume: pauseOrResumeSpeaking,
     setRate: setSpeakingRate,
+    fetchChunkUrl: fetchChunkUrl,
     getState: () => ttsState,
     onStateChange: onTtsStateChange,
     startMic: startVoiceCapture,

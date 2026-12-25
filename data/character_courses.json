@@ -37,7 +37,18 @@
         "30 நிமிட வீடியோ கேமிற்குப் பதில் நேரடி விளையாட்டு அல்லது கைத்திறன் செயல் செய்தல்.",
         "யோகவியல் (இயமம்) கவன ஒருமைப்பாட்டுப் பயிற்சியைக் குடும்பத்துடன் பகிர்தல்."
       ],
-      "recovery_image": "recovery_digital_dawn.jpg"
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
     },
     {
       "id": "physical-social-interest",
@@ -72,7 +83,18 @@
         "வாழ்வியல் பாடத்தைக் கற்று குடும்பத்துடன் திரைகளற்ற நேரடி விளையாட்டு விளையாடுதல்.",
         "பெரியவர்களைப் புன்னகையோடும் வணக்கத்தோடும் தினமும் வரவேற்றல்."
       ],
-      "recovery_image": "recovery_pure_prana.jpg"
+      "recovery_image": "recovery_pure_prana.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_pure_prana.jpg"
+      ]
     },
     {
       "id": "learn-and-earn-respect",
@@ -107,7 +129,18 @@
         "கேட்காமலேயே தினமும் பெற்றோர் அல்லது பெரியவர்களுக்கு ஒரு சிறு உதவி செய்தல்.",
         "கொடுத்த வாக்கை ஒரு வாரம் முழுவதும் தவறாமல் காத்து நம்பிக்கையைப் பெறுதல்."
       ],
-      "recovery_image": "recovery_parent_child_bridge.jpg"
+      "recovery_image": "recovery_parent_child_bridge.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_parent_child_bridge.jpg"
+      ]
     },
     {
       "id": "learn-golden-virtues",
@@ -142,7 +175,18 @@
         "உடன்பிறந்தோர் அல்லது நண்பருடன் விருப்பமான பொருளை மகிழ்ச்சியுடன் பகிர்தல்.",
         "இயல் 1 & 3 சுய விசாரணைகளை AI ஆசிரியருடன் நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_sacred_mantra.jpg"
+      "recovery_image": "recovery_sacred_mantra.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_sacred_mantra.jpg"
+      ]
     },
     {
       "id": "learn-sacred-mantras",
@@ -177,7 +221,18 @@
         "7 நாட்கள் தொடர்ந்து காலை & இரவு 2 நிமிட நன்றி மந்திரம் ஓதுதல்.",
         "ஒரு திருமுறை அல்லது திவ்வியப் பிரபந்தப் பாடலைக் குடும்பத்தினர் முன் பாடுதல்."
       ],
-      "recovery_image": "recovery_sacred_mantra.jpg"
+      "recovery_image": "recovery_sacred_mantra.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_sacred_mantra.jpg"
+      ]
     },
     {
       "id": "anger-reset-calmness",
@@ -212,7 +267,18 @@
         "வெகுளாமை குறித்த ஒரு திருக்குறளை மேசையில் எழுதி வைத்தல்.",
         "மனவருத்தம் ஏற்பட்டால் 10 நிமிடத்திற்குள் பணிவுடன் மன்னிப்புக் கேட்டல்."
       ],
-      "recovery_image": "recovery_calm_waters.jpg"
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_calm_waters.jpg"
+      ]
     },
     {
       "id": "study-focus-discipline",
@@ -247,7 +313,18 @@
         "யோகவியல் இயமம் அன்றாடக் கடமை ஒழுங்கைப் பயிலுதல்.",
         "5 நாட்கள் தொடர்ந்து பொழுதுபோக்கிற்கு முன்பே பள்ளிப் பாடங்களை முடித்தல்."
       ],
-      "recovery_image": "recovery_digital_dawn.jpg"
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
     },
     {
       "id": "gratitude-over-entitlement",
@@ -282,7 +359,18 @@
         "பயன்படுத்தாத 2 புத்தகங்கள் அல்லது விளையாட்டுப் பொருட்களைப் பகிர்ந்தளித்தல்.",
         "ஒரு வாரம் முழுவதும் உணவு வீணாக்காமல் உண்ணுதல்."
       ],
-      "recovery_image": "recovery_parent_child_bridge.jpg"
+      "recovery_image": "recovery_parent_child_bridge.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_parent_child_bridge.jpg"
+      ]
     },
     {
       "id": "peer-pressure-courage",
@@ -317,7 +405,18 @@
         "14 நாட்கள் புறங்கூறல் மற்றும் கேலியில் பங்கேற்காமல் இருத்தல்.",
         "நல்லொழுக்கத்தை வளர்க்கும் உண்மையான நட்பைத் தேர்ந்தெடுத்தல்."
       ],
-      "recovery_image": "recovery_inner_flame.jpg"
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_inner_flame.jpg"
+      ]
     },
     {
       "id": "diaspora-cultural-pride",
@@ -353,7 +452,18 @@
         "தாத்தா–பாட்டியிடம் அவர்களின் கோயில் மற்றும் திருவிழா நினைவுகளைக் கேட்டறிதல்.",
         "ஒரு திருக்குறள் அல்லது சுலோகத்தின் பொருளை நண்பருக்கு விளக்குதல்."
       ],
-      "recovery_image": "recovery_elderly_reverence.jpg"
+      "recovery_image": "recovery_elderly_reverence.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_elderly_reverence.jpg"
+      ]
     },
     {
       "id": "karma-accountability",
@@ -387,7 +497,18 @@
         "ஏற்பட்ட ஒரு தவறை மறைக்காமல் நேர்மையுடன் சரிசெய்தல்.",
         "கன்மவியல் இயல் 1 தேர்வில் 80%+ மதிப்பெண் பெறுதல்."
       ],
-      "recovery_image": "recovery_sacred_mantra.jpg"
+      "recovery_image": "recovery_sacred_mantra.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_sacred_mantra.jpg"
+      ]
     },
     {
       "id": "sleep-morning-acara",
@@ -422,7 +543,18 @@
         "காலை சூரிய ஒளியில் 5 நிமிடம் அமைதியாக மூச்சுப் பயிற்சி செய்தல்.",
         "5 பள்ளி இரவுகளில் மறுநாள் புத்தகப்பையை முன்கூட்டியே தயார் செய்தல்."
       ],
-      "recovery_image": "recovery_digital_dawn.jpg"
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "hero_sanctuary_dawn.jpg"
+      ]
     },
     {
       "id": "sibling-family-teamwork",
@@ -457,7 +589,18 @@
         "தினமும் ஒரு வீட்டுப் பணியை நினைவூட்டலின்றி மகிழ்ச்சியுடன் செய்தல்.",
         "உடன்பிறந்தோரின் வெற்றியைப் பொறாமையின்றி மனமாரப் பாராட்டுதல்."
       ],
-      "recovery_image": "recovery_family_embrace.jpg"
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_family_embrace.jpg"
+      ]
     },
     {
       "id": "overcome-exam-anxiety",
@@ -492,7 +635,18 @@
         "பயத்திற்குப் பதில் அடுத்த 15 நிமிட ஆக்கபூர்வமான படிப்பில் கவனம் செலுத்தல்.",
         "மன அழுத்தத்தைப் பெற்றோர் அல்லது வழிகாட்டியிடம் வெளிப்படையாகப் பகிர்தல்."
       ],
-      "recovery_image": "recovery_inner_flame.jpg"
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_inner_flame.jpg"
+      ]
     },
     {
       "id": "mindful-money-stewardship",
@@ -527,7 +681,18 @@
         "சிறு சேமிப்பில் 10% பிறர் நல ஈகைக்காக ஒதுக்குதல்.",
         "குடும்ப வரவு–செலவு மேலாண்மையைப் பெற்றோரிடம் கேட்டறிதல்."
       ],
-      "recovery_image": "recovery_founder_serenity.jpg"
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
     },
     {
       "id": "compassionate-speech-listening",
@@ -561,7 +726,18 @@
         "பிறர் பேசும்போது 2 நிமிடங்கள் குறுக்கிடாமல் முழுமையாகக் கேட்டல்.",
         "தினமும் ஒருவருக்கு உண்மையான, இனிமையான பாராட்டு கூறுதல்."
       ],
-      "recovery_image": "recovery_calm_waters.jpg"
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_calm_waters.jpg"
+      ]
     },
     {
       "id": "cosmos-nature-wonder",
@@ -596,7 +772,18 @@
         "15 நிமிடங்கள் சூரிய உதயம், அஸ்தமனம் அல்லது வானத்தை அமைதியாகப் பார்த்தல்.",
         "வீட்டில் நீர் மற்றும் மின்சாரத்தைச் சேமிக்கும் 3 வழிகளைச் செயல்படுத்துதல்."
       ],
-      "recovery_image": "recovery_cosmic_wonder.jpg"
+      "recovery_image": "recovery_cosmic_wonder.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_cosmic_wonder.jpg"
+      ]
     },
     {
       "id": "guru-mentor-coachability",
@@ -631,7 +818,18 @@
         "தினமும் ஒரு ஆழமான சிந்தனைக் கேள்வியை AI ஆசிரியரிடம் கேட்டல்.",
         "வகுப்பு ஆசிரியர் ஒருவருக்கு இந்த வாரம் மனமார்ந்த நன்றி தெரிவித்தல்."
       ],
-      "recovery_image": "recovery_sacred_mantra.jpg"
+      "recovery_image": "recovery_sacred_mantra.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_sacred_mantra.jpg"
+      ]
     },
     {
       "id": "teen-purpose-identity",
@@ -667,7 +865,18 @@
         "அடுத்த 1 ஆண்டிற்கான கடமை–கட்டுப்பாடு–கண்ணியம் தனிப்பட்ட பட்டயம் எழுதுதல்.",
         "அந்தப் பட்டயத்தைப் பெற்றோர் அல்லது குரு வழிகாட்டலுடன் பகிர்ந்து தெளிவு பெறுதல்."
       ],
-      "recovery_image": "recovery_cosmic_wonder.jpg"
+      "recovery_image": "recovery_cosmic_wonder.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_cosmic_wonder.jpg"
+      ]
     },
     {
       "id": "mindful-vedic-parenting",
@@ -703,7 +912,18 @@
         "பாட முடிவில் உள்ள பெற்றோர் உரையாடல் குறிப்பை உபதேசமாக இல்லாமல் அன்பான கேள்வியாகப் பகிர்தல்.",
         "பெற்றோர் பிரிவில் குழந்தையின் AI ஆசிரியர் கேள்விகளைப் பார்த்து அவர்களின் ஆர்வத்தைப் பாராட்டுதல்."
       ],
-      "recovery_image": "recovery_family_embrace.jpg"
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "recovery_parent_child_bridge.jpg",
+        "recovery_family_embrace.jpg"
+      ]
     },
     {
       "id": "social-media-short-video-addiction",
@@ -738,7 +958,18 @@
         "மாலை திரை நேரத்திற்குப் பதில் வாசிப்பு அல்லது குடும்ப உரையாடல் செய்தல்.",
         "6 ஆலோசனை அமர்வுகளையும் நேர்மையாக நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_digital_dawn.jpg"
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
     },
     {
       "id": "vaping-smoking-substance-recovery",
@@ -773,7 +1004,18 @@
         "தவறான பழக்கத்தைத் தூண்டும் சூழலிலிருந்து துணிவுடன் விலகுதல்.",
         "90 நாட்கள் தூய பிராண ஒழுக்கத்தை நேர்மையாக நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_pure_prana.jpg"
+      "recovery_image": "recovery_pure_prana.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_pure_prana.jpg"
+      ]
     },
     {
       "id": "pornography-lust-brahmacharya",
@@ -808,7 +1050,18 @@
         "தூண்டுதல் எழும்போது உடனே உடல் உழைப்பு அல்லது மந்திர தியானத்திற்குத் திருப்புதல்.",
         "90 நாட்கள் சுய ஏமாற்றின்றி மனத்தூய்மைப் பயணத்தை நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_inner_flame.jpg"
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_inner_flame.jpg"
+      ]
     },
     {
       "id": "junk-food-sugar-night-bingeing",
@@ -843,7 +1096,18 @@
         "செயற்கை சர்க்கரைப் பண்டங்களுக்குப் பதில் இயற்கை சாத்வீக உணவைத் தேர்ந்தெடுத்தல்.",
         "மிதாஹாரம் (அளவான உணவு) ஒழுக்கத்தை 2 மாதங்கள் பின்பற்றுதல்."
       ],
-      "recovery_image": "recovery_pure_prana.jpg"
+      "recovery_image": "recovery_pure_prana.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_pure_prana.jpg"
+      ]
     },
     {
       "id": "online-gambling-betting-lootboxes",
@@ -878,7 +1142,18 @@
         "மகாபாரத சூதாட்டப் பாடத்தின் மூலம் குறுக்குவழியின் கன்ம விளைவை உணர்தல்.",
         "90 நாட்கள் நேர்மையான திறன் வளர்ப்பு மற்றும் சேவைத் திட்டத்தைச் செயல்படுத்துதல்."
       ],
-      "recovery_image": "recovery_inner_flame.jpg"
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_inner_flame.jpg"
+      ]
     },
     {
       "id": "toxic-validation-fomo-comparison",
@@ -913,7 +1188,18 @@
         "எந்தத் திரையும் அளவிட முடியாத உங்களின் 5 ஆன்ம நற்பண்புகளை எழுதுதல்.",
         "6 ஆலோசனை அமர்வுகளையும் நேர்மையாக நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_digital_dawn.jpg"
+      "recovery_image": "recovery_digital_dawn.jpg",
+      "gender": "male",
+      "speaker": "orion",
+      "voice_label_en": "Deep Male · Orion",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_digital_dawn.jpg"
+      ]
     },
     {
       "id": "chronic-lying-secrecy-double-life",
@@ -948,7 +1234,18 @@
         "மறைத்த ஒரு தவறைப் பெற்றோர் அல்லது வழிகாட்டியிடம் துணிவுடன் ஒப்புக்கொள்ளுதல்.",
         "60 நாட்கள் வாய்மைக் குறிப்பேட்டை நேர்மையாகப் பராமரித்தல்."
       ],
-      "recovery_image": "recovery_inner_flame.jpg"
+      "recovery_image": "recovery_inner_flame.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_inner_flame.jpg"
+      ]
     },
     {
       "id": "loneliness-despair-spiritual-anchor",
@@ -983,7 +1280,18 @@
         "தினமும் இயற்கை வெளிச்சத்தில் நடந்து மற்றொரு உயிருக்கு ஒரு சிறு உதவி செய்தல்.",
         "இப்பிறவியின் புனித நோக்கத்தை உணர்ந்து 6 அமர்வுகளையும் நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_calm_waters.jpg"
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_sunlit_walk_freedom.jpg",
+        "recovery_calm_waters.jpg"
+      ]
     },
     {
       "id": "entrepreneur-stress-ethical-wealth",
@@ -1018,7 +1326,18 @@
         "வாடிக்கையாளர்கள் மற்றும் பணியாளர்களைத் தர்ம வடிவாக மதித்தல்.",
         "நேர்மையான வருவாயில் தன்னார்வ ஈகைப் பங்கை அமைத்தல்."
       ],
-      "recovery_image": "recovery_founder_serenity.jpg"
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
     },
     {
       "id": "workaholism-family-neglect",
@@ -1053,7 +1372,18 @@
         "அவசியமில்லாத 3 வேலைப் பரபரப்புப் பழக்கங்களைக் கண்டறிந்து நீக்குதல்.",
         "வாரந்தோறும் அவசரமற்ற குடும்ப மகிழ்ச்சி நேரத்தை உருவாக்குதல்."
       ],
-      "recovery_image": "recovery_founder_serenity.jpg"
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
     },
     {
       "id": "marital-harmony-ego-dissolution",
@@ -1088,7 +1418,18 @@
         "குழந்தைகள் முன்னிலையில் வாழ்க்கைத் துணையை மதிப்புடனும் நன்றியுடனும் போற்றுதல்.",
         "வாரம் ஒருமுறை இணைந்து விளக்கேற்றி அமைதியும் அருளும் வேண்டுதல்."
       ],
-      "recovery_image": "recovery_family_embrace.jpg"
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_family_embrace.jpg"
+      ]
     },
     {
       "id": "parental-burnout-anger-guilt",
@@ -1123,7 +1464,18 @@
         "குழந்தையின் எதிர்காலப் பயத்தை இறைவனிடம் ஒப்படைத்து இன்றைய அன்புக் கடமையைச் செய்தல்.",
         "தினமும் 15 நிமிடம் அமைதியான ஆன்மப் புத்துணர்ச்சி நேரத்தைக் காத்தல்."
       ],
-      "recovery_image": "recovery_parent_child_bridge.jpg"
+      "recovery_image": "recovery_parent_child_bridge.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_parent_child_bridge.jpg"
+      ]
     },
     {
       "id": "debt-greed-financial-peace",
@@ -1158,7 +1510,18 @@
         "குறுக்குவழியின்றி நேர்மையான கடன் தீர்க்கும் திட்டத்தைப் பின்பற்றுதல்.",
         "வறுமை பயத்தை நீக்கச் சிறிய அளவிலேனும் அன்றாட ஈகையைக் கடைப்பிடித்தல்."
       ],
-      "recovery_image": "recovery_founder_serenity.jpg"
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
     },
     {
       "id": "alcohol-coping-adult-habits",
@@ -1193,7 +1556,18 @@
         "மன அழுத்தத்தை மழுங்கடிக்காமல் இறையருள் துணையுடன் 15 நிமிடம் அமைதியாக எதிர்கொள்ளுதல்.",
         "90 தெளிவான, கண்ணியமான காலைப் பொழுதுகளைப் பதிவு செய்தல்."
       ],
-      "recovery_image": "recovery_pure_prana.jpg"
+      "recovery_image": "recovery_pure_prana.jpg",
+      "gender": "male",
+      "speaker": "zeus",
+      "voice_label_en": "Deep Male · Zeus",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "recovery_sacred_mantra.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_pure_prana.jpg"
+      ]
     },
     {
       "id": "leadership-ego-betrayal-calm",
@@ -1228,7 +1602,18 @@
         "நம் சொந்த அகந்தை உருவாக்கிய ஒரு உரசலை நேர்மையாகக் கண்டறிந்து சரிசெய்தல்.",
         "ஒரு கடினமான கூட்டத்தைத் தெளிவுடனும் நடுநிலைமையுடனும் வழிநடத்துதல்."
       ],
-      "recovery_image": "recovery_founder_serenity.jpg"
+      "recovery_image": "recovery_founder_serenity.jpg",
+      "gender": "male",
+      "speaker": "apollo",
+      "voice_label_en": "Deep Male · Apollo",
+      "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "recovery_founder_serenity.jpg"
+      ]
     },
     {
       "id": "midlife-emptiness-higher-purpose",
@@ -1263,7 +1648,18 @@
         "ஞானவியல் & யோகவியல் வழியே மூலத்திற்கு உயர்வுடன் திரும்பும் பாதையை அறிதல்.",
         "கன்மக் கடன் குறைத்துப் பயனுள்ள வாழ்வு வாழும் தனிப்பட்ட அறத் திட்டத்தை எழுதுதல்."
       ],
-      "recovery_image": "recovery_calm_waters.jpg"
+      "recovery_image": "recovery_calm_waters.jpg",
+      "gender": "female",
+      "speaker": "athena",
+      "voice_label_en": "Deep Female · Athena",
+      "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "recovery_inner_flame.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_honest_journal_dawn.jpg",
+        "hero_sanctuary_dawn.jpg"
+      ]
     },
     {
       "id": "inlaws-extended-family-grace",
@@ -1298,7 +1694,18 @@
         "எதிர்பார்ப்பின்றி பெரியவர்களுக்கு ஒரு மனமார்ந்த மரியாதைச் செயல் செய்தல்.",
         "பழைய கசப்புகளைக் கரைத்து 6 அமர்வுகளையும் நிறைவு செய்தல்."
       ],
-      "recovery_image": "recovery_family_embrace.jpg"
+      "recovery_image": "recovery_family_embrace.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_family_embrace.jpg"
+      ]
     },
     {
       "id": "bridging-teen-parent-generation-gap",
@@ -1333,7 +1740,18 @@
         "பிறருடன் ஒப்பிடுவதை நிறுத்தி குழந்தையின் தனித்துவமான பிறவி நோக்கத்தைப் போற்றுதல்.",
         "சுதந்திரமும் பொறுப்பும் இணைந்த குடும்ப ஒப்பந்தத்தை இணைந்து உருவாக்குதல்."
       ],
-      "recovery_image": "recovery_parent_child_bridge.jpg"
+      "recovery_image": "recovery_parent_child_bridge.jpg",
+      "gender": "female",
+      "speaker": "helena",
+      "voice_label_en": "Warm Female · Helena",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_parent_child_bridge.jpg"
+      ]
     },
     {
       "id": "elderly-parent-care-pithru-seva",
@@ -1368,7 +1786,18 @@
         "தாத்தா–பாட்டி சேவையில் குழந்தைகளையும் இணைத்துத் தர்ம மரபை அடுத்த தலைமுறைக்குக் கடத்துதல்.",
         "சோர்வு கசப்பாக மாறாமல் இறையருள் & குடும்பத் துணையுடன் சேவை செய்தல்."
       ],
-      "recovery_image": "recovery_elderly_reverence.jpg"
+      "recovery_image": "recovery_elderly_reverence.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "recovery_calm_waters.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "arc_family_dinner_warmth.jpg",
+        "recovery_elderly_reverence.jpg"
+      ]
     },
     {
       "id": "family-grief-crisis-resilience",
@@ -1403,7 +1832,18 @@
         "வாரம் ஒருமுறை நன்றி & நினைவு தீபம் ஏற்றி அன்பைப் போற்றுதல்.",
         "துயரம் தாங்க முடியாதபோது இறையருள் துணையுடன் அடுத்த சிறு கடமையில் அடியெடுத்து வைத்தல்."
       ],
-      "recovery_image": "recovery_elderly_reverence.jpg"
+      "recovery_image": "recovery_elderly_reverence.jpg",
+      "gender": "female",
+      "speaker": "hera",
+      "voice_label_en": "Warm Female · Hera",
+      "voice_label_ta": "அன்பான குரல் · தமிழ்",
+      "storyboard_scenes": [
+        "arc_late_night_weight.jpg",
+        "arc_quiet_breath_pause.jpg",
+        "arc_temple_courtyard_peace.jpg",
+        "recovery_family_embrace.jpg",
+        "recovery_elderly_reverence.jpg"
+      ]
     }
   ]
 }

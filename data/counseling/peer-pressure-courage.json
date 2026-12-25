@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_inner_flame.jpg"
+  "recovery_image": "recovery_inner_flame.jpg",
+  "gender": "male",
+  "speaker": "zeus",
+  "voice_label_en": "Deep Male · Zeus",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "recovery_sacred_mantra.jpg",
+    "arc_sunlit_walk_freedom.jpg",
+    "recovery_inner_flame.jpg"
+  ]
 }

@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_sacred_mantra.jpg"
+  "recovery_image": "recovery_sacred_mantra.jpg",
+  "gender": "female",
+  "speaker": "athena",
+  "voice_label_en": "Deep Female · Athena",
+  "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "recovery_calm_waters.jpg",
+    "recovery_inner_flame.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "recovery_sacred_mantra.jpg"
+  ]
 }

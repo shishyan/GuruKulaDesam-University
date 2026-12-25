@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_calm_waters.jpg"
+  "recovery_image": "recovery_calm_waters.jpg",
+  "gender": "female",
+  "speaker": "athena",
+  "voice_label_en": "Deep Female · Athena",
+  "voice_label_ta": "அமைதியான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_sunlit_walk_freedom.jpg",
+    "recovery_calm_waters.jpg"
+  ]
 }

@@ -19,7 +19,8 @@
   let activeSessionIdx = 0;
   let aiMode = "text";
   let isListening = false;
-  let ttsUnsub = null;
+  let hasUserInteracted = false;
+  let cinemaHandle = null;
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -243,27 +244,31 @@
   }
 
   /* =====================================================================
-     UNIVERSAL NEURAL AUDIO BRIDGE (Uses GKD_VOICE Deepgram Aura-2 MP3)
+     UNIVERSAL NEURAL AUDIO BRIDGE (Topic-Matched Male/Female + Free Google Tamil)
      ===================================================================== */
   function speakText(text, englishFallback, label) {
     const wave = document.getElementById("vwaCounselVoiceWave");
+    const gender = (activeBook && (activeBook.gender || activeBook.voice_gender)) || "female";
+    const speaker = (activeBook && (activeBook.speaker || activeBook.voice_speaker)) || (gender === "male" ? "orion" : "athena");
+    const lang = isTa() ? "ta" : "en";
     if (window.GKD_VOICE && window.GKD_VOICE.speak) {
       if (wave) wave.classList.add("speaking");
       window.GKD_VOICE.speak(text, {
-        speaker: "helena",
+        lang,
+        gender,
+        speaker,
         englishFallback: englishFallback || "",
-        label: label || "Session Audio",
+        label: label || "Counselor Voice",
         onDone: () => { if (wave) wave.classList.remove("speaking"); },
       });
       return;
     }
-    // Direct neural TTS fallback if script loaded before gkd-ai-assistant.js
     const clean = String(text || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 750);
     if (!clean) return;
     fetch("https://ai.gurukuladesam.org/api/tts", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: clean, speaker: "helena" }),
+      body: JSON.stringify({ text: clean, lang, gender, speaker }),
     })
       .then((r) => (r.ok ? r.blob() : null))
       .then((blob) => {
@@ -277,6 +282,7 @@
   }
 
   function stopSpeaking() {
+    if (cinemaHandle && cinemaHandle.pause) { try { cinemaHandle.pause(); } catch {} }
     if (window.GKD_VOICE && window.GKD_VOICE.stop) window.GKD_VOICE.stop();
     if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch {} }
     const wave = document.getElementById("vwaCounselVoiceWave");
@@ -492,12 +498,17 @@
   }
 
   /* =====================================================================
-     RENDER THE EMOTIONAL RECOVERY SANCTUARY MINI-BOOK
+     RENDER THE HERO NARRATED ANIMATION SANCTUARY MINI-BOOK
      ===================================================================== */
-  function renderMiniBook() {
+  function renderMiniBook(autoPlayCinema) {
     const root = document.getElementById("vwaCounselingBook");
     if (!root || !activeBook) return;
     injectSanctuaryStyles();
+    if (cinemaHandle && cinemaHandle.destroy) {
+      try { cinemaHandle.destroy(); } catch {}
+      cinemaHandle = null;
+    }
+
     const base = window.VWA_ROOT || "../..";
     const stu = getActiveStudent();
     const { all, rec } = getCourseProgress(stu.id, activeBook.id);
@@ -508,13 +519,8 @@
     const c = activeBook.color || "#9F1239";
     const tint = activeBook.tint || "#FFF1F2";
 
-    const recImg = activeBook.recovery_image
-      ? `${base}/assets/recovery/${esc(activeBook.recovery_image)}`
-      : `${base}/assets/recovery/recovery_calm_waters.jpg`;
-
     const prefParas = String(t(activeBook.highway_preface_en, activeBook.highway_preface_ta)).split(/\n\n+/).filter(Boolean);
     const bodyParas = (isTa() ? ses.counseling_paragraphs_ta : ses.counseling_paragraphs_en) || [];
-    const bodyParasEn = ses.counseling_paragraphs_en || [];
     const steps = (isTa() ? ses.practice_protocol_ta : ses.practice_protocol_en) || [];
     const prompts = (isTa() ? ses.reflection_prompts_ta : ses.reflection_prompts_en) || [];
     const anchor = ses.sacred_anchor || {};
@@ -522,37 +528,14 @@
     const checkedSteps = new Set((rec.checkedSteps && rec.checkedSteps[String(ses.session_num)]) || []);
     const isSesDone = doneSet.has(ses.session_num);
 
-    const sessionAudioTextTa = `${ses.title_ta || ses.title_en}. ${ses.opening_dialogue_ta || ""} ${(ses.counseling_paragraphs_ta || []).join(" ")} ${ses.grace_reset_ta || ""}`;
-    const sessionAudioTextEn = `Session ${ses.session_num}: ${ses.title_en}. ${ses.opening_dialogue_en || ""} ${bodyParasEn.join(" ")} Emergency Grace Reset: ${ses.grace_reset_en || ""}`;
-
     root.innerHTML = `
-      <!-- 1. EMOTIONAL CINEMATIC RECOVERY HERO -->
-      <section class="vwa-rec-hero">
-        <div class="vwa-rec-hero-media">
-          <img src="${recImg}" alt="${esc(activeBook.book_title_en)}">
-          <div class="vwa-rec-hero-scrim"></div>
-          <div class="vwa-rec-hero-overlay">
-            <div class="vwa-rec-top-pills">
-              <span class="vwa-rec-glass-pill">${t(`Recovery Sanctuary #${String(activeBook.num).padStart(2, "0")}`, `மீட்புப் பயணம் #${String(activeBook.num).padStart(2, "0")}`)} · ${esc(t(activeBook.duration_label_en, activeBook.duration_label_ta))}</span>
-              <span class="vwa-rec-glass-pill" style="${unlocked ? "background:rgba(4,120,87,.85);border-color:#6EE7B7;" : ""}">
-                ${unlocked ? "★ " + t("Crest Earned: ", "பதக்கம் பெற்றது: ") : t("Recovery Crest: ", "மீட்புப் பதக்கம்: ")}${esc(t(activeBook.badge_en, activeBook.badge_ta))}
-              </span>
-            </div>
-            <div class="vwa-rec-hero-bottom">
-              <div class="vwa-rec-crest-wrap ${unlocked ? "earned" : ""}">
-                <img src="${base}/assets/badges/${esc(activeBook.id)}.png?v=8.0" alt="${esc(activeBook.badge_en)}">
-              </div>
-              <div style="flex:1;min-width:240px;">
-                <h1 class="vwa-rec-title">${esc(t(activeBook.book_title_en, activeBook.book_title_ta))}</h1>
-                <p class="vwa-rec-sub">${esc(t(activeBook.subtitle_en, activeBook.subtitle_ta))}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="vwa-rec-hero-foot">
-          <div class="vwa-rec-prog-wrap">
-            <div class="vwa-rec-prog-meta">
-              <span>${t(`Your Recovery Journey · ${stu.name}`, `உங்கள் மீட்புப் பயணம் · ${stu.name}`)}</span>
+      <!-- 1. HERO NARRATIVE VIDEO ANIMATION STAGE (Nano3 Storyboard + 2.5D Ken Burns + Deep Male/Female & Tamil Free TTS) -->
+      <section style="margin-bottom:18px;">
+        <div id="vwaHeroCinemaStage" style="margin-bottom:12px;"></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:11px 16px;border-radius:12px;background:#0F172A;color:#F8FAFC;">
+          <div style="flex:1;min-width:210px;">
+            <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#CBD5E1;margin-bottom:5px;">
+              <span>${t(`Your Recovery Journey · ${stu.name}`, `உங்கள் மீட்புப் பயணம் · ${stu.name}`)} · ${esc(t(activeBook.voice_label_en || "Deep Narrative Voice", activeBook.voice_label_ta || "தமிழ் குரல் வழிகாட்டல்"))}</span>
               <span style="color:#FDE68A;">${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions Completed", "அமர்வுகள் நிறைவு")} (${pct}%)</span>
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
@@ -573,30 +556,7 @@
         }).join("")}
       </div>
 
-      <!-- 3. DEDICATED STUDIO NEURAL AUDIO PLAYER FOR THIS SESSION -->
-      <div class="vwa-audio-studio no-print" id="vwaSessionAudioBar">
-        <div class="vwa-audio-left">
-          <button type="button" id="vwaListenSessionBtn" class="vwa-audio-play-btn" aria-label="Listen to Session">
-            <svg id="vwaPlayIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-          </button>
-          <div style="min-width:0;">
-            <div class="vwa-audio-meta-title">${t(`Listen to Session ${ses.session_num}: `, `அமர்வு ${ses.session_num} ஒலிப் பாடம்: `)}${esc(t(ses.title_en, ses.title_ta))}</div>
-            <div class="vwa-audio-meta-sub">
-              <span class="vwa-wave-bars" id="vwaAudioWave"><i></i><i></i><i></i><i></i></span>
-              <span id="vwaAudioStatus">${t("Warm Studio Neural Voice · Tap Play to listen hands-free", "தெளிவான குரல் வழிகாட்டல் · கேட்க Play அழுத்தவும்")}</span>
-            </div>
-          </div>
-        </div>
-        <div class="vwa-audio-controls">
-          <button type="button" id="vwaAudioPauseBtn" class="vwa-audio-chip" style="display:none;">${t("Pause", "இடைநிறுத்து")}</button>
-          <button type="button" id="vwaAudioStopBtn" class="vwa-audio-chip" style="display:none;">${t("Stop", "நிறுத்து")}</button>
-          <button type="button" class="vwa-audio-chip" data-rate="0.88">0.9x</button>
-          <button type="button" class="vwa-audio-chip active" data-rate="0.98">1.0x</button>
-          <button type="button" class="vwa-audio-chip" data-rate="1.15">1.15x</button>
-        </div>
-      </div>
-
-      <!-- 4. ACTIVE RECOVERY SESSION CARD -->
+      <!-- 3. ACTIVE RECOVERY SESSION STUDY COMPANION CARD -->
       <article class="vwa-session-card" style="border-top:4px solid ${c};border-radius:16px;">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:16px;">
           <div>
@@ -605,7 +565,10 @@
             </div>
             <h2 class="vwa-h2" style="margin:4px 0 0;">${esc(t(ses.title_en, ses.title_ta))}</h2>
           </div>
-          <button type="button" onclick="window.print()" class="vwa-slim-btn no-print">${t("Print / Save PDF", "அச்சிடு")}</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="vwaReplayCinemaBtn" class="vwa-slim-btn no-print">${t("▶ Play Narrated Film", "▶ ஒலி-காட்சி இயக்கு")}</button>
+            <button type="button" onclick="window.print()" class="vwa-slim-btn no-print">${t("Print / Save PDF", "அச்சிடு")}</button>
+          </div>
         </div>
 
         <!-- Step 1: Personal Guru Opening -->
@@ -736,15 +699,46 @@
       };
     }
 
+    // Mount Hero Narrative Cinema Animation Stage!
+    const cinemaHost = document.getElementById("vwaHeroCinemaStage");
+    if (cinemaHost && window.GKD_RECOVERY_CINEMA && window.GKD_RECOVERY_CINEMA.mount) {
+      cinemaHandle = window.GKD_RECOVERY_CINEMA.mount(cinemaHost, {
+        base,
+        book: activeBook,
+        session: ses,
+        isTa: isTa(),
+        unlocked,
+        completedCount: doneSet.size,
+        totalSessions: activeBook.sessions.length,
+        studentName: stu.name,
+        autoPlay: Boolean(autoPlayCinema || hasUserInteracted),
+        onCompleteSession: () => {
+          const btn = document.getElementById("vwaCompleteSessionBtn");
+          if (btn) btn.click();
+        },
+      });
+    }
+
     // Bind 6-Step Stepper
     root.querySelectorAll("[data-sidx]").forEach((b) => {
       b.onclick = () => {
+        hasUserInteracted = true;
         stopSpeaking();
         activeSessionIdx = Number(b.dataset.sidx);
-        renderMiniBook();
-        window.scrollTo({ top: 140, behavior: "smooth" });
+        renderMiniBook(true);
+        window.scrollTo({ top: 90, behavior: "smooth" });
       };
     });
+
+    // Bind Replay Cinema button
+    const btnReplay = document.getElementById("vwaReplayCinemaBtn");
+    if (btnReplay) {
+      btnReplay.onclick = () => {
+        hasUserInteracted = true;
+        window.scrollTo({ top: 90, behavior: "smooth" });
+        if (cinemaHandle && cinemaHandle.play) cinemaHandle.play();
+      };
+    }
 
     // Bind Journal & Completion
     const saveJournal = () => {
@@ -761,6 +755,7 @@
     const btnPass = document.getElementById("vwaCompleteSessionBtn");
     if (btnPass) {
       btnPass.onclick = () => {
+        hasUserInteracted = true;
         saveJournal();
         const set = new Set(rec.completedSessions || []);
         if (set.has(ses.session_num)) set.delete(ses.session_num);
@@ -768,71 +763,19 @@
         rec.completedSessions = [...set].sort((a, b) => a - b);
         saveJson(COUNSEL_KEY, all);
         syncBadgeCompletion(stu.id, activeBook.id, rec.completedSessions);
-        renderMiniBook();
+        renderMiniBook(false);
       };
     }
-
-    // Bind Studio Neural Audio Player Controls
-    const btnListen = document.getElementById("vwaListenSessionBtn");
-    const btnPause = document.getElementById("vwaAudioPauseBtn");
-    const btnStop = document.getElementById("vwaAudioStopBtn");
-    const statusEl = document.getElementById("vwaAudioStatus");
-    const waveEl = document.getElementById("vwaAudioWave");
-    const playIcon = document.getElementById("vwaPlayIcon");
-
-    const syncAudioUi = (st) => {
-      if (!statusEl || !waveEl) return;
-      const isPlayingThis = st.active && !st.paused;
-      waveEl.classList.toggle("playing", isPlayingThis);
-      if (btnPause) {
-        btnPause.style.display = st.active ? "inline-flex" : "none";
-        btnPause.textContent = st.paused ? t("Resume", "தொடர்") : t("Pause", "இடைநிறுத்து");
-      }
-      if (btnStop) btnStop.style.display = (st.active || st.loading) ? "inline-flex" : "none";
-      if (playIcon) {
-        playIcon.innerHTML = isPlayingThis
-          ? '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'
-          : '<polygon points="6 4 20 12 6 20 6 4"/>';
-      }
-      if (st.loading) {
-        statusEl.textContent = t("Preparing warm neural narration…", "தெளிவான குரல் ஒலி தயாராகிறது…");
-      } else if (st.active) {
-        statusEl.textContent = st.paused
-          ? t(`Paused · Part ${st.chunk} of ${st.total}`, `நிறுத்தப்பட்டது · பகுதி ${st.chunk}/${st.total}`)
-          : t(`Playing Session Audio · Part ${st.chunk} of ${st.total}`, `ஒலிக்கிறது · பகுதி ${st.chunk}/${st.total}`);
-      } else {
-        statusEl.textContent = t("Warm Studio Neural Voice · Tap Play to listen hands-free", "தெளிவான குரல் வழிகாட்டல் · கேட்க Play அழுத்தவும்");
-      }
-    };
-
-    if (ttsUnsub) { try { ttsUnsub(); } catch {} ttsUnsub = null; }
-    if (window.GKD_VOICE && window.GKD_VOICE.onStateChange) {
-      ttsUnsub = window.GKD_VOICE.onStateChange(syncAudioUi);
-      syncAudioUi(window.GKD_VOICE.getState());
-    }
-
-    if (btnListen) {
-      btnListen.onclick = () => {
-        if (window.GKD_VOICE && window.GKD_VOICE.getState().active) {
-          window.GKD_VOICE.pauseOrResume();
-          return;
-        }
-        speakText(isTa() ? sessionAudioTextTa : sessionAudioTextEn, sessionAudioTextEn, `Session ${ses.session_num}`);
-      };
-    }
-    if (btnPause) btnPause.onclick = () => { if (window.GKD_VOICE) window.GKD_VOICE.pauseOrResume(); };
-    if (btnStop) btnStop.onclick = stopSpeaking;
-
-    root.querySelectorAll("[data-rate]").forEach((rb) => {
-      rb.onclick = () => {
-        root.querySelectorAll("[data-rate]").forEach((x) => x.classList.toggle("active", x === rb));
-        if (window.GKD_VOICE && window.GKD_VOICE.setRate) window.GKD_VOICE.setRate(Number(rb.dataset.rate));
-      };
-    });
 
     const btnGrace = document.getElementById("vwaSpeakGraceBtn");
     if (btnGrace) {
       btnGrace.onclick = () => {
+        hasUserInteracted = true;
+        if (cinemaHandle && cinemaHandle.jumpToScene) {
+          window.scrollTo({ top: 90, behavior: "smooth" });
+          cinemaHandle.jumpToScene(4);
+          return;
+        }
         speakText(
           isTa() ? (ses.grace_reset_ta || ses.grace_reset_en) : ses.grace_reset_en,
           `Take one slow, steady breath. ${ses.grace_reset_en}`,
@@ -843,8 +786,8 @@
 
     const prevBtn = document.getElementById("vwaPrevSesBtn");
     const nextBtn = document.getElementById("vwaNextSesBtn");
-    if (prevBtn) prevBtn.onclick = () => { if (activeSessionIdx > 0) { stopSpeaking(); activeSessionIdx--; renderMiniBook(); window.scrollTo({ top: 140, behavior: "smooth" }); } };
-    if (nextBtn) nextBtn.onclick = () => { if (activeSessionIdx < activeBook.sessions.length - 1) { stopSpeaking(); activeSessionIdx++; renderMiniBook(); window.scrollTo({ top: 140, behavior: "smooth" }); } };
+    if (prevBtn) prevBtn.onclick = () => { if (activeSessionIdx > 0) { hasUserInteracted = true; stopSpeaking(); activeSessionIdx--; renderMiniBook(true); window.scrollTo({ top: 90, behavior: "smooth" }); } };
+    if (nextBtn) nextBtn.onclick = () => { if (activeSessionIdx < activeBook.sessions.length - 1) { hasUserInteracted = true; stopSpeaking(); activeSessionIdx++; renderMiniBook(true); window.scrollTo({ top: 90, behavior: "smooth" }); } };
   }
 
   /* =====================================================================
@@ -856,17 +799,18 @@
     const cid = root.dataset.courseId;
     const base = window.VWA_ROOT || "../..";
     try {
-      const resp = await fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=8.0`);
+      const resp = await fetch(`${base}/data/counseling/${encodeURIComponent(cid)}.json?v=9.0`);
       activeBook = await resp.json();
     } catch {
       root.innerHTML = `<div class="vwa-card">Unable to load counseling sanctuary.</div>`;
       return;
     }
 
-    renderMiniBook();
+    // Attempt default narrated animation on page load (gracefully shows glass Play CTA if browser blocks unmuted autoplay)
+    renderMiniBook(true);
     mountCounselorPanel();
     window.addEventListener("vwa:lang-changed", () => {
-      renderMiniBook();
+      renderMiniBook(false);
       mountCounselorPanel();
     });
   }

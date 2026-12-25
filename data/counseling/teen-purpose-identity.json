@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_cosmic_wonder.jpg"
+  "recovery_image": "recovery_cosmic_wonder.jpg",
+  "gender": "male",
+  "speaker": "zeus",
+  "voice_label_en": "Deep Male · Zeus",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "recovery_inner_flame.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_honest_journal_dawn.jpg",
+    "recovery_cosmic_wonder.jpg"
+  ]
 }

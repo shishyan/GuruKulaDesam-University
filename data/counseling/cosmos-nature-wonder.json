@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_cosmic_wonder.jpg"
+  "recovery_image": "recovery_cosmic_wonder.jpg",
+  "gender": "male",
+  "speaker": "apollo",
+  "voice_label_en": "Deep Male · Apollo",
+  "voice_label_ta": "ஆழ்ந்த ஆண் குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "recovery_calm_waters.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_sunlit_walk_freedom.jpg",
+    "recovery_cosmic_wonder.jpg"
+  ]
 }

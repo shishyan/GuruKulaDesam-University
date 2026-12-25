@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_parent_child_bridge.jpg"
+  "recovery_image": "recovery_parent_child_bridge.jpg",
+  "gender": "female",
+  "speaker": "hera",
+  "voice_label_en": "Warm Female · Hera",
+  "voice_label_ta": "அன்பான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "recovery_calm_waters.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_family_dinner_warmth.jpg",
+    "recovery_parent_child_bridge.jpg"
+  ]
 }

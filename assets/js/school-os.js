@@ -88,7 +88,7 @@
     const base = window.VWA_ROOT || "..";
     let data = null;
     try {
-      const cRes = await fetch(`${base}/data/character_courses.json?v=8.0`);
+      const cRes = await fetch(`${base}/data/character_courses.json?v=9.0`);
       data = await cRes.json();
     } catch {
       root.innerHTML = `<div class="vwa-card">Unable to load recovery journeys.</div>`;
@@ -221,7 +221,7 @@
                 <div class="vwa-rg-media">
                   <img class="vwa-rg-photo" src="${photo}" alt="${esc(c.title_en)}" loading="lazy">
                   <div class="vwa-rg-scrim"></div>
-                  <span class="vwa-rg-dur">${esc(c.duration)} · ${bi("6 Audio Sessions", "6 ஒலி அமர்வுகள்")}</span>
+                  <span class="vwa-rg-dur">▶ ${bi("Narrated Film", "ஒலி-காட்சி")} · ${esc(c.duration)}</span>
                   <div class="vwa-rg-medallion-badge">
                     <img src="${base}/assets/badges/${esc(c.id)}.png?v=8.0" alt="${esc(c.badge_en)}" loading="lazy">
                     <div class="vwa-rg-crest-lbl">${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
@@ -235,8 +235,8 @@
                     <div class="vwa-prog-track"><div class="vwa-prog-fill" style="width:${pct}%;background:${c.color};"></div></div>
                   </div>
                   <div class="vwa-rg-foot">
-                    <span style="font-size:.76rem;font-weight:600;color:var(--ink-muted);">${doneSess}/6 ${bi("sessions", "அமர்வுகள்")}</span>
-                    <span class="vwa-rg-cta" style="color:${c.color};">${doneSess > 0 ? bi("Continue Journey →", "பயணத்தைத் தொடர் →") : bi("Enter Sanctuary →", "பயணம் தொடங்கு →")}</span>
+                    <span style="font-size:.74rem;font-weight:600;color:var(--ink-muted);">${bi(esc(c.voice_label_en || "Deep Narrative Voice"), esc(c.voice_label_ta || "தமிழ் குரல்"))} · ${doneSess}/6</span>
+                    <span class="vwa-rg-cta" style="color:${c.color};">${doneSess > 0 ? bi("Continue Film →", "தொடர்ந்து காண்க →") : bi("Watch & Begin →", "காண்க & தொடங்கு →")}</span>
                   </div>
                 </div>
               </a>`;

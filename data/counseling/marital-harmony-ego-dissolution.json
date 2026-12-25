@@ -327,5 +327,16 @@
       ]
     }
   ],
-  "recovery_image": "recovery_family_embrace.jpg"
+  "recovery_image": "recovery_family_embrace.jpg",
+  "gender": "female",
+  "speaker": "helena",
+  "voice_label_en": "Warm Female · Helena",
+  "voice_label_ta": "அன்பான குரல் · தமிழ்",
+  "storyboard_scenes": [
+    "arc_late_night_weight.jpg",
+    "arc_quiet_breath_pause.jpg",
+    "arc_temple_courtyard_peace.jpg",
+    "arc_family_dinner_warmth.jpg",
+    "recovery_family_embrace.jpg"
+  ]
 }
