@@ -22,6 +22,8 @@
   const AI_API_BASE = "https://ai.gurukuladesam.org";
   const INDEX_URL = `${AI_API_BASE}/data/skills-index.json`;
   const CHAT_API = `${AI_API_BASE}/api/chat`;
+  const TTS_API = `${AI_API_BASE}/api/tts`;
+  const STT_API = `${AI_API_BASE}/api/stt`;
   const WEBLLM_CDN = "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm";
   const AI_CFG_KEY = "vwa_ai_config_v1";
   const AI_LOG_KEY = "vwa_ai_history_v1";
@@ -178,8 +180,37 @@
   }
 
   /* =====================================================================
-     VOICE ENGINE — Bilingual SpeechSynthesis + SpeechRecognition
+     UNIVERSAL NEURAL VOICE ENGINE (Cloudflare Deepgram Aura-2 TTS + Whisper STT)
+     Works on 100% of browsers & OSes (Linux, Mac, Windows, iOS, Android)
+     with zero broken OS speechSynthesis or blocked SpeechRecognition!
      ===================================================================== */
+  let currentAudio = null;
+  let currentAudioUrl = null;
+  let ttsSessionSeq = 0;
+  let ttsPaused = false;
+  let ttsRate = 0.96;
+  let ttsListeners = new Set();
+  let ttsState = { active: false, paused: false, loading: false, chunk: 0, total: 0, label: "" };
+
+  let mediaRecorder = null;
+  let mediaStream = null;
+  let recordedChunks = [];
+  let recordTimer = null;
+
+  function emitTtsState(patch) {
+    ttsState = Object.assign({}, ttsState, patch);
+    isSpeaking = ttsState.active && !ttsState.paused;
+    document.querySelectorAll(".gkd-speak-indicator").forEach((el) => el.classList.toggle("active", isSpeaking));
+    const stopBtn = document.getElementById("gkdVoiceStopBtn");
+    if (stopBtn) stopBtn.style.display = (ttsState.active || ttsState.loading) ? "inline-flex" : "none";
+    ttsListeners.forEach((fn) => { try { fn(ttsState); } catch {} });
+  }
+
+  function onTtsStateChange(fn) {
+    ttsListeners.add(fn);
+    return () => ttsListeners.delete(fn);
+  }
+
   function stripForSpeech(md) {
     return String(md || "")
       .replace(/```[\s\S]*?```/g, " ")
@@ -187,86 +218,319 @@
       .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
       .replace(/https?:\/\/\S+/g, "")
       .replace(/^[#>*\-\d.]+\s+/gm, "")
-      .replace(/[*_~|]/g, "")
+      .replace(/[*_~|✦★✓→←]/g, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
 
-  function pickVoice(hasTamil) {
+  function chunkForSpeech(cleanText, maxLen = 580) {
+    const sentences = cleanText.split(/(?<=[.!?।])\s+/);
+    const chunks = [];
+    let buf = "";
+    for (const rawS of sentences) {
+      const s = rawS.trim();
+      if (!s) continue;
+      if (buf && (buf.length + 1 + s.length) > maxLen) {
+        chunks.push(buf);
+        buf = s;
+      } else {
+        buf = buf ? `${buf} ${s}` : s;
+      }
+      while (buf.length > maxLen) {
+        const cut = buf.lastIndexOf(" ", maxLen);
+        const idx = cut > 120 ? cut : maxLen;
+        chunks.push(buf.slice(0, idx).trim());
+        buf = buf.slice(idx).trim();
+      }
+    }
+    if (buf) chunks.push(buf);
+    return chunks.length ? chunks : [cleanText.slice(0, maxLen)];
+  }
+
+  function pickBrowserVoice(hasTamil) {
     if (!("speechSynthesis" in window)) return null;
     const voices = window.speechSynthesis.getVoices() || [];
     if (!voices.length) return null;
     if (hasTamil) {
-      return (
-        voices.find((v) => /^ta[-_]IN/i.test(v.lang)) ||
-        voices.find((v) => /^ta/i.test(v.lang)) ||
-        null
-      );
+      return voices.find((v) => /^ta[-_]IN/i.test(v.lang)) || voices.find((v) => /^ta/i.test(v.lang)) || null;
     }
     return (
-      voices.find((v) => /^en[-_]IN/i.test(v.lang) && /natural|google|female|neerja|heera/i.test(v.name)) ||
+      voices.find((v) => /^en[-_]IN/i.test(v.lang) && /natural|google|female|neerja/i.test(v.name)) ||
       voices.find((v) => /^en[-_]IN/i.test(v.lang)) ||
-      voices.find((v) => /^en[-_](US|GB)/i.test(v.lang) && /natural|google|samantha|aria/i.test(v.name)) ||
-      voices.find((v) => /^en/i.test(v.lang)) ||
+      voices.find((v) => /^en[-_](US|GB)/i.test(v.lang)) ||
       null
     );
   }
 
-  function updateSpeakingUI(active) {
-    isSpeaking = active;
-    document.querySelectorAll(".gkd-speak-indicator").forEach((el) => el.classList.toggle("active", active));
-    const stopBtn = document.getElementById("gkdVoiceStopBtn");
-    if (stopBtn) stopBtn.style.display = active ? "inline-flex" : "none";
-  }
-
   function stopSpeaking() {
+    ttsSessionSeq++;
+    ttsPaused = false;
+    if (currentAudio) {
+      try { currentAudio.pause(); currentAudio.src = ""; } catch {}
+      currentAudio = null;
+    }
+    if (currentAudioUrl) {
+      try { URL.revokeObjectURL(currentAudioUrl); } catch {}
+      currentAudioUrl = null;
+    }
     if ("speechSynthesis" in window) {
       try { window.speechSynthesis.cancel(); } catch {}
     }
-    updateSpeakingUI(false);
+    emitTtsState({ active: false, paused: false, loading: false, chunk: 0, total: 0, label: "" });
   }
 
-  function speakText(text, onDone) {
-    if (!("speechSynthesis" in window)) return;
+  function pauseOrResumeSpeaking() {
+    if (!ttsState.active) return false;
+    if (currentAudio) {
+      if (currentAudio.paused) {
+        ttsPaused = false;
+        currentAudio.play().catch(() => {});
+        emitTtsState({ paused: false });
+      } else {
+        ttsPaused = true;
+        currentAudio.pause();
+        emitTtsState({ paused: true });
+      }
+      return true;
+    }
+    if ("speechSynthesis" in window) {
+      if (window.speechSynthesis.paused) {
+        ttsPaused = false;
+        window.speechSynthesis.resume();
+        emitTtsState({ paused: false });
+      } else {
+        ttsPaused = true;
+        window.speechSynthesis.pause();
+        emitTtsState({ paused: true });
+      }
+      return true;
+    }
+    return false;
+  }
+
+  function setSpeakingRate(rate) {
+    ttsRate = Math.max(0.75, Math.min(1.25, Number(rate) || 0.96));
+    if (currentAudio) currentAudio.playbackRate = ttsRate;
+  }
+
+  async function fetchNeuralTtsBlob(chunkText, speaker) {
+    const resp = await fetch(TTS_API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: chunkText, speaker: speaker || "helena" }),
+    });
+    if (!resp.ok) throw new Error(`TTS HTTP ${resp.status}`);
+    const ct = resp.headers.get("content-type") || "";
+    if (!ct.includes("audio")) throw new Error("Non-audio TTS response");
+    return await resp.blob();
+  }
+
+  function speakBrowserFallback(chunks, seq, hasTamil, onDone) {
+    if (!("speechSynthesis" in window)) {
+      emitTtsState({ active: false, loading: false });
+      if (onDone) onDone();
+      return;
+    }
+    const voice = pickBrowserVoice(hasTamil);
+    if (!voice && hasTamil) {
+      // No Tamil OS voice installed; emit cleanly
+      emitTtsState({ active: false, loading: false });
+      if (onDone) onDone();
+      return;
+    }
+    let idx = 0;
+    const playNext = () => {
+      if (seq !== ttsSessionSeq || idx >= chunks.length) {
+        if (seq === ttsSessionSeq) {
+          emitTtsState({ active: false, paused: false, loading: false, chunk: 0, total: 0 });
+          if (onDone) onDone();
+        }
+        return;
+      }
+      emitTtsState({ active: true, paused: false, loading: false, chunk: idx + 1, total: chunks.length });
+      const u = new SpeechSynthesisUtterance(chunks[idx++]);
+      u.lang = hasTamil ? "ta-IN" : "en-IN";
+      u.rate = ttsRate;
+      if (voice) u.voice = voice;
+      u.onend = playNext;
+      u.onerror = playNext;
+      window.speechSynthesis.speak(u);
+    };
+    playNext();
+  }
+
+  async function speakText(text, optsOrCb) {
+    const opts = typeof optsOrCb === "function" ? { onDone: optsOrCb } : (optsOrCb || {});
     stopSpeaking();
     const clean = stripForSpeech(text);
     if (!clean) return;
     const cfg = loadCfg();
+    ttsRate = Math.max(0.75, Math.min(1.25, Number(opts.rate || cfg.voiceRate || 0.96)));
+    const seq = ++ttsSessionSeq;
     const hasTamil = /[\u0B80-\u0BFF]/.test(clean);
-    const utter = new SpeechSynthesisUtterance(clean);
-    utter.lang = hasTamil ? "ta-IN" : "en-IN";
-    utter.rate = Math.max(0.75, Math.min(1.2, Number(cfg.voiceRate || 0.94)));
-    const voice = pickVoice(hasTamil);
-    if (voice) utter.voice = voice;
-    utter.onstart = () => updateSpeakingUI(true);
-    utter.onend = () => { updateSpeakingUI(false); if (onDone) onDone(); };
-    utter.onerror = () => { updateSpeakingUI(false); if (onDone) onDone(); };
-    window.speechSynthesis.speak(utter);
+    const chunks = chunkForSpeech(clean, 560);
+    const label = opts.label || "";
+
+    // If pure Tamil & OS has a real Tamil voice, use browser Tamil voice chunk-by-chunk;
+    // otherwise use Studio Neural Deepgram Aura-2 MP3 audio (works on 100% of browsers/OSes!)
+    if (hasTamil && pickBrowserVoice(true)) {
+      emitTtsState({ active: true, paused: false, loading: false, chunk: 1, total: chunks.length, label });
+      speakBrowserFallback(chunks, seq, true, opts.onDone);
+      return;
+    }
+
+    // If Tamil text on OS without Tamil voice and an English fallback text was provided, narrate it warmly via Neural Audio!
+    const speakChunks = (hasTamil && opts.englishFallback) ? chunkForSpeech(stripForSpeech(opts.englishFallback), 560) : chunks;
+    const speaker = opts.speaker || "helena";
+
+    emitTtsState({ active: true, paused: false, loading: true, chunk: 1, total: speakChunks.length, label });
+
+    // Pre-fetch next chunk while current chunk plays for gapless studio narration
+    let nextPromise = fetchNeuralTtsBlob(speakChunks[0], speaker).catch(() => null);
+
+    for (let i = 0; i < speakChunks.length; i++) {
+      if (seq !== ttsSessionSeq) return;
+      emitTtsState({ active: true, paused: false, loading: i === 0, chunk: i + 1, total: speakChunks.length, label });
+      const blob = await nextPromise;
+      if (seq !== ttsSessionSeq) return;
+      if (i + 1 < speakChunks.length) {
+        nextPromise = fetchNeuralTtsBlob(speakChunks[i + 1], speaker).catch(() => null);
+      }
+      if (!blob || blob.size < 200) {
+        // Fallback cleanly to chunked browser speech if available
+        speakBrowserFallback(speakChunks.slice(i), seq, false, opts.onDone);
+        return;
+      }
+
+      emitTtsState({ active: true, paused: false, loading: false, chunk: i + 1, total: speakChunks.length, label });
+      const url = URL.createObjectURL(blob);
+      currentAudioUrl = url;
+      const audio = new Audio(url);
+      audio.playbackRate = ttsRate;
+      currentAudio = audio;
+
+      const played = await new Promise((resolve) => {
+        audio.onended = () => resolve(true);
+        audio.onerror = () => resolve(false);
+        audio.play().catch(() => resolve(false));
+      });
+
+      try { URL.revokeObjectURL(url); } catch {}
+      if (currentAudioUrl === url) currentAudioUrl = null;
+      if (currentAudio === audio) currentAudio = null;
+      if (seq !== ttsSessionSeq) return;
+      if (!played) {
+        speakBrowserFallback(speakChunks.slice(i), seq, false, opts.onDone);
+        return;
+      }
+    }
+
+    if (seq === ttsSessionSeq) {
+      emitTtsState({ active: false, paused: false, loading: false, chunk: 0, total: 0, label: "" });
+      if (opts.onDone) opts.onDone();
+    }
   }
 
+  function stopVoiceCapture() {
+    if (recordTimer) { clearTimeout(recordTimer); recordTimer = null; }
+    if (mediaRecorder && mediaRecorder.state === "recording") {
+      try { mediaRecorder.stop(); } catch {}
+      return true;
+    }
+    if (activeRec) {
+      try { activeRec.stop(); } catch {}
+      return true;
+    }
+    return false;
+  }
+
+  /**
+   * Universal Microphone Capture:
+   * Uses MediaRecorder + Cloudflare Whisper-v3-Turbo (/api/stt) which works across ALL browsers
+   * (Linux Chrome, Firefox, Edge, Safari, Android, iOS) in both English & Tamil!
+   */
   function startVoiceCapture({ onInterim, onFinal, onState }) {
+    stopSpeaking();
+    if (isListening) {
+      stopVoiceCapture();
+      return true;
+    }
+
+    if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia && typeof MediaRecorder !== "undefined") {
+      navigator.mediaDevices.getUserMedia({ audio: true }).then((stream) => {
+        mediaStream = stream;
+        recordedChunks = [];
+        const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/ogg;codecs=opus", "audio/mp4"]
+          .find((m) => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(m)) || "";
+        const rec = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+        mediaRecorder = rec;
+        isListening = true;
+        if (onState) onState("listening");
+        if (onInterim) onInterim(t("Recording… speak naturally, then tap the Mic button again to send.", "பதிவு செய்கிறேன்… பேசி முடித்ததும் மைக் பொத்தானை மீண்டும் அழுத்தவும்."));
+
+        rec.ondataavailable = (ev) => {
+          if (ev.data && ev.data.size > 0) recordedChunks.push(ev.data);
+        };
+        rec.onstop = async () => {
+          isListening = false;
+          if (recordTimer) { clearTimeout(recordTimer); recordTimer = null; }
+          try { stream.getTracks().forEach((tr) => tr.stop()); } catch {}
+          mediaStream = null;
+          mediaRecorder = null;
+
+          const blob = new Blob(recordedChunks, { type: mime || "audio/webm" });
+          recordedChunks = [];
+          if (blob.size < 600) {
+            if (onState) onState("idle");
+            return;
+          }
+          if (onState) onState("transcribing");
+          if (onInterim) onInterim(t("Understanding your voice…", "உங்கள் குரலைப் புரிந்துகொள்கிறேன்…"));
+          try {
+            const resp = await fetch(STT_API, {
+              method: "POST",
+              headers: {
+                "Content-Type": blob.type || "audio/webm",
+                "X-STT-Lang": isTa() ? "ta" : "en",
+              },
+              body: blob,
+            });
+            const data = await resp.json();
+            if (onState) onState("idle");
+            const txt = String((data && data.text) || "").trim();
+            if (txt && onFinal) onFinal(txt);
+            else if (onState) onState("error", "no_speech");
+          } catch {
+            if (onState) onState("error", "stt_network");
+          }
+        };
+
+        rec.start(250);
+        // Auto-stop after 14s so students don't accidentally leave mic open
+        recordTimer = setTimeout(() => {
+          if (rec.state === "recording") rec.stop();
+        }, 14000);
+      }).catch((err) => {
+        isListening = false;
+        const code = err && (err.name === "NotAllowedError" || err.name === "PermissionDeniedError") ? "not-allowed" : "mic_unavailable";
+        if (onState) onState("error", code);
+      });
+      return true;
+    }
+
+    // Legacy fallback if MediaRecorder is missing
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SR) {
       if (onState) onState("unsupported");
       return false;
-    }
-    stopSpeaking();
-    if (isListening && activeRec) {
-      try { activeRec.stop(); } catch {}
-      return true;
     }
     const rec = new SR();
     activeRec = rec;
     rec.lang = isTa() ? "ta-IN" : "en-IN";
     rec.continuous = false;
     rec.interimResults = true;
-    rec.maxAlternatives = 1;
-
     let finalTxt = "";
-    rec.onstart = () => {
-      isListening = true;
-      if (onState) onState("listening");
-    };
+    rec.onstart = () => { isListening = true; if (onState) onState("listening"); };
     rec.onresult = (ev) => {
       let interim = "";
       for (let i = ev.resultIndex; i < ev.results.length; i++) {
@@ -276,28 +540,25 @@
       }
       if (onInterim) onInterim((finalTxt + " " + interim).trim());
     };
-    rec.onerror = (ev) => {
-      isListening = false;
-      activeRec = null;
-      if (onState) onState("error", ev.error || "mic_error");
-    };
+    rec.onerror = (ev) => { isListening = false; activeRec = null; if (onState) onState("error", ev.error || "mic_error"); };
     rec.onend = () => {
-      isListening = false;
-      activeRec = null;
+      isListening = false; activeRec = null;
       if (onState) onState("idle");
-      const trimmed = finalTxt.trim();
-      if (trimmed && onFinal) onFinal(trimmed);
+      if (finalTxt.trim() && onFinal) onFinal(finalTxt.trim());
     };
-    try {
-      rec.start();
-      return true;
-    } catch {
-      isListening = false;
-      activeRec = null;
-      if (onState) onState("error", "start_failed");
-      return false;
-    }
+    try { rec.start(); return true; } catch { isListening = false; activeRec = null; return false; }
   }
+
+  window.GKD_VOICE = {
+    speak: speakText,
+    stop: stopSpeaking,
+    pauseOrResume: pauseOrResumeSpeaking,
+    setRate: setSpeakingRate,
+    getState: () => ttsState,
+    onStateChange: onTtsStateChange,
+    startMic: startVoiceCapture,
+    stopMic: stopVoiceCapture,
+  };
 
   /* =====================================================================
      CLEAN MARKDOWN RENDERER (headings, bold, lists, internal links)
@@ -1233,20 +1494,26 @@ ${parts.join("\n\n")}`;
           ask(txt, { fromVoice: true });
         },
         onState: (state, detail) => {
-          const on = state === "listening";
-          micBtn.classList.toggle("listening", on);
-          if (fabMic) fabMic.classList.toggle("listening", on);
-          voiceStatus.classList.toggle("show", on);
-          if (state === "unsupported") {
+          const active = state === "listening" || state === "transcribing";
+          micBtn.classList.toggle("listening", state === "listening");
+          if (fabMic) fabMic.classList.toggle("listening", state === "listening");
+          voiceStatus.classList.toggle("show", active);
+          if (state === "listening") {
+            voiceStatusText.textContent = t("Listening… speak your question, then tap the Mic again to send.", "கேட்கிறேன்… பேசி முடித்ததும் மைக்கை மீண்டும் அழுத்தவும்.");
+          } else if (state === "transcribing") {
+            voiceStatusText.textContent = t("Transcribing your voice via Whisper…", "உங்கள் குரலைப் புரிந்துகொள்கிறேன்…");
+          } else if (state === "unsupported") {
             addMsg("a", t("Voice Info", "குரல் தகவல்"), t(
-              "Live microphone input works in Chrome, Edge, and Safari. You can type your question below and click **Listen** on any answer to hear it spoken aloud.",
-              "மைக் குரல் உள்ளீடு Chrome, Edge, Safari உலாவிகளில் இயங்கும். நீங்கள் கீழே தட்டச்சு செய்து எந்தப் பதிலையும் **கேள்** பொத்தான் மூலம் ஒலியாகக் கேட்கலாம்."
+              "Your browser did not expose a microphone. You can type below and click **Listen** on any answer to hear studio neural voice playback.",
+              "மைக் வசதி கிடைக்கவில்லை. கீழே தட்டச்சு செய்து எந்தப் பதிலையும் **கேள்** பொத்தான் மூலம் ஒலியாகக் கேட்கலாம்."
             ));
           } else if (state === "error" && detail === "not-allowed") {
             addMsg("a", t("Microphone Permission", "மைக் அனுமதி"), t(
               "Please allow microphone access in your browser address bar to speak with your Vedic Teacher.",
               "வேத ஆசிரியருடன் பேச உங்கள் உலாவியில் மைக் அனுமதியை வழங்கவும்."
             ));
+          } else if (state === "error" && detail === "no_speech") {
+            voiceStatus.classList.remove("show");
           }
         }
       });

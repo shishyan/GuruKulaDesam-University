@@ -159,9 +159,18 @@
   }
 
   /* =====================================================================
-     VOICE MODE ENGINE — SpeechSynthesis Read-Aloud & SpeechRecognition Mic
+     VOICE MODE ENGINE — Universal Neural Audio (/api/tts + /api/stt)
      ===================================================================== */
   function speakText(text) {
+    const wave = document.getElementById("vwaAiVoiceWave");
+    if (window.GKD_VOICE && window.GKD_VOICE.speak) {
+      if (wave) wave.classList.add("speaking");
+      window.GKD_VOICE.speak(text, {
+        label: "Lesson Teacher",
+        onDone: () => { if (wave) wave.classList.remove("speaking"); },
+      });
+      return;
+    }
     if (!("speechSynthesis" in window)) return;
     window.speechSynthesis.cancel();
     const clean = String(text || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -169,12 +178,8 @@
     const cfg = getConfig();
     const utter = new SpeechSynthesisUtterance(clean);
     const hasTamil = /[\u0B80-\u0BFF]/.test(clean);
-    utter.lang = hasTamil ? "ta-IN" : "en-US";
+    utter.lang = hasTamil ? "ta-IN" : "en-IN";
     utter.rate = Number(cfg.voiceRate || 0.94);
-    const voices = window.speechSynthesis.getVoices() || [];
-    const match = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(hasTamil ? "ta" : "en"));
-    if (match) utter.voice = match;
-    const wave = document.getElementById("vwaAiVoiceWave");
     if (wave) wave.classList.add("speaking");
     utter.onend = () => { if (wave) wave.classList.remove("speaking"); };
     utter.onerror = () => { if (wave) wave.classList.remove("speaking"); };
@@ -182,6 +187,7 @@
   }
 
   function stopSpeaking() {
+    if (window.GKD_VOICE && window.GKD_VOICE.stop) window.GKD_VOICE.stop();
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     const wave = document.getElementById("vwaAiVoiceWave");
     if (wave) wave.classList.remove("speaking");
@@ -414,31 +420,28 @@
 
     document.getElementById("vwaAiStopVoice").addEventListener("click", stopSpeaking);
 
-    // Web Speech API Microphone Input
+    // Universal Neural Microphone Input (MediaRecorder -> Whisper v3 Turbo)
     const micBtn = document.getElementById("vwaAiMicBtn");
-    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (micBtn) {
-      if (!SR) {
-        micBtn.title = "Voice input supported in Chrome/Edge/Safari";
-        micBtn.addEventListener("click", () => appendMsg("bot", "Voice microphone works in Chrome, Edge, and Safari. You can type your question or click Listen Aloud on any answer.", ""));
-      } else {
-        micBtn.addEventListener("click", () => {
-          if (isListening && recognition) { recognition.stop(); return; }
-          recognition = new SR();
-          recognition.lang = getLang() === "ta" ? "ta-IN" : "en-US";
-          recognition.interimResults = false;
-          recognition.onstart = () => { isListening = true; micBtn.classList.add("active"); micBtn.textContent = "Listening…"; };
-          recognition.onend = () => { isListening = false; micBtn.classList.remove("active"); micBtn.textContent = "Mic"; };
-          recognition.onresult = (ev) => {
-            const transcript = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : "";
-            if (transcript) {
-              activeMode = "voice";
-              handleAsk(transcript);
+      micBtn.addEventListener("click", () => {
+        if (window.GKD_VOICE && window.GKD_VOICE.startMic) {
+          window.GKD_VOICE.startMic({
+            onInterim: (txt) => { input.placeholder = txt; },
+            onFinal: (tr) => {
+              input.placeholder = getLang() === "ta" ? "AI ஆசிரியரிடம் கேளுங்கள்..." : "Ask AI Teacher anything...";
+              if (tr) { activeMode = "voice"; handleAsk(tr); }
+            },
+            onState: (st, detail) => {
+              isListening = st === "listening";
+              micBtn.classList.toggle("active", st === "listening");
+              micBtn.textContent = st === "listening" ? "Stop" : (st === "transcribing" ? "…" : "Mic");
+              if (st === "error" && detail === "not-allowed") {
+                appendMsg("bot", "Please allow microphone permission in your browser bar to speak aloud.", "");
+              }
             }
-          };
-          recognition.start();
-        });
-      }
+          });
+        }
+      });
     }
 
     // Expose global trigger so any "Explain in English (AI Teacher)" button inside a lesson opens & answers immediately!

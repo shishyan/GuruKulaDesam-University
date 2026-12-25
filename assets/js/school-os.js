@@ -80,162 +80,178 @@
   }
 
   /* =====================================================================
-     1. 20 BADGE-DRIVEN CHARACTER & HABIT COURSES (/courses/)
+     1. 40 EMOTIONAL RECOVERY & LIFE COUNSELING SANCTUARIES (/courses/)
      ===================================================================== */
   async function initCharacterCourses() {
     const root = document.getElementById("vwaCoursesApp");
     if (!root) return;
     const base = window.VWA_ROOT || "..";
-    let data = null, catalog = null;
+    let data = null;
     try {
-      const [cRes, bRes] = await Promise.all([
-        fetch(`${base}/data/character_courses.json?v=6.0`),
-        fetch(`${base}/data/catalog.json?v=6.0`),
-      ]);
+      const cRes = await fetch(`${base}/data/character_courses.json?v=8.0`);
       data = await cRes.json();
-      catalog = await bRes.json();
     } catch {
-      root.innerHTML = `<div class="vwa-card">Unable to load character courses.</div>`;
+      root.innerHTML = `<div class="vwa-card">Unable to load recovery journeys.</div>`;
       return;
     }
 
-    const bookMap = {};
-    (catalog.books || []).forEach((b) => { bookMap[String(b.key)] = b; });
+    if (!document.getElementById("vwa-recovery-gallery-css")) {
+      const st = document.createElement("style");
+      st.id = "vwa-recovery-gallery-css";
+      st.textContent = `
+        .vwa-rg-banner{
+          position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--border);
+          background:#0B0D14;color:#FFFFFF;margin-bottom:26px;min-height:190px;display:flex;align-items:flex-end;
+        }
+        .vwa-rg-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55);}
+        .vwa-rg-banner-body{position:relative;z-index:2;padding:26px 28px;max-width:860px;}
+        .vwa-rg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+        @media(max-width:1120px){.vwa-rg-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+        @media(max-width:680px){.vwa-rg-grid{grid-template-columns:1fr;}}
+        .vwa-rg-card{
+          display:flex;flex-direction:column;background:#FFFFFF;border:1px solid var(--border);
+          border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);
+          box-shadow:0 4px 18px rgba(11,13,18,.04);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+        }
+        .vwa-rg-card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(11,13,18,.11);border-color:#CBD5E1;}
+        .vwa-rg-media{position:relative;height:186px;background:#0F172A;overflow:hidden;}
+        .vwa-rg-media img.vwa-rg-photo{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+        .vwa-rg-card:hover .vwa-rg-photo{transform:scale(1.04);}
+        .vwa-rg-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,20,.1) 0%,rgba(11,13,20,.72) 100%);}
+        .vwa-rg-dur{
+          position:absolute;top:12px;right:12px;padding:5px 10px;border-radius:999px;
+          background:rgba(15,23,42,.68);backdrop-filter:blur(8px);color:#F8FAFC;
+          border:1px solid rgba(255,255,255,.2);font:600 11px/1 var(--font-sans);
+        }
+        .vwa-rg-medallion-badge{
+          position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:10px;z-index:2;
+        }
+        .vwa-rg-medallion-badge img{
+          width:58px;height:58px;object-fit:contain;border-radius:50%;
+          background:rgba(15,23,42,.55);padding:3px;border:1.5px solid rgba(253,230,138,.65);
+          filter:drop-shadow(0 6px 14px rgba(0,0,0,.45));
+        }
+        .vwa-rg-crest-lbl{
+          font:700 11.5px/1.2 var(--font-display);color:#FEF3C7;text-shadow:0 2px 6px rgba(0,0,0,.6);
+        }
+        .vwa-rg-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1;}
+        .vwa-rg-cat{font:700 11px/1 var(--font-sans);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px;}
+        .vwa-rg-title{margin:0 0 8px;font:700 1.06rem/1.3 var(--font-display);color:var(--ink);letter-spacing:-.015em;}
+        .vwa-rg-feel{margin:0 0 14px;font-size:.86rem;line-height:1.55;color:var(--ink-2);}
+        .vwa-rg-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px;}
+        .vwa-rg-cta{font:700 .84rem/1 var(--font-display);display:inline-flex;align-items:center;gap:5px;}
+      `;
+      document.head.appendChild(st);
+    }
+
     const lms = getLms();
     const stu = getActiveStudent(lms);
-    const categories = ["All", ...new Set(data.courses.map((c) => c.category))];
-    let activeCat = "All";
+    const COUNSEL_KEY = "vwa_counseling_v1";
+
+    const GROUP_DEFS = [
+      { id: "all", en: "All 40 Recovery Paths", ta: "அனைத்து 40 பாதைகள்" },
+      { id: "addiction", en: "Addictions & Digital Detox", ta: "அடிமைத்தன மீட்பு", match: (c) => /addiction|digital|focus|substance|alcohol|vaping|gambling|pornography|junk-food|fomo|lying/i.test(`${c.id} ${c.category}`) },
+      { id: "family", en: "Marriage & Family Peace", ta: "குடும்ப & இல்லற அமைதி", match: (c) => /family|marital|inlaws|parent|sibling|elderly|respect|grief|bridge/i.test(`${c.id} ${c.category}`) },
+      { id: "youth", en: "Students & Character", ta: "மாணவர் & நற்பண்பு", match: (c) => /student|exam|study|peer|teen|physical|sleep|character|gratitude|guru|karma|virtue|cosmos|diaspora/i.test(`${c.id} ${c.category}`) },
+      { id: "founders", en: "Founders, Money & Stress", ta: "தொழில் & மன அமைதி", match: (c) => /entrepreneur|workaholism|debt|leadership|money|midlife/i.test(`${c.id} ${c.category}`) },
+      { id: "peace", en: "Inner Peace & Devotion", ta: "உள்ளமைதி & பக்தி", match: (c) => /anger|compassionate|loneliness|mantra|cosmos|midlife|emotional/i.test(`${c.id} ${c.category}`) },
+    ];
+
+    let activeGroup = "all";
     let searchQ = "";
 
     function render() {
+      const cState = (loadJson(COUNSEL_KEY, {})[stu.id]) || {};
       const badges = getBadgeState();
       const stuBadges = badges[stu.id] || {};
-      const earnedCount = data.courses.filter((c) => {
-        const done = stuBadges[c.id] || [];
-        return done.length >= c.missions_en.length;
-      }).length;
+
+      const getDoneSessions = (c) => {
+        const rec = cState[c.id];
+        if (rec && Array.isArray(rec.completedSessions) && rec.completedSessions.length) return rec.completedSessions.length;
+        const legacy = stuBadges[c.id] || [];
+        return Math.min(6, legacy.length);
+      };
+
+      const earnedCount = data.courses.filter((c) => getDoneSessions(c) >= 6).length;
+      const gDef = GROUP_DEFS.find((g) => g.id === activeGroup) || GROUP_DEFS[0];
 
       const filtered = data.courses.filter((c) => {
-        const okCat = activeCat === "All" || c.category === activeCat;
-        const blob = `${c.title_en} ${c.title_ta} ${c.pain_en} ${c.archetype_en} ${c.badge_en} ${c.category}`.toLowerCase();
-        return okCat && (!searchQ || blob.includes(searchQ));
+        const okGrp = activeGroup === "all" || (gDef.match && gDef.match(c));
+        const blob = `${c.title_en} ${c.title_ta} ${c.pain_en} ${c.wish_en} ${c.badge_en} ${c.category}`.toLowerCase();
+        return okGrp && (!searchQ || blob.includes(searchQ));
       });
 
       root.innerHTML = `
-        <div class="vwa-card" style="background:linear-gradient(135deg,#FFFBEB 0%,#EEF2FF 55%,#FFF1F2 100%);border-color:#C7D2FE;margin-bottom:24px;">
-          <div class="vwa-eyebrow" style="color:#4338CA;margin-bottom:6px;">${bi("The Highway of Life · 1–3 Month Guided Counseling Mini-Books", "வாழ்வியல் நெடுஞ்சாலை · 1–3 மாத ஆலோசனைச் சிறுநூல்கள்")}</div>
-          <p style="margin:0;font-size:0.93rem;color:var(--ink);line-height:1.68;">
-            ${bi(
-              "Every soul came here to do something unique and useful—erasing karmic debt and softening rough edges to rise to higher consciousness. Bad habits are detours off the Highway of Life and real tests you must pass honestly within your tolerance—zero shortcuts, zero cheating. Whenever the test feels intolerable, turning to the Almighty above and a Guru's guidance makes returning home steadier and faster.",
-              "ஒவ்வொரு ஆன்மாவும் தனித்துவமான பயனுள்ள கடமையைச் செய்து, கன்மக் கடனைக் குறைத்து, ஆன்மக் கூர்மைகளை மெருகேற்றி உயர் உணர்வு நிலைக்கு வளரவே இப்பிறவி எடுத்துள்ளது. தீய பழக்கங்கள் வாழ்வியல் நெடுஞ்சாலையின் திசைமாற்றங்கள்; அவற்றைக் குறுக்குவழியோ ஏமாற்றோ இன்றி நேர்மையாகக் கடக்கும்போதுதான் பதக்கம் கிடைக்கும். தாங்க முடியாதபோது இறையருளும் குரு வழிகாட்டலும் பயணத்தை எளிதாகவும் வேகமாகவும் மாற்றும்."
-            )}
-          </p>
-        </div>
-
-        <div class="vwa-school-kpi-row" style="margin-bottom:28px;">
-          <div class="vwa-kpi-pill" style="background:#EEF2FF;border-color:#C7D2FE;">
-            <span class="vwa-kpi-lbl">${bi("Active Traveler", "பயணி")}</span>
-            <strong>${esc(stu.name)}</strong>
-          </div>
-          <div class="vwa-kpi-pill" style="background:#FFFBEB;border-color:#FDE68A;">
-            <span class="vwa-kpi-lbl">${bi("Merit Badges Passed", "வென்ற பதக்கங்கள்")}</span>
-            <strong>${earnedCount} / ${data.courses.length}</strong>
-          </div>
-          <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;">
-            <span class="vwa-kpi-lbl">${bi("Counseling Format", "ஆலோசனை அமைப்பு")}</span>
-            <strong>${bi("1–3 Month Mini-Books · 6 Sessions Each", "1–3 மாதச் சிறுநூல்கள் · தலா 6 அமர்வுகள்")}</strong>
+        <div class="vwa-rg-banner">
+          <img src="${base}/assets/recovery/recovery_calm_waters.jpg" alt="Calm sunrise recovery sanctuary">
+          <div class="vwa-rg-banner-body">
+            <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#FDE68A;margin-bottom:6px;">
+              ${bi("Private · Zero Judgment · Studio Audio + AI Guru Counselor", "தனிப்பட்டது · தீர்ப்பற்ற அன்பு · ஒலிப் பாடம் + AI குரு ஆலோசகர்")}
+            </div>
+            <h2 style="margin:0 0 8px;font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:800;color:#FFFFFF;letter-spacing:-.02em;">
+              ${bi("You are not broken — you are finding your way home.", "நீங்கள் தோற்றுப்போகவில்லை — அமைதியான பாதைக்குத் திரும்புகிறீர்கள்.")}
+            </h2>
+            <p style="margin:0;color:rgba(241,245,249,.9);font-size:.94rem;line-height:1.6;">
+              ${bi(
+                "Choose the exact struggle weighing on your heart today. Each 6-session sanctuary pairs calm neural audio narration, timeless Vedic wisdom, honest daily steps, and a private 24/7 AI Guru Counselor.",
+                "இன்று உங்கள் மனதை அழுத்தும் சவாலைத் தேர்ந்தெடுங்கள். ஒவ்வொரு 6-அமர்வு பயணத்திலும் தெளிவான ஒலிப் பாடம், வேத ஞானம், எளிய அன்றாடப் பயிற்சிகள் மற்றும் 24/7 AI குரு ஆலோசகர் உள்ளனர்."
+              )}
+            </p>
           </div>
         </div>
 
-        <div class="vwa-filter-bar">
+        <div class="vwa-filter-bar" style="margin-bottom:26px;">
           <div class="vwa-pills">
-            ${categories.map((cat) => `<button type="button" class="vwa-pill ${cat === activeCat ? "active" : ""}" data-ccat="${esc(cat)}">${esc(cat)}</button>`).join("")}
+            ${GROUP_DEFS.map((g) => `<button type="button" class="vwa-pill ${g.id === activeGroup ? "active" : ""}" data-cgroup="${esc(g.id)}">${bi(esc(g.en), esc(g.ta))}</button>`).join("")}
           </div>
-          <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search gaming, respect, anger, mantras...">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span style="font-size:.8rem;font-weight:700;color:var(--emerald);">${earnedCount}/${data.courses.length} ${bi("Crests Earned", "பதக்கங்கள்")}</span>
+            <input id="vwaCourseSearch" class="vwa-search" type="search" value="${esc(searchQ)}" placeholder="Search gaming, alcohol, anger, marriage, debt...">
+          </div>
         </div>
 
-        <div class="vwa-courses-grid">
+        <div class="vwa-rg-grid">
           ${filtered.map((c) => {
-            const doneArr = stuBadges[c.id] || [];
-            const pct = Math.round((doneArr.length / c.missions_en.length) * 100);
-            const earned = doneArr.length >= c.missions_en.length;
-            const linkedBooks = (c.books || []).map((bk) => {
-              const b = bookMap[String(bk)];
-              if (!b) return "";
-              const shortEn = (b.title_en || "").split("—")[0].trim();
-              return `<a class="vwa-crest-pill" href="${base}/reader/?book=${esc(bk)}&ch=1">${bi(esc(shortEn), esc(b.title_ta))} →</a>`;
-            }).join("");
-
+            const doneSess = getDoneSessions(c);
+            const pct = Math.round((doneSess / 6) * 100);
+            const earned = doneSess >= 6;
+            const photo = `${base}/assets/recovery/${esc(c.recovery_image || "recovery_calm_waters.jpg")}`;
             return `
-              <article class="vwa-course-card" style="border-top:4px solid ${c.color};">
-                <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px;">
-                  <img class="vwa-badge-medallion ${earned ? "earned" : ""}" src="${base}/assets/badges/${esc(c.id)}.png?v=7.0" alt="${esc(c.badge_en)}" title="${esc(c.badge_en)}" loading="lazy">
-                  <div style="flex:1;min-width:0;">
-                    <div style="font-size:0.71rem;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:${c.color};margin-bottom:4px;">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</div>
-                    <span class="vwa-badge-chip" style="background:${earned ? c.color : c.tint};color:${earned ? "#FFFFFF" : c.color};border-color:${c.color};">
-                      ${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}
-                    </span>
+              <a class="vwa-rg-card" href="${base}/courses/${esc(c.id)}/">
+                <div class="vwa-rg-media">
+                  <img class="vwa-rg-photo" src="${photo}" alt="${esc(c.title_en)}" loading="lazy">
+                  <div class="vwa-rg-scrim"></div>
+                  <span class="vwa-rg-dur">${esc(c.duration)} · ${bi("6 Audio Sessions", "6 ஒலி அமர்வுகள்")}</span>
+                  <div class="vwa-rg-medallion-badge">
+                    <img src="${base}/assets/badges/${esc(c.id)}.png?v=8.0" alt="${esc(c.badge_en)}" loading="lazy">
+                    <div class="vwa-rg-crest-lbl">${earned ? "★ " : ""}${bi(esc(c.badge_en), esc(c.badge_ta))}</div>
                   </div>
                 </div>
-                <h3 class="vwa-h3" style="margin-bottom:6px;">${String(c.num).padStart(2, "0")}. ${bi(esc(c.title_en), esc(c.title_ta))}</h3>
-                <div style="font-size:0.82rem;color:var(--ink-2);background:${c.tint};padding:10px 12px;border-radius:8px;margin:8px 0 12px;">
-                  <strong>${bi("Modern Challenge:", "இன்றைய சவால்:")}</strong> ${esc(c.pain_en)}<br>
-                  <strong style="color:${c.color};">${bi("What Parents Wish Existed:", "பெற்றோர் எதிர்பார்க்கும் தீர்வு:")}</strong> ${esc(c.wish_en)}
-                </div>
-
-                <div style="margin:10px 0;">
-                  <div style="display:flex;justify-content:space-between;font-size:0.76rem;font-weight:700;color:var(--ink-muted);margin-bottom:5px;">
-                    <span>${bi("Mission Progress", "பயிற்சி முன்னேற்றம்")}</span>
-                    <span style="color:${c.color};">${doneArr.length}/${c.missions_en.length} (${pct}%)</span>
+                <div class="vwa-rg-body">
+                  <div class="vwa-rg-cat" style="color:${c.color};">${bi(esc(c.category), esc(c.category_ta))} · ${esc(c.ages)}</div>
+                  <h3 class="vwa-rg-title">${bi(esc(c.title_en), esc(c.title_ta))}</h3>
+                  <p class="vwa-rg-feel">${esc(c.wish_en || c.pain_en)}</p>
+                  <div style="margin-bottom:12px;">
+                    <div class="vwa-prog-track"><div class="vwa-prog-fill" style="width:${pct}%;background:${c.color};"></div></div>
                   </div>
-                  <div class="vwa-prog-track"><div class="vwa-prog-fill" style="width:${pct}%;background:${c.color};"></div></div>
-                </div>
-
-                <div style="display:flex;flex-direction:column;gap:7px;margin:12px 0;">
-                  ${c.missions_en.map((mEn, mi) => {
-                    const checked = doneArr.includes(mi);
-                    const mTa = c.missions_ta[mi] || mEn;
-                    return `<label class="vwa-mission-row ${checked ? "done" : ""}">
-                      <input type="checkbox" data-cid="${esc(c.id)}" data-midx="${mi}" ${checked ? "checked" : ""}>
-                      <span>${bi(esc(mEn), esc(mTa))}</span>
-                    </label>`;
-                  }).join("")}
-                </div>
-
-                <div style="margin-top:auto;padding-top:14px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:10px;">
-                  <a class="vwa-btn vwa-btn-primary vwa-btn-sm" style="width:100%;justify-content:center;background:${c.color};border-color:${c.color};" href="${base}/courses/${esc(c.id)}/">
-                    ${bi("Open Counseling Mini-Book (6 Sessions) →", "ஆலோசனைச் சிறுநூலைத் திற (6 அமர்வுகள்) →")}
-                  </a>
-                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-                    <div style="display:flex;gap:6px;flex-wrap:wrap;">${linkedBooks}</div>
-                    <span style="font-size:0.74rem;color:var(--ink-muted);font-weight:700;">${esc(c.duration)}</span>
+                  <div class="vwa-rg-foot">
+                    <span style="font-size:.76rem;font-weight:600;color:var(--ink-muted);">${doneSess}/6 ${bi("sessions", "அமர்வுகள்")}</span>
+                    <span class="vwa-rg-cta" style="color:${c.color};">${doneSess > 0 ? bi("Continue Journey →", "பயணத்தைத் தொடர் →") : bi("Enter Sanctuary →", "பயணம் தொடங்கு →")}</span>
                   </div>
                 </div>
-              </article>`;
+              </a>`;
           }).join("")}
         </div>
       `;
 
-      root.querySelectorAll("[data-ccat]").forEach((b) => b.addEventListener("click", () => { activeCat = b.dataset.ccat; render(); }));
+      root.querySelectorAll("[data-cgroup]").forEach((b) => b.addEventListener("click", () => { activeGroup = b.dataset.cgroup; render(); }));
       const sInp = document.getElementById("vwaCourseSearch");
       if (sInp) {
         sInp.addEventListener("input", () => { searchQ = sInp.value.trim().toLowerCase(); render(); });
       }
-      root.querySelectorAll('input[data-cid]').forEach((cb) => {
-        cb.addEventListener("change", () => {
-          const cid = cb.dataset.cid;
-          const midx = Number(cb.dataset.midx);
-          const allB = getBadgeState();
-          allB[stu.id] = allB[stu.id] || {};
-          const set = new Set(allB[stu.id][cid] || []);
-          if (cb.checked) set.add(midx); else set.delete(midx);
-          allB[stu.id][cid] = [...set].sort();
-          saveJson(BADGE_KEY, allB);
-          render();
-        });
-      });
     }
     render();
+    window.addEventListener("vwa:lang-changed", render);
   }
 
   /* =====================================================================
