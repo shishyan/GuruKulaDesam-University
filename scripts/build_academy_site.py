@@ -9,7 +9,7 @@ Generates 58 full-width, mildly colorful bilingual (EN | தமிழ்) pages 
    7 Dedicated Level Pages:
      /levels/level-1-seeker/ ... /levels/level-7-fellow/
   31 Dedicated Book Syllabus Pages:
-     /books/<slug>/ (all 31 books A, B, C, 1..28)
+     /books/<slug>/ (all 51 books A, B, C, 1..28)
    4 Certification Hubs (Backwards-Compatible):
      /school/, /college/, /university/, /academy/
 """
@@ -29,6 +29,11 @@ BOOK_SLUGS = {
     "17": "ilakkanaviyal", "18": "shastraviyal", "19": "veda-mantraviyal", "20": "agamaviyal",
     "21": "bhashyaviyal", "22": "upavedaviyal", "23": "purana-vasishthaviyal", "24": "madalaya-marabiyal",
     "25": "vada-shastra", "26": "olai-chuvadiyiyal", "27": "samarasa-sampradaya", "28": "kovil-agama-dharma",
+    "29": "agamaviyal-28", "30": "sastraviyal-encyclopedia", "31": "sutraviyal-encyclopedia", "32": "mantraviyal",
+    "33": "tantraviyal", "34": "kalaiyiyal", "35": "kaviyaviyal", "36": "oviyaviyal",
+    "37": "sirpaviyal", "38": "unaviyal", "39": "atmaviyal", "40": "brahmaviyal",
+    "41": "sakthiyiyal", "42": "mukthiyiyal", "43": "isaiyiyal", "44": "nadakaviyal",
+    "45": "nattiyaviyal", "46": "itihasaviyal", "47": "puranaviyal", "48": "upadesaviyal",
 }
 
 COVER_FILES = {
@@ -59,6 +64,7 @@ MONOGRAPH_BG = {
     "UG": "linear-gradient(155deg, #0F172A 0%, #1E293B 100%)",
     "PG": "linear-gradient(155deg, #1E1B4B 0%, #312E81 100%)",
     "PhD": "linear-gradient(155deg, #4C0519 0%, #881337 100%)",
+    "Research": "linear-gradient(155deg, #064E3B 0%, #0F766E 55%, #134E4A 100%)",
 }
 
 
@@ -89,7 +95,7 @@ def render_cover_visual(book: dict, r: str, large: bool = False) -> str:
     tier = book.get("tier", "UG")
     bg = MONOGRAPH_BG.get(tier, MONOGRAPH_BG["UG"])
     short_en = (book.get("title_en") or "").split("—")[0].strip()
-    tier_lbl = {"UG": "Classical Volume", "PG": "Acharya Monograph", "PhD": "Doctoral Research"}.get(tier, "Academy Volume")
+    tier_lbl = {"UG": "Classical Volume", "PG": "Acharya Monograph", "PhD": "Doctoral Research", "Research": "Vedic Research Volume"}.get(tier, "Academy Volume")
     font_ta = "1.45rem" if large else "1.12rem"
     return f'''<div class="vwa-monograph-plate" style="background:{bg};">
       <div class="vwa-mono-tier">{e(tier_lbl)} · Book {e(key)}</div>
@@ -183,7 +189,7 @@ def render_shell(
             <li><a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a></li>
             <li><a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
-            <li><a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a></li>
+            <li><a href="{r}/books/">{bi("51-Book Open Library", "51 நூல் திறந்த நூலகம்")}</a></li>
             <li><a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a></li>
             <li><a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் PDF வாசிப்பகம்")}</a></li>
           </ul>
@@ -269,7 +275,7 @@ def render_shell(
       <a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a>
       <a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a>
       <a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a>
-      <a href="{r}/books/">{bi("31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</a>
+      <a href="{r}/books/">{bi("51-Book Open Library", "51 நூல் திறந்த நூலகம்")}</a>
       <a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a>
       <a href="{r}/levels/">{bi("7-Level Progression", "7-நிலை பயணம்")}</a>
       <a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a>
@@ -382,7 +388,7 @@ def main():
                 <div class="vwa-eyebrow">{bi("Vedic Wisdom Institute · by Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</div>
                 <h1 class="vwa-h1">{bi("The student-first AI online school for character, focus & Vedic clarity.", "நல்லொழுக்கம், கவனம் & வேதத் தெளிவு வளர்க்கும் மாணவர் இணையப் பள்ளி.")}</h1>
                 <p class="vwa-lead">
-                  {bi("A complete Vedic life-coaching & online school sanctuary for students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen—combining 40 guided 1–3 month counseling mini-books with colorful recovery badges, an interactive AI Guru Counselor, and 31 illustrated Vedic books.", "மாணவர்கள், நவீன அடிமைத்தனங்களில் சிக்கிய இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள், வண்ண மீட்புப் பதக்கங்கள், AI குரு ஆலோசகர் மற்றும் 31 வண்ணப் பாடநூல்கள் கொண்ட முழுமையான இணையப் பள்ளி.")}
+                  {bi("A complete Vedic life-coaching & online school sanctuary for students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen—combining 40 guided 1–3 month counseling mini-books with colorful recovery badges, an interactive AI Guru Counselor, and 51 illustrated Vedic books.", "மாணவர்கள், நவீன அடிமைத்தனங்களில் சிக்கிய இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள், வண்ண மீட்புப் பதக்கங்கள், AI குரு ஆலோசகர் மற்றும் 51 வண்ணப் பாடநூல்கள் கொண்ட முழுமையான இணையப் பள்ளி.")}
                 </p>
                 <div class="vwa-hero-cta">
                   <a class="vwa-btn vwa-btn-crimson" href="{r}/student/">{bi("Enter Student Mode →", "மாணவர் பகுதிக்குள் செல்க →")}</a>
@@ -392,7 +398,7 @@ def main():
                 <div class="vwa-hero-meta">
                   <div><strong>{bi("AI Teacher", "AI ஆசிரியர்")}</strong>{bi("Text · Voice · Visual", "உரை · குரல் · காட்சி")}</div>
                   <div><strong>{bi("40 Badges", "40 பதக்கங்கள்")}</strong>{bi("Youth · Addictions · Family · Business", "மாணவர் · மீட்பு · குடும்பம் · தொழில்")}</div>
-                  <div><strong>{bi("31 Books", "31 நூல்கள்")}</strong>{bi("Illustrated Web + Chapter PDFs", "படக்கதை வலை + இயல் PDF")}</div>
+                  <div><strong>{bi("51 Books", "51 நூல்கள்")}</strong>{bi("Illustrated Web + Chapter PDFs", "படக்கதை வலை + இயல் PDF")}</div>
                   <div><strong>{bi("4 Modes", "4 பிரிவுகள்")}</strong>{bi("Student · Parent · Teacher · Admin", "மாணவர் · பெற்றோர் · ஆசிரியர் · நிர்வாகம்")}</div>
                 </div>
               </div>
@@ -443,7 +449,7 @@ def main():
                 <div>
                   <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#B45309;margin-bottom:6px;">{bi("04 · Admin Mode", "04 · நிர்வாகப் பிரிவு")}</div>
                   <h3 class="vwa-h3">{bi("AI Engine & LMS Control", "AI & தளக் கட்டுப்பாடு")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Configure live Gemini AI Teacher & voice speed, inspect 31 books/PDFs, export/import school backup JSON.", "Gemini AI ஆசிரியர் அமைப்பு, 31 நூல் & PDF நிலை மற்றும் முழுத் தரவு காப்பு.")}</p>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Configure live Gemini AI Teacher & voice speed, inspect 51 books/PDFs, export/import school backup JSON.", "Gemini AI ஆசிரியர் அமைப்பு, 51 நூல் & PDF நிலை மற்றும் முழுத் தரவு காப்பு.")}</p>
                 </div>
                 <span style="font-weight:700;font-size:0.84rem;color:#B45309;">{bi("Open Admin Console →", "நிர்வாகப் பகுதி →")}</span>
               </a>
@@ -576,9 +582,9 @@ def main():
             <div class="vwa-section-head">
               <div>
                 <div class="vwa-eyebrow">{bi("Open Digital & Print Library", "திறந்த வலை & அச்சு நூலகம்")}</div>
-                <h2 class="vwa-h2">{bi("Selected from the 31-Book Library", "31 நூல் நூலகத்திலிருந்து தேர்ந்தெடுக்கப்பட்டவை")}</h2>
+                <h2 class="vwa-h2">{bi("Selected from the 51-Book Library", "51 நூல் நூலகத்திலிருந்து தேர்ந்தெடுக்கப்பட்டவை")}</h2>
               </div>
-              <a class="vwa-section-link" href="{r}/books/">{bi("Browse All 31 Books →", "அனைத்து 31 நூல்களும் →")}</a>
+              <a class="vwa-section-link" href="{r}/books/">{bi("Browse All 51 Books →", "அனைத்து 51 நூல்களும் →")}</a>
             </div>
             <div class="vwa-book-grid">{featured_cards}</div>
           </div>
@@ -601,7 +607,7 @@ def main():
         return render_shell(
             rel_path,
             "Vedic Wisdom Institute — by Guru Kula Desam | வேத ஞானக் கழகம்",
-            "Vedic Wisdom Institute by Guru Kula Desam: 31 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. Bilingual English & Tamil, child assessment, 100% free.",
+            "Vedic Wisdom Institute by Guru Kula Desam: 51 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. Bilingual English & Tamil, child assessment, 100% free.",
             "home",
             body,
             academy,
@@ -872,8 +878,8 @@ def main():
         bk_path,
         render_shell(
             bk_path,
-            "31-Book Open Library | Vedic Wisdom Institute",
-            "Browse all 31 free Vedic-Tamil books across Levels 1 to 7.",
+            "51-Book Open Library | Vedic Wisdom Institute",
+            "Browse all 51 free Vedic-Tamil books across Levels 1 to 7.",
             "books",
             f'''
             <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
@@ -881,7 +887,7 @@ def main():
                 <div>
                   <nav class="vwa-breadcrumb"><a href="{bk_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Books", "நூல்கள்")}</span></nav>
                   <div class="vwa-eyebrow">{bi("100% Free Web & Print PDF Library", "100% இலவச வலை & அச்சு PDF நூலகம்")}</div>
-                  <h1 class="vwa-h1">{bi("The 31-Book Open Library", "31 நூல் திறந்த நூலகம்")}</h1>
+                  <h1 class="vwa-h1">{bi("The 51-Book Open Library", "51 நூல் திறந்த நூலகம்")}</h1>
                   <p class="vwa-lead">{bi("Select any book to inspect its full syllabus, read online chapter by chapter, or open the Color and Clean B&W Print PDFs.", "எந்த நூலையும் தேர்ந்தெடுத்து அதன் முழு பாடத்திட்டம், வலை நூல் வாசிப்பு மற்றும் வண்ண / கருப்பு-வெள்ளை PDF பதிப்புகளைப் பார்க்கலாம்.")}</p>
                 </div>
                 <a class="vwa-btn vwa-btn-crimson" href="{bk_r}/assessment/">{bi("Need Help Choosing? Take Assessment →", "நூல் தேர்வுக்கு மதிப்பீடு எடுக்க →")}</a>
@@ -891,10 +897,11 @@ def main():
               <div class="vwa-container">
                 <div class="vwa-filter-bar">
                   <div class="vwa-pills">
-                    <button type="button" class="vwa-pill active" data-book-filter="all">{bi("All 31", "அனைத்தும் (31)")}</button>
+                    <button type="button" class="vwa-pill active" data-book-filter="all">{bi("All 51", "அனைத்தும் (51)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="foundation">{bi("Foundation (L1–2)", "அடிப்படை (L1–2)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="advanced">{bi("Advanced (L3–4)", "மேம்பாடு (L3–4)")}</button>
                     <button type="button" class="vwa-pill" data-book-filter="mastery">{bi("Mastery (L5–7)", "நிறைவு (L5–7)")}</button>
+                    <button type="button" class="vwa-pill" data-book-filter="Research">{bi("20 Research Volumes", "20 ஆராய்ச்சி நூல்கள்")}</button>
                   </div>
                   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
                     <select id="vwaCatalogLevel" class="vwa-filter-select" aria-label="Filter by Level">
@@ -975,7 +982,7 @@ def main():
 
         prev_b = books[idx - 1] if idx > 0 else None
         next_b = books[idx + 1] if idx < len(books) - 1 else None
-        prev_html = f'<a class="vwa-btn vwa-btn-outline" href="{r}/books/{BOOK_SLUGS[str(prev_b["key"])]}/">← {bi(e(prev_b["title_en"].split("—")[0].strip()), e(prev_b["title_ta"]))}</a>' if prev_b else f'<a class="vwa-btn vwa-btn-outline" href="{r}/books/">← {bi("All 31 Books", "அனைத்து 31 நூல்கள்")}</a>'
+        prev_html = f'<a class="vwa-btn vwa-btn-outline" href="{r}/books/{BOOK_SLUGS[str(prev_b["key"])]}/">← {bi(e(prev_b["title_en"].split("—")[0].strip()), e(prev_b["title_ta"]))}</a>' if prev_b else f'<a class="vwa-btn vwa-btn-outline" href="{r}/books/">← {bi("All 51 Books", "அனைத்து 51 நூல்கள்")}</a>'
         next_html = f'<a class="vwa-btn vwa-btn-primary" href="{r}/books/{BOOK_SLUGS[str(next_b["key"])]}/">{bi(e(next_b["title_en"].split("—")[0].strip()), e(next_b["title_ta"]))} →</a>' if next_b else f'<a class="vwa-btn vwa-btn-primary" href="{r}/levels/">{bi("Explore 7 Levels →", "7 நிலைகள் →")}</a>'
         color_btn = f'<a class="vwa-btn vwa-btn-outline" href="{r}/pdf/?pdf={e(key)}&edition=color">{bi("Full Color PDF", "வண்ண PDF நூல்")}</a>' if b.get("pdf_color") else ""
         bw_btn = f'<a class="vwa-btn vwa-btn-outline" href="{r}/pdf/?pdf={e(key)}&edition=bw">{bi("Clean B&W Print PDF", "அச்சு B&W PDF")}</a>' if b.get("pdf_bw") else ""
@@ -1126,7 +1133,7 @@ def main():
         <nav class="vwa-breadcrumb"><a href="{en_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Enroll Free", "இலவசப் பதிவு")}</span></nav>
         <div class="vwa-eyebrow">{bi("Zero Paywalls · Open Worldwide", "கட்டணம் இல்லை · உலகளாவிய திறந்த சேர்க்கை")}</div>
         <h1 class="vwa-h1">{bi("Open Enrollment & Voluntary Guru-Dakshina", "இலவச மாணவர் பதிவு & தன்னார்வக் குருதட்சணை")}</h1>
-        <p class="vwa-lead">{bi("Browse all 31 books freely immediately. Create learner profiles below for each child—zero credit card required.", "அனைத்து 31 நூல்களையும் உடனே இலவசமாகப் படிக்கலாம். உங்கள் குழந்தைகள் ஒவ்வொருவருக்கும் கீழே இலவசப் பதிவு செய்யுங்கள்.")}</p>
+        <p class="vwa-lead">{bi("Browse all 51 books freely immediately. Create learner profiles below for each child—zero credit card required.", "அனைத்து 51 நூல்களையும் உடனே இலவசமாகப் படிக்கலாம். உங்கள் குழந்தைகள் ஒவ்வொருவருக்கும் கீழே இலவசப் பதிவு செய்யுங்கள்.")}</p>
       </div>
     </section>
     <section class="vwa-section-sm">
@@ -1139,7 +1146,7 @@ def main():
               <div class="vwa-field"><label for="vwaEnrName">{bi("Student Name", "மாணவர் பெயர்")}</label><input id="vwaEnrName" type="text" required></div>
               <div class="vwa-field"><label for="vwaEnrEmail">{bi("Parent Email (optional)", "பெற்றோர் மின்னஞ்சல் (விருப்பம்)")}</label><input id="vwaEnrEmail" type="email"></div>
               <div class="vwa-field"><label for="vwaEnrLevel">{bi("Starting Level", "தொடக்க நிலை")}</label><select id="vwaEnrLevel">{lvl_opts}</select></div>
-              <div class="vwa-field"><label for="vwaEnrLang">{bi("Language Track", "மொழிப் பாதை")}</label><select id="vwaEnrLang"><option value="Tamil">Tamil (All 31 Books Live)</option><option value="English">English (Portal Live / Full Books Next)</option><option value="Telugu">Telugu (Roadmap)</option><option value="Hindi">Hindi (Roadmap)</option></select></div>
+              <div class="vwa-field"><label for="vwaEnrLang">{bi("Language Track", "மொழிப் பாதை")}</label><select id="vwaEnrLang"><option value="Tamil">Tamil (All 51 Books Live)</option><option value="English">English (Portal Live / Full Books Next)</option><option value="Telugu">Telugu (Roadmap)</option><option value="Hindi">Hindi (Roadmap)</option></select></div>
               <div class="vwa-field"><label for="vwaEnrTz">{bi("Live Q&A Timezone", "நேரலை Q&A நேர மண்டலம்")}</label><select id="vwaEnrTz"><option value="Americas">Americas (EST/PST)</option><option value="Europe-UK">UK &amp; Europe (GMT/CET)</option><option value="India-Gulf">India &amp; Gulf (IST/GST)</option><option value="Asia-Pacific">Asia-Pacific (SGT/AEST)</option></select></div>
               <button type="submit" class="vwa-btn vwa-btn-crimson" style="width:100%;">{bi("Complete Free Enrollment", "இலவசப் பதிவை நிறைவு செய்")}</button>
             </form>
@@ -1406,7 +1413,7 @@ def main():
         ("student/index.html", "student", "Student Mode — Self-Study Hub | Vedic Wisdom Institute", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
         ("parent/index.html", "parent", "Parent Mode — Family Console | Vedic Wisdom Institute", "Monitor siblings, review AI Teacher Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
         ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Vedic Wisdom Institute", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
-        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Vedic Wisdom Institute", "Configure live Gemini AI Teacher and voice settings, inspect 31-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
+        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Vedic Wisdom Institute", "Configure live Gemini AI Teacher and voice settings, inspect 51-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
     ]:
         rr = rel_root(role_slug)
         write_page(role_slug, render_shell(role_slug, role_title, role_desc, role_nav, f'''

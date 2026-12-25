@@ -613,6 +613,7 @@
       ["UG", en ? "College — Undergraduate (UG)" : "கல்லூரி — இளங்கலை (UG)"],
       ["PG", en ? "University — Postgraduate (PG)" : "பல்கலைக்கழகம் — முதுகலை (PG)"],
       ["PhD", en ? "Doctoral Research (PhD)" : "முனைவர் ஆய்வு (PhD)"],
+      ["Research", en ? "Vedic Research Volumes (20 Books · 29–48)" : "வேத ஆராய்ச்சி நூல்கள் (20 நூல்கள் • 29–48)"],
     ];
     const readable = CATALOG.books.filter((b) => b.has_json && (PORTAL_MODE === "all" || b.portal === PORTAL_MODE));
     const list = readable.some((b) => String(b.key) === curBookKey) ? readable : CATALOG.books.filter((b) => b.has_json);
@@ -1200,6 +1201,7 @@
       ["UG", enPdf ? "College — Undergraduate (UG · 6 Books)" : "கல்லூரி — இளங்கலை (UG • 6 நூல்கள்)"],
       ["PG", enPdf ? "University — Postgraduate (PG · 6 Books)" : "பல்கலைக்கழகம் — முதுகலை (PG • 6 நூல்கள்)"],
       ["PhD", enPdf ? "Doctoral Research (PhD · 4 Books)" : "முனைவர் ஆய்வு (PhD • 4 நூல்கள்)"],
+      ["Research", enPdf ? "Vedic Research Volumes (20 Books)" : "வேத ஆராய்ச்சி நூல்கள் (20 நூல்கள்)"],
     ];
     const bookOptionsHtml = tiers.map(([tKey, tLbl]) => {
       const grp = CATALOG.books.filter((b) => b.tier === tKey);

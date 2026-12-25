@@ -12,8 +12,8 @@
   ],
   "authority_statement_en": "Vedic Wisdom Academy stands strictly under Indian Dharmic, Vedic, and statutory Indian traditional scholarly authorities. No foreign body holds authority to accredit timeless Sanatana Vedic wisdom.",
   "authority_statement_ta": "வேத ஞானக் கழகம் பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.",
-  "guru_dakshina_policy_en": "All 31 books (Web & PDF), pre-recorded animated sessions, assessments, and course materials are 100% free to browse and study—with zero upfront payment gates. Enrollment is open to every sincere seeker worldwide. Course support is strictly voluntary Guru-Dakshina—offered freely out of gratitude (kritajnata), never mandatory.",
-  "guru_dakshina_policy_ta": "அனைத்து 31 நூல்கள் (வலை & PDF), பதிவு செய்யப்பட்ட வகுப்புகள் மற்றும் மதிப்பீடுகள் அனைவருக்கும் 100% இலவசமாகத் திறந்துள்ளன. முன் கட்டணம் ஏதுமில்லை; குருதட்சணை (குரு–கல்வி நன்றிக்கடன்) முழுமையாகத் தன்னார்வமானது.",
+  "guru_dakshina_policy_en": "All 51 books (Web & PDF), pre-recorded animated sessions, assessments, and course materials are 100% free to browse and study—with zero upfront payment gates. Enrollment is open to every sincere seeker worldwide. Course support is strictly voluntary Guru-Dakshina—offered freely out of gratitude (kritajnata), never mandatory.",
+  "guru_dakshina_policy_ta": "அனைத்து 51 நூல்கள் (வலை & PDF), பதிவு செய்யப்பட்ட வகுப்புகள் மற்றும் மதிப்பீடுகள் அனைவருக்கும் 100% இலவசமாகத் திறந்துள்ளன. முன் கட்டணம் ஏதுமில்லை; குருதட்சணை (குரு–கல்வி நன்றிக்கடன்) முழுமையாகத் தன்னார்வமானது.",
   "certifications": [
     {
       "id": "foundation",
@@ -172,7 +172,8 @@
         "11",
         "15",
         "16",
-        "22"
+        "22",
+        "38"
       ],
       "slug": "level-4-practitioner"
     },
@@ -203,7 +204,13 @@
         "14",
         "17",
         "18",
-        "22"
+        "22",
+        "34",
+        "35",
+        "36",
+        "43",
+        "44",
+        "45"
       ],
       "slug": "level-5-master"
     },
@@ -236,7 +243,16 @@
         "17",
         "20",
         "22",
-        "23"
+        "23",
+        "29",
+        "30",
+        "31",
+        "32",
+        "37",
+        "39",
+        "41",
+        "46",
+        "47"
       ],
       "slug": "level-6-scholar"
     },
@@ -268,7 +284,11 @@
         "25",
         "26",
         "27",
-        "28"
+        "28",
+        "33",
+        "40",
+        "42",
+        "48"
       ],
       "slug": "level-7-fellow"
     }
