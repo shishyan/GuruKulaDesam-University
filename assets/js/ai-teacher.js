@@ -30,11 +30,11 @@
   function getConfig() {
     try {
       return Object.assign(
-        { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false },
+        { endpoint: "", model: "gemma-sea-lion", voiceRate: 0.94, autoSpeak: false },
         JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}")
       );
     } catch {
-      return { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false };
+      return { endpoint: "", model: "gemma-sea-lion", voiceRate: 0.94, autoSpeak: false };
     }
   }
 
@@ -211,7 +211,7 @@
     ].filter(Boolean).join("\n");
 
     try {
-      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "qwen3.8-27b" : cfg.model;
+      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "gemma-sea-lion" : cfg.model;
       if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
         const res = await window.GKD_TEACHER.queryOpenWeight(question, {
           agentId: "v1",

@@ -180,7 +180,7 @@
     ].filter(Boolean).join("\n");
 
     try {
-      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "qwen3.8-27b" : cfg.model;
+      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "gemma-sea-lion" : cfg.model;
       const isAddiction = /addiction|alcohol|smoking|vaping|gambling|pornography|gaming|social-media/i.test(book.id || book.book_title_en || "");
       const agentId = isAddiction ? "l3" : "l2";
       if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {

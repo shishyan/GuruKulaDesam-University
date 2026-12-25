@@ -77,11 +77,11 @@
   function loadCfg() {
     try {
       return Object.assign(
-        { model: "qwen3.8-27b", endpoint: "", voiceRate: 0.94, autoSpeak: false },
+        { model: "gemma-sea-lion", endpoint: "", voiceRate: 0.94, autoSpeak: false },
         JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}")
       );
     } catch {
-      return { model: "qwen3.8-27b", endpoint: "", voiceRate: 0.94, autoSpeak: false };
+      return { model: "gemma-sea-lion", endpoint: "", voiceRate: 0.94, autoSpeak: false };
     }
   }
 
@@ -490,11 +490,11 @@
     }
     for (const h of hits.slice(0, 2)) {
       const md = await fetchSkillFile(h.chapter.file);
-      if (md) parts.push(`=== SKILL CHAPTER (${h.skill.slug} / ${h.chapter.title}) ===\n${md.slice(0, 2500)}`);
+      if (md) parts.push(`=== SKILL CHAPTER (${h.skill.slug} / ${h.chapter.title}) ===\n${md.slice(0, 1450)}`);
     }
     if (hits[0]?.skill?.cheatsheet_file) {
       const cs = await fetchSkillFile(hits[0].skill.cheatsheet_file);
-      if (cs) parts.push(`=== AGENT CHEATSHEET (${hits[0].skill.slug}) ===\n${cs.slice(0, 1500)}`);
+      if (cs) parts.push(`=== AGENT CHEATSHEET (${hits[0].skill.slug}) ===\n${cs.slice(0, 900)}`);
     }
     return `You are the native Vedic Teacher & Acharya (${agent.en}) inside https://gurukuladesam.org (Vedic Wisdom Institute by Guru Kula Desam).
 TEACHING RULES:
@@ -536,7 +536,7 @@ ${parts.join("\n\n")}`;
     const pageCtx = getPageContext();
     const agentId = opts.agentId || detectDefaultAgent();
     const cfg = loadCfg();
-    const engineSpec = opts.engine || (cfg.model === "zero" ? "zero" : `cloud:${cfg.model || "qwen3.8-27b"}`);
+    const engineSpec = opts.engine || (cfg.model === "zero" ? "zero" : `cloud:${cfg.model || "gemma-sea-lion"}`);
     const hits = retrieveTopChapters(question, agentId, pageCtx);
     const history = Array.isArray(opts.history) ? opts.history : [];
 
@@ -546,7 +546,7 @@ ${parts.join("\n\n")}`;
     }
 
     const [kind, rawModel] = engineSpec.includes(":") ? engineSpec.split(":") : ["cloud", engineSpec];
-    const modelId = rawModel || "qwen3.8-27b";
+    const modelId = rawModel || "gemma-sea-lion";
     const sysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "");
 
     if (kind === "webllm") {
@@ -578,7 +578,7 @@ ${parts.join("\n\n")}`;
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         model: modelId,
-        max_tokens: opts.maxTokens || 700,
+        max_tokens: opts.maxTokens || 520,
         messages: [
           { role: "system", content: sysPrompt },
           ...history.slice(-4),
@@ -603,17 +603,20 @@ ${parts.join("\n\n")}`;
     const style = document.createElement("style");
     style.id = "gkd-teacher-native-css";
     style.textContent = `
+      /* Prevent off-canvas drawer from ever creating horizontal scrollbar */
+      html, body { overflow-x: clip; }
+
       /* Header Native Ask Teacher Button */
       .gkd-nav-teacher-btn{
-        display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px;
+        display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;
         border-radius:999px;border:1px solid #E5E7EB;background:#F6F7F9;color:#0B0D12;
-        font:600 12.5px/1 var(--font-sans,"Instrument Sans",system-ui,sans-serif);
+        font:600 12px/1 var(--font-sans,"Instrument Sans",system-ui,sans-serif);
         cursor:pointer;white-space:nowrap;transition:all .15s ease;flex-shrink:0;
       }
       .gkd-nav-teacher-btn:hover{border-color:#9F1239;color:#9F1239;background:#FFF1F2;}
       .gkd-nav-teacher-btn .gkd-live-dot{width:7px;height:7px;border-radius:50%;background:#047857;box-shadow:0 0 0 3px rgba(4,120,87,.14);}
-      @media(max-width:1180px){.gkd-nav-teacher-btn .gkd-nav-lbl-full{display:none;}}
-      @media(max-width:900px){.gkd-nav-teacher-btn{display:none;}}
+      @media(max-width:1280px){html[data-lang="ta"] .gkd-nav-teacher-btn{display:none;}}
+      @media(max-width:960px){.gkd-nav-teacher-btn{display:none;}}
 
       /* Inline Contextual "Ask Your Vedic Teacher" Strip */
       .gkd-inline-teacher-sec{
@@ -904,8 +907,8 @@ ${parts.join("\n\n")}`;
         <div>
           <label for="gkdEngineSel">${bi("Local / Open-Weight Engine (Zero Frontier Models)", "திறந்த / உள்ளூர் AI இயந்திரம்")}</label>
           <select id="gkdEngineSel">
-            <option value="cloud:qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Open-Weight Edge: Qwen 3.8 27B (Fast · Free)</option>
-            <option value="cloud:gemma-sea-lion" ${cfg.model === "gemma-sea-lion" ? "selected" : ""}>Open-Weight Edge: Gemma SEA-LION 27B (Tamil &amp; Indic)</option>
+            <option value="cloud:gemma-sea-lion" ${cfg.model === "gemma-sea-lion" || !cfg.model ? "selected" : ""}>Open-Weight Edge: Gemma SEA-LION 27B (Fast · EN &amp; Tamil)</option>
+            <option value="cloud:qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Open-Weight Edge: Qwen 3.8 27B (Free)</option>
             <option value="cloud:gemma4-26b" ${cfg.model === "gemma4-26b" ? "selected" : ""}>Open-Weight Edge: Gemma 4 26B (Deep Reasoning)</option>
             <option value="zero" ${cfg.model === "zero" ? "selected" : ""}>Zero-Model Instant Skills (Offline · No LLM)</option>
             ${hasWebGPU ? `<option value="webllm:${hasF16 ? "Qwen3.5-2B-q4f16_1-MLC" : "Qwen3.5-2B-q4f32_1-MLC"}">In-Browser Local WebGPU: Qwen 3.5 2B (100% Private)</option>
@@ -1017,7 +1020,7 @@ ${parts.join("\n\n")}`;
       navBtn.type = "button";
       navBtn.id = "gkdNavTeacherBtn";
       navBtn.className = "gkd-nav-teacher-btn no-print";
-      navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${bi("Ask Teacher", "ஆசிரியரிடம் கேள்")}</span>`;
+      navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${bi("Ask Teacher", "ஆசிரியர்")}</span>`;
       navBtn.onclick = openDrawer;
       const langSwitch = headerActions.querySelector(".vwa-lang-switch");
       if (langSwitch) headerActions.insertBefore(navBtn, langSwitch);

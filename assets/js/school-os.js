@@ -559,10 +559,10 @@
     try { chPdfs = await (await fetch(`${base}/data/chapter_pdfs.json?v=6.0`)).json(); } catch {}
 
     const cfg = Object.assign(
-      { endpoint: "", model: "qwen3.8-27b", voiceRate: 0.94, autoSpeak: false },
+      { endpoint: "", model: "gemma-sea-lion", voiceRate: 0.94, autoSpeak: false },
       loadJson(AI_CFG_KEY, {})
     );
-    if (!cfg.model || cfg.model.startsWith("gemini")) cfg.model = "qwen3.8-27b";
+    if (!cfg.model || cfg.model.startsWith("gemini")) cfg.model = "gemma-sea-lion";
     const totalChPdfs = Object.values(chPdfs).reduce((acc, m) => acc + Object.keys(m || {}).length, 0);
 
     root.innerHTML = `
