@@ -993,8 +993,10 @@
           ${curChIdx === 0 ? `
           <section class="gkd-wb-frontpage" aria-label="${t("Book Front Page", "நூல் முகப்புப் பக்கம்")}">
             <div class="gkd-wb-fp-cover gkd-cover-dual">
-              <img class="t-en" src="${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=9.0" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
-              <img class="t-ta" src="${BASE}/assets/covers/ta/book_${esc(curBookKey)}_ta.jpg?v=9.0" alt="${esc(curBookData.title_ta || curBookData.title_en)}" loading="eager">
+              <img class="t-en" src="${BASE}/assets/covers/en/book_${esc(curBookKey)}_en.jpg?v=12.0" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
+              <img class="t-ta" src="${BASE}/assets/covers/ta/book_${esc(curBookKey)}_ta.jpg?v=12.0" alt="${esc(curBookData.title_ta || curBookData.title_en)}" loading="eager">
+              <img class="t-hi" src="${BASE}/assets/covers/hi/book_${esc(curBookKey)}_hi.jpg?v=12.0" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
+              <img class="t-te" src="${BASE}/assets/covers/te/book_${esc(curBookKey)}_te.jpg?v=12.0" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
             </div>
             <div class="gkd-wb-fp-meta">
               <div class="gkd-wb-fp-kicker">

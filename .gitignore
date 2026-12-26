@@ -1,0 +1,5 @@
+# Raw 2K Nano3 master paintings (archived on Google Drive: gdrive:GuruKulaDesam/Website_Book_Covers_Raw_2K/)
+assets/covers/raw_nano3/
+__pycache__/
+*.pyc
+.DS_Store

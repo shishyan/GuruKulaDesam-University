@@ -466,7 +466,11 @@
     if (spec.artwork_web) return `${root}/${spec.artwork_web}`;
     const k = String(spec.book_key || "");
     if (k === "satya_yuga") return `${root}/assets/diagrams/scroll_atlas/satya_yuga_header_art.jpg`;
-    if (k) return `${root}/assets/covers/en/book_${encodeURIComponent(k)}_en.jpg?v=9.0`;
+    if (k) {
+      const l = (document.documentElement.dataset.lang || "en");
+      const safeL = (l === "ta" || l === "hi" || l === "te") ? l : "en";
+      return `${root}/assets/covers/${safeL}/book_${encodeURIComponent(k)}_${safeL}.jpg?v=12.0`;
+    }
     return "";
   }
 
