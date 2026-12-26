@@ -1284,7 +1284,7 @@
     // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=13.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=13.1`;
       s.defer = true;
       document.body.appendChild(s);
     }

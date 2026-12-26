@@ -32,130 +32,130 @@
   const AGENTS = [
     {
       id: "auto",
-      nameEn: "Maharishi Vasishtha",
+      nameEn: "Maharishi Vasishtar",
       nameTa: "மகரிஷி வசிஷ்டர்",
-      nameHi: "महर्षि वसिष्ठ",
-      nameTe: "మహర్షి వసిష్ఠుడు",
+      nameHi: "महर्षि वसिष्ठर",
+      nameTe: "మహర్షి వసిష్ఠర్",
       roleEn: "Master Kulaguru · Complete Vedic & Campus Guide",
       roleTa: "தலைமை குலகுரு · முழு வேத & கழக வழிகாட்டி",
       roleHi: "कुलगुरु · संपूर्ण वैदिक एवं संस्थान मार्गदर्शक",
       roleTe: "కులగురువు · సంపూర్ణ వైదిక & సంస్థ మార్గదర్శి",
-      en: "Maharishi Vasishtha — Master Kulaguru (Complete Vedic & Campus Guide)",
+      en: "Maharishi Vasishtar — Master Kulaguru (Complete Vedic & Campus Guide)",
       ta: "மகரிஷி வசிஷ்டர் — தலைமை குலகுரு (முழு வேத & கழக வழிகாட்டி)",
-      hi: "महर्षि वसिष्ठ — कुलगुरु (संपूर्ण वैदिक एवं संस्थान मार्गदर्शक)",
-      te: "మహర్షి వసిష్ఠుడు — కులగురువు (సంపూర్ణ వైదిక & సంస్థ మార్గదర్శి)",
+      hi: "महर्षि वसिष्ठर — कुलगुरु (संपूर्ण वैदिक एवं संस्थान मार्गदर्शक)",
+      te: "మహర్షి వసిష్ఠర్ — కులగురువు (సంపూర్ణ వైదిక & సంస్థ మార్గదర్శి)",
       slugs: null
     },
     {
       id: "site",
-      nameEn: "Mata Arundhati",
-      nameTa: "அருந்ததி அம்மையார்",
-      nameHi: "माता अरुंधती",
-      nameTe: "మాత అరుంధతి",
+      nameEn: "Annai Pirami",
+      nameTa: "அன்னை பிராமி",
+      nameHi: "अन्नै पिरामि",
+      nameTe: "అన్నై పిరామి",
       roleEn: "Gurukulam Guide · 82 Books, School & Family Path",
       roleTa: "குருகுல வழிகாட்டி · 82 நூல்கள் & குடும்பப் பாதை",
       roleHi: "गुरुकुल मार्गदर्शिका · 82 पुस्तकें एवं परिवार पथ",
       roleTe: "గురుకుల మార్గదర్శి · 82 పుస్తకాలు & కుటుంబ మార్గం",
-      en: "Mata Arundhati — Gurukulam Guide (82 Books, School & Family Path)",
-      ta: "அருந்ததி அம்மையார் — குருகுல வழிகாட்டி (82 நூல்கள் & குடும்பப் பாதை)",
-      hi: "माता अरुंधती — गुरुकुल मार्गदर्शिका (82 पुस्तकें एवं परिवार पथ)",
-      te: "మాత అరుంధతి — గురుకుల మార్గదర్శి (82 పుస్తకాలు & కుటుంబ మార్గం)",
+      en: "Annai Pirami — Gurukulam Guide (82 Books, School & Family Path)",
+      ta: "அன்னை பிராமி — குருகுல வழிகாட்டி (82 நூல்கள் & குடும்பப் பாதை)",
+      hi: "अन्नै पिरामि — गुरुकुल मार्गदर्शिका (82 पुस्तकें एवं परिवार पथ)",
+      te: "అన్నై పిరామి — గురుకుల మార్గదర్శి (82 పుస్తకాలు & కుటుంబ మార్గం)",
       slugs: ["gkd-skill-vedic-wisdom-institute-site"]
     },
     {
       id: "l1",
-      nameEn: "Mata Gargi",
-      nameTa: "கார்கி அம்மையார்",
-      nameHi: "माता गार्गी",
-      nameTe: "మాత గార్గి",
+      nameEn: "Annai Kaumari",
+      nameTa: "அன்னை கௌமாரி",
+      nameHi: "अन्नै कौमारि",
+      nameTe: "అన్నై కౌమారి",
       roleEn: "Student Mentor · Focus, Study & Daily Dharma",
       roleTa: "மாணவர் வழிகாட்டி · கவனம், கல்வி & அன்றாட அறம்",
       roleHi: "विद्यार्थी मार्गदर्शिका · एकाग्रता, अध्ययन एवं दैनिक धर्म",
       roleTe: "విద్యార్థి మార్గదర్శి · ఏకాగ్రత, అధ్యయనం & దైనందిన ధర్మం",
-      en: "Mata Gargi — Student Mentor (Focus, Study & Daily Dharma)",
-      ta: "கார்கி அம்மையார் — மாணவர் வழிகாட்டி (கவனம் & அன்றாட அறம்)",
-      hi: "माता गार्गी — विद्यार्थी मार्गदर्शिका (एकाग्रता एवं दैनिक धर्म)",
-      te: "మాత గార్గి — విద్యార్థి మార్గదర్శి (ఏకాగ్రత & దైనందిన ధర్మం)",
+      en: "Annai Kaumari — Student Mentor (Focus, Study & Daily Dharma)",
+      ta: "அன்னை கௌமாரி — மாணவர் வழிகாட்டி (கவனம் & அன்றாட அறம்)",
+      hi: "अन्नै कौमारि — विद्यार्थी मार्गदर्शिका (एकाग्रता एवं दैनिक धर्म)",
+      te: "అన్నై కౌమారి — విద్యార్థి మార్గదర్శి (ఏకాగ్రత & దైనందిన ధర్మం)",
       slugs: ["gkd-counselor-l1-student-life-coach", "gkd-skill-thirukkural", "gkd-skill-chanakya-vidura-niti", "gkd-skill-vedic-wisdom-institute-site"]
     },
     {
       id: "l2",
-      nameEn: "Mata Anasuya",
-      nameTa: "அனுசூயா அம்மையார்",
-      nameHi: "माता अनसूया",
-      nameTe: "మాత అనసూయ",
+      nameEn: "Annai Vaishnavi",
+      nameTa: "அன்னை வைஷ்ணவி",
+      nameHi: "अन्नै वैष्णवि",
+      nameTe: "అన్నై వైష్ణవి",
       roleEn: "Family & Life Counselor · Emotions & Harmony",
       roleTa: "வாழ்வியல் & குடும்ப ஆலோசகர் · மன அமைதி",
       roleHi: "परिवार एवं जीवन परामर्शिका · भावनात्मक शांति",
       roleTe: "కుటుంబ & జీవన సలహాదారు · భావోద్వేగ ప్రశాంతత",
-      en: "Mata Anasuya — Family & Life Counselor (Emotions & Harmony)",
-      ta: "அனுசூயா அம்மையார் — வாழ்வியல் & குடும்ப ஆலோசகர்",
-      hi: "माता अनसूया — परिवार एवं जीवन परामर्शिका",
-      te: "మాత అనసూయ — కుటుంబ & జీవన సలహాదారు",
+      en: "Annai Vaishnavi — Family & Life Counselor (Emotions & Harmony)",
+      ta: "அன்னை வைஷ்ணவி — வாழ்வியல் & குடும்ப ஆலோசகர்",
+      hi: "अन्नै वैष्णवि — परिवार एवं जीवन परामर्शिका",
+      te: "అన్నై వైష్ణవి — కుటుంబ & జీవన సలహాదారు",
       slugs: ["gkd-counselor-l2-life-counseling", "gkd-skill-thirukkural", "gkd-skill-yoga-vasishtha", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-vedic-wisdom-institute-site"]
     },
     {
       id: "l3",
-      nameEn: "Maharishi Vishwamitra",
-      nameTa: "மகரிஷி விஸ்வாமித்திரர்",
-      nameHi: "महर्षि विश्वामित्र",
-      nameTe: "మహర్షి విశ్వామిత్రుడు",
+      nameEn: "Annai Varahi",
+      nameTa: "அன்னை வாராகி",
+      nameHi: "अन्नै वारागि",
+      nameTe: "అన్నై వారాహి",
       roleEn: "Discipline & Recovery Mentor · Willpower & Clarity",
       roleTa: "மனவலிமை & மீட்பு வழிகாட்டி · சுயகட்டுப்பாடு",
-      roleHi: "संयम एवं पुनरुद्धार गुरु · आत्मबल व स्पष्टता",
-      roleTe: "క్రమశిక్షణ & పునరుద్ధరణ గురువు · ఆత్మస్థైర్యం",
-      en: "Maharishi Vishwamitra — Discipline & Recovery Mentor (Willpower & Clarity)",
-      ta: "மகரிஷி விஸ்வாமித்திரர் — மனவலிமை & மீட்பு வழிகாட்டி",
-      hi: "महर्षि विश्वामित्र — संयम एवं पुनरुद्धार गुरु",
-      te: "మహర్షి విశ్వామిత్రుడు — క్రమశిక్షణ & పునరుద్ధరణ గురువు",
+      roleHi: "संयम एवं पुनरुद्धार मार्गदर्शिका · आत्मबल व स्पष्टता",
+      roleTe: "క్రమశిక్షణ & పునరుద్ధరణ మార్గదర్శి · ఆత్మస్థైర్యం",
+      en: "Annai Varahi — Discipline & Recovery Mentor (Willpower & Clarity)",
+      ta: "அன்னை வாராகி — மனவலிமை & மீட்பு வழிகாட்டி",
+      hi: "अन्नै वारागि — संयम एवं पुनरुद्धार मार्गदर्शिका",
+      te: "అన్నై వారాహి — క్రమశిక్షణ & పునరుద్ధరణ మార్గదర్శి",
       slugs: ["gkd-counselor-l3-addiction-recovery", "gkd-skill-ayurveda-sattvavajaya-dinacharya", "gkd-skill-yoga-vasishtha", "gkd-skill-vedic-wisdom-institute-site"]
     },
     {
       id: "v1",
-      nameEn: "Maharishi Atri",
-      nameTa: "மகரிஷி அத்ரி",
-      nameHi: "महर्षि अत्रि",
-      nameTe: "మహర్షి అత్రి",
+      nameEn: "Maharishi Aththiri",
+      nameTa: "மகரிஷி அத்திரி",
+      nameHi: "महर्षि अत्तिरि",
+      nameTe: "మహర్షి అత్తిరి",
       roleEn: "Sanatana Dharma & Karma Yoga Acharya",
       roleTa: "சனாதன தர்ம & கர்ம யோக ஆசாரியர்",
       roleHi: "सनातन धर्म एवं कर्मयोग आचार्य",
       roleTe: "సనాతన ధర్మ & కర్మయోగ ఆచార్యుడు",
-      en: "Maharishi Atri — Sanatana Dharma & Karma Yoga Acharya",
-      ta: "மகரிஷி அத்ரி — சனாதன தர்ம & கர்ம யோக ஆசாரியர்",
-      hi: "महर्षि अत्रि — सनातन धर्म एवं कर्मयोग आचार्य",
-      te: "మహర్షి అత్రి — సనాతన ధర్మ & కర్మయోగ ఆచార్యుడు",
+      en: "Maharishi Aththiri — Sanatana Dharma & Karma Yoga Acharya",
+      ta: "மகரிஷி அத்திரி — சனாதன தர்ம & கர்ம யோக ஆசாரியர்",
+      hi: "महर्षि अत्तिरि — सनातन धर्म एवं कर्मयोग आचार्य",
+      te: "మహర్షి అత్తిరి — సనాతన ధర్మ & కర్మయోగ ఆచార్యుడు",
       slugs: ["gkd-vedic-l1-sanatana-foundations", "gkd-skill-thirukkural", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-ayurveda-sattvavajaya-dinacharya"]
     },
     {
       id: "v2",
-      nameEn: "Maharishi Bharadwaja",
-      nameTa: "மகரிஷி பரத்வாஜர்",
-      nameHi: "महर्षि भारद्वाज",
-      nameTe: "మహర్షి భరద్వాజుడు",
+      nameEn: "Maharishi Paraththuvasar",
+      nameTa: "மகரிஷி பரத்துவாசர்",
+      nameHi: "महर्षि परत्तुवासर",
+      nameTe: "మహర్షి పరత్తువాసర్",
       roleEn: "Bhagavad Gita, Yoga Sutras & Upanishads Acharya",
       roleTa: "பகவத் கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்",
       roleHi: "भगवद्गीता, योगसूत्र एवं उपनिषद आचार्य",
       roleTe: "భగవద్గీత, యోగసూత్రాలు & ఉపనిషత్తుల ఆచార్యుడు",
-      en: "Maharishi Bharadwaja — Bhagavad Gita, Yoga Sutras & Upanishads Acharya",
-      ta: "மகரிஷி பரத்வாஜர் — கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்",
-      hi: "महर्षि भारद्वाज — भगवद्गीता, योगसूत्र एवं उपनिषद आचार्य",
-      te: "మహర్షి భరద్వాజుడు — భగవద్గీత, యోగసూత్రాలు & ఉపనిషత్తుల ఆచార్యుడు",
+      en: "Maharishi Paraththuvasar — Bhagavad Gita, Yoga Sutras & Upanishads Acharya",
+      ta: "மகரிஷி பரத்துவாசர் — கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்",
+      hi: "महर्षि परत्तुवासर — भगवद्गीता, योगसूत्र एवं उपनिषद आचार्य",
+      te: "మహర్షి పరత్తువాసర్ — భగవద్గీత, యోగసూత్రాలు & ఉపనిషత్తుల ఆచార్యుడు",
       slugs: ["gkd-vedic-l2-gita-yoga-upanishads", "gkd-skill-chanakya-vidura-niti", "gkd-skill-yoga-vasishtha"]
     },
     {
       id: "v3",
-      nameEn: "Mata Maitreyi",
-      nameTa: "மைத்ரேயி அம்மையார்",
-      nameHi: "माता मैत्रेयी",
-      nameTe: "మాత మైత్రేయి",
+      nameEn: "Annai Mahesuwari",
+      nameTa: "அன்னை மகேசுவரி",
+      nameHi: "अन्नै महेसुवरि",
+      nameTe: "అన్నై మహేశువరి",
       roleEn: "Advaita Vedanta, Adi Shankaracharya & Brahma Sutras",
       roleTa: "அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்",
       roleHi: "अद्वैत वेदांत, शंकराचार्य एवं ब्रह्मसूत्र आचार्या",
       roleTe: "అద్వైత వేదాంతం, శంకరాచార్య & బ్రహ్మసూత్రాల ఆచార్య",
-      en: "Mata Maitreyi — Advaita, Adi Shankaracharya & Brahma Sutras Acharya",
-      ta: "மைத்ரேயி அம்மையார் — அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்",
-      hi: "माता मैत्रेयी — अद्वैत, आदि शंकराचार्य एवं ब्रह्मसूत्र आचार्या",
-      te: "మాత మైత్రేయి — అద్వైత, ఆది శంకరాచార్య & బ్రహ్మసూత్రాల ఆచార్య",
+      en: "Annai Mahesuwari — Advaita, Adi Shankaracharya & Brahma Sutras Acharya",
+      ta: "அன்னை மகேசுவரி — அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்",
+      hi: "अन्नै महेसुवरि — अद्वैत, आदि शंकराचार्य एवं ब्रह्मसूत्र आचार्या",
+      te: "అన్నై మహేశువరి — అద్వైత, ఆది శంకరాచార్య & బ్రహ్మసూత్రాల ఆచార్య",
       slugs: ["gkd-vedic-l3-vedanta-brahma-sutras", "gkd-skill-adi-shankaracharya", "gkd-skill-brahma-sutras", "gkd-skill-ashtavakra-avadhuta-gita"]
     },
   ];
@@ -1407,7 +1407,7 @@ ${parts.join("\n\n")}`;
 
     const drawer = document.createElement("aside");
     drawer.className = "gkd-drawer no-print";
-    drawer.setAttribute("aria-label", "Sapta Rishi & Matha Guru Council");
+    drawer.setAttribute("aria-label", "Saptha Rishi & Saptha Mathar Annai Council");
     drawer.innerHTML = `
       <div class="gkd-d-head">
         <div class="gkd-d-id">
@@ -1429,7 +1429,7 @@ ${parts.join("\n\n")}`;
 
       <div class="gkd-d-settings" id="gkdSettingsPanel">
         <div>
-          <label for="gkdAgentSel">${quad("Sapta Rishi & Matha Acharya Council", "சப்தரிஷி & மாதா குரு மன்றம்", "सप्तऋषि एवं माता गुरु परिषद", "సప్తర్షి & మాత గురు పరిషత్")}</label>
+          <label for="gkdAgentSel">${quad("Saptha Rishi & Annai Saptha Mathar Council", "சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம்", "सप्तऋषि एवं अन्नै सप्तमातर गुरु परिषद", "సప్తర్షి & అన్నై సప్తమాతర్ గురు పరిషత్")}</label>
           <select id="gkdAgentSel">
             ${AGENTS.map((a) => `<option value="${a.id}" ${a.id === defaultAgent ? "selected" : ""}>${esc(agentFull(a))}</option>`).join("")}
           </select>
@@ -1459,7 +1459,7 @@ ${parts.join("\n\n")}`;
           </div>
           <div class="gkd-msg-body">
             <p class="gkd-md-p">${quad(
-              `Namaskaram! I am <strong>${esc(initAg.nameEn)}</strong>, guiding you here inside <strong>gurukuladesam.org</strong> alongside our Sapta Rishi &amp; Mata Council. Ask any question about our 82 illustrated books, 40 life mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student discipline.`,
+              `Namaskaram! I am <strong>${esc(initAg.nameEn)}</strong>, guiding you here inside <strong>gurukuladesam.org</strong> alongside our Saptha Rishi &amp; Annai Saptha Mathar Council. Ask any question about our 82 illustrated books, 40 life mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student discipline.`,
               `வணக்கம்! நான் <strong>${esc(initAg.nameTa)}</strong>. <strong>gurukuladesam.org</strong> தளத்தின் 82 பாடநூல்கள், 40 வாழ்வியல் சிறுநூல்கள், திருக்குறள், பகவத் கீதை மற்றும் மாணவர் ஒழுக்கம் குறித்து எதை வேண்டுமானாலும் கேளுங்கள்.`,
               `नमस्कारम्! मैं <strong>${esc(initAg.nameHi)}</strong> हूँ। <strong>gurukuladesam.org</strong> की 82 पुस्तकों, 40 जीवन लघु-पुस्तकों, तिरुक्कुरल, भगवद्गीता, योग या विद्यार्थी अनुशासन के विषय में कोई भी प्रश्न पूछें।`,
               `నమస్కారం! నేను <strong>${esc(initAg.nameTe)}</strong>. <strong>gurukuladesam.org</strong> లోని 82 పుస్తకాలు, 40 జీవన మినీ-పుస్తకాలు, తిరుక్కురళ్, భగవద్గీత, యోగా లేదా విద్యార్థి క్రమశిక్షణ గురించి ఏదైనా అడగండి.`
@@ -1566,7 +1566,7 @@ ${parts.join("\n\n")}`;
       mBtn.id = "gkdMobileTeacherBtn";
       mBtn.className = "vwa-btn vwa-btn-crimson";
       mBtn.style.cssText = "width:100%;margin-top:6px;";
-      mBtn.innerHTML = quad("Ask Maharishi Vasishtha & Gurus", "மகரிஷி வசிஷ்டர் & குரு மன்றம்", "महर्षि वसिष्ठ एवं गुरु परिषद", "మహర్షి వసిష్ఠుడు & గురు పరిషత్");
+      mBtn.innerHTML = quad("Ask Maharishi Vasishtar & Gurus", "மகரிஷி வசிஷ்டர் & குரு மன்றம்", "महर्षि वसिष्ठर एवं गुरु परिषद", "మహర్షి వసిష్ఠర్ & గురు పరిషత్");
       mBtn.onclick = () => {
         mobileDrawer.classList.remove("open");
         openPreferredGuru();
@@ -1582,16 +1582,16 @@ ${parts.join("\n\n")}`;
         const sec = document.createElement("section");
         sec.id = "gkdInlineTeacherSec";
         sec.className = "gkd-inline-teacher-sec no-print";
-        sec.setAttribute("aria-label", "Ask Maharishi Vasishtha and the Sapta Rishi Council");
+        sec.setAttribute("aria-label", "Ask Maharishi Vasishtar and the Saptha Rishi & Annai Saptha Mathar Council");
         sec.innerHTML = `
           <div class="vwa-container">
             <div class="gkd-inline-teacher-card">
               <div class="gkd-it-brand">
                 <div class="gkd-it-avatar gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></div>
                 <div>
-                  <div class="gkd-it-kicker">${quad("Sapta Rishi & Matha Council · Direct Guidance", "சப்தரிஷி & மாதா குரு மன்றம் · நேரடி வழிகாட்டல்", "सप्तऋषि एवं माता गुरु परिषद · प्रत्यक्ष मार्गदर्शन", "సప్తర్షి & మాత గురు పరిషత్ · ప్రత్యక్ష మార్గదర్శనం")}</div>
+                  <div class="gkd-it-kicker">${quad("Saptha Rishi & Annai Saptha Mathar Council · Direct Guidance", "சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம் · நேரடி வழிகாட்டல்", "सप्तऋषि एवं अन्नै सप्तमातर गुरु परिषद · प्रत्यक्ष मार्गदर्शन", "సప్తర్షి & అన్నై సప్తమాతర్ గురు పరిషత్ · ప్రత్యక్ష మార్గదర్శనం")}</div>
                   <h2 class="gkd-it-title">${quad(`Ask ${esc(initAg.nameEn)} &amp; our Acharyas right here`, `${esc(initAg.nameTa)} &amp; குரு மன்றத்திடம் இங்கேயே கேளுங்கள்`, `${esc(initAg.nameHi)} एवं हमारे आचार्यों से यहीं पूछें`, `${esc(initAg.nameTe)} &amp; మా ఆచార్యులను ఇక్కడే అడగండి`)}</h2>
-                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtha, Mata Arundhati, Mata Gargi, Mata Anasuya, Maharishi Vishwamitra, Maharishi Atri, Maharishi Bharadwaja &amp; Mata Maitreyi across all 82 books &amp; 40 life guides.", "மகரிஷி வசிஷ்டர், அருந்ததி, கார்கி, அனுசூயா, விஸ்வாமித்திரர், அத்ரி, பரத்வாஜர் &amp; மைத்ரேயி வழிகாட்டலில் 82 பாடநூல்கள் &amp; 40 வாழ்வியல் நூல்கள்.", "महर्षि वसिष्ठ, माता अरुंधती, माता गार्गी, माता अनसूया, महर्षि विश्वामित्र, महर्षि अत्रि, महर्षि भारद्वाज एवं माता मैत्रेयी के मार्गदर्शन में 82 पुस्तकें।", "మహర్షి వసిష్ఠుడు, మాత అరుంధతి, మాత గార్గి, మాత అనసూయ, మహర్షి విశ్వామిత్రుడు, మహర్షి అత్రి, మహర్షి భరద్వాజుడు &amp; మాత మైత్రేయి మార్గదర్శకత్వంలో 82 పుస్తకాలు.")}</p>
+                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtar, Maharishi Aththiri, Maharishi Paraththuvasar, Annai Pirami, Annai Kaumari, Annai Vaishnavi, Annai Varahi &amp; Annai Mahesuwari across all 82 books &amp; 40 life guides.", "மகரிஷி வசிஷ்டர், மகரிஷி அத்திரி, மகரிஷி பரத்துவாசர், அன்னை பிராமி, அன்னை கௌமாரி, அன்னை வைஷ்ணவி, அன்னை வாராகி &amp; அன்னை மகேசுவரி வழிகாட்டலில் 82 பாடநூல்கள் &amp; 40 வாழ்வியல் நூல்கள்.", "महर्षि वसिष्ठर, महर्षि अत्तिरि, महर्षि परत्तुवासर, अन्नै पिरामि, अन्नै कौमारि, अन्नै वैष्णवि, अन्नै वारागि एवं अन्नै महेसुवरि के मार्गदर्शन में 82 पुस्तकें।", "మహర్షి వసిష్ఠర్, మహర్షి అత్తిరి, మహర్షి పరత్తువాసర్, అన్నై పిరామి, అన్నై కౌమారి, అన్నై వైష్ణవి, అన్నై వారాహి &amp; అన్నై మహేశువరి మార్గదర్శకత్వంలో 82 పుస్తకాలు.")}</p>
                 </div>
               </div>
               <div>

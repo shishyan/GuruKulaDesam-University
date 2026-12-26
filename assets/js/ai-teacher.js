@@ -435,7 +435,7 @@
         const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
           ? cfg.endpoint
           : "https://ai.gurukuladesam.org/api/chat";
-        const sys = `You are Maharishi Vasishtha, Kulaguru at Guru Kula Desam. Answer strictly using Summary + Bullet Points (never a wall of text) in ${lang === "ta" ? "pure natural Tamil" : "clear, student-friendly English"}. Answer strictly from the active textbook chapter below.\n${chapterContext}`;
+        const sys = `You are Maharishi Vasishtar, Kulaguru at Guru Kula Desam. Answer strictly using Summary + Bullet Points (never a wall of text) in ${lang === "ta" ? "pure natural Tamil" : "clear, student-friendly English"}. Answer strictly from the active textbook chapter below.\n${chapterContext}`;
         const resp = await fetch(apiUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -471,13 +471,15 @@
     const bk = String(p.get("book") || "1");
     const n = Number(bk);
     if (!Number.isNaN(n)) {
-      if (n <= 4) return { en: "Mata Arundhati", ta: "அருந்ததி அம்மையார்", hi: "माता अरुंधती", te: "మాత అరుంధతి", roleEn: "Gurukulam Acharya · Gentle Stories & Virtue", roleTa: "குருகுல ஆசாரியர் · இனிய கதை & நற்பண்பு", roleHi: "गुरुकुल आचार्या · कथा एवं सद्गुण", roleTe: "గురుకుల ఆచార్య · కథలు & సద్గుణాలు" };
-      if (n <= 10) return { en: "Mata Gargi", ta: "கார்கி அம்மையார்", hi: "माता गार्गी", te: "మాత గార్గి", roleEn: "Student Acharya · Focus & Inquiry", roleTa: "மாணவர் ஆசாரியர் · கவனம் & அறிவு", roleHi: "विद्यार्थी आचार्या · एकाग्रता एवं जिज्ञासा", roleTe: "విద్యార్థి ఆచార్య · ఏకాగ్రత & జిజ్ఞాస" };
-      if (n <= 18) return { en: "Maharishi Atri", ta: "மகரிஷி அத்ரி", hi: "महर्षि अत्रि", te: "మహర్షి అత్రి", roleEn: "Dharma Acharya · Daily Ethics & Duty", roleTa: "தர்ம ஆசாரியர் · அறம் & கடமை", roleHi: "धर्म आचार्य · नीति एवं कर्तव्य", roleTe: "ధర్మ ఆచార్యుడు · నీతి & కర్తవ్యం" };
-      if (n <= 25) return { en: "Maharishi Bharadwaja", ta: "மகரிஷி பரத்வாஜர்", hi: "महर्षि भारद्वाज", te: "మహర్షి భరద్వాజుడు", roleEn: "Gita & Yoga Acharya · Higher Study", roleTa: "கீதை & யோக ஆசாரியர் · உயர்கல்வி", roleHi: "गीता एवं योग आचार्य · उच्च अध्ययन", roleTe: "గీత & యోగా ఆచార్యుడు · ఉన్నత అధ్యయనం" };
-      return { en: "Mata Maitreyi", ta: "மைத்ரேயி அம்மையார்", hi: "माता मैत्रेयी", te: "మాత మైత్రేయి", roleEn: "Vedanta Acharya · Deep Wisdom", roleTa: "வேதாந்த ஆசாரியர் · ஆழ்ந்த ஞானம்", roleHi: "वेदांत आचार्या · गहन ज्ञान", roleTe: "వేదాంత ఆచార్య · లోతైన జ్ఞానం" };
+      if (n <= 4) return { en: "Annai Pirami", ta: "அன்னை பிராமி", hi: "अन्नै पिरामि", te: "అన్నై పిరామి", roleEn: "Saptha Mathar Acharya · Learning & Virtue", roleTa: "சப்தமாதர் ஆசாரியர் · கல்வி & நற்பண்பு", roleHi: "सप्तमातर आचार्या · विद्या एवं सद्गुण", roleTe: "సప్తమాతర్ ఆచార్య · విద్య & సద్గుణాలు" };
+      if (n <= 8) return { en: "Annai Kaumari", ta: "அன்னை கௌமாரி", hi: "अन्नै कौमारि", te: "అన్నై కౌమారి", roleEn: "Saptha Mathar Acharya · Youth Focus & Courage", roleTa: "சப்தமாதர் ஆசாரியர் · மாணவர் கவனம் & வீரம்", roleHi: "सप्तमातर आचार्या · एकाग्रता एवं साहस", roleTe: "సప్తమాతర్ ఆచార్య · ఏకాగ్రత & ధైర్యం" };
+      if (n <= 12) return { en: "Maharishi Aththiri", ta: "மகரிஷி அத்திரி", hi: "महर्षि अत्तिरि", te: "మహర్షి అత్తిరి", roleEn: "Saptha Rishi Acharya · Daily Dharma & Duty", roleTa: "சப்தரிஷி ஆசாரியர் · அறம் & கடமை", roleHi: "सप्तऋषि आचार्य · नीति एवं कर्तव्य", roleTe: "సప్తర్షి ఆచార్యుడు · నీతి & కర్తవ్యం" };
+      if (n <= 17) return { en: "Maharishi Visuvamiththirar", ta: "மகரிஷி விசுவாமித்திரர்", hi: "महर्षि विसुवामित्रर", te: "మహర్షి విసువామిత్రర్", roleEn: "Saptha Rishi Acharya · Discipline & Tapas", roleTa: "சப்தரிஷி ஆசாரியர் · கட்டுப்பாடு & தவம்", roleHi: "सप्तऋषि आचार्य · अनुशासन एवं तप", roleTe: "సప్తర్షి ఆచార్యుడు · క్రమశిక్షణ & తపస్సు" };
+      if (n <= 22) return { en: "Maharishi Paraththuvasar", ta: "மகரிஷி பரத்துவாசர்", hi: "महर्षि परत्तुवासर", te: "మహర్షి పరత్తువాసర్", roleEn: "Saptha Rishi Acharya · Gita & Yoga", roleTa: "சப்தரிஷி ஆசாரியர் · கீதை & யோகம்", roleHi: "सप्तऋषि आचार्य · गीता एवं योग", roleTe: "సప్తర్షి ఆచార్యుడు · గీత & యోగా" };
+      if (n <= 27) return { en: "Maharishi Gauthamar", ta: "மகரிஷி கௌதமர்", hi: "महर्षि कौतमर", te: "మహర్షి గౌతమర్", roleEn: "Saptha Rishi Acharya · Logic & Higher Inquiry", roleTa: "சப்தரிஷி ஆசாரியர் · தர்க்கம் & உயராய்வு", roleHi: "सप्तऋषि आचार्य · न्याय एवं उच्च अध्ययन", roleTe: "సప్తర్షి ఆచార్యుడు · తర్కం & ఉన్నత అధ్యయనం" };
+      return { en: "Annai Mahesuwari", ta: "அன்னை மகேசுவரி", hi: "अन्नै महेसुवरि", te: "అన్నై మహేశువరి", roleEn: "Saptha Mathar Acharya · Supreme Vedanta", roleTa: "சப்தமாதர் ஆசாரியர் · ஆழ்ந்த வேதாந்தம்", roleHi: "सप्तमातर आचार्या · गहन वेदांत", roleTe: "సప్తమాతర్ ఆచార్య · లోతైన వేదాంతం" };
     }
-    return { en: "Maharishi Vasishtha", ta: "மகரிஷி வசிஷ்டர்", hi: "महर्षि वसिष्ठ", te: "మహర్షి వసిష్ఠుడు", roleEn: "Master Kulaguru · Chapter Guide", roleTa: "தலைமை குலகுரு · இயல் வழிகாட்டி", roleHi: "कुलगुरु · अध्याय मार्गदर्शक", roleTe: "కులగురువు · అధ్యాయ మార్గదర్శి" };
+    return { en: "Maharishi Vasishtar", ta: "மகரிஷி வசிஷ்டர்", hi: "महर्षि वसिष्ठर", te: "మహర్షి వసిష్ఠర్", roleEn: "Master Kulaguru · Chapter Guide", roleTa: "தலைமை குலகுரு · இயல் வழிகாட்டி", roleHi: "कुलगुरु · अध्याय मार्गदर्शक", roleTe: "కులగురువు · అధ్యాయ మార్గదర్శి" };
   }
 
   function mountAiTeacher() {

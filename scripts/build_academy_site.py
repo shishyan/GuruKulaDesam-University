@@ -387,7 +387,7 @@ def render_shell(
               <div class="vwa-mega-col">
                 <h5>☸ {bi("82-Book Sacred Library", "82 வேத-தமிழ் பாடநூல்கள்")}</h5>
                 <a href="{r}/books/">{bi("Complete 82-Book Catalog", "82 நூல் முழு அட்டவணை")}<small>{bi("Dedicated English & Tamil engraved editions", "தனி ஆங்கிலம் & தமிழ் மரபுப் பதிப்புகள்")}</small></a>
-                <a href="{r}/reader/?book=1&ch=1">{bi("Gurukulam Web Book Reader", "குருகுல வலை வாசிப்பகம்")}<small>{bi("Study with Maharishi Vasishtha &amp; Acharyas", "மகரிஷி வசிஷ்டர் &amp; ஆசாரியர்களுடன் வாசிப்பு")}</small></a>
+                <a href="{r}/reader/?book=1&ch=1">{bi("Gurukulam Web Book Reader", "குருகுல வலை வாசிப்பகம்")}<small>{bi("Study with Maharishi Vasishtar &amp; Acharyas", "மகரிஷி வசிஷ்டர் &amp; ஆசாரியர்களுடன் வாசிப்பு")}</small></a>
                 <a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் வாரியான PDF வாசிப்பகம்")}<small>{bi("Full color & clean print B&W editions", "வண்ணம் & கருப்பு-வெள்ளை அச்சுப் பதிப்பு")}</small></a>
               </div>
               <div class="vwa-mega-col">
@@ -486,7 +486,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=13.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=13.1"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.1" defer></script>
   {extra_scripts}
@@ -1520,7 +1520,7 @@ def main():
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
     <script src="{rd_r}/assets/js/univ-portal.js?v=13.0"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=13.0"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=13.1"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;
@@ -1647,7 +1647,7 @@ def main():
       </div>
     </section>
     <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="1" style="margin-bottom:22px;"></div><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 40 Counseling Mini-Books…", "40 ஆலோசனைச் சிறுநூல்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
-    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=13.0"></script>'))
+    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=13.1"></script>'))
     generated.append(co_path)
 
     # 40 Dedicated Counseling Mini-Book Pages (/courses/<id>/index.html)
@@ -1682,7 +1682,7 @@ def main():
                 </section>
                 ''',
                 academy,
-                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=13.0"></script>',
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=13.1"></script>',
             ),
         )
         generated.append(cm_path)
@@ -1700,7 +1700,7 @@ def main():
             <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
           </div>
         </section>
-        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=13.0"></script>'))
+        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=13.1"></script>'))
         generated.append(role_slug)
 
     # =====================================================================

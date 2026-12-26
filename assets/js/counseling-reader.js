@@ -575,31 +575,51 @@
     const sig = String((book && (book.id || book.book_title_en)) || "").toLowerCase();
     if (/addiction|alcohol|smoking|vaping|gambling|pornography|gaming|social-media|binge|doomscroll|hustle|ai-dependency/.test(sig)) {
       return {
-        en: "Maharishi Vishwamitra",
-        ta: "மகரிஷி விஸ்வாமித்திரர்",
-        hi: "महर्षि विश्वामित्र",
-        te: "మహర్షి విశ్వామిత్రుడు",
-        roleEn: "Discipline & Recovery Mentor · Private 1-on-1",
-        roleTa: "மனவலிமை & மீட்பு வழிகாட்டி · தனிப்பட்ட ஆலோசனை",
+        en: "Annai Varahi",
+        ta: "அன்னை வாராகி",
+        hi: "अन्नै वारागि",
+        te: "అన్నై వారాహి",
+        roleEn: "Saptha Mathar Protector · Discipline & Recovery",
+        roleTa: "சப்தமாதர் வழிகாட்டி · மனவலிமை & மீட்பு",
+      };
+    }
+    if (/fear|panic|anxiety|trauma|grief|loneliness|betrayal|overthinking/.test(sig)) {
+      return {
+        en: "Annai Samundi",
+        ta: "அன்னை சாமுண்டி",
+        hi: "अन्नै सामुंडि",
+        te: "అన్నై సాముండి",
+        roleEn: "Saptha Mathar Protector · Courage & Inner Strength",
+        roleTa: "சப்தமாதர் வழிகாட்டி · அஞ்சாமை & மன உறுதி",
       };
     }
     if (/exam|study|focus|peer|student|college|school|scattered|lateness/.test(sig)) {
       return {
-        en: "Mata Gargi",
-        ta: "கார்கி அம்மையார்",
-        hi: "माता गार्गी",
-        te: "మాత గార్గి",
-        roleEn: "Student Focus & Study Mentor · Private 1-on-1",
-        roleTa: "மாணவர் கவனம் & கல்வி வழிகாட்டி · தனிப்பட்ட ஆலோசனை",
+        en: "Annai Kaumari",
+        ta: "அன்னை கௌமாரி",
+        hi: "अन्नै कौमारि",
+        te: "అన్నై కౌమారి",
+        roleEn: "Saptha Mathar Mentor · Student Focus & Study",
+        roleTa: "சப்தமாதர் வழிகாட்டி · மாணவர் கவனம் & கல்வி",
+      };
+    }
+    if (/entrepreneur|career|money|leadership|layoff|status|workaholism|retirement/.test(sig)) {
+      return {
+        en: "Annai Indhirani",
+        ta: "அன்னை இந்திராணி",
+        hi: "अन्नै इंदिराणि",
+        te: "అన్నై ఇందిరాణి",
+        roleEn: "Saptha Mathar Guide · Leadership & Civic Duty",
+        roleTa: "சப்தமாதர் வழிகாட்டி · தலைமைத்துவம் & கடமை",
       };
     }
     return {
-      en: "Mata Anasuya",
-      ta: "அனுசூயா அம்மையார்",
-      hi: "माता अनसूया",
-      te: "మాత అనసూయ",
-      roleEn: "Family & Emotional Peace Counselor · Private 1-on-1",
-      roleTa: "குடும்ப & மன அமைதி ஆலோசகர் · தனிப்பட்ட ஆலோசனை",
+      en: "Annai Vaishnavi",
+      ta: "அன்னை வைஷ்ணவி",
+      hi: "अन्नै वैष्णवि",
+      te: "అన్నై వైష్ణవి",
+      roleEn: "Saptha Mathar Counselor · Family & Emotional Peace",
+      roleTa: "சப்தமாதர் ஆலோசகர் · குடும்பம் & மன அமைதி",
     };
   }
 

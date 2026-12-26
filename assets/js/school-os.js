@@ -187,14 +187,14 @@
           <img src="${base}/assets/recovery/recovery_calm_waters.jpg" alt="Calm sunrise recovery sanctuary">
           <div class="vwa-rg-banner-body">
             <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#FDE68A;margin-bottom:6px;">
-              ${bi("Private · Zero Judgment · Studio Audio + Mata Anasuya & Maharishi Vishwamitra", "தனிப்பட்டது · தீர்ப்பற்ற அன்பு · ஒலிப் பாடம் + அனுசூயா & விஸ்வாமித்திரர் வழிகாட்டல்")}
+              ${bi("Private · Zero Judgment · Studio Audio + Annai Vaishnavi & Annai Varahi", "தனிப்பட்டது · தீர்ப்பற்ற அன்பு · ஒலிப் பாடம் + அன்னை வைஷ்ணவி & அன்னை வாராகி வழிகாட்டல்")}
             </div>
             <h2 style="margin:0 0 8px;font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:800;color:#FFFFFF;letter-spacing:-.02em;">
               ${bi("You are not broken — you are finding your way home.", "நீங்கள் தோற்றுப்போகவில்லை — அமைதியான பாதைக்குத் திரும்புகிறீர்கள்.")}
             </h2>
             <p style="margin:0;color:rgba(241,245,249,.9);font-size:.94rem;line-height:1.6;">
               ${bi(
-                "Choose the exact struggle weighing on your heart today. Each 6-session sanctuary pairs calm neural audio narration, timeless Vedic wisdom, honest daily steps, and private 24/7 guidance from Mata Anasuya, Mata Gargi & Maharishi Vishwamitra.",
+                "Choose the exact struggle weighing on your heart today. Each 6-session sanctuary pairs calm neural audio narration, timeless Vedic wisdom, honest daily steps, and private 24/7 guidance from Annai Vaishnavi, Annai Kaumari, Annai Varahi, Annai Indhirani & Annai Samundi.",
                 "இன்று உங்கள் மனதை அழுத்தும் சவாலைத் தேர்ந்தெடுங்கள். ஒவ்வொரு 6-அமர்வு பயணத்திலும் தெளிவான ஒலிப் பாடம், வேத ஞானம், எளிய அன்றாடப் பயிற்சிகள் மற்றும் 24/7 AI குரு ஆலோசகர் உள்ளனர்."
               )}
             </p>
@@ -295,7 +295,7 @@
       <div class="vwa-student-hero">
         <div>
           <div style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#4338CA;margin-bottom:6px;">
-            ${bi("Student Learning Workspace · 100% Self-Study with Sapta Rishi Acharyas", "மாணவர் கற்றல் மையம் · சப்தரிஷி ஆசாரியர்களுடன் சுய கற்றல்")}
+            ${bi("Student Learning Workspace · 100% Self-Study with Saptha Rishi & Annai Saptha Mathar Acharyas", "மாணவர் கற்றல் மையம் · சப்தரிஷி & அன்னை சப்தமாதர் ஆசாரியர்களுடன் சுய கற்றல்")}
           </div>
           <h1 class="vwa-h2" style="margin:0 0 6px;">${bi(`Welcome back, ${esc(stu.name)}`, `வருக, ${esc(stu.name)}`)}</h1>
           <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
@@ -359,7 +359,7 @@
             <h3 class="vwa-h3">${bi("3 Simple Steps (20 Mins)", "3 எளிய படிகள் (20 நிமிடங்கள்)")}</h3>
             <ol style="margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.8;">
               <li>${bi("Read 1 illustrated lesson & listen with Voice Mode.", "1 படக்கதைப் பாடத்தைப் படித்துக் குரல் முறையில் கேளுங்கள்.")}</li>
-              <li>${bi("Ask Mata Gargi or Maharishi Vasishtha 1 'Why?' question or view a Visual Diagram.", "கார்கி அம்மையார் அல்லது மகரிஷி வசிஷ்டரிடம் 1 கேள்வி கேட்டு வரைபடம் பாருங்கள்.")}</li>
+              <li>${bi("Ask Annai Kaumari or Maharishi Vasishtar 1 'Why?' question or view a Visual Diagram.", "அன்னை கௌமாரி அல்லது மகரிஷி வசிஷ்டரிடம் 1 கேள்வி கேட்டு வரைபடம் பாருங்கள்.")}</li>
               <li>${bi("Check off 1 honest counseling step in your 40 Recovery & Life Mini-Books.", "40 மீட்பு & ஆலோசனைச் சிறுநூல்களில் 1 நேர்மையான பயிற்சியை நிறைவு செய்யுங்கள்.")}</li>
             </ol>
             ${assignments.length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid #FDE68A;"><strong>${bi("Assigned by Teacher:", "ஆசிரியர் வழங்கிய பணி:")}</strong><ul style="margin:6px 0 0;padding-left:18px;font-size:0.86rem;">${assignments.map((a) => `<li>${esc(a.title)} (${esc(a.due || "This week")})</li>`).join("")}</ul></div>` : ""}
@@ -439,7 +439,7 @@
                 <div style="font-size:0.74rem;color:var(--ink-muted);margin-bottom:4px;"><strong>${esc(l.student)}</strong> · ${esc(l.book)} · ${esc(l.mode.toUpperCase())}</div>
                 <div style="font-weight:700;color:var(--ink);">Q: ${esc(l.question)}</div>
                 <div style="color:var(--ink-2);margin-top:4px;">Acharya: ${esc(l.answer)}</div>
-              </div>`).join("")}</div>` : `<p style="color:var(--ink-muted);font-size:0.9rem;">${bi("No Acharya questions logged yet. When your child asks Maharishi Vasishtha or Mata Gargi inside the Web Reader, they appear here so you can spark dinner-table conversations.", "இன்னும் கேள்விகள் பதிவாகவில்லை. வாசிப்பகத்தில் குருவிடம் கேட்கும் கேள்விகள் இங்கே தோன்றும்.")}</p>`}
+              </div>`).join("")}</div>` : `<p style="color:var(--ink-muted);font-size:0.9rem;">${bi("No Acharya questions logged yet. When your child asks Maharishi Vasishtar or Annai Kaumari inside the Web Reader, they appear here so you can spark dinner-table conversations.", "இன்னும் கேள்விகள் பதிவாகவில்லை. வாசிப்பகத்தில் குருவிடம் கேட்கும் கேள்விகள் இங்கே தோன்றும்.")}</p>`}
           </div>
 
           <div style="display:flex;flex-direction:column;gap:20px;">
@@ -585,15 +585,15 @@
     root.innerHTML = `
       <div class="vwa-card" style="background:#EEF2FF;border-color:#C7D2FE;margin-bottom:24px;">
         <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & Acharya Council", "நிர்வாகப் பிரிவு · அமைப்பு & குரு மன்றக் கட்டுப்பாடு")}</div>
-        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, Sapta Rishi Council & Data Governance", "தள அமைப்புகள், சப்தரிஷி குரு மன்றம் & தரவு மேலாண்மை")}</h1>
-        <p style="margin:0;color:var(--ink-2);">${bi("Manage the 15-skill Sapta Rishi & Matha Acharya Council, voice cadence, split Chapter PDFs, and LMS backups.", "15-திறன் சப்தரிஷி & மாதா குரு மன்றம், குரல் வேகம், PDF நிலை மற்றும் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
+        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, Saptha Rishi & Annai Council & Data Governance", "தள அமைப்புகள், சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம் & தரவு மேலாண்மை")}</h1>
+        <p style="margin:0;color:var(--ink-2);">${bi("Manage the 15-skill Saptha Rishi & Annai Saptha Mathar Acharya Council, voice cadence, split Chapter PDFs, and LMS backups.", "15-திறன் சப்தரிஷி & அன்னை சப்தமாதர் குரு மன்றம், குரல் வேகம், PDF நிலை மற்றும் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
       </div>
 
       <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling Mini-Books</span><strong>40 Recovery Badges</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
-        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Sapta Rishi &amp; Matha Council</span><strong>8 Acharyas · 15 Skills Active</strong></div>
+        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Saptha Rishi &amp; Annai Council</span><strong>8 Acharyas · 15 Skills Active</strong></div>
       </div>
 
       <div class="vwa-two-col">
