@@ -194,52 +194,245 @@
   }
 
   /* =====================================================================
-     OPEN-WEIGHT 15-SKILL TEACHER ENGINE + CONTEXTUAL LESSON FALLBACK
+     RESOLVE TARGET CHAPTER & LESSON FROM STUDENT QUESTION
+     ===================================================================== */
+  function resolveTargetChapterAndLesson(question, ctx) {
+    const q = String(question || "");
+    const qLow = q.toLowerCase();
+    const chapters = Array.isArray(ctx.allChapters) ? ctx.allChapters : [];
+    let targetCh = chapters.find((c) => Number(c.num) === Number(ctx.chapterNumber))
+      || chapters[ctx.chapterIndex || 0]
+      || {
+        num: ctx.chapterNumber || ((ctx.chapterIndex || 0) + 1),
+        title_en: ctx.chapterTitleEn || "",
+        title_ta: ctx.chapterTitleTa || "",
+        intro: ctx.chapterIntro || "",
+        learning_outcomes: ctx.learningOutcomes || [],
+        tracker_items: ctx.trackerItems || [],
+        lessons: Array.isArray(ctx.chapterLessons) ? ctx.chapterLessons : (ctx.lesson ? [ctx.lesson] : []),
+      };
+
+    // Detect explicit chapter mention: "chapter 3", "ch 3", "ch. 3", "இயல் 3"
+    const chMatch = q.match(/(?:chapter|ch\.?|இயல்)\s*(\d{1,2})/i);
+    if (chMatch && chapters.length) {
+      const reqNum = Number(chMatch[1]);
+      const found = chapters.find((c) => Number(c.num) === reqNum) || chapters[reqNum - 1];
+      if (found) targetCh = found;
+    }
+
+    // Detect explicit lesson mention: "3.4", "lesson 4", or a specific virtue/lesson keyword
+    const lessons = Array.isArray(targetCh.lessons) ? targetCh.lessons : [];
+    let matchedLesson = null;
+    const lesCodeMatch = q.match(/\b(\d{1,2})\.(\d{1,2})\b/);
+    if (lesCodeMatch) {
+      const reqCh = Number(lesCodeMatch[1]);
+      const reqLes = Number(lesCodeMatch[2]);
+      const chForLes = chapters.find((c) => Number(c.num) === reqCh) || targetCh;
+      if (chForLes) {
+        targetCh = chForLes;
+        matchedLesson = (chForLes.lessons || [])[reqLes - 1] || null;
+      }
+    }
+    if (!matchedLesson) {
+      const lesNumMatch = q.match(/(?:lesson|பாடம்)\s*(\d{1,2})/i);
+      if (lesNumMatch && lessons.length) {
+        matchedLesson = lessons[Number(lesNumMatch[1]) - 1] || null;
+      }
+    }
+    if (!matchedLesson && lessons.length) {
+      for (const l of lessons) {
+        const titleWords = `${l.title_en || ""} ${l.title_ta || ""}`
+          .toLowerCase()
+          .split(/[^a-z0-9\u0B80-\u0BFF]+/)
+          .filter((w) => w.length >= 4);
+        if (titleWords.some((w) => qLow.includes(w))) {
+          matchedLesson = l;
+          break;
+        }
+      }
+    }
+
+    const asksAboutChapter = Boolean(
+      chMatch
+      || /\b(this chapter|about chapter|summarize|summary|overview|what is in|lessons in|topics in|tell me about)\b/i.test(qLow)
+      || /இயல்|சுருக்கம்|பாடங்கள்/.test(q)
+    ) && !matchedLesson;
+
+    return {
+      chapter: targetCh,
+      lesson: matchedLesson || ctx.lesson || lessons[0] || {},
+      matchedLesson,
+      asksAboutChapter,
+      allChapters: chapters,
+    };
+  }
+
+  function buildBookChapterContext(ctx, resolved) {
+    const ch = resolved.chapter || {};
+    const lessons = Array.isArray(ch.lessons) ? ch.lessons : [];
+    const les = resolved.matchedLesson || resolved.lesson || {};
+    const bookName = `${ctx.bookTitleEn || ""}${ctx.bookTitleTa ? ` (${ctx.bookTitleTa})` : ""}`.trim();
+    const lines = [
+      `STRICT INSTRUCTION: The student is reading the textbook below inside Guru Kula Desam. Answer ONLY from this active book and chapter. Never substitute another scripture or unrelated chapter.`,
+      `Active Textbook: ${bookName || "Vedic Wisdom Institute Textbook"}`,
+      `Target Chapter: Chapter ${ch.num || 1}: ${ch.title_en || ""}${ch.title_ta ? ` (${ch.title_ta})` : ""}`,
+    ];
+    if (ch.intro) lines.push(`Chapter Overview: ${ch.intro}`);
+    if (Array.isArray(ch.learning_outcomes) && ch.learning_outcomes.length) {
+      lines.push(`Learning Outcomes:\n- ${ch.learning_outcomes.slice(0, 4).join("\n- ")}`);
+    }
+    if (lessons.length) {
+      lines.push(`All Lessons in Chapter ${ch.num || 1} (${lessons.length} lessons):`);
+      lessons.forEach((l, i) => {
+        const code = l.num || `${ch.num || 1}.${i + 1}`;
+        const summary = (l.key_takeaway || l.meaning || l.story_moral || "").slice(0, 140);
+        lines.push(`- ${code} ${l.title_en || l.title_ta}: ${l.title_ta ? `(${l.title_ta}) ` : ""}${summary}`);
+      });
+    }
+    if (!resolved.asksAboutChapter && les && (les.title_en || les.title_ta)) {
+      lines.push(`Focused Lesson Detail: ${les.title_en || ""} (${les.title_ta || ""})`);
+      if (les.verse_ta) lines.push(`Sacred Verse: ${les.verse_ta}${les.translit ? ` | ${les.translit}` : ""}`);
+      if (les.meaning) lines.push(`Meaning: ${les.meaning}`);
+      if (les.story_moral) lines.push(`Story Moral: ${les.story_moral}`);
+      if (les.key_takeaway) lines.push(`Key Takeaway: ${les.key_takeaway}`);
+      if (les.activity) lines.push(`Daily Action: ${les.activity}`);
+      if (les.duty_3ds) lines.push(`3D Dharma: ${JSON.stringify(les.duty_3ds)}`);
+    }
+    if (resolved.allChapters && resolved.allChapters.length > 1) {
+      const toc = resolved.allChapters
+        .map((c) => `Ch ${c.num}: ${c.title_en || c.title_ta}`)
+        .join(" | ");
+      lines.push(`Full Textbook Chapters: ${toc}`);
+    }
+    return lines.join("\n");
+  }
+
+  function buildGroundedChapterFallback(question, ctx, resolved, lang) {
+    const ch = resolved.chapter || {};
+    const lessons = Array.isArray(ch.lessons) ? ch.lessons : [];
+    const les = resolved.matchedLesson || resolved.lesson || {};
+    const bookEn = ctx.bookTitleEn || "this textbook";
+    const bookTa = ctx.bookTitleTa || "இந்தப் பாடநூல்";
+    const chTitleEn = ch.title_en || ctx.chapterTitleEn || `Chapter ${ch.num || 1}`;
+    const chTitleTa = ch.title_ta || ctx.chapterTitleTa || `இயல் ${ch.num || 1}`;
+    const lTitleEn = les.title_en || chTitleEn;
+    const lTitleTa = les.title_ta || chTitleTa;
+    const d3 = les.duty_3ds || {};
+    const qs = les.questions || {};
+    const ans = les.question_answers || {};
+    const qLower = String(question || "").toLowerCase();
+
+    if (qLower.includes("visual") || qLower.includes("diagram") || qLower.includes("picture") || qLower.includes("draw")) {
+      return {
+        visual: buildVisualDiagram(ctx, qLower.includes("3d") || qLower.includes("duty") ? "3d" : "flow"),
+        text: lang === "ta"
+          ? `**சுருக்கம்:** "${lTitleTa}" (${chTitleTa}) பாடத்தின் காட்சி வரைபடம் கீழே உள்ளது.\n\n- **படி 1 (கேட்டல்):** திருவாக்கையும் கருத்தையும் அமைதியாகப் படியுங்கள்.\n- **படி 2 (கதை & சிந்தனை):** கதையின் நீதியை அன்றாட வாழ்க்கையுடன் ஒப்பிடுங்கள்.\n- **படி 3 (செயல்முறை):** இன்று ஒரு சிறிய நற்செயலாக வீட்டில் கடைப்பிடியுங்கள்.`
+          : `**Summary:** Here is the visual blueprint for **${lTitleEn}** in **Chapter ${ch.num || 1}: ${chTitleEn}**.\n\n- **Step 1 — Listen & Read:** Absorb the core verse and virtue meaning.\n- **Step 2 — Reflect on the Story:** Connect the moral to real-life choices.\n- **Step 3 — Live It Daily:** Practice one small habit from this lesson before sunset today.`,
+      };
+    }
+
+    if (qLower.includes("3d") || qLower.includes("duty") || qLower.includes("discipline") || qLower.includes("dignity") || qLower.includes("கடமை")) {
+      return {
+        visual: buildVisualDiagram(ctx, "3d"),
+        text: lang === "ta"
+          ? `**சுருக்கம்:** "${lTitleTa}" பாடத்தின் 3D அற வழிகாட்டி.\n\n- **கடமை (Duty):** ${d3.kadamai || "இன்றைய பொறுப்பை நேர்மையுடன் செய்தல்."}\n- **கண்ணியம் (Dignity):** ${d3.kanniyam || "பிறரைப் புண்படுத்தாமல் உண்மையுடனும் மரியாதையுடனும் நடத்தல்."}\n- **கட்டுப்பாடு (Discipline):** ${d3.kattuppadu || "அவசரப்படாமல் மனதை அமைதியாக வைத்தல்."}`
+          : `**Summary:** Your 3D Dharma action guide for **${lTitleEn}**.\n\n- **Duty (Kadamai):** ${d3.kadamai || "Complete your daily responsibility cheerfully without being reminded."}\n- **Dignity (Kanniyam):** ${d3.kanniyam || "Speak truthfully and protect everyone's respect."}\n- **Discipline (Kattuppadu):** ${d3.kattuppadu || "Pause calmly before reacting or giving in to distractions."}`,
+      };
+    }
+
+    if (qLower.includes("quiz") || qLower.includes("test") || qLower.includes("question") || qLower.includes("வினா")) {
+      const sampleQ = qs.why || qs.what || qs.how || `How can you practice one virtue from Chapter ${ch.num || 1} (${chTitleEn}) today?`;
+      const sampleA = ans.why || ans.what || ans.how || les.key_takeaway || les.meaning || "";
+      return {
+        visual: "",
+        text: lang === "ta"
+          ? `**சுருக்கம்:** இயல் ${ch.num || 1} (${lTitleTa}) சிந்தனை வினா.\n\n- **கேள்வி:** ${sampleQ}\n- **குறிப்பு:** ${sampleA || "பாடத்தின் நீதியை நினைத்துப் பாருங்கள்."}\n- **அடுத்த படி:** முழு இயல் தேர்வை எழுத மேலே உள்ள **Quiz** பொத்தானை அழுத்தவும்.`
+          : `**Summary:** Quick self-check on **Chapter ${ch.num || 1}: ${lTitleEn}**.\n\n- **Question:** ${sampleQ}\n- **Hint:** ${sampleA || "Think of one concrete action you can take with your family or classmates today."}\n- **Next Step:** Click **Quiz** in the top bar for the full graded chapter assessment.`,
+      };
+    }
+
+    // Chapter overview (e.g., "tell me about chapter 3", "summarize this chapter", "chapter 2")
+    if (resolved.asksAboutChapter || (!resolved.matchedLesson && lessons.length > 1 && !qLower.includes("translate"))) {
+      const lessonBullets = lessons.map((l, i) => {
+        const code = l.num || `${ch.num || 1}.${i + 1}`;
+        const label = lang === "ta" ? (l.title_ta || l.title_en) : `${l.title_en || l.title_ta}${l.title_ta && l.title_en ? ` (${l.title_ta})` : ""}`;
+        const detail = (l.meaning || l.key_takeaway || l.story_moral || "").trim();
+        return `- **${code} ${label}:** ${detail || (lang === "ta" ? "அன்றாட வாழ்வில் கடைப்பிடிக்க வேண்டிய உயர்ந்த நற்பண்பு." : "Core virtue practiced through story and daily action.")}`;
+      });
+      const firstTracker = Array.isArray(ch.tracker_items) && ch.tracker_items[0] ? ch.tracker_items[0] : "";
+      const firstOutcome = Array.isArray(ch.learning_outcomes) && ch.learning_outcomes[0] ? ch.learning_outcomes[0] : "";
+      const cleanIntro = String(ch.intro || "").trim().replace(/\.+$/, "");
+      const summaryEn = `**Chapter ${ch.num || 1}: ${chTitleEn}** in *${bookEn}* teaches **${lessons.length} core lessons**${cleanIntro ? ` — ${cleanIntro}` : ""}.`;
+      const summaryTa = `*${bookTa}* நூலின் **இயல் ${ch.num || 1}: ${chTitleTa}** ${lessons.length} முக்கிய பாடங்களைக் கற்பிக்கிறது${cleanIntro ? ` — ${cleanIntro}` : ""}.`;
+      const nextStep = lang === "ta"
+        ? `**அடுத்த படி:** ${firstOutcome || "மேலே உள்ள எந்தப் பாடத்தையும் தேர்ந்தெடுத்து அதன் கதை மற்றும் அன்றாடச் செயலைக் கற்றுக்கொள்ளுங்கள்."}`
+        : `**Next Step:** ${firstTracker || firstOutcome || `Ask me about any specific lesson (for example, "explain ${ch.num || 1}.1") or click **Quiz** when ready.`}`;
+      return {
+        visual: activeMode === "visual" ? buildVisualDiagram(ctx, "flow") : "",
+        text: lang === "ta"
+          ? `**சுருக்கம்:** ${summaryTa}\n\n${lessonBullets.join("\n")}\n\n${nextStep}`
+          : `**Summary:** ${summaryEn}\n\n${lessonBullets.join("\n")}\n\n${nextStep}`,
+      };
+    }
+
+    // Specific lesson explanation (e.g., "explain 3.4", "tell me about Respect", "Explain this lesson simply in English")
+    const bullets = [];
+    if (les.verse_ta) bullets.push(`- **${lang === "ta" ? "திருவாக்கு" : "Sacred Verse"}:** ${les.verse_ta}${les.translit ? ` (*${les.translit}*)` : ""}`);
+    if (les.meaning) bullets.push(`- **${lang === "ta" ? "பொருள்" : "Meaning"}:** ${les.meaning}`);
+    if (les.story_moral) bullets.push(`- **${lang === "ta" ? "கதை நீதி" : "Story Moral"}:** ${les.story_moral}`);
+    if (les.key_takeaway && les.key_takeaway !== les.meaning) bullets.push(`- **${lang === "ta" ? "முக்கியக் கருத்து" : "Key Takeaway"}:** ${les.key_takeaway}`);
+    if (les.activity) bullets.push(`- **${lang === "ta" ? "இன்றைய செயல்" : "Daily Practice"}:** ${les.activity}`);
+    if (!bullets.length) {
+      bullets.push(lang === "ta"
+        ? `- **முக்கிய நெறி:** ஒவ்வொரு செயலையும் விழிப்புணர்வுடனும் அன்புடனும் நேர்மையுடனும் செய்வதே உயர்ந்த அறம்.`
+        : `- **Core Principle:** Practice this lesson's virtue calmly and truthfully at home and school today.`);
+    }
+    return {
+      visual: activeMode === "visual" ? buildVisualDiagram(ctx, "flow") : "",
+      text: lang === "ta"
+        ? `**சுருக்கம்:** *${bookTa}* — **இயல் ${ch.num || 1} (${lTitleTa})** பாடத்தின் முக்கியக் கருத்துகள்:\n\n${bullets.join("\n")}`
+        : `**Summary:** **${lTitleEn}** (${lTitleTa}) in *${bookEn}* — **Chapter ${ch.num || 1}: ${chTitleEn}**.\n\n${bullets.join("\n")}`,
+    };
+  }
+
+  /* =====================================================================
+     SERVER-FIRST OPEN-WEIGHT TEACHER ENGINE + BOOK-GROUNDED FALLBACK
      ===================================================================== */
   async function generateAiReply(question, ctx) {
     const cfg = getConfig();
     const lang = getLang();
-    const les = ctx.lesson || {};
     const qLower = question.toLowerCase();
     const wantsVisual = activeMode === "visual" || qLower.includes("visual") || qLower.includes("diagram") || qLower.includes("picture") || qLower.includes("draw");
     const visualHtml = wantsVisual ? buildVisualDiagram(ctx, (qLower.includes("duty") || qLower.includes("3d") || qLower.includes("கடமை")) ? "3d" : "flow") : "";
 
-    // 1. Live Open-Weight 15-Skill Engine (Qwen 3.8 27B / Gemma SEA-LION 27B — zero frontier models, zero API key!)
-    const lessonContext = [
-      `Active Book: ${ctx.bookTitleEn || ""} (${ctx.bookTitleTa || ""})`,
-      `Active Chapter: ${ctx.chapterTitleEn || ""} (${ctx.chapterTitleTa || ""})`,
-      `Active Lesson: ${les.title_en || ""} (${les.title_ta || ""})`,
-      les.verse_ta ? `Sacred Verse: ${les.verse_ta} | ${les.translit || ""}` : "",
-      les.meaning ? `Meaning: ${les.meaning}` : "",
-      les.story_moral ? `Story Moral: ${les.story_moral}` : "",
-      les.key_takeaway ? `Key Takeaway: ${les.key_takeaway}` : "",
-      les.duty_3ds ? `3D Dharma: ${JSON.stringify(les.duty_3ds)}` : "",
-    ].filter(Boolean).join("\n");
+    const resolved = resolveTargetChapterAndLesson(question, ctx);
+    const chapterContext = buildBookChapterContext(ctx, resolved);
 
     try {
-      const chosenEngine = cfg.engineSpec || (cfg.model === "zero" ? "zero" : "auto");
-      if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
+      const chosenEngine = cfg.engineSpec || (cfg.model === "zero" ? "zero" : "cloud:auto");
+      if (chosenEngine !== "zero" && window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
         const res = await window.GKD_TEACHER.queryOpenWeight(question, {
           agentId: cfg.agentId || "v1",
           engine: chosenEngine,
-          extraContext: lessonContext,
+          extraContext: chapterContext,
+          skipSkillRetrieval: true,
           maxTokens: 640,
         });
         if (res && res.text) {
           const fmt = window.GKD_TEACHER.formatStudentReply ? window.GKD_TEACHER.formatStudentReply(res.text) : res.text;
           return { text: fmt, visual: visualHtml };
         }
-      } else {
+      } else if (chosenEngine !== "zero") {
         const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
           ? cfg.endpoint
           : "https://ai.gurukuladesam.org/api/chat";
-        const sys = `You are Teacher Lotus / AI Acharya at Vedic Wisdom Institute by Guru Kula Desam. Answer clearly, warmly, and concisely (max 150 words) in ${lang === "ta" ? "pure natural Tamil" : "clear, child-friendly English"}. Ground your answer strictly in Vedic/Tamil Dharmic wisdom and the active lesson context below.\n${lessonContext}`;
+        const sys = `You are Teacher Lotus / AI Acharya at Guru Kula Desam. Answer strictly using Summary + Bullet Points (never a wall of text) in ${lang === "ta" ? "pure natural Tamil" : "clear, student-friendly English"}. Answer strictly from the active textbook chapter below.\n${chapterContext}`;
         const resp = await fetch(apiUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
-            model: openModel === "zero" ? "qwen3.8-27b" : openModel,
-            max_tokens: 480,
+            model: "auto",
+            max_tokens: 520,
             messages: [
               { role: "system", content: sys },
               { role: "user", content: question }
@@ -255,53 +448,9 @@
       }
     } catch {}
 
-    // 2. Built-in Zero-Config Contextual Curriculum Tutor (Works immediately with zero API key!)
-    const lTitleEn = les.title_en || ctx.chapterTitleEn || "this lesson";
-    const lTitleTa = les.title_ta || ctx.chapterTitleTa || "இந்தப் பாடம்";
-    const d3 = les.duty_3ds || {};
-    const qs = les.questions || {};
-    const ans = les.question_answers || {};
-
-    let text = "";
-    let visual = "";
-
-    if (qLower.includes("visual") || qLower.includes("diagram") || qLower.includes("picture") || qLower.includes("draw")) {
-      visual = buildVisualDiagram(ctx, qLower.includes("3d") || qLower.includes("duty") ? "3d" : "flow");
-      text = lang === "ta"
-        ? `இதோ "${lTitleTa}" பாடத்தின் காட்சி வரைபடம்! முதலில் திருவாக்கைக் கேட்டு, கதையின் நீதியை உணர்ந்து, இன்று ஒரு சிறிய நல்லொழுக்கப் பழக்கமாகச் செயல்படுத்துங்கள்.`
-        : `Here is your visual blueprint for "${lTitleEn}" (${lTitleTa}). Notice how Vedic study moves step by step: Listen to the sacred verse → Reflect on the story → Ask the 7 questions → Practice 1 small daily habit today.`;
-    } else if (qLower.includes("3d") || qLower.includes("duty") || qLower.includes("discipline") || qLower.includes("dignity") || qLower.includes("கடமை")) {
-      visual = buildVisualDiagram(ctx, "3d");
-      text = lang === "ta"
-        ? `இப்பாடத்தின் 3D அறப் பயிற்சி:\n• கடமை: ${d3.kadamai || "இன்றைய பொறுப்பை நேர்மையுடன் செய்தல்."}\n• கட்டுப்பாடு: ${d3.kattuppadu || "அவசரப்படாமல் மனதை அமைதியாக வைத்தல்."}\n• கண்ணியம்: ${d3.kanniyam || "பிறரைப் புண்படுத்தாமல் உண்மையுடன் நடத்தல்."}`
-        : `Here is your 3D Dharma action guide for "${lTitleEn}":\n• Duty (Kadamai): ${d3.kadamai || "Complete your daily responsibility cheerfully without being reminded."}\n• Discipline (Kattuppadu): ${d3.kattuppadu || "Pause for 3 seconds before reacting or opening distractions."}\n• Dignity (Kanniyam): ${d3.kanniyam || "Speak truthfully and protect others' respect."}`;
-    } else if (qLower.includes("quiz") || qLower.includes("test") || qLower.includes("question") || qLower.includes("வினா")) {
-      const sampleQ = qs.why || qs.what || qs.how || "How can you practice the core virtue of this lesson before sunset today?";
-      const sampleA = ans.why || ans.what || ans.how || les.key_takeaway || les.meaning || "";
-      text = lang === "ta"
-        ? `சிறிய சிந்தனை வினா (${lTitleTa}):\n"${sampleQ}"\n\nகுறிப்பு: ${sampleA || "பாடத்தின் நீதியை நினைத்துப் பாருங்கள்!"} — முழு 20 மதிப்பெண் இயல் தேர்வை எழுத மேலே உள்ள 'Quiz' பொத்தானை அழுத்துங்கள்.`
-        : `Quick Self-Inquiry check on "${lTitleEn}":\nQuestion: ${sampleQ}\n\nHint to guide your thinking: ${sampleA || "Think about how this lesson's virtue helps both you and your family today."}\nReady for the full graded chapter test? Click 'Quiz' in the top bar!`;
-    } else if (qLower.includes("english") || qLower.includes("translate") || qLower.includes("explain") || qLower.includes("simple") || qLower.includes("meaning")) {
-      const translit = les.translit ? `\nSacred Verse Pronunciation: "${les.translit}"` : "";
-      const moral = les.story_moral ? `\nCore Story Moral (Tamil): ${les.story_moral}` : "";
-      const takeaway = les.key_takeaway ? `\nKey Takeaway: ${les.key_takeaway}` : "";
-      text = lang === "ta"
-        ? `"${lTitleTa}" எளிய விளக்கம்:\n${les.meaning || "இப்பாடம் அன்றாட வாழ்வில் அமைதி, நேர்மை மற்றும் மரியாதையை வளர்க்கக் கற்றுத் தருகிறது."}${moral}\n\nஇன்று நீங்கள் செய்ய வேண்டியது: ${les.activity || "இக்கதையின் நீதியைக் குடும்பத்தினருடன் பகிருங்கள்."}`
-        : `Simple English Guide to "${lTitleEn}" (${lTitleTa}):\nThis lesson belongs to ${ctx.bookTitleEn || "Vedic Wisdom Institute"} — ${ctx.chapterTitleEn || ""}.${translit}\n\nWhat this teaches you in daily life: Focus on practicing the lesson's core virtue calmly at home—especially when facing distractions or impatience.${moral}${takeaway}\n\nTip: Switch to Visual Mode to see the 3D Duty-Discipline-Dignity diagram, or tap Voice Mode to listen aloud!`;
-      if (activeMode === "visual") visual = buildVisualDiagram(ctx, "flow");
-    } else if (qLower.includes("gaming") || qLower.includes("screen") || qLower.includes("distract") || qLower.includes("focus")) {
-      visual = buildVisualDiagram(ctx, "3d");
-      text = lang === "ta"
-        ? `திரை மற்றும் விளையாட்டுக் கவனச் சிதறலை வெல்ல எளிய வேத வழி: 1) படிப்பதற்கு முன் 3 ஆழமான மூச்சு எடுத்துக் கைபேசியை வேறு அறையில் வையுங்கள். 2) 20 நிமிட ஒருமுக வாசிப்புக்குப் பின் 5 நிமிடம் ஓய்வு எடுங்கள். 3) 'விளையாட்டு & திரை அடிமைத்தனத்தை வெல்லுதல்' 21-நாள் பதக்கப் பாடத்தில் இணையுங்கள்!`
-        : `To overcome gaming or screen distraction calmly: 1) Put devices in another room for one 20-minute focus sprint. 2) Notice the urge (Rajas/Tamas) for 10 seconds without obeying it immediately. 3) Reward yourself with outdoor play or a family game. You can also earn the 'Screen-Free Focus Crest' in our 20 Character Courses!`;
-    } else {
-      text = lang === "ta"
-        ? `நல்ல கேள்வி! "${lTitleTa}" பாடத்தைப் பொறுத்தவரை: ${les.key_takeaway || les.meaning || "ஒவ்வொரு செயலையும் விழிப்புணர்வுடனும் அன்புடனும் செய்வதே உயர்ந்த அறம்."}\n\nஇதைக் காட்சி வரைபடமாகப் பார்க்க 'Visual' அல்லது குரலாகக் கேட்க 'Voice' முறையைத் தேர்ந்தெடுக்கவும்.`
-        : `Great question about "${lTitleEn}"! Core guidance: ${les.key_takeaway || les.story_moral || les.meaning || "True Vedic wisdom is measured by how calmly, truthfully, and respectfully you act today."}\n\nTry clicking 'Explain in English', 'Visual 3D Map', or 'Quiz Me' below—or speak directly using Voice Mode!`;
-      if (activeMode === "visual") visual = buildVisualDiagram(ctx, "flow");
-    }
-
-    return { text, visual };
+    // 2. Built-in Book & Chapter-Grounded Curriculum Tutor (100% accurate to open chapter!)
+    const fb = buildGroundedChapterFallback(question, ctx, resolved, lang);
+    return { text: fb.text, visual: visualHtml || fb.visual || "" };
   }
 
   /* =====================================================================

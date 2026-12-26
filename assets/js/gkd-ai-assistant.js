@@ -3,9 +3,8 @@
  * Embedded natively across ALL 98 pages via editorial.js.
  *
  * ZERO FRONTIER MODELS (no OpenAI, no Claude, no paid Gemini API):
- *   1. Open-Weight Edge AI (Qwen 3.8 27B / Gemma SEA-LION 27B / Gemma 4 26B via headless API)
- *   2. Local In-Browser WebGPU (Qwen 3.5 2B / Gemma 4 E2B via WebLLM — 100% private)
- *   3. Zero-Model Instant Grounded Skills (15 verified skills · 147 chapters — works offline/everywhere)
+ *   1. Self-Hosted Google Cloud LLM / Open-Weight Server AI via https://ai.gurukuladesam.org/api/chat
+ *   2. Active Book & Chapter Grounded Curriculum Fallback (zero client GPU/WASM load)
  *
  * Native Teacher Surfaces:
  *   - Top Navigation "Ask Teacher" button + Mobile Drawer entry (all 98 pages)
@@ -24,8 +23,6 @@
   const CHAT_API = `${AI_API_BASE}/api/chat`;
   const TTS_API = `${AI_API_BASE}/api/tts`;
   const STT_API = `${AI_API_BASE}/api/stt`;
-  const WEBLLM_CDN = "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm";
-  const TRANSFORMERS_CDN = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0/+esm";
   const AI_CFG_KEY = "vwa_ai_config_v1";
   const AI_LOG_KEY = "vwa_ai_history_v1";
   const LMS_KEY = "gkd_univ_lms_v2";
@@ -52,16 +49,6 @@
   const ICO_BOOK = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`;
 
   let INDEX = null;
-  let webllmMod = null;
-  let webllmEngine = null;
-  let loadedWebLLMId = null;
-  let tfMod = null;
-  let tfPipe = null;
-  let loadedTfModelId = null;
-  let hasWebGPU = false;
-  let hasF16 = true;
-  let localOllamaUrl = "http://127.0.0.1:11434";
-  let localOllamaModels = [];
   let chatHistory = [];
   let voiceMode = false;
   let activeRec = null;
@@ -85,21 +72,18 @@
   function loadCfg() {
     try {
       const saved = JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}");
-      // Migrate legacy invalid model specs smoothly to "auto"
       let engineSpec = saved.engineSpec || "";
-      if (!engineSpec) {
-        if (saved.model === "zero") engineSpec = "zero";
-        else if (saved.model && saved.model.includes(":")) engineSpec = saved.model;
-        else engineSpec = "auto";
+      // Server-first invariant: never default to client-side WebGPU or WASM downloads on visitors' PCs
+      if (!engineSpec || engineSpec.startsWith("webllm:") || engineSpec.startsWith("onnx:") || engineSpec === "auto") {
+        engineSpec = "cloud:auto";
       }
-      if (/Qwen3\.5-2B|gemma-4-E2B/i.test(engineSpec)) engineSpec = "webllm:Qwen3-1.7B-q4f16_1-MLC";
       return Object.assign(
-        { model: "gemma-sea-lion", engineSpec, agentId: "", ollamaUrl: "http://127.0.0.1:11434", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false },
+        { model: "auto", engineSpec, agentId: "", ollamaUrl: "", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false },
         saved,
         { engineSpec }
       );
     } catch {
-      return { model: "gemma-sea-lion", engineSpec: "auto", agentId: "", ollamaUrl: "http://127.0.0.1:11434", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false };
+      return { model: "auto", engineSpec: "cloud:auto", agentId: "", ollamaUrl: "", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false };
     }
   }
 
@@ -111,38 +95,6 @@
       return next;
     } catch {
       return loadCfg();
-    }
-  }
-
-  async function detectLocalOllama(baseUrl) {
-    const url = String(baseUrl || localOllamaUrl || "http://127.0.0.1:11434").replace(/\/$/, "");
-    try {
-      const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), 900);
-      const res = await fetch(`${url}/api/tags`, { signal: ctrl.signal });
-      clearTimeout(timer);
-      if (!res.ok) return [];
-      const data = await res.json();
-      const rawNames = (data.models || []).map((m) => m.name).filter(Boolean);
-      // Keep only clean, safe academic models for Guru Kula Desam learners
-      const names = rawNames.filter((n) => !/uncensored|abliterated|dolphin/i.test(n));
-      // Prioritize fast, high-reasoning multilingual models first (qwen2.5:3b, gemma3:4b, qwen3, llama3)
-      const rank = (n) => {
-        const s = n.toLowerCase();
-        if (s.includes("qwen2.5:3b")) return 1;
-        if (s.includes("gemma3:4b")) return 2;
-        if (s.includes("qwen3")) return 3;
-        if (s.includes("gemma3")) return 4;
-        if (s.includes("qwen2.5")) return 5;
-        if (s.includes("llama3")) return 6;
-        return 10;
-      };
-      names.sort((a, b) => rank(a) - rank(b));
-      localOllamaUrl = url;
-      localOllamaModels = names;
-      return names;
-    } catch {
-      return [];
     }
   }
 
@@ -737,7 +689,7 @@
   }
 
   /* =====================================================================
-     15-SKILL GROUNDED RETRIEVAL + OPEN-WEIGHT EDGE + WEBLLM + ZERO-MODEL
+     15-SKILL GROUNDED RETRIEVAL + SERVER-FIRST OPEN-WEIGHT AI + FALLBACK
      ===================================================================== */
   async function ensureIndex() {
     if (INDEX) return INDEX;
@@ -907,57 +859,6 @@ ${parts.join("\n\n")}`;
     return `${prefix}**${t("Summary:", "சுருக்கம்:")}** ${summary}\n\n${bullets}`;
   }
 
-  async function callOllamaStream(modelId, messages, opts = {}) {
-    const cfg = loadCfg();
-    const base = String(cfg.ollamaUrl || localOllamaUrl || "http://127.0.0.1:11434").replace(/\/$/, "");
-    if (opts.onStatus) opts.onStatus(t(`Reasoning locally via Ollama (${modelId})…`, `உள்ளூர் Ollama (${modelId}) மூலம் சிந்திக்கிறேன்…`));
-    const resp = await fetch(`${base}/v1/chat/completions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: modelId,
-        messages,
-        temperature: 0.45,
-        max_tokens: opts.maxTokens || 760,
-        stream: true,
-      }),
-    });
-    if (!resp.ok) throw new Error(`Ollama HTTP ${resp.status}`);
-    if (!resp.body || !resp.body.getReader) {
-      const j = await resp.json();
-      const txt = j?.choices?.[0]?.message?.content || "";
-      if (!txt) throw new Error("Empty Ollama reply");
-      return txt;
-    }
-    const reader = resp.body.getReader();
-    const dec = new TextDecoder();
-    let buf = "";
-    let full = "";
-    while (true) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buf += dec.decode(value, { stream: true });
-      const lines = buf.split("\n");
-      buf = lines.pop() || "";
-      for (const line of lines) {
-        const trimmed = line.trim();
-        if (!trimmed.startsWith("data:")) continue;
-        const payload = trimmed.slice(5).trim();
-        if (!payload || payload === "[DONE]") continue;
-        try {
-          const obj = JSON.parse(payload);
-          const delta = obj?.choices?.[0]?.delta?.content || "";
-          if (delta) {
-            full += delta;
-            if (opts.onDelta) opts.onDelta(full);
-          }
-        } catch {}
-      }
-    }
-    if (!full.trim()) throw new Error("Empty streamed Ollama reply");
-    return full.trim();
-  }
-
   async function callOpenAICompatible(endpoint, apiKey, modelId, messages, opts = {}) {
     const headers = { "Content-Type": "application/json" };
     if (apiKey) headers["Authorization"] = `Bearer ${apiKey}`;
@@ -965,234 +866,98 @@ ${parts.join("\n\n")}`;
       method: "POST",
       headers,
       body: JSON.stringify({
-        model: modelId || "gemma-sea-lion",
+        model: modelId || "auto",
         max_tokens: opts.maxTokens || 720,
-        temperature: 0.45,
+        temperature: 0.4,
         messages,
       }),
     });
     const data = await resp.json();
     const content = data?.content || data?.choices?.[0]?.message?.content || "";
     if (!resp.ok || !content) throw new Error(data?.error?.message || data?.error || `HTTP ${resp.status}`);
-    return { text: content, label: data.model_label || modelId || "Custom LLM" };
+    return { text: content, label: data.model_label || modelId || "Server AI" };
   }
 
-  async function ensureWebLLM(modelId, onStatus) {
-    if (webllmEngine && loadedWebLLMId === modelId) return webllmEngine;
-    if (!hasWebGPU) throw new Error("WebGPU not available in this browser.");
-    if (onStatus) onStatus(t(`Loading local thinking SLM (${modelId}) into browser GPU…`, `உள்ளூர் WebGPU AI மாதிரி (${modelId}) ஏற்றப்படுகிறது…`));
-    if (!webllmMod) webllmMod = await import(WEBLLM_CDN);
-    if (webllmEngine) {
-      await webllmEngine.reload(modelId);
-    } else {
-      webllmEngine = await webllmMod.CreateMLCEngine(modelId, {
-        initProgressCallback: (r) => {
-          if (onStatus) onStatus(`Loading local GPU SLM (${Math.round((r.progress || 0) * 100)}%): ${r.text || ""}`);
-        }
+  function buildReaderContextSummary(q) {
+    const api = window.GKD_PORTAL_API;
+    if (!api || !api.getCurrentContext) return "";
+    const ctx = api.getCurrentContext();
+    if (!ctx || (!ctx.bookTitleEn && !ctx.bookTitleTa && !ctx.chapterTitleEn)) return "";
+    const chapters = Array.isArray(ctx.allChapters) ? ctx.allChapters : [];
+    let ch = chapters.find((c) => Number(c.num) === Number(ctx.chapterNumber)) || chapters[ctx.chapterIndex || 0] || null;
+    const chM = String(q || "").match(/(?:chapter|ch\.?|இயல்)\s*(\d{1,2})/i);
+    if (chM && chapters.length) {
+      const req = Number(chM[1]);
+      ch = chapters.find((c) => Number(c.num) === req) || chapters[req - 1] || ch;
+    }
+    const chNum = (ch && ch.num) || ctx.chapterNumber || 1;
+    const chTitleEn = (ch && ch.title_en) || ctx.chapterTitleEn || "";
+    const chTitleTa = (ch && ch.title_ta) || ctx.chapterTitleTa || "";
+    const chIntro = (ch && ch.intro) || ctx.chapterIntro || "";
+    const lessons = (ch && Array.isArray(ch.lessons)) ? ch.lessons : (ctx.chapterLessons || []);
+    const lines = [
+      `STRICT INSTRUCTION: The student is actively reading this textbook chapter. Answer strictly about this textbook and chapter — never substitute another book or scripture.`,
+      `Active Textbook: ${ctx.bookTitleEn || ""}${ctx.bookTitleTa ? ` (${ctx.bookTitleTa})` : ""}`,
+      `Target Chapter: Chapter ${chNum}: ${chTitleEn}${chTitleTa ? ` (${chTitleTa})` : ""}`,
+    ];
+    if (chIntro) lines.push(`Chapter Overview: ${chIntro}`);
+    if (lessons.length) {
+      lines.push(`Lessons in Chapter ${chNum}:`);
+      lessons.forEach((l, i) => {
+        const code = l.num || `${chNum}.${i + 1}`;
+        lines.push(`- ${code} ${l.title_en || l.title_ta}: ${(l.meaning || l.key_takeaway || "").slice(0, 140)}`);
       });
     }
-    loadedWebLLMId = modelId;
-    return webllmEngine;
-  }
-
-  async function ensureTransformersSLM(modelId, onStatus) {
-    if (tfPipe && loadedTfModelId === modelId) return tfPipe;
-    if (onStatus) onStatus(t(`Loading Universal In-Browser Local SLM (${modelId.split("/").pop()})… first run caches locally in your browser.`, `உள்ளூர் உலாவி AI மாதிரி (${modelId.split("/").pop()}) ஏற்றப்படுகிறது… முதல் முறை மட்டும் பதிவிறக்கப்படும்.`));
-    if (!tfMod) {
-      tfMod = await import(TRANSFORMERS_CDN);
-      if (tfMod.env) {
-        tfMod.env.allowLocalModels = false;
-        tfMod.env.useBrowserCache = true;
-      }
-    }
-    tfPipe = await tfMod.pipeline("text-generation", modelId, {
-      dtype: "q4",
-      device: hasWebGPU ? "webgpu" : "wasm",
-      progress_callback: (info) => {
-        if (!onStatus || !info) return;
-        if (info.status === "progress" && typeof info.progress === "number") {
-          const fileShort = String(info.file || "").split("/").pop();
-          onStatus(`Caching local browser SLM (${Math.round(info.progress)}% · ${fileShort})…`);
-        } else if (info.status === "ready") {
-          onStatus(t("Local browser SLM ready — reasoning now…", "உள்ளூர் AI மாதிரி தயார் — சிந்திக்கிறேன்…"));
-        }
-      },
-    });
-    loadedTfModelId = modelId;
-    return tfPipe;
-  }
-
-  async function runTransformersSLM(modelId, messages, opts = {}) {
-    const gen = await ensureTransformersSLM(modelId, opts.onStatus);
-    let streamed = "";
-    const streamer = tfMod && tfMod.TextStreamer
-      ? new tfMod.TextStreamer(gen.tokenizer, {
-          skip_prompt: true,
-          skip_special_tokens: true,
-          callback_function: (tok) => {
-            streamed += tok;
-            if (opts.onDelta) opts.onDelta(streamed.trim());
-          },
-        })
-      : undefined;
-
-    // Keep WASM prompt ultra-compact (~60 tokens) so CPU inference starts streaming in seconds!
-    const lastUser = [...messages].reverse().find((m) => m.role === "user")?.content || "";
-    const sysRaw = messages.find((m) => m.role === "system")?.content || "";
-    const compactSys = sysRaw.slice(0, 320);
-    const wasmMessages = [
-      { role: "system", content: compactSys },
-      { role: "user", content: lastUser.slice(0, 360) },
-    ];
-
-    const out = await gen(wasmMessages, {
-      max_new_tokens: Math.min(opts.maxTokens || 140, 160),
-      do_sample: false,
-      repetition_penalty: 1.15,
-      streamer,
-    });
-
-    let finalTxt = streamed.trim();
-    if (!finalTxt && Array.isArray(out) && out[0]?.generated_text) {
-      const gt = out[0].generated_text;
-      if (Array.isArray(gt)) {
-        const last = gt[gt.length - 1];
-        finalTxt = String((last && last.content) || "").trim();
-      } else {
-        finalTxt = String(gt).trim();
-      }
-    }
-    if (!finalTxt) throw new Error("Local ONNX SLM returned empty response");
-    const shortName = modelId.split("/").pop();
-    return { text: finalTxt, engineLabel: `In-Browser Local SLM · ${shortName}` };
-  }
-
-  async function runWebLLM(modelId, messages, opts = {}) {
-    const eng = await ensureWebLLM(modelId, opts.onStatus);
-    const stream = await eng.chat.completions.create({
-      messages,
-      temperature: 0.45,
-      max_tokens: opts.maxTokens || 820,
-      stream: true,
-    });
-    let full = "";
-    for await (const chunk of stream) {
-      full += chunk.choices?.[0]?.delta?.content || "";
-      if (opts.onDelta) opts.onDelta(full);
-    }
-    if (!full.trim()) throw new Error("Empty WebLLM response");
-    return { text: full.trim(), engineLabel: `Local WebGPU SLM · ${modelId.replace(/-q4f\d+_\d+-MLC$/, "")}` };
+    return lines.join("\n");
   }
 
   async function queryOpenWeight(question, opts = {}) {
-    await ensureIndex();
     const pageCtx = getPageContext();
     const agentId = opts.agentId || detectDefaultAgent();
     const cfg = loadCfg();
-    const engineSpec = opts.engine || cfg.engineSpec || "auto";
-    const hits = retrieveTopChapters(question, agentId, pageCtx);
+    const engineSpec = opts.engine || cfg.engineSpec || "cloud:auto";
+    const readerCtx = opts.extraContext || buildReaderContextSummary(question);
+    const skipSkills = Boolean(opts.skipSkillRetrieval || readerCtx);
+    let hits = [];
+    if (!skipSkills) {
+      await ensureIndex();
+      hits = retrieveTopChapters(question, agentId, pageCtx);
+    }
     const history = Array.isArray(opts.history) ? opts.history : [];
 
     if (engineSpec === "zero") {
+      if (readerCtx) {
+        const ctxLines = readerCtx.split("\n").filter((l) => !l.startsWith("STRICT INSTRUCTION:"));
+        const head = ctxLines.slice(0, 3).join(" — ");
+        const items = ctxLines.filter((l) => l.startsWith("- ")).slice(0, 8);
+        return {
+          text: `**${t("Summary:", "சுருக்கம்:")}** ${head}\n\n${items.join("\n")}`,
+          hits: [],
+          engineLabel: t("Active Chapter Guide", "பாட இயல் வழிகாட்டி"),
+        };
+      }
       const text = await runZeroModelAnswer(question, hits, pageCtx);
-      return { text, hits, engineLabel: t("Local Grounded Skills", "உள்ளூர் வேதத் திறன்கள்") };
+      return { text, hits, engineLabel: t("Grounded Skills", "வேதத் திறன்கள்") };
     }
 
-    const sysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "", false);
-    const localSysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "", true);
+    const sysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, readerCtx, false);
     const messages = [
       { role: "system", content: sysPrompt },
-      ...history.slice(-8),
-      { role: "user", content: question },
-    ];
-    const localMessages = [
-      { role: "system", content: localSysPrompt },
-      ...history.slice(-4),
+      ...history.slice(-6),
       { role: "user", content: question },
     ];
 
-    // 1. Explicit Local Ollama selection
-    if (engineSpec.startsWith("ollama:")) {
-      const mId = engineSpec.slice(7) || localOllamaModels[0] || "qwen2.5:3b";
-      const text = await callOllamaStream(mId, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
-      return { text, hits, engineLabel: `Local Ollama · ${mId}` };
-    }
-
-    // 2. Explicit In-Browser Universal ONNX SLM (Works in 100% of browsers — CPU WASM or WebGPU!)
-    if (engineSpec.startsWith("onnx:")) {
-      const mId = engineSpec.slice(5) || "onnx-community/Qwen2.5-0.5B-Instruct";
-      const r = await runTransformersSLM(mId, localMessages, opts);
-      return { text: r.text, hits, engineLabel: r.engineLabel };
-    }
-
-    // 2B. Explicit In-Browser WebGPU Thinking SLM selection
-    if (engineSpec.startsWith("webllm:")) {
-      const mId = engineSpec.slice(7);
-      const r = await runWebLLM(mId, localMessages, opts);
-      return { text: r.text, hits, engineLabel: r.engineLabel };
-    }
-
-    // 3. Explicit Custom OpenAI-compatible Endpoint (from Settings)
-    if (engineSpec === "custom" && cfg.endpoint) {
-      const r = await callOpenAICompatible(cfg.endpoint, cfg.apiKey, cfg.model, messages, opts);
+    // 1. Custom Server Endpoint (e.g., Self-Hosted Google Cloud LLM VM / vLLM / Ollama Server)
+    if (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com")) {
+      const r = await callOpenAICompatible(cfg.endpoint, cfg.apiKey || "", cfg.model || "auto", messages, opts);
       return { text: r.text, hits, engineLabel: r.label };
     }
 
-    // 4. Smart Auto Reasoning Mode: Local Ollama -> Cloud Edge 27B -> WebGPU Qwen3 -> Universal In-Browser ONNX Qwen2.5 SLM
-    if (engineSpec === "auto") {
-      if (!localOllamaModels.length) await detectLocalOllama(cfg.ollamaUrl);
-      if (localOllamaModels.length) {
-        try {
-          const bestLocal = localOllamaModels[0];
-          const text = await callOllamaStream(bestLocal, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
-          return { text, hits, engineLabel: `Local Ollama · ${bestLocal}` };
-        } catch {}
-      }
-      if (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint)) {
-        try {
-          const r = await callOpenAICompatible(cfg.endpoint, cfg.apiKey, cfg.model, messages, opts);
-          return { text: r.text, hits, engineLabel: r.label };
-        } catch {}
-      }
-      try {
-        const r = await callOpenAICompatible(CHAT_API, "", "gemma-sea-lion", messages, opts);
-        return { text: r.text, hits, engineLabel: r.label };
-      } catch (cloudErr) {
-        if (hasWebGPU) {
-          try {
-            const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
-            const r = await runWebLLM(slmId, localMessages, opts);
-            return { text: r.text, hits, engineLabel: `${r.engineLabel} (Auto-Failover)` };
-          } catch {}
-        }
-        // Universal In-Browser Local SLM (CPU WASM — runs in EVERY browser with zero quota limits!)
-        const r = await runTransformersSLM("HuggingFaceTB/SmolLM2-135M-Instruct", localMessages, opts);
-        return { text: r.text, hits, engineLabel: `${r.engineLabel} (Local Failover)` };
-      }
-    }
-
-    // 5. Explicit Cloud Edge Open-Weight 27B selection (auto-fails over to Local Ollama -> WebGPU -> Universal Browser SLM)
-    const modelId = engineSpec.startsWith("cloud:") ? engineSpec.slice(6) : (engineSpec || "gemma-sea-lion");
-    try {
-      const r = await callOpenAICompatible(CHAT_API, "", modelId, messages, opts);
-      return { text: r.text, hits, engineLabel: r.label };
-    } catch (cloudErr) {
-      if (!localOllamaModels.length) await detectLocalOllama(cfg.ollamaUrl);
-      if (localOllamaModels.length) {
-        const bestLocal = localOllamaModels[0];
-        const text = await callOllamaStream(bestLocal, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
-        return { text, hits, engineLabel: `Local Ollama · ${bestLocal} (Cloud Quota Failover)` };
-      }
-      if (hasWebGPU) {
-        try {
-          const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
-          const r = await runWebLLM(slmId, localMessages, opts);
-          return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
-        } catch {}
-      }
-      const r = await runTransformersSLM("HuggingFaceTB/SmolLM2-135M-Instruct", localMessages, opts);
-      return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
-    }
+    // 2. Primary Server AI Worker (https://ai.gurukuladesam.org/api/chat — handles GCP LLM / Cloudflare Workers AI)
+    // Strictly ZERO client-side WebGPU or ONNX model downloads so old PCs & phones stay fast and light!
+    const modelId = engineSpec.startsWith("cloud:") ? engineSpec.slice(6) : (engineSpec === "auto" ? "auto" : engineSpec);
+    const r = await callOpenAICompatible(CHAT_API, "", modelId || "auto", messages, opts);
+    return { text: r.text, hits, engineLabel: r.label };
   }
 
   /* =====================================================================
@@ -1453,38 +1218,11 @@ ${parts.join("\n\n")}`;
   async function mountNativeTeacher() {
     injectStyles();
 
-    // Detect WebGPU & Local Ollama concurrently so real Local SLM / LLM options appear immediately
+    // Strictly Server-First: Zero client-side WebGPU probing or localhost scanning on student PCs
     const cfg = loadCfg();
-    await Promise.all([
-      (async () => {
-        if (navigator.gpu) {
-          try {
-            const ad = await navigator.gpu.requestAdapter();
-            if (ad) {
-              hasWebGPU = true;
-              hasF16 = ad.features ? ad.features.has("shader-f16") : false;
-            }
-          } catch {}
-        }
-      })(),
-      detectLocalOllama(cfg.ollamaUrl),
-    ]);
-
-    voiceMode = Boolean(cfg.autoSpeak);
+    voiceMode = false;
     const defaultAgent = cfg.agentId && AGENTS.some((a) => a.id === cfg.agentId) ? cfg.agentId : detectDefaultAgent();
-    const selectedEngine = cfg.engineSpec || "auto";
-    const ollamaOptionsHtml = localOllamaModels
-      .slice(0, 6)
-      .map((m) => `<option value="ollama:${esc(m)}" ${selectedEngine === `ollama:${m}` ? "selected" : ""}>Local Ollama LLM: ${esc(m)} (Instant · Private)</option>`)
-      .join("");
-    const webGpuOptionsHtml = hasWebGPU
-      ? `
-            <option value="webllm:${hasF16 ? "Qwen3-4B-q4f16_1-MLC" : "Qwen2.5-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen3-4B") ? "selected" : ""}>In-Browser WebGPU Thinking SLM: Qwen3 4B (Deep Reasoning)</option>
-            <option value="webllm:${hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen3-1.7B") ? "selected" : ""}>In-Browser WebGPU Thinking SLM: Qwen3 1.7B (Fast)</option>
-            <option value="webllm:${hasF16 ? "Qwen2.5-3B-Instruct-q4f16_1-MLC" : "Qwen2.5-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen2.5-3B") ? "selected" : ""}>In-Browser WebGPU SLM: Qwen2.5 3B (Multilingual)</option>
-            <option value="webllm:${hasF16 ? "Llama-3.2-3B-Instruct-q4f16_1-MLC" : "Llama-3.2-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Llama-3.2-3B") ? "selected" : ""}>In-Browser WebGPU SLM: Llama 3.2 3B</option>
-            <option value="webllm:${hasF16 ? "gemma-2-2b-it-q4f16_1-MLC" : "gemma-2-2b-it-q4f32_1-MLC"}" ${selectedEngine.includes("gemma-2-2b") ? "selected" : ""}>In-Browser WebGPU SLM: Gemma 2 2B</option>`
-      : "";
+    const selectedEngine = cfg.engineSpec || "cloud:auto";
     const pageCtx = getPageContext();
     const prompts = getPageStarterPrompts();
     const logoUrl = `${rootBase()}/assets/logo.png`;
@@ -1524,18 +1262,14 @@ ${parts.join("\n\n")}`;
           </select>
         </div>
         <div>
-          <label for="gkdEngineSel">${bi("Reasoning LLM / Local SLM Engine", "சிந்தனை AI / உள்ளூர் LLM இயந்திரம்")}</label>
+          <label for="gkdEngineSel">${bi("Server AI Model (Runs on Cloud Server — Light on Student PCs)", "சேவையக AI மாதிரி (மாணவர் கணினியில் சுமையின்றி இயங்கும்)")}</label>
           <select id="gkdEngineSel">
-            <option value="auto" ${selectedEngine === "auto" ? "selected" : ""}>Smart Auto Reasoning (${localOllamaModels.length ? `Local Ollama: ${esc(localOllamaModels[0])}` : "Cloud 27B → Local Browser SLM"})</option>
-            ${ollamaOptionsHtml}
-            <option value="onnx:HuggingFaceTB/SmolLM2-135M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-135M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Instant CPU): SmolLM2 135M (Zero Quota)</option>
-            <option value="onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Balanced CPU): SmolLM2 360M (Zero Quota)</option>
-            <option value="onnx:onnx-community/Qwen2.5-0.5B-Instruct" ${selectedEngine === "onnx:onnx-community/Qwen2.5-0.5B-Instruct" ? "selected" : ""}>In-Browser Local SLM (Multilingual): Qwen2.5 0.5B (Zero Quota)</option>
-            ${webGpuOptionsHtml}
-            <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Cloud Edge: Gemma SEA-LION 27B (EN &amp; Tamil)</option>
-            <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Cloud Edge: Qwen 3.8 27B</option>
-            <option value="cloud:gemma4-26b" ${selectedEngine === "cloud:gemma4-26b" ? "selected" : ""}>Cloud Edge: Gemma 4 26B (Deep Reasoning)</option>
-            <option value="zero" ${selectedEngine === "zero" ? "selected" : ""}>Offline Skill Lookup (No LLM Reasoning)</option>
+            <option value="cloud:auto" ${selectedEngine === "cloud:auto" ? "selected" : ""}>Server AI · Auto-Balanced (Recommended · Fast &amp; Efficient)</option>
+            <option value="cloud:llama3.2-3b" ${selectedEngine === "cloud:llama3.2-3b" ? "selected" : ""}>Server AI · Llama 3.2 3B (Ultra-Fast / Low-Cost)</option>
+            <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Server AI · Gemma SEA-LION 27B (EN &amp; Tamil)</option>
+            <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Server AI · Qwen 3.8 27B</option>
+            <option value="cloud:gemma4-26b" ${selectedEngine === "cloud:gemma4-26b" ? "selected" : ""}>Server AI · Gemma 4 26B (Deep Reasoning)</option>
+            <option value="zero" ${selectedEngine === "zero" ? "selected" : ""}>Grounded Curriculum Lookup (Zero Server Load)</option>
           </select>
         </div>
       </div>
@@ -1780,7 +1514,8 @@ ${parts.join("\n\n")}`;
 
       await ensureIndex();
       const ctx = getPageContext();
-      const hits = retrieveTopChapters(q, agentSel.value, ctx);
+      const readerCtx = buildReaderContextSummary(q);
+      const hits = readerCtx ? [] : retrieveTopChapters(q, agentSel.value, ctx);
       const placeholder = addMsg("a", t("Vedic Teacher · Thinking…", "வேத ஆசிரியர் · சிந்திக்கிறேன்…"), t("Consulting verified texts and curriculum…", "வேத நூல்களையும் பாடத்திட்டத்தையும் பார்க்கிறேன்…"), hits);
 
       let finalAnswer = "";
@@ -1788,6 +1523,8 @@ ${parts.join("\n\n")}`;
         const res = await queryOpenWeight(q, {
           agentId: agentSel.value,
           engine: engineSel.value,
+          extraContext: readerCtx,
+          skipSkillRetrieval: Boolean(readerCtx),
           history: chatHistory,
           onStatus: (s) => placeholder.setText(`*${s}*`),
           onDelta: (partial) => placeholder.setText(partial),
@@ -1797,13 +1534,17 @@ ${parts.join("\n\n")}`;
         placeholder.setText(finalAnswer);
         chatHistory.push({ role: "user", content: q }, { role: "assistant", content: finalAnswer });
       } catch (err) {
-        const errMsg = String((err && err.message) || err || "");
-        const grounded = await runZeroModelAnswer(q, hits, ctx);
-        const note = isTa()
-          ? `> **குறிப்பு:** தேர்ந்தெடுத்த AI இயந்திரம் இப்போது பதிலளிக்கவில்லை (${errMsg.slice(0, 120)}). **Teacher & Model** மெனுவில் **Local Ollama** அல்லது **WebGPU Qwen3 SLM** தேர்ந்தெடுக்கவும்.\n\n`
-          : `> **Engine Notice:** Selected LLM was unavailable (${errMsg.slice(0, 120)}). Open **Teacher & Model** above to pick **Local Ollama** or **In-Browser WebGPU Thinking SLM (Qwen3)** for full reasoning.\n\n`;
-        finalAnswer = note + grounded;
-        placeholder.setTag(t("Vedic Teacher · Fallback Skills", "வேத ஆசிரியர் · மாற்றுத் திறன்கள்"));
+        let grounded = "";
+        if (readerCtx) {
+          const ctxLines = readerCtx.split("\n").filter((l) => !l.startsWith("STRICT INSTRUCTION:"));
+          const head = ctxLines.slice(0, 3).join(" — ");
+          const items = ctxLines.filter((l) => l.startsWith("- ")).slice(0, 8);
+          grounded = `**${t("Summary:", "சுருக்கம்:")}** ${head}\n\n${items.join("\n")}`;
+        } else {
+          grounded = await runZeroModelAnswer(q, hits, ctx);
+        }
+        finalAnswer = formatStudentReply(grounded);
+        placeholder.setTag(t("Vedic Teacher · Grounded Curriculum", "வேத ஆசிரியர் · பாடத்திட்ட ஆதாரம்"));
         placeholder.setText(finalAnswer);
       } finally {
         sendBtn.disabled = false;

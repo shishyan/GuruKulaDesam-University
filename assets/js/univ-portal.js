@@ -2710,16 +2710,56 @@
       renderActiveStudentStrip: () => renderActiveStudentStrip(),
       renderProgressPane: () => renderProgressPane(),
       getCurrentContext: () => {
-        const ch = curBookData && curBookData.chapters ? curBookData.chapters[curChIdx] : null;
+        const chapters = (curBookData && Array.isArray(curBookData.chapters)) ? curBookData.chapters : [];
+        const ch = chapters[curChIdx] || null;
         const les = ch && ch.lessons ? ch.lessons[curLesIdx] : null;
         const catMeta = CATALOG && CATALOG.books ? CATALOG.books.find((b) => String(b.key) === String(curBookKey)) : null;
+        const mapLesson = (l, idx, chNum) => ({
+          num: l.num || `${chNum}.${idx + 1}`,
+          code: l.code || "",
+          title_en: l.title_en || "",
+          title_ta: l.title_ta || "",
+          verse_ta: l.verse_ta || "",
+          translit: l.translit || "",
+          meaning: l.meaning || "",
+          key_takeaway: l.key_takeaway || "",
+          story_title: l.story_title || "",
+          story_moral: l.story_moral || "",
+          activity: l.activity || "",
+          duty_3ds: l.duty_3ds || null,
+          questions: l.questions || null,
+          question_answers: l.question_answers || null,
+        });
+        const activeChNum = (ch && ch.num) || (curChIdx + 1);
+        const chapterLessons = ch && Array.isArray(ch.lessons)
+          ? ch.lessons.map((l, idx) => mapLesson(l, idx, activeChNum))
+          : [];
+        const allChapters = chapters.map((c, idx) => {
+          const cNum = c.num || (idx + 1);
+          return {
+            index: idx,
+            num: cNum,
+            title_en: c.title_en || "",
+            title_ta: c.title_ta || "",
+            intro: c.intro || "",
+            learning_outcomes: Array.isArray(c.learning_outcomes) ? c.learning_outcomes : [],
+            tracker_items: Array.isArray(c.tracker_items) ? c.tracker_items : [],
+            lessons: Array.isArray(c.lessons) ? c.lessons.map((l, li) => mapLesson(l, li, cNum)) : [],
+          };
+        });
         return {
           bookKey: curBookKey,
-          bookTitleTa: (catMeta && catMeta.title_ta) || "",
-          bookTitleEn: (catMeta && catMeta.title_en) || "",
+          bookTitleTa: (catMeta && catMeta.title_ta) || (curBookData && curBookData.title_ta) || "",
+          bookTitleEn: (catMeta && catMeta.title_en) || (curBookData && curBookData.title_en) || "",
           chapterIndex: curChIdx,
+          chapterNumber: activeChNum,
           chapterTitleTa: (ch && ch.title_ta) || "",
           chapterTitleEn: (ch && ch.title_en) || "",
+          chapterIntro: (ch && ch.intro) || "",
+          learningOutcomes: (ch && Array.isArray(ch.learning_outcomes)) ? ch.learning_outcomes : [],
+          trackerItems: (ch && Array.isArray(ch.tracker_items)) ? ch.tracker_items : [],
+          chapterLessons,
+          allChapters,
           heroImage: (ch && ch.hero_image) || "",
           lesson: les || null,
         };
