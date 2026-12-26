@@ -9,7 +9,7 @@
   "use strict";
 
   const ROOT = (window.VWA_ROOT || "..").replace(/\/$/, "");
-  const DATA_URL = `${ROOT}/data/media_vault.json?v=8.0`;
+  const DATA_URL = `${ROOT}/data/media_vault.json?v=8.4`;
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -209,7 +209,7 @@
           <div class="vwa-theater-grid">
             <div class="vwa-theater-stage">
               <div class="vwa-theater-frame">
-                <iframe src="${iframeSrc}" title="${esc(cur.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+                <iframe src="${iframeSrc}" title="${esc(cur.title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
               </div>
               <div class="vwa-theater-meta">
                 <div>
@@ -515,46 +515,58 @@
   }
 
   /* ========================================================================
-     2. AUDIO PORTAL (/audio/) — 100% PURE AUDIO ONLY (Google Drive Hosted, Zero Video)
+     2. AUDIO PORTAL (/audio/) — YouTube Music Official Releases (Square Album Art)
+        + Google Drive Audio Masters (Zero Video Films!)
      ======================================================================== */
   function initAudio(vault) {
     const mount = document.getElementById("vwaAudioApp");
     if (!mount) return;
 
+    const releases = vault.yt_music_releases || [];
     const driveAlbums = vault.drive_audio_albums || [];
-    const ytPodcastLinks = (vault.playlists || []).filter((p) => p.in_audio);
 
-    const allDriveTracks = [];
-    driveAlbums.forEach((alb) => {
-      (alb.tracks || []).forEach((t, idx) => {
-        allDriveTracks.push({
+    const devReleases = releases.filter((r) => r.group !== "thirukkural");
+    const kuralReleases = releases.filter((r) => r.group === "thirukkural");
+
+    const allReleaseTracks = [];
+    const seenRelT = new Set();
+    releases.forEach((rel) => {
+      (rel.tracks || []).forEach((t, idx) => {
+        if (seenRelT.has(t.yt_id)) return;
+        seenRelT.add(t.yt_id);
+        allReleaseTracks.push({
           ...t,
-          album_id: alb.id,
-          album_en: alb.title_en || alb.title,
-          album_ta: alb.title_ta || alb.title,
+          album_id: rel.id,
+          album_title: rel.title,
+          album_cover: rel.cover,
+          group: rel.group,
           track_idx: idx,
         });
       });
     });
 
+    const totalDriveTracks = driveAlbums.reduce((acc, a) => acc + (a.tracks ? a.tracks.length : 0), 0);
+
     const statsEl = document.getElementById("vwaAudioHeroStats");
     if (statsEl) {
       statsEl.innerHTML = `
-        <div><strong>${driveAlbums.length}</strong>${bi("Audio Collections", "ஆடியோ தொகுப்புகள்")}</div>
-        <div><strong>${allDriveTracks.length.toLocaleString()}</strong>${bi("Pure Audio Tracks (Drive)", "நேரடி ஆடியோ பாடல்கள்")}</div>
-        <div><strong>100% Audio</strong>${bi("Zero Video · Zero Ads", "ஒலி மட்டும் · விளம்பரமற்றது")}</div>
-        <div><strong>Google Drive</strong>${bi("Direct Master Hosting", "நேரடி காப்பக இயக்கம்")}</div>
+        <div><strong>${releases.length}</strong>${bi("YouTube Music Releases", "YouTube Music ஆல்பங்கள்")}</div>
+        <div><strong>${allReleaseTracks.length.toLocaleString()}</strong>${bi("Published Audio Tracks", "வெளியிடப்பட்ட பாடல்கள்")}</div>
+        <div><strong>${totalDriveTracks.toLocaleString()}</strong>${bi("Google Drive Audio Masters", "Google Drive ஆடியோ மாஸ்டர்")}</div>
+        <div><strong>1:1 Art</strong>${bi("Album-Cover Audio Only", "ஆல்பம் அட்டை · ஒலி மட்டும்")}</div>
       `;
     }
 
     const state = {
-      tab: "collections", // collections | tracks | ytm
+      tab: "devotional", // devotional | thirukkural | all_tracks | drive
       query: "",
       page: 1,
       perPage: 36,
-      activeAlbum: driveAlbums[0] || null,
+      activeAlbum: devReleases[0] || releases[0] || driveAlbums[0] || null,
+      activeKind: (devReleases[0] || releases[0]) ? "release" : "drive",
       activeTrackIndex: 0,
-      isPlaying: false,
+      isPlaying: Boolean(devReleases[0] || releases[0]),
+      playFullAlbum: false,
       trackSearch: "",
     };
 
@@ -565,33 +577,67 @@
       const cur = tracks[state.activeTrackIndex] || tracks[0];
       if (!cur) return "";
 
-      return `
-        <div class="vwa-audio-deck" id="vwaAudioDeck">
-          <div class="vwa-audio-deck-head">
-            <div style="display:flex;align-items:center;gap:14px;min-width:0;">
-              <div class="vwa-drive-album-ico" style="width:52px;height:52px;font-size:1.2rem;flex-shrink:0;">♪</div>
-              <div style="min-width:0;">
-                <div class="vwa-audio-kicker">Google Drive Pure Audio · ${bi(album.title_en || album.title, album.title_ta || album.title)} (${state.activeTrackIndex + 1}/${tracks.length})</div>
-                <div class="vwa-audio-now-title">${esc(cur.title)}</div>
+      if (state.activeKind === "drive") {
+        return `
+          <div class="vwa-audio-deck" id="vwaAudioDeck">
+            <div class="vwa-audio-deck-head">
+              <div style="display:flex;align-items:center;gap:14px;min-width:0;">
+                <div class="vwa-drive-album-ico" style="width:52px;height:52px;font-size:1.2rem;flex-shrink:0;">♪</div>
+                <div style="min-width:0;">
+                  <div class="vwa-audio-kicker">Google Drive Audio Master · ${bi(album.title_en || album.title, album.title_ta || album.title)} (${state.activeTrackIndex + 1}/${tracks.length})</div>
+                  <div class="vwa-audio-now-title">${esc(cur.title)}</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudPrev" ${state.activeTrackIndex <= 0 ? "disabled" : ""} style="color:#FFF !important;border-color:#2B3A4D !important;">⏮ ${bi("Prev", "முந்தைய")}</button>
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-crimson" id="vwaAudNext" ${state.activeTrackIndex >= tracks.length - 1 ? "disabled" : ""}>${bi("Next", "அடுத்தது")} ⏭</button>
+                <a class="vwa-src-pill" href="${esc(cur.drive_download || cur.drive_preview)}" target="_blank" rel="noopener">⬇ ${bi("Download", "பதிவிறக்கம்")} (${esc(cur.ext || "MP3")})</a>
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudClose" style="color:#FFF !important;border-color:#2B3A4D !important;">✕</button>
               </div>
             </div>
-            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-              <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudPrev" ${state.activeTrackIndex <= 0 ? "disabled" : ""} style="color:#FFF !important;border-color:#2B3A4D !important;">⏮ ${bi("Prev", "முந்தைய")}</button>
-              <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-crimson" id="vwaAudNext" ${state.activeTrackIndex >= tracks.length - 1 ? "disabled" : ""}>${bi("Next", "அடுத்தது")} ⏭</button>
-              <a class="vwa-src-pill" href="${esc(cur.drive_download || cur.drive_preview)}" target="_blank" rel="noopener">⬇ ${bi("Download", "பதிவிறக்கம்")} (${esc(cur.ext || "MP3")})</a>
-              <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudClose" style="color:#FFF !important;border-color:#2B3A4D !important;">✕</button>
+            <div class="vwa-drive-audio-frame">
+              <iframe src="${esc(cur.drive_preview)}" title="${esc(cur.title)}" allow="autoplay"></iframe>
             </div>
           </div>
-          <div class="vwa-drive-audio-frame">
-            <iframe src="${esc(cur.drive_preview)}" title="${esc(cur.title)}" allow="autoplay"></iframe>
+        `;
+      }
+
+      const embedSrc = state.playFullAlbum
+        ? `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(album.id)}&autoplay=${state.userTriggered ? 1 : 0}&rel=0`
+        : `https://www.youtube.com/embed/${encodeURIComponent(cur.yt_id)}?autoplay=${state.userTriggered ? 1 : 0}&rel=0`;
+
+      return `
+        <div class="vwa-audio-deck" id="vwaAudioDeck">
+          <div class="vwa-audio-player-split">
+            <div class="vwa-square-art-player">
+              <iframe src="${embedSrc}" title="${esc(cur.title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="vwa-audio-player-info">
+              <div class="vwa-audio-kicker">♪ YouTube Music Release · ${esc(album.title)}</div>
+              <h3 class="vwa-audio-now-title" style="font-size:1.3rem;margin:6px 0 8px;">${esc(cur.title)}</h3>
+              <div style="font-size:0.84rem;color:#94A3B8;margin-bottom:16px;">
+                ${bi(`Track ${state.activeTrackIndex + 1} of ${tracks.length}`, `பாடல் ${state.activeTrackIndex + 1} / ${tracks.length}`)}${cur.duration_s ? ` · ${fmtDur(cur.duration_s)}` : ""}
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px;">
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudPrev" ${state.activeTrackIndex <= 0 ? "disabled" : ""} style="color:#FFF !important;border-color:#2B3A4D !important;">⏮ ${bi("Prev Track", "முந்தைய பாடல்")}</button>
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-crimson" id="vwaAudNext" ${state.activeTrackIndex >= tracks.length - 1 ? "disabled" : ""}>${bi("Next Track", "அடுத்த பாடல்")} ⏭</button>
+                <button type="button" class="vwa-src-pill ${state.playFullAlbum ? "active" : ""}" id="vwaAudPlayAll">↻ ${bi("Play Full Album", "ஆல்பம் முழுதும்")}</button>
+                <a class="vwa-src-pill" href="${esc(album.ytm_url || ("https://music.youtube.com/playlist?list=" + album.id))}" target="_blank" rel="noopener">YouTube Music ↗</a>
+                <button type="button" class="vwa-btn vwa-btn-sm vwa-btn-outline" id="vwaAudClose" style="color:#FFF !important;border-color:#2B3A4D !important;">✕ ${bi("Close", "மூடுக")}</button>
+              </div>
+              <div style="font-size:0.78rem;color:#94A3B8;">
+                ${bi("Official Art-Track Release (square album cover audio stream). Click any track below to switch immediately.", "அதிகாரப்பூர்வ YouTube Music ஆல்பம் வெளியீடு. கீழே உள்ள எந்தப் பாடலையும் தொட்டு உடனே கேட்கலாம்.")}
+              </div>
+            </div>
           </div>
         </div>
       `;
     }
 
     function renderActiveCollectionPanel() {
-      if (!state.activeAlbum || state.tab !== "collections") return "";
+      if (!state.activeAlbum || state.tab === "all_tracks") return "";
       const album = state.activeAlbum;
+      const isDrive = state.activeKind === "drive";
       const list = album.tracks || [];
       const q = state.trackSearch.trim().toLowerCase();
       const filtered = list
@@ -601,17 +647,18 @@
       return `
         <div class="vwa-audio-detail-card" id="vwaAudioAlbumDetail">
           <div class="vwa-audio-detail-head">
-            <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
-              <div class="vwa-drive-album-ico">♪</div>
+            <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+              ${!isDrive && album.cover ? `<img src="${esc(album.cover)}" alt="${esc(album.title)}" style="width:92px;height:92px;border-radius:12px;object-fit:cover;border:1.5px solid #D4A13E;box-shadow:0 8px 20px rgba(18,26,36,0.16);">` : `<div class="vwa-drive-album-ico">♪</div>`}
               <div>
-                <div class="vwa-eyebrow" style="margin-bottom:4px;">${bi("Google Drive Pure Audio Collection · Audio Only", "Google Drive நேரடி ஆடியோ தொகுப்பு · ஒலி மட்டும்")}</div>
-                <h2 class="vwa-h2" style="margin:0 0 4px;font-size:1.6rem !important;">${bi(esc(album.title_en || album.title), esc(album.title_ta || album.title))}</h2>
-                <div style="font-size:0.84rem;color:var(--ink-muted);">${list.length} ${bi("Pure Audio Tracks", "ஆடியோ பாடல்கள்")}</div>
+                <div class="vwa-eyebrow" style="margin-bottom:4px;">${isDrive ? bi("Google Drive Audio Master Collection", "Google Drive ஆடியோ காப்பகம்") : bi("Official YouTube Music Album Release", "அதிகாரப்பூர்வ YouTube Music ஆல்பம்")}</div>
+                <h2 class="vwa-h2" style="margin:0 0 4px;font-size:1.55rem !important;">${isDrive ? bi(esc(album.title_en || album.title), esc(album.title_ta || album.title)) : esc(album.title)}</h2>
+                <div style="font-size:0.84rem;color:var(--ink-muted);">${list.length} ${bi("Tracks", "பாடல்கள்")}${album.total_minutes ? ` · ${fmtMins(album.total_minutes)}` : ""}</div>
               </div>
             </div>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-              <button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" id="vwaPlayAlbumNow">▶ ${bi("Play Track 1", "பாடல் 1 இயக்கு")}</button>
-              <input type="search" id="vwaAlbumTrackFilter" class="vwa-search" style="min-width:220px;" value="${esc(state.trackSearch)}" placeholder="${isTa() ? "பாடல் அல்லது அதிகாரம் தேடுக..." : "Filter tracks..."}">
+              <button type="button" class="vwa-btn vwa-btn-crimson vwa-btn-sm" id="vwaPlayAlbumNow">▶ ${bi("Play Album Now", "ஆல்பம் இயக்கு")}</button>
+              ${!isDrive && album.ytm_url ? `<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="${esc(album.ytm_url)}" target="_blank" rel="noopener">YouTube Music ↗</a>` : ""}
+              <input type="search" id="vwaAlbumTrackFilter" class="vwa-search" style="min-width:210px;" value="${esc(state.trackSearch)}" placeholder="${isTa() ? "பாடல் தேடுக..." : "Filter tracks..."}">
             </div>
           </div>
 
@@ -623,27 +670,55 @@
                 return `
                   <div class="vwa-track-row ${isAct ? "active" : ""}" data-play-track="${idx}">
                     <span class="vwa-track-num">${isAct ? "♪" : String(idx + 1).padStart(2, "0")}</span>
+                    ${!isDrive && t.thumb ? `<img src="${esc(t.thumb)}" alt="" style="width:44px;height:44px;border-radius:6px;object-fit:cover;" loading="lazy">` : ""}
                     <span class="vwa-track-title">
                       ${esc(t.title)}
                       ${t.album ? `<small style="display:block;color:var(--ink-muted);font-weight:500;">${esc(t.album)}</small>` : ""}
                     </span>
                     <span class="vwa-track-meta">
-                      <span class="vwa-drive-tag">${esc(t.ext || "AUDIO")}</span>
+                      ${isDrive ? `<span class="vwa-drive-tag">${esc(t.ext || "AUDIO")}</span>` : ""}
                       ${t.size_mb ? `<span>${t.size_mb} MB</span>` : ""}
+                      ${t.duration_s ? `<span>${fmtDur(t.duration_s)}</span>` : ""}
                     </span>
                     <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm">▶ ${bi("Listen", "கேள்")}</button>
                   </div>`;
               })
               .join("")}
-            ${filtered.length > 150 ? `<div style="text-align:center;padding:12px;font-size:0.82rem;color:var(--ink-muted);">${bi(`Showing first 150 of ${filtered.length} tracks — use filter above to find any song instantly.`, `${filtered.length} பாடல்களில் முதல் 150 காட்டப்படுகிறது — மேலே தேடி உடனே கேட்கலாம்.`)}</div>` : ""}
+            ${filtered.length > 150 ? `<div style="text-align:center;padding:12px;font-size:0.82rem;color:var(--ink-muted);">${bi(`Showing first 150 of ${filtered.length} tracks — use filter above to find any track.`, `${filtered.length} பாடல்களில் முதல் 150 காட்டப்படுகிறது.`)}</div>` : ""}
           </div>
         </div>
       `;
     }
 
+    function renderReleaseGrid(list) {
+      const q = state.query.trim().toLowerCase();
+      const filtered = list.filter((r) => !q || r.title.toLowerCase().includes(q) || (r.tracks || []).some((t) => t.title.toLowerCase().includes(q)));
+      if (!filtered.length) return `<div class="vwa-empty-state">${bi("No matching albums found.", "பொருத்தமான ஆல்பங்கள் இல்லை.")}</div>`;
+      return `
+        <div class="vwa-album-grid" style="margin-bottom:32px;">
+          ${filtered
+            .map((rel) => {
+              const isOpen = state.activeAlbum && state.activeAlbum.id === rel.id;
+              return `
+                <article class="vwa-album-card ${isOpen ? "active" : ""}" data-open-rel="${esc(rel.id)}">
+                  <div class="vwa-album-art">
+                    <img src="${esc(rel.cover)}" alt="${esc(rel.title)}" loading="lazy">
+                    <span class="vwa-series-count">♪ ${rel.count}</span>
+                    <span class="vwa-album-play-fab" data-quick-play-rel="${esc(rel.id)}" title="Play Album">▶</span>
+                  </div>
+                  <div class="vwa-album-body">
+                    <h3 class="vwa-album-title">${esc(rel.title)}</h3>
+                    <div class="vwa-album-meta">${rel.count} ${bi("Tracks", "பாடல்கள்")}${rel.total_minutes ? ` · ${fmtMins(rel.total_minutes)}` : ""}</div>
+                  </div>
+                </article>`;
+            })
+            .join("")}
+        </div>`;
+    }
+
     function render() {
       const q = state.query.trim().toLowerCase();
-      const fTr = allDriveTracks.filter((t) => !q || t.title.toLowerCase().includes(q) || (t.album || "").toLowerCase().includes(q));
+      const fTr = allReleaseTracks.filter((t) => !q || t.title.toLowerCase().includes(q) || t.album_title.toLowerCase().includes(q));
       const totalPages = Math.max(1, Math.ceil(fTr.length / state.perPage));
       if (state.page > totalPages) state.page = 1;
       const slice = fTr.slice((state.page - 1) * state.perPage, state.page * state.perPage);
@@ -653,95 +728,74 @@
 
         <div class="vwa-media-toolbar">
           <div class="vwa-channel-tabs">
-            <button type="button" class="vwa-ch-tab ${state.tab === "collections" ? "active" : ""}" data-aud-tab="collections">${bi("Pure Audio Collections (Drive)", "நேரடி ஆடியோ தொகுப்புகள் (Drive)")} <span class="vwa-ch-cnt">${driveAlbums.length}</span></button>
-            <button type="button" class="vwa-ch-tab ${state.tab === "tracks" ? "active" : ""}" data-aud-tab="tracks">${bi("All Audio Tracks", "அனைத்துப் பாடல்களும்")} <span class="vwa-ch-cnt">${fTr.length}</span></button>
-            <button type="button" class="vwa-ch-tab ${state.tab === "ytm" ? "active" : ""}" data-aud-tab="ytm">${bi("YouTube Music Playlists ↗", "YouTube Music தொகுப்புகள் ↗")} <span class="vwa-ch-cnt">${ytPodcastLinks.length}</span></button>
+            <button type="button" class="vwa-ch-tab ${state.tab === "devotional" ? "active" : ""}" data-aud-tab="devotional">${bi("Devotional Albums", "பக்தி இசை ஆல்பங்கள்")} <span class="vwa-ch-cnt">${devReleases.length}</span></button>
+            <button type="button" class="vwa-ch-tab ${state.tab === "thirukkural" ? "active" : ""}" data-aud-tab="thirukkural">${bi("Thirukkural Albums", "திருக்குறள் ஆல்பங்கள்")} <span class="vwa-ch-cnt">${kuralReleases.length}</span></button>
+            <button type="button" class="vwa-ch-tab ${state.tab === "all_tracks" ? "active" : ""}" data-aud-tab="all_tracks">${bi("All Release Tracks", "முழுப் பாடல் பட்டியல்")} <span class="vwa-ch-cnt">${fTr.length}</span></button>
+            <button type="button" class="vwa-ch-tab ${state.tab === "drive" ? "active" : ""}" data-aud-tab="drive">${bi("Google Drive Masters", "Google Drive காப்பகம்")} <span class="vwa-ch-cnt">${driveAlbums.length}</span></button>
           </div>
-          <input id="vwaAudioSearch" class="vwa-search" type="search" value="${esc(state.query)}" placeholder="${isTa() ? "பாடல், திருக்குறள் அல்லது பதிகம் தேடுக..." : "Search song, Thirukkural or hymn..."}">
+          <input id="vwaAudioSearch" class="vwa-search" type="search" value="${esc(state.query)}" placeholder="${isTa() ? "ஆல்பம், பாடல் அல்லது திருக்குறள் தேடுக..." : "Search album, song, or Thirukkural..."}">
         </div>
 
         ${
-          state.tab === "collections"
-            ? `
-              <div class="vwa-series-grid" style="margin-bottom:30px;">
-                ${driveAlbums
-                  .map((alb) => {
-                    const isOpen = state.activeAlbum && state.activeAlbum.id === alb.id;
-                    return `
-                      <article class="vwa-series-card ${isOpen ? "active" : ""}" data-open-drive-alb="${esc(alb.id)}">
-                        <div class="vwa-series-body" style="padding:22px;">
-                          <div class="vwa-series-kicker">
-                            <span style="color:#0F6E52;font-weight:700;">♪ Google Drive Audio</span>
-                            <span>${alb.count} ${bi("Tracks", "பாடல்கள்")}</span>
-                          </div>
-                          <h3 class="vwa-series-title" style="margin-top:6px;">${bi(esc(alb.title_en || alb.title), esc(alb.title_ta || alb.title))}</h3>
-                          <div class="vwa-series-preview-eps">
-                            ${(alb.tracks || []).slice(0, 3).map((t, i) => `<div class="vwa-mini-ep"><span>${i + 1}.</span> ${esc(t.title)}</div>`).join("")}
-                          </div>
-                          <div class="vwa-series-foot"><span class="vwa-open-arrow">${bi("Open Full Audio List →", "முழுப் பாடல் பட்டியல் →")}</span></div>
-                        </div>
-                      </article>`;
-                  })
-                  .join("")}
-              </div>
-              ${renderActiveCollectionPanel()}
-            `
-            : state.tab === "tracks"
-              ? `
-                <div class="vwa-audio-detail-card">
-                  <div class="vwa-track-table">
-                    ${slice
-                      .map(
-                        (t, idx) => `
-                      <div class="vwa-track-row" data-play-flat-alb="${esc(t.album_id)}" data-play-flat-idx="${t.track_idx}">
-                        <span class="vwa-track-num">${String((state.page - 1) * state.perPage + idx + 1).padStart(3, "0")}</span>
-                        <span class="vwa-track-title">
-                          ${esc(t.title)}
-                          <small style="display:block;color:var(--ink-muted);font-weight:500;">${bi(esc(t.album_en), esc(t.album_ta))}</small>
-                        </span>
-                        <span class="vwa-track-meta">
-                          <span class="vwa-drive-tag">${esc(t.ext || "AUDIO")}</span>
-                          ${t.size_mb ? `<span>${t.size_mb} MB</span>` : ""}
-                        </span>
-                        <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm">▶ ${bi("Listen", "கேள்")}</button>
-                      </div>`
-                      )
+          state.tab === "devotional"
+            ? `${renderReleaseGrid(devReleases)}${renderActiveCollectionPanel()}`
+            : state.tab === "thirukkural"
+              ? `${renderReleaseGrid(kuralReleases)}${renderActiveCollectionPanel()}`
+              : state.tab === "drive"
+                ? `
+                  <div class="vwa-series-grid" style="margin-bottom:30px;">
+                    ${driveAlbums
+                      .map((alb) => {
+                        const isOpen = state.activeAlbum && state.activeAlbum.id === alb.id;
+                        return `
+                          <article class="vwa-series-card ${isOpen ? "active" : ""}" data-open-drive-alb="${esc(alb.id)}">
+                            <div class="vwa-series-body" style="padding:22px;">
+                              <div class="vwa-series-kicker">
+                                <span style="color:#0F6E52;font-weight:700;">♪ Google Drive Audio</span>
+                                <span>${alb.count} ${bi("Tracks", "பாடல்கள்")}</span>
+                              </div>
+                              <h3 class="vwa-series-title" style="margin-top:6px;">${bi(esc(alb.title_en || alb.title), esc(alb.title_ta || alb.title))}</h3>
+                              <div class="vwa-series-preview-eps">
+                                ${(alb.tracks || []).slice(0, 3).map((t, i) => `<div class="vwa-mini-ep"><span>${i + 1}.</span> ${esc(t.title)}</div>`).join("")}
+                              </div>
+                              <div class="vwa-series-foot"><span class="vwa-open-arrow">${bi("Open Full Audio List →", "முழுப் பாடல் பட்டியல் →")}</span></div>
+                            </div>
+                          </article>`;
+                      })
                       .join("")}
                   </div>
-                  ${
-                    totalPages > 1
-                      ? `<div class="vwa-pager-bar">
-                          <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="vwaAudPagePrev" ${state.page <= 1 ? "disabled" : ""}>← ${bi("Previous", "முந்தைய")}</button>
-                          <span style="font-size:0.85rem;color:var(--ink-muted);">${bi(`Page ${state.page} of ${totalPages}`, `பக்கம் ${state.page} / ${totalPages}`)}</span>
-                          <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="vwaAudPageNext" ${state.page >= totalPages ? "disabled" : ""}>${bi("Next", "அடுத்தது")} →</button>
+                  ${renderActiveCollectionPanel()}
+                `
+                : `
+                  <div class="vwa-audio-detail-card">
+                    <div class="vwa-track-table">
+                      ${slice
+                        .map(
+                          (t, idx) => `
+                        <div class="vwa-track-row" data-play-flat-rel="${esc(t.album_id)}" data-play-flat-idx="${t.track_idx}">
+                          <span class="vwa-track-num">${String((state.page - 1) * state.perPage + idx + 1).padStart(3, "0")}</span>
+                          <img src="${esc(t.thumb)}" alt="" style="width:44px;height:44px;border-radius:6px;object-fit:cover;" loading="lazy">
+                          <span class="vwa-track-title">
+                            ${esc(t.title)}
+                            <small style="display:block;color:var(--ink-muted);font-weight:500;">${esc(t.album_title)}</small>
+                          </span>
+                          <span class="vwa-track-meta">${t.duration_s ? `<span>${fmtDur(t.duration_s)}</span>` : ""}</span>
+                          <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm">▶ ${bi("Listen", "கேள்")}</button>
                         </div>`
-                      : ""
-                  }
-                </div>
-              `
-              : `
-                <div class="vwa-card" style="margin-bottom:20px;background:#FDF6E7 !important;border-color:#D4A13E !important;">
-                  <strong>${bi("Listen on YouTube Music App (Audio-Only Mode)", "YouTube Music செயலியில் ஆடியோவாகக் கேட்க")}</strong>
-                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">${bi("YouTube embeds always show video on websites, so our on-site Audio collections above stream pure audio directly from Google Drive. Tap any official playlist below to open directly in YouTube Music for mobile background audio.", "வலைத்தளத்தில் YouTube காணொளியாகவே இயங்கும் என்பதால் மேலே உள்ள ஆடியோ தொகுப்புகள் Google Drive-இலிருந்து நேரடி ஒலியாக மட்டும் இயங்குகின்றன. கீழே உள்ள தொகுப்புகளைத் தொட்டால் YouTube Music-இல் நேரடியாக ஆடியோவாகக் கேட்கலாம்.")}</p>
-                </div>
-                <div class="vwa-series-grid">
-                  ${ytPodcastLinks
-                    .filter((p) => !q || p.title.toLowerCase().includes(q))
-                    .map((pl) => {
-                      const ch = channelBadge(pl.channel);
-                      const ytmUrl = `https://music.youtube.com/playlist?list=${encodeURIComponent(pl.id)}`;
-                      return `
-                        <a class="vwa-series-card" href="${ytmUrl}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-                          <div class="vwa-series-body" style="padding:20px;">
-                            <div class="vwa-series-kicker"><span style="color:${ch.color};font-weight:700;">${bi(ch.en, ch.ta)}</span><span>♪ ${pl.count} ${bi("Tracks", "பாடல்கள்")}</span></div>
-                            <h3 class="vwa-series-title" style="margin-top:6px;">${esc(pl.title)}</h3>
-                            <div class="vwa-series-foot"><span class="vwa-open-arrow">${bi("Open in YouTube Music ↗", "YouTube Music-இல் கேள் ↗")}</span></div>
-                          </div>
-                        </a>`;
-                    })
-                    .join("")}
-                </div>
-              `
+                        )
+                        .join("")}
+                    </div>
+                    ${
+                      totalPages > 1
+                        ? `<div class="vwa-pager-bar">
+                            <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="vwaAudPagePrev" ${state.page <= 1 ? "disabled" : ""}>← ${bi("Previous", "முந்தைய")}</button>
+                            <span style="font-size:0.85rem;color:var(--ink-muted);">${bi(`Page ${state.page} of ${totalPages}`, `பக்கம் ${state.page} / ${totalPages}`)}</span>
+                            <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" id="vwaAudPageNext" ${state.page >= totalPages ? "disabled" : ""}>${bi("Next", "அடுத்தது")} →</button>
+                          </div>`
+                        : ""
+                    }
+                  </div>
+                `
         }
       `;
 
@@ -750,6 +804,17 @@
         b.addEventListener("click", () => {
           state.tab = b.dataset.audTab;
           state.page = 1;
+          state.trackSearch = "";
+          if (state.tab === "devotional" && devReleases.length) {
+            state.activeAlbum = devReleases[0];
+            state.activeKind = "release";
+          } else if (state.tab === "thirukkural" && kuralReleases.length) {
+            state.activeAlbum = kuralReleases[0];
+            state.activeKind = "release";
+          } else if (state.tab === "drive" && driveAlbums.length) {
+            state.activeAlbum = driveAlbums[0];
+            state.activeKind = "drive";
+          }
           render();
         });
       });
@@ -765,11 +830,45 @@
         });
       }
 
+      mount.querySelectorAll("[data-quick-play-rel]").forEach((fab) => {
+        fab.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          const found = releases.find((r) => r.id === fab.dataset.quickPlayRel);
+          if (found) {
+            state.activeAlbum = found;
+            state.activeKind = "release";
+            state.activeTrackIndex = 0;
+            state.isPlaying = true;
+            state.userTriggered = true;
+            state.playFullAlbum = false;
+            render();
+            const dk = document.getElementById("vwaAudioDeck");
+            if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      mount.querySelectorAll("[data-open-rel]").forEach((card) => {
+        card.addEventListener("click", () => {
+          const found = releases.find((r) => r.id === card.dataset.openRel);
+          if (found) {
+            state.activeAlbum = found;
+            state.activeKind = "release";
+            state.activeTrackIndex = 0;
+            state.trackSearch = "";
+            render();
+            const d = document.getElementById("vwaAudioAlbumDetail");
+            if (d) d.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
       mount.querySelectorAll("[data-open-drive-alb]").forEach((card) => {
         card.addEventListener("click", () => {
           const found = driveAlbums.find((a) => a.id === card.dataset.openDriveAlb);
           if (found) {
             state.activeAlbum = found;
+            state.activeKind = "drive";
             state.activeTrackIndex = 0;
             state.trackSearch = "";
             render();
@@ -783,7 +882,9 @@
       if (playNow) {
         playNow.addEventListener("click", () => {
           state.isPlaying = true;
+          state.userTriggered = true;
           state.activeTrackIndex = 0;
+          state.playFullAlbum = false;
           render();
           const dk = document.getElementById("vwaAudioDeck");
           if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -794,19 +895,24 @@
         row.addEventListener("click", () => {
           state.activeTrackIndex = Number(row.dataset.playTrack);
           state.isPlaying = true;
+          state.userTriggered = true;
+          state.playFullAlbum = false;
           render();
           const dk = document.getElementById("vwaAudioDeck");
           if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
         });
       });
 
-      mount.querySelectorAll("[data-play-flat-alb]").forEach((row) => {
+      mount.querySelectorAll("[data-play-flat-rel]").forEach((row) => {
         row.addEventListener("click", () => {
-          const found = driveAlbums.find((a) => a.id === row.dataset.playFlatAlb);
+          const found = releases.find((r) => r.id === row.dataset.playFlatRel);
           if (found) {
             state.activeAlbum = found;
+            state.activeKind = "release";
             state.activeTrackIndex = Number(row.dataset.playFlatIdx) || 0;
             state.isPlaying = true;
+            state.userTriggered = true;
+            state.playFullAlbum = false;
             render();
             const dk = document.getElementById("vwaAudioDeck");
             if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -825,12 +931,14 @@
       }
 
       const prevB = document.getElementById("vwaAudPrev");
-      if (prevB) prevB.addEventListener("click", () => { if (state.activeTrackIndex > 0) { state.activeTrackIndex--; render(); } });
+      if (prevB) prevB.addEventListener("click", () => { if (state.activeTrackIndex > 0) { state.activeTrackIndex--; state.playFullAlbum = false; render(); } });
       const nextB = document.getElementById("vwaAudNext");
       if (nextB) nextB.addEventListener("click", () => {
         const list = state.activeAlbum ? (state.activeAlbum.tracks || []) : [];
-        if (state.activeTrackIndex < list.length - 1) { state.activeTrackIndex++; render(); }
+        if (state.activeTrackIndex < list.length - 1) { state.activeTrackIndex++; state.playFullAlbum = false; render(); }
       });
+      const playAllB = document.getElementById("vwaAudPlayAll");
+      if (playAllB) playAllB.addEventListener("click", () => { state.playFullAlbum = !state.playFullAlbum; render(); });
       const closeB = document.getElementById("vwaAudClose");
       if (closeB) closeB.addEventListener("click", () => { state.isPlaying = false; render(); });
 

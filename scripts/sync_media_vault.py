@@ -161,6 +161,21 @@ def fetch_channel_playlists(handle: str):
     return data.get("entries") or []
 
 
+def fetch_channel_releases(handle: str):
+    url = f"https://www.youtube.com/{handle}/releases"
+    try:
+        out = subprocess.check_output(
+            [YT_DLP, "--flat-playlist", "--dump-single-json", "--no-warnings", url],
+            text=True,
+            timeout=90,
+            stderr=subprocess.DEVNULL,
+        )
+        data = json.loads(out)
+        return data.get("entries") or []
+    except Exception:
+        return []
+
+
 def fetch_playlist_items(pid: str):
     url = f"https://www.youtube.com/playlist?list={pid}"
     try:
@@ -510,22 +525,59 @@ def main():
                 "tracks": dedup,
             })
 
+    # 2B. Fetch official YouTube Music Releases (/releases — OLAK5uy_ square album-cover releases)
+    raw_releases = fetch_channel_releases("@guru-kula-desam")
+    print(f"Fetching {len(raw_releases)} YouTube Music Releases (@guru-kula-desam/releases)...")
+    yt_music_releases = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+        rel_futs = {pool.submit(fetch_playlist_items, r.get("id")): (idx, r) for idx, r in enumerate(raw_releases) if r.get("id")}
+        rel_res = {}
+        for fut in concurrent.futures.as_completed(rel_futs):
+            idx, r = rel_futs[fut]
+            rel_res[idx] = (r, fut.result())
+
+    total_release_tracks = 0
+    for idx in sorted(rel_res.keys()):
+        r, items = rel_res[idx]
+        if not items:
+            continue
+        title = (r.get("title") or "").strip()
+        pid = r.get("id")
+        is_kural = ("திருக்குறள்" in title) or ("thirukkural" in title.lower())
+        thumbs = r.get("thumbnails") or []
+        cover = thumbs[-1].get("url") if thumbs else items[0]["thumb"]
+        total_dur = sum(i["duration_s"] or 0 for i in items)
+        total_release_tracks += len(items)
+        yt_music_releases.append({
+            "id": pid,
+            "title": title,
+            "group": "thirukkural" if is_kural else "devotional",
+            "cover": cover,
+            "count": len(items),
+            "total_minutes": round(total_dur / 60) if total_dur else None,
+            "ytm_url": f"https://music.youtube.com/playlist?list={pid}",
+            "tracks": items,
+        })
+
     payload = {
-        "version": "1.0",
+        "version": "1.1",
         "generated_at": time.strftime("%Y-%m-%d %H:%M IST"),
         "stats": {
             "channels": len(CHANNELS),
             "playlists": len(all_playlists),
             "unique_videos": len(seen_yt_ids),
             "audio_playlists": sum(1 for p in all_playlists if p["in_audio"]),
+            "yt_music_releases": len(yt_music_releases),
+            "yt_music_tracks": total_release_tracks,
             "drive_master_videos": len(drive_videos),
-            "drive_master_audios": len(drive_audios),
+            "drive_master_audios": sum(a["count"] for a in drive_audio_albums),
             "drive_linked_episodes": drive_matched_count,
         },
         "channels": CHANNELS,
         "playlists": all_playlists,
+        "yt_music_releases": yt_music_releases,
         "drive_video_albums": drive_video_albums[:30],
-        "drive_audio_albums": drive_audio_albums[:24],
+        "drive_audio_albums": drive_audio_albums,
     }
 
     OUT_JSON.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

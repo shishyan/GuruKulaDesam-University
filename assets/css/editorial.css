@@ -2183,6 +2183,7 @@ html[data-lang="ta"] .vwa-series-title {
 
 /* Royal Obsidian Video Theater + Scrollable Full Episode Rail */
 .vwa-theater-box {
+  scroll-margin-top: 92px;
   background: linear-gradient(155deg, #121A24 0%, #192433 100%);
   border: 1.5px solid #D4A13E;
   border-radius: 18px;
@@ -2445,6 +2446,7 @@ html[data-lang="ta"] .vwa-series-title {
 
 /* Audio Sanctuary Deck & Full Track Table (/audio/) */
 .vwa-audio-deck {
+  scroll-margin-top: 92px;
   background: linear-gradient(135deg, #121A24 0%, #1B2634 100%);
   border: 1.5px solid #D4A13E;
   border-radius: 16px;
@@ -2487,7 +2489,7 @@ html[data-lang="ta"] .vwa-series-title {
 .vwa-audio-embed-bar iframe { width: 100%; height: 100%; border: 0; }
 .vwa-drive-audio-frame {
   width: 100%;
-  height: 92px;
+  height: 210px;
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid #2B3A4D;
@@ -2495,7 +2497,88 @@ html[data-lang="ta"] .vwa-series-title {
 }
 .vwa-drive-audio-frame iframe { width: 100%; height: 100%; border: 0; }
 
+/* Square 1:1 YouTube Music Album Cards & Art-Track Audio Player */
+.vwa-audio-player-split {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+.vwa-square-art-player {
+  width: 260px;
+  height: 260px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid #D4A13E;
+  background: #070B11;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+.vwa-square-art-player iframe { width: 100%; height: 100%; border: 0; }
+.vwa-album-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+.vwa-album-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-album-card:hover { transform: translateY(-3px); border-color: #121A24; box-shadow: var(--shadow-sm); }
+.vwa-album-card.active { border: 2px solid #D4A13E; box-shadow: var(--shadow-md); }
+.vwa-album-art {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-album-art img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.28s ease; }
+.vwa-album-card:hover .vwa-album-art img { transform: scale(1.04); }
+.vwa-album-play-fab {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #B83814;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.92rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.vwa-album-play-fab:hover { transform: scale(1.1); background: #D4A13E; color: #121A24; }
+.vwa-album-body { padding: 12px 14px 14px; }
+.vwa-album-title {
+  margin: 0 0 4px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #121A24;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vwa-album-meta { font-size: 0.74rem; color: var(--ink-muted); font-weight: 600; }
+@media (max-width: 1180px) { .vwa-album-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+  .vwa-album-grid { grid-template-columns: repeat(2, 1fr); }
+  .vwa-audio-player-split { grid-template-columns: 1fr; }
+  .vwa-square-art-player { width: 100%; max-width: 300px; height: 280px; margin: 0 auto; }
+}
+
 .vwa-audio-detail-card {
+  scroll-margin-top: 92px;
   background: #FFFFFF;
   border: 1px solid #DFD9CC;
   border-radius: 16px;
@@ -3223,6 +3306,7 @@ html[data-lang="ta"] .vwa-series-title {
 
 /* Royal Obsidian Video Theater + Scrollable Full Episode Rail */
 .vwa-theater-box {
+  scroll-margin-top: 92px;
   background: linear-gradient(155deg, #121A24 0%, #192433 100%);
   border: 1.5px solid #D4A13E;
   border-radius: 18px;
@@ -3485,6 +3569,7 @@ html[data-lang="ta"] .vwa-series-title {
 
 /* Audio Sanctuary Deck & Full Track Table (/audio/) */
 .vwa-audio-deck {
+  scroll-margin-top: 92px;
   background: linear-gradient(135deg, #121A24 0%, #1B2634 100%);
   border: 1.5px solid #D4A13E;
   border-radius: 16px;
@@ -3527,7 +3612,7 @@ html[data-lang="ta"] .vwa-series-title {
 .vwa-audio-embed-bar iframe { width: 100%; height: 100%; border: 0; }
 .vwa-drive-audio-frame {
   width: 100%;
-  height: 92px;
+  height: 210px;
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid #2B3A4D;
@@ -3535,7 +3620,88 @@ html[data-lang="ta"] .vwa-series-title {
 }
 .vwa-drive-audio-frame iframe { width: 100%; height: 100%; border: 0; }
 
+/* Square 1:1 YouTube Music Album Cards & Art-Track Audio Player */
+.vwa-audio-player-split {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+.vwa-square-art-player {
+  width: 260px;
+  height: 260px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid #D4A13E;
+  background: #070B11;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+.vwa-square-art-player iframe { width: 100%; height: 100%; border: 0; }
+.vwa-album-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+.vwa-album-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-album-card:hover { transform: translateY(-3px); border-color: #121A24; box-shadow: var(--shadow-sm); }
+.vwa-album-card.active { border: 2px solid #D4A13E; box-shadow: var(--shadow-md); }
+.vwa-album-art {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-album-art img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.28s ease; }
+.vwa-album-card:hover .vwa-album-art img { transform: scale(1.04); }
+.vwa-album-play-fab {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #B83814;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.92rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.vwa-album-play-fab:hover { transform: scale(1.1); background: #D4A13E; color: #121A24; }
+.vwa-album-body { padding: 12px 14px 14px; }
+.vwa-album-title {
+  margin: 0 0 4px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #121A24;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vwa-album-meta { font-size: 0.74rem; color: var(--ink-muted); font-weight: 600; }
+@media (max-width: 1180px) { .vwa-album-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+  .vwa-album-grid { grid-template-columns: repeat(2, 1fr); }
+  .vwa-audio-player-split { grid-template-columns: 1fr; }
+  .vwa-square-art-player { width: 100%; max-width: 300px; height: 280px; margin: 0 auto; }
+}
+
 .vwa-audio-detail-card {
+  scroll-margin-top: 92px;
   background: #FFFFFF;
   border: 1px solid #DFD9CC;
   border-radius: 16px;

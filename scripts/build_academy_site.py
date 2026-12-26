@@ -247,7 +247,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=8.1">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=8.3">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -1498,7 +1498,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=8.2"></script>',
+            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=8.4"></script>',
         ),
     )
     generated.append(vid_path)
@@ -1534,7 +1534,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=8.2"></script>',
+            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=8.4"></script>',
         ),
     )
     generated.append(aud_path)
