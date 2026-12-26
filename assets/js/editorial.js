@@ -33,6 +33,16 @@
       document.querySelectorAll("[data-placeholder-en]").forEach((el) => {
         el.placeholder = clean === "ta" ? (el.dataset.placeholderTa || el.dataset.placeholderEn) : el.dataset.placeholderEn;
       });
+      if (!document.documentElement.dataset.baseTitle) {
+        document.documentElement.dataset.baseTitle = document.title;
+      }
+      const baseT = document.documentElement.dataset.baseTitle;
+      if (clean === "ta") {
+        document.title = baseT
+          .replace(/Guru Kula Desam — Vedic Wisdom Institute(\s*\|\s*குரு குல தேசம்)?/g, "குரு குல தேசம் — வேத ஞானக் கழகம்");
+      } else {
+        document.title = baseT;
+      }
       window.dispatchEvent(new CustomEvent("vwa:lang-changed", { detail: { lang: clean } }));
     };
 

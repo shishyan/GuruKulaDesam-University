@@ -1,42 +1,45 @@
 /* ==========================================================================
-   Vedic Wisdom Academy — by Guru Kula Desam
-   v5.0 Ultra-Modern Executive Consulting Design System
-   Inspired by McKinsey, BCG, Bain, Stripe, Linear & Apple:
-   - Full-width fluid consulting grid (1520px container, edge-to-edge workspaces)
-   - Modern geometric typography: Plus Jakarta Sans + Instrument Sans + Noto Sans Tamil
-   - Optical white (#FFFFFF) + cool alabaster (#F6F7F9) + obsidian ink (#0B0D12)
+   Guru Kula Desam — Vedic Wisdom Institute
+   v8.0 Neo-Vedic Royal Academy Design System (Google Stitch Option 3)
+   - Ceremonial Royal Obsidian (#121A24) header & hero with Temple Brass (#D4A13E)
+     and Sacred Vermilion (#B83814) highlights
+   - Crisp Ivory Study Spaces (#F8F6F1) + Structured Bento Architecture (#FFFFFF)
+   - Typography: Playfair Display + Inter + Noto Sans Tamil
    - Instant zero-flash EN | தமிழ் global switchable language engine
-   - Zero emoji clutter, zero stacked toolbars, crisp hairline dividers
    ========================================================================== */
 
 :root {
-  --bg: #FFFFFF;
-  --bg-soft: #F6F7F9;
+  --bg: #F8F6F1;
+  --bg-soft: #EFECE4;
   --bg-elevated: #FFFFFF;
-  --ink: #0B0D12;
-  --ink-2: #3F4450;
-  --ink-muted: #6B7280;
-  --border: #E5E7EB;
-  --border-strong: #CBD5E1;
-  --accent: #0F172A;
-  --accent-hover: #1E293B;
-  --crimson: #9F1239;
-  --crimson-hover: #881337;
-  --crimson-soft: #FFF1F2;
-  --gold: #B45309;
-  --indigo: #1E1B4B;
-  --emerald: #047857;
-  --emerald-soft: #ECFDF5;
+  --obsidian: #121A24;
+  --obsidian-slate: #1B2634;
+  --obsidian-border: #2B3A4D;
+  --ink: #121A24;
+  --ink-2: #3A4454;
+  --ink-muted: #57606F;
+  --border: #DFD9CC;
+  --border-strong: #C9C0AF;
+  --accent: #121A24;
+  --accent-hover: #1B2634;
+  --crimson: #B83814;
+  --crimson-hover: #962C0E;
+  --crimson-soft: #FCF0EC;
+  --gold: #8A6214;
+  --brass: #D4A13E;
+  --indigo: #1B2634;
+  --emerald: #0F6E52;
+  --emerald-soft: #EBF7F3;
   --radius-xs: 6px;
-  --radius-sm: 8px;
-  --radius: 12px;
-  --radius-lg: 16px;
-  --shadow-xs: 0 1px 2px rgba(11, 13, 18, 0.04);
-  --shadow-sm: 0 6px 20px rgba(11, 13, 18, 0.06);
-  --shadow-md: 0 16px 40px rgba(11, 13, 18, 0.10);
-  --font-display: "Plus Jakarta Sans", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-sans: "Instrument Sans", "Plus Jakarta Sans", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
-  --max-w: 1520px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --shadow-xs: 0 2px 6px rgba(18, 26, 36, 0.05);
+  --shadow-sm: 0 10px 26px rgba(18, 26, 36, 0.08);
+  --shadow-md: 0 20px 48px rgba(18, 26, 36, 0.14);
+  --font-display: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Inter", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --max-w: 1440px;
   --gutter: clamp(20px, 3.8vw, 60px);
 }
 
@@ -1190,7 +1193,7 @@ body.vwa-workspace.vwa-workspace-padded .gkd-u-wrap {
 /* Single Slim Unified Reader Utility Bar (48px — replaces 6 stacked legacy bars!) */
 .vwa-slim-bar {
   position: sticky;
-  top: 64px;
+  top: 74px;
   z-index: 90;
   background: var(--bg-soft);
   border-bottom: 1px solid var(--border);
@@ -1260,8 +1263,8 @@ body.vwa-reader-page .gkd-wb-layout.toc-collapsed .gkd-wb-toc {
 }
 body.vwa-reader-page .gkd-wb-toc {
   position: sticky !important;
-  top: 112px !important;
-  max-height: calc(100vh - 112px) !important;
+  top: 122px !important;
+  max-height: calc(100vh - 122px) !important;
   overflow-y: auto !important;
   background: var(--bg-soft) !important;
   border: 0 !important;
@@ -1671,8 +1674,8 @@ body.vwa-reader-page .gkd-wb-main {
 
 .vwa-ai-panel {
   position: sticky;
-  top: 112px;
-  height: calc(100vh - 112px);
+  top: 122px;
+  height: calc(100vh - 122px);
   display: flex;
   flex-direction: column;
   background: #F8FAFC;
@@ -1999,6 +2002,15 @@ body.vwa-reader-page .gkd-wb-main {
   .vwa-section { padding: 56px 0; }
   .vwa-hero-split { padding: 40px 0 48px; }
 }
+/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px) */
+html[data-lang="ta"] .vwa-header-inner { gap: 12px !important; }
+html[data-lang="ta"] .vwa-nav { gap: 16px !important; }
+html[data-lang="ta"] .vwa-nav a { font-size: 0.81rem !important; }
+html[data-lang="ta"] .vwa-header-actions { gap: 8px !important; }
+html[data-lang="ta"] .vwa-role-link { padding: 4px 8px !important; font-size: 0.68rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 7px 11px !important; font-size: 0.76rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 10px !important; font-size: 0.76rem !important; }
+
 @media (max-width: 540px) {
   .vwa-header-inner { gap: 8px; }
   .vwa-brand { gap: 8px; min-width: 0; }
@@ -2119,4 +2131,359 @@ body.vwa-reader-page .gkd-wb-main {
   }
   .gkd-wb-fp-kicker, .gkd-wb-fp-stats { justify-content: center; }
   .gkd-wb-fp-sources { text-align: left; }
+}
+
+/* ==========================================================================
+   v8.0 NEO-VEDIC ROYAL ACADEMY (GOOGLE STITCH OPTION 3 — SITEWIDE MASTER)
+   Ceremonial Royal Obsidian Header & Hero + Crisp Ivory Study Workspaces
+   ========================================================================== */
+
+/* Header — Ceremonial Royal Obsidian Flagship Bar */
+.vwa-header {
+  background: rgba(18, 26, 36, 0.97) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid #2B3A4D !important;
+  color: #FFFFFF !important;
+}
+.vwa-header-inner { height: 74px !important; }
+.vwa-brand img {
+  width: 40px !important;
+  height: 40px !important;
+  border: 1.5px solid #D4A13E !important;
+  background: #1B2634;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.32);
+}
+.vwa-brand-name {
+  font-family: var(--font-display) !important;
+  font-size: 1.18rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  color: #FFFFFF !important;
+}
+html[data-lang="ta"] .vwa-brand-name {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: 1.02rem !important;
+}
+.vwa-brand-sub {
+  color: #D4A13E !important;
+  font-size: 0.72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+}
+.vwa-nav a { color: #CBD5E1 !important; font-size: 0.87rem !important; font-weight: 500 !important; }
+.vwa-nav a:hover, .vwa-nav a.active { color: #FFFFFF !important; }
+.vwa-nav a.active::after {
+  background: #D4A13E !important;
+  height: 2.5px !important;
+}
+.vwa-role-bar, .vwa-lang-switch {
+  background: #1B2634 !important;
+  border: 1px solid #2B3A4D !important;
+}
+.vwa-role-link, .vwa-lang-btn {
+  color: #CBD5E1 !important;
+  font-family: var(--font-sans) !important;
+}
+.vwa-role-link:hover, .vwa-lang-btn:hover {
+  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+}
+.vwa-role-link.active,
+html[data-lang="en"] .vwa-lang-btn[data-set-lang="en"],
+html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
+  background: #D4A13E !important;
+  color: #121A24 !important;
+  font-weight: 700 !important;
+}
+.vwa-header .vwa-btn-primary {
+  background: #B83814 !important;
+  color: #FFFFFF !important;
+  border-color: #B83814 !important;
+}
+.vwa-header .vwa-btn-primary:hover { background: #D44820 !important; }
+.gkd-nav-teacher-btn {
+  background: #1B2634 !important;
+  border: 1px solid rgba(212, 161, 62, 0.55) !important;
+  color: #F8F6F1 !important;
+}
+.gkd-nav-teacher-btn:hover {
+  border-color: #D4A13E !important;
+  color: #D4A13E !important;
+}
+.vwa-menu-btn { color: #FFFFFF !important; border-color: #2B3A4D !important; }
+.vwa-mobile-drawer { background: #121A24 !important; border-color: #2B3A4D !important; }
+.vwa-mobile-drawer a { color: #F8F6F1 !important; border-color: #1B2634 !important; }
+
+/* Native AI Teacher Strip Harmonization */
+.gkd-inline-teacher-sec {
+  background: #F8F6F1 !important;
+  border-bottom: 1px solid #DFD9CC !important;
+}
+.gkd-inline-teacher-card {
+  background: #FFFFFF !important;
+  border: 1px solid #DFD9CC !important;
+  border-top: 2.5px solid #D4A13E !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow-xs) !important;
+}
+.gkd-it-kicker { color: #8A6214 !important; }
+
+/* Ceremonial Royal Obsidian Hero (Homepage + Subpage Hero Banners Only) */
+.vwa-hero-split,
+.vwa-page-hero,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 58% 72% at 84% 30%, rgba(212, 161, 62, 0.16) 0%, transparent 65%),
+    linear-gradient(135deg, #121A24 0%, #172230 58%, #121A24 100%) !important;
+  color: #FFFFFF !important;
+  border-bottom: 3px solid #D4A13E !important;
+}
+.vwa-hero-split { padding: 80px 0 88px !important; }
+.vwa-page-hero,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] {
+  padding: 52px 0 !important;
+}
+.vwa-hero-split .vwa-eyebrow,
+.vwa-page-hero .vwa-eyebrow,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-eyebrow {
+  color: #D4A13E !important;
+}
+.vwa-hero-split .vwa-h1,
+.vwa-page-hero .vwa-h1,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-h1 {
+  color: #FFFFFF !important;
+}
+.vwa-hero-split .vwa-lead,
+.vwa-page-hero .vwa-lead,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-lead {
+  color: #CBD5E1 !important;
+}
+.vwa-page-hero .vwa-breadcrumb,
+.vwa-page-hero .vwa-breadcrumb a,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-breadcrumb,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-breadcrumb a {
+  color: #94A3B8 !important;
+}
+.vwa-page-hero .vwa-breadcrumb a:hover,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-breadcrumb a:hover {
+  color: #D4A13E !important;
+}
+
+.vwa-invocation {
+  background: rgba(27, 38, 52, 0.92);
+  border: 1px solid rgba(212, 161, 62, 0.45) !important;
+  border-left: 3px solid #D4A13E !important;
+  border-radius: 8px;
+  padding: 7px 14px !important;
+  color: #CBD5E1 !important;
+}
+.vwa-invocation strong { color: #D4A13E !important; }
+
+.vwa-hero-split .vwa-btn-outline,
+.vwa-page-hero .vwa-btn-outline,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-btn-outline {
+  color: #FFFFFF !important;
+  border-color: rgba(212, 161, 62, 0.55) !important;
+  background: rgba(27, 38, 52, 0.72) !important;
+}
+.vwa-hero-split .vwa-btn-outline:hover,
+.vwa-page-hero .vwa-btn-outline:hover,
+main > section.vwa-section-sm:first-child[style*="border-bottom:1px solid var(--border)"] .vwa-btn-outline:hover {
+  border-color: #D4A13E !important;
+  background: rgba(212, 161, 62, 0.16) !important;
+}
+.vwa-hero-split .vwa-btn-primary,
+.vwa-page-hero .vwa-btn-primary {
+  background: #D4A13E !important;
+  color: #121A24 !important;
+  font-weight: 700 !important;
+}
+.vwa-hero-split .vwa-btn-primary:hover,
+.vwa-page-hero .vwa-btn-primary:hover { background: #E3B452 !important; }
+
+.vwa-hero-meta {
+  border-top: 1px solid #2B3A4D !important;
+  color: #94A3B8 !important;
+}
+.vwa-hero-meta strong {
+  color: #D4A13E !important;
+  font-family: var(--font-display) !important;
+  font-size: 1.55rem !important;
+}
+.vwa-cover-trio a {
+  border: 1.5px solid rgba(212, 161, 62, 0.50) !important;
+  background: #1B2634 !important;
+  box-shadow: 0 24px 52px rgba(0, 0, 0, 0.48) !important;
+}
+.vwa-cover-trio figcaption {
+  background: #121A24 !important;
+  color: #D4A13E !important;
+  border-top: 1px solid rgba(212, 161, 62, 0.35);
+}
+
+/* Prestige Serif + Inter Typography with Generous Tamil Scaling */
+.vwa-eyebrow {
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.14em !important;
+  color: var(--gold) !important;
+}
+.vwa-h1 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(2.45rem, 4.4vw, 3.85rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.02em !important;
+}
+html[data-lang="ta"] .vwa-h1 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.9rem, 3.3vw, 2.85rem) !important;
+  line-height: 1.28 !important;
+  letter-spacing: -0.01em !important;
+}
+.vwa-h2 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(1.75rem, 3vw, 2.55rem) !important;
+  font-weight: 700 !important;
+  color: var(--ink);
+}
+html[data-lang="ta"] .vwa-h2 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.42rem, 2.3vw, 1.98rem) !important;
+  line-height: 1.3 !important;
+}
+.vwa-h3 {
+  font-family: var(--font-display) !important;
+  font-size: 1.24rem !important;
+  font-weight: 700 !important;
+}
+html[data-lang="ta"] .vwa-h3 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: 1.05rem !important;
+  line-height: 1.35 !important;
+}
+
+/* Architectural Buttons */
+.vwa-btn {
+  font-family: var(--font-sans) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+.vwa-btn-crimson {
+  background: #B83814 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 22px rgba(184, 56, 20, 0.25);
+}
+.vwa-btn-crimson:hover { background: #962C0E !important; }
+.vwa-btn-primary { background: #121A24 !important; color: #FFFFFF !important; }
+.vwa-btn-primary:hover { background: #B83814 !important; }
+.vwa-section-link { border-bottom-color: #B83814 !important; }
+
+/* Ivory Study Spaces & Structured Bento Cards */
+.vwa-section-tint {
+  background: #EFECE4 !important;
+  border-top: 1px solid #DFD9CC !important;
+  border-bottom: 1px solid #DFD9CC !important;
+}
+.vwa-role-card, .vwa-cert-card, .vwa-level-row, .vwa-book-card, .vwa-course-card, .vwa-card, .vwa-finder-box {
+  background: #FFFFFF !important;
+  border: 1px solid #DFD9CC !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-role-card { border-top: 3px solid #121A24 !important; }
+.vwa-role-card:nth-child(2) { border-top-color: #B83814 !important; }
+.vwa-role-card:nth-child(3) { border-top-color: #0F6E52 !important; }
+.vwa-role-card:nth-child(4) { border-top-color: #D4A13E !important; }
+.vwa-role-card:hover, .vwa-cert-card:hover, .vwa-level-row:hover, .vwa-book-card:hover, .vwa-course-card:hover {
+  border-color: #121A24 !important;
+  box-shadow: var(--shadow-md) !important;
+}
+.vwa-level-card {
+  border-radius: 12px !important;
+  border: 1px solid #DFD9CC !important;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-level-card:hover {
+  border-color: #121A24 !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+/* Role Workspace Hero (Student / Parent / Teacher / Admin) */
+.vwa-student-hero {
+  background: linear-gradient(135deg, #121A24 0%, #1B2634 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #2B3A4D !important;
+  border-top: 3px solid #D4A13E !important;
+}
+.vwa-student-hero h1, .vwa-student-hero h2, .vwa-student-hero .vwa-h2, .vwa-student-hero strong {
+  color: #FFFFFF !important;
+}
+.vwa-student-hero p, .vwa-student-hero .vwa-lead { color: #CBD5E1 !important; }
+.vwa-student-hero .vwa-eyebrow,
+.vwa-student-hero [style*="color:#4338CA"],
+.vwa-student-hero [style*="color:#BE123C"],
+.vwa-student-hero [style*="color:#047857"],
+.vwa-student-hero [style*="color:#B45309"] { color: #D4A13E !important; }
+.vwa-student-hero .vwa-btn-primary {
+  background: #D4A13E !important;
+  color: #121A24 !important;
+  font-weight: 700 !important;
+}
+.vwa-student-hero .vwa-btn-primary:hover { background: #E3B452 !important; }
+.vwa-student-hero .vwa-stat-tile {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: #2B3A4D !important;
+}
+.vwa-student-hero .vwa-stat-tile strong { color: #D4A13E !important; }
+.vwa-student-hero .vwa-stat-tile span { color: #CBD5E1 !important; }
+.vwa-student-hero .vwa-btn-outline {
+  color: #FFFFFF !important;
+  border-color: rgba(212, 161, 62, 0.55) !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Ceremonial Classroom Dark Band */
+.vwa-section-dark {
+  background:
+    radial-gradient(ellipse 60% 60% at 80% 20%, rgba(212, 161, 62, 0.14), transparent 60%),
+    #121A24 !important;
+  border-top: 2px solid #D4A13E;
+  border-bottom: 2px solid #D4A13E;
+}
+.vwa-section-dark .vwa-eyebrow-dark { color: #D4A13E !important; }
+.vwa-section-dark .vwa-btn-light { background: #D4A13E !important; color: #121A24 !important; font-weight: 700 !important; }
+
+.vwa-pill.active {
+  background: #121A24 !important;
+  border-color: #121A24 !important;
+  color: #D4A13E !important;
+}
+
+/* Ceremonial Royal Obsidian Footer */
+.vwa-footer {
+  background: #121A24 !important;
+  border-top: 3px solid #D4A13E !important;
+  color: #CBD5E1 !important;
+}
+.vwa-footer h4 { color: #D4A13E !important; }
+.vwa-footer a:hover { color: #FFFFFF !important; }
+
+/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px) */
+html[data-lang="ta"] .vwa-header-inner { gap: 12px !important; }
+html[data-lang="ta"] .vwa-nav { gap: 16px !important; }
+html[data-lang="ta"] .vwa-nav a { font-size: 0.81rem !important; }
+html[data-lang="ta"] .vwa-header-actions { gap: 8px !important; }
+html[data-lang="ta"] .vwa-role-link { padding: 4px 8px !important; font-size: 0.68rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 7px 11px !important; font-size: 0.76rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 10px !important; font-size: 0.76rem !important; }
+
+@media (max-width: 540px) {
+  .vwa-header-inner { height: 64px !important; }
+  .vwa-brand img { width: 34px !important; height: 34px !important; }
+  .vwa-brand-name { font-size: 0.96rem !important; }
+  .vwa-brand-sub { font-size: 0.64rem !important; }
+  .vwa-slim-bar { top: 64px !important; }
 }

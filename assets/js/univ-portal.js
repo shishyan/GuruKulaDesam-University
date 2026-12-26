@@ -972,7 +972,7 @@
             <div class="gkd-wb-fp-meta">
               <div class="gkd-wb-fp-kicker">
                 <span class="gkd-book-badge">${esc(catMeta.tier_ta || curBookData.tier_ta || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
-                <span class="gkd-wb-fp-inst">${t("Vedic Wisdom Institute · Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</span>
+                <span class="gkd-wb-fp-inst">${t("Guru Kula Desam · Vedic Wisdom Institute", "குரு குல தேசம் · வேத ஞானக் கழகம்")}</span>
               </div>
               <h1 class="gkd-wb-fp-title">${esc(en ? (curBookData.title_en || curBookData.title_ta) : curBookData.title_ta)}</h1>
               <div class="gkd-wb-fp-subtitle">${esc(en ? curBookData.title_ta : (curBookData.title_en || ""))}</div>

@@ -113,7 +113,7 @@ def render_cover_visual(book: dict, r: str, large: bool = False) -> str:
         <div class="vwa-mono-ta" style="font-size:{font_ta};">{bi(e(short_en), e(book["title_ta"]))}</div>
         <div class="vwa-mono-en">{bi(e(book["title_ta"]), e(short_en))}</div>
       </div>
-      <div class="vwa-mono-foot">Vedic Wisdom Institute</div>
+      <div class="vwa-mono-foot">Guru Kula Desam · Vedic Wisdom Institute</div>
     </div>'''
 
 
@@ -178,8 +178,8 @@ def render_shell(
           <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
             <img src="{r}/assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-display);font-size:1.02rem;color:#FFF;font-weight:700;">{bi("Vedic Wisdom Institute", "வேத ஞானக் கழகம்")}</div>
-              <div style="font-size:0.74rem;color:#94A3B8;">{bi("by Guru Kula Desam", "குரு குல தேசம்")}</div>
+              <div style="font-family:var(--font-display);font-size:1.08rem;color:#FFF;font-weight:700;">{bi("Guru Kula Desam", "குரு குல தேசம்")}</div>
+              <div style="font-size:0.74rem;color:#D4A13E;font-weight:600;">{bi("Vedic Wisdom Institute", "வேத ஞானக் கழகம்")}</div>
             </div>
           </div>
           <p style="margin:0 0 14px;line-height:1.62;color:#94A3B8;max-width:38ch;">
@@ -217,7 +217,7 @@ def render_shell(
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span>{bi("© Vedic Wisdom Institute by Guru Kula Desam", "© வேத ஞானக் கழகம் — குரு குல தேசம்")}</span>
+        <span>{bi("© Guru Kula Desam — Vedic Wisdom Institute", "© குரு குல தேசம் — வேத ஞானக் கழகம்")}</span>
         <span>{bi("Languages: English & Tamil Live · Telugu & Hindi Roadmap", "மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்")}</span>
       </div>
     </div>
@@ -243,18 +243,18 @@ def render_shell(
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=7.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=8.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
     <div class="vwa-header-inner">
       <a class="vwa-brand" href="{r}/">
-        <img src="{r}/assets/logo.png" alt="Vedic Wisdom Institute">
+        <img src="{r}/assets/logo.png" alt="Guru Kula Desam — Vedic Wisdom Institute">
         <div>
-          <div class="vwa-brand-name">{bi("Vedic Wisdom Institute", "வேத ஞானக் கழகம்")}</div>
-          <div class="vwa-brand-sub">{bi("by Guru Kula Desam", "குரு குல தேசம்")}</div>
+          <div class="vwa-brand-name">{bi("Guru Kula Desam", "குரு குல தேசம்")}</div>
+          <div class="vwa-brand-sub">{bi("Vedic Wisdom Institute", "வேத ஞானக் கழகம்")}</div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
@@ -395,7 +395,7 @@ def main():
             <div class="vwa-hero-grid">
               <div>
                 <div class="vwa-invocation"><strong>{bi("Om Saha Navavatu", "ஓம் சஹ நாவவது")}</strong> <span>{bi("AI-Guided Self-Study Online School · 100% Free", "AI ஆசிரியர் வழிகாட்டும் இணையப் பள்ளி · 100% இலவசம்")}</span></div>
-                <div class="vwa-eyebrow">{bi("Vedic Wisdom Institute · by Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</div>
+                <div class="vwa-eyebrow">{bi("Guru Kula Desam · Vedic Wisdom Institute", "குரு குல தேசம் · வேத ஞானக் கழகம்")}</div>
                 <h1 class="vwa-h1">{bi("The student-first AI online school for character, focus & Vedic clarity.", "நல்லொழுக்கம், கவனம் & வேதத் தெளிவு வளர்க்கும் மாணவர் இணையப் பள்ளி.")}</h1>
                 <p class="vwa-lead">
                   {bi("A complete Vedic life-coaching & online school sanctuary for students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen—combining 40 guided 1–3 month counseling mini-books with colorful recovery badges, an interactive AI Guru Counselor, and 82 illustrated Vedic books.", "மாணவர்கள், நவீன அடிமைத்தனங்களில் சிக்கிய இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள், வண்ண மீட்புப் பதக்கங்கள், AI குரு ஆலோசகர் மற்றும் 82 வண்ணப் பாடநூல்கள் கொண்ட முழுமையான இணையப் பள்ளி.")}
@@ -616,8 +616,8 @@ def main():
         '''
         return render_shell(
             rel_path,
-            "Vedic Wisdom Institute — by Guru Kula Desam | வேத ஞானக் கழகம்",
-            "Vedic Wisdom Institute by Guru Kula Desam: 82 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. Bilingual English & Tamil, child assessment, 100% free.",
+            "Guru Kula Desam — Vedic Wisdom Institute | குரு குல தேசம்",
+            "Guru Kula Desam — Vedic Wisdom Institute: 82 open Vedic-Tamil wisdom books across a 7-level, 24.5-year progression. Bilingual English & Tamil, child assessment, 100% free.",
             "home",
             body,
             academy,
@@ -726,7 +726,7 @@ def main():
         as_path,
         render_shell(
             as_path,
-            "Child & Learner Assessment | Vedic Wisdom Institute",
+            "Child & Learner Assessment | Guru Kula Desam — Vedic Wisdom Institute",
             "Evaluate your child's age, understanding, interest, motivation, and short-term/long-term goals for tailored Vedic Wisdom Institute course recommendations.",
             "assessment",
             as_body,
@@ -811,7 +811,7 @@ def main():
           </div>
         </section>
         '''
-        write_page(rel_path, render_shell(rel_path, "7-Level Progression | Vedic Wisdom Institute", "Explore all 7 levels of Vedic Wisdom Institute.", "levels", body, academy))
+        write_page(rel_path, render_shell(rel_path, "7-Level Progression | Guru Kula Desam — Vedic Wisdom Institute", "Explore all 7 levels of Vedic Wisdom Institute.", "levels", body, academy))
         generated.append(rel_path)
 
     build_levels_index()
@@ -875,7 +875,7 @@ def main():
           </div>
         </section>
         '''
-        write_page(rel_path, render_shell(rel_path, f"Level {ln}: {l['rank_en']} | Vedic Wisdom Institute", l["meaning_en"], "levels", body, academy))
+        write_page(rel_path, render_shell(rel_path, f"Level {ln}: {l['rank_en']} | Guru Kula Desam — Vedic Wisdom Institute", l["meaning_en"], "levels", body, academy))
         generated.append(rel_path)
 
     # =====================================================================
@@ -888,7 +888,7 @@ def main():
         bk_path,
         render_shell(
             bk_path,
-            "82-Book Open Library | Vedic Wisdom Institute",
+            "82-Book Open Library | Guru Kula Desam — Vedic Wisdom Institute",
             "Browse all 82 free Vedic-Tamil books across Levels 1 to 7.",
             "books",
             f'''
@@ -1048,7 +1048,7 @@ def main():
           </div>
         </section>
         '''
-        write_page(rel_path, render_shell(rel_path, f"{short_en} ({b['title_ta']}) | Vedic Wisdom Institute", b.get("title_en",""), "books", body, academy))
+        write_page(rel_path, render_shell(rel_path, f"{short_en} ({b['title_ta']}) | Guru Kula Desam — Vedic Wisdom Institute", b.get("title_en",""), "books", body, academy))
         generated.append(rel_path)
 
     # =====================================================================
@@ -1056,7 +1056,7 @@ def main():
     # =====================================================================
     sp_path = "study-plan/index.html"
     sp_r = rel_root(sp_path)
-    write_page(sp_path, render_shell(sp_path, "Custom Study Plan | Vedic Wisdom Institute", "Build a tailored study plan combining Mandatory Core and Parent-Chosen Electives.", "study-plan", f'''
+    write_page(sp_path, render_shell(sp_path, "Custom Study Plan | Guru Kula Desam — Vedic Wisdom Institute", "Build a tailored study plan combining Mandatory Core and Parent-Chosen Electives.", "study-plan", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
         <div>
@@ -1074,7 +1074,7 @@ def main():
 
     cl_path = "classroom/index.html"
     cl_r = rel_root(cl_path)
-    write_page(cl_path, render_shell(cl_path, "Classes, Live Q&A & 1-on-1 Mentoring | Vedic Wisdom Institute", "Animated classes, Weekly Live Q&A circles, and 1-on-1 mentoring.", "classroom", f'''
+    write_page(cl_path, render_shell(cl_path, "Classes, Live Q&A & 1-on-1 Mentoring | Guru Kula Desam — Vedic Wisdom Institute", "Animated classes, Weekly Live Q&A circles, and 1-on-1 mentoring.", "classroom", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container">
         <nav class="vwa-breadcrumb"><a href="{cl_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Classes", "வகுப்புகள்")}</span></nav>
@@ -1137,7 +1137,7 @@ def main():
     en_path = "enroll/index.html"
     en_r = rel_root(en_path)
     lvl_opts = "\n".join(f'<option value="{l["level"]}">Level {l["level"]}: {e(l["rank_en"])} ({e(l["color_name"])} · {e(l["duration_en"])})</option>' for l in levels)
-    write_page(en_path, render_shell(en_path, "Open Free Enrollment & Voluntary Guru-Dakshina | Vedic Wisdom Institute", "Enroll 100% free with voluntary Guru-Dakshina.", "enroll", f'''
+    write_page(en_path, render_shell(en_path, "Open Free Enrollment & Voluntary Guru-Dakshina | Guru Kula Desam — Vedic Wisdom Institute", "Enroll 100% free with voluntary Guru-Dakshina.", "enroll", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container">
         <nav class="vwa-breadcrumb"><a href="{en_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Enroll Free", "இலவசப் பதிவு")}</span></nav>
@@ -1182,7 +1182,7 @@ def main():
 
     ab_path = "about/index.html"
     ab_r = rel_root(ab_path)
-    write_page(ab_path, render_shell(ab_path, "About & Indian Dharmic Sovereignty | Vedic Wisdom Institute", "Mission, Guides, Child-Safety Standard, and Indian Dharmic Authority.", "about", f'''
+    write_page(ab_path, render_shell(ab_path, "About & Indian Dharmic Sovereignty | Guru Kula Desam — Vedic Wisdom Institute", "Mission, Guides, Child-Safety Standard, and Indian Dharmic Authority.", "about", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);">
       <div class="vwa-container">
         <nav class="vwa-breadcrumb"><a href="{ab_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("About", "எங்களைப் பற்றி")}</span></nav>
@@ -1283,7 +1283,7 @@ def main():
       }});
     </script>
     '''
-    write_page(rd_path, render_shell(rd_path, "AI-Guided Web Book Reader | Vedic Wisdom Institute", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
+    write_page(rd_path, render_shell(rd_path, "AI-Guided Web Book Reader | Guru Kula Desam — Vedic Wisdom Institute", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
     generated.append(rd_path)
 
     # 8B. /pdf/ — Full-Viewport Chapter-Split In-Page PDF Study Room
@@ -1311,7 +1311,7 @@ def main():
       }});
     </script>
     '''
-    write_page(pf_path, render_shell(pf_path, "Chapter-Split PDF Study Room | Vedic Wisdom Institute", "Read fast chapter-split Color PDFs and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=6.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
+    write_page(pf_path, render_shell(pf_path, "Chapter-Split PDF Study Room | Guru Kula Desam — Vedic Wisdom Institute", "Read fast chapter-split Color PDFs and Clean B&W Print PDFs inside the Academy.", "books", pf_body, academy, extra_head=f'<link rel="stylesheet" href="{pf_r}/assets/css/univ.css?v=6.0">', extra_scripts=pf_scripts, body_class="vwa-site vwa-workspace", hide_footer=True))
     generated.append(pf_path)
 
     # 8C. /my-learning/ — Clean 2-Tab Progress & Quizzes Dashboard
@@ -1359,7 +1359,7 @@ def main():
       }});
     </script>
     '''
-    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Vedic Wisdom Institute", "Track learner progress, saved study plans, and interactive chapter quizzes.", "student", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=6.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
+    write_page(ml_path, render_shell(ml_path, "My Learning & Quizzes | Guru Kula Desam — Vedic Wisdom Institute", "Track learner progress, saved study plans, and interactive chapter quizzes.", "student", ml_body, academy, extra_head=f'<link rel="stylesheet" href="{ml_r}/assets/css/univ.css?v=6.0">', extra_scripts=ml_scripts, body_class="vwa-site vwa-workspace vwa-workspace-padded"))
     generated.append(ml_path)
 
     # =====================================================================
@@ -1367,7 +1367,7 @@ def main():
     # =====================================================================
     co_path = "courses/index.html"
     co_r = rel_root(co_path)
-    write_page(co_path, render_shell(co_path, "40 Life-Coaching, Addiction & Family Counseling Mini-Books | Vedic Wisdom Institute", "40 guided 1–3 month Vedic counseling mini-books with bespoke colorful recovery badges for students, youth addictions, families, parents, and businessmen.", "courses", f'''
+    write_page(co_path, render_shell(co_path, "40 Life-Coaching, Addiction & Family Counseling Mini-Books | Guru Kula Desam — Vedic Wisdom Institute", "40 guided 1–3 month Vedic counseling mini-books with bespoke colorful recovery badges for students, youth addictions, families, parents, and businessmen.", "courses", f'''
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:linear-gradient(135deg,#EEF2FF 0%,#FFFBEB 55%,#ECFDF5 100%);">
       <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
         <div>
@@ -1393,7 +1393,7 @@ def main():
             cm_path,
             render_shell(
                 cm_path,
-                f"{c_item['title_en']} — Counseling Mini-Book | Vedic Wisdom Institute",
+                f"{c_item['title_en']} — Counseling Mini-Book | Guru Kula Desam — Vedic Wisdom Institute",
                 f"{c_item['duration']} guided Vedic counseling mini-book: {c_item['wish_en']}",
                 "courses",
                 f'''
@@ -1420,10 +1420,10 @@ def main():
         generated.append(cm_path)
 
     for role_slug, role_nav, role_title, role_desc, mount_id in [
-        ("student/index.html", "student", "Student Mode — Self-Study Hub | Vedic Wisdom Institute", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
-        ("parent/index.html", "parent", "Parent Mode — Family Console | Vedic Wisdom Institute", "Monitor siblings, review AI Teacher Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
-        ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Vedic Wisdom Institute", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
-        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Vedic Wisdom Institute", "Configure live Gemini AI Teacher and voice settings, inspect 82-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
+        ("student/index.html", "student", "Student Mode — Self-Study Hub | Guru Kula Desam — Vedic Wisdom Institute", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
+        ("parent/index.html", "parent", "Parent Mode — Family Console | Guru Kula Desam — Vedic Wisdom Institute", "Monitor siblings, review AI Teacher Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
+        ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Guru Kula Desam — Vedic Wisdom Institute", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
+        ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Guru Kula Desam — Vedic Wisdom Institute", "Configure live Gemini AI Teacher and voice settings, inspect 82-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
     ]:
         rr = rel_root(role_slug)
         write_page(role_slug, render_shell(role_slug, role_title, role_desc, role_nav, f'''
@@ -1451,7 +1451,7 @@ def main():
             lvl_tag_en = f"Level {ln} · {e(l['color_name'])}"
             lvl_rows.append(f'<a class="vwa-level-row" href="{r}/levels/{l["slug"]}/" style="border-left:5px solid {pal["ribbon"] if ln != 7 else "#94A3B8"};"><div class="vwa-level-badge-block"><span style="font-size:0.75rem;font-weight:700;color:var(--ink-muted);">{bi(lvl_tag_en, f"நிலை {ln}")}</span><strong style="font-family:var(--font-display);font-size:1.25rem;">{bi(e(l["duration_en"]), e(l["duration_ta"]))}</strong></div><div><h3 class="vwa-h3">{bi(e(l["rank_en"]), e(l["rank_ta"].split("(")[0].strip()))}</h3><p style="margin:0;color:var(--ink-2);font-size:0.9rem;">{e(l["meaning_en"])}</p></div><span class="vwa-btn vwa-btn-outline vwa-btn-sm">{bi("Open →", "திற →")}</span></a>')
         hub_books = "\n".join(render_book_card(book_map[k], level_by_book, levels_map, r) for k in hub_keys if k in book_map)
-        write_page(rel_path, render_shell(rel_path, f"{cert['name_en']} | Vedic Wisdom Institute", cert["summary_en"], "levels", f'''
+        write_page(rel_path, render_shell(rel_path, f"{cert['name_en']} | Guru Kula Desam — Vedic Wisdom Institute", cert["summary_en"], "levels", f'''
         <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);"><div class="vwa-container"><nav class="vwa-breadcrumb"><a href="{r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi(e(cert["name_en"]), e(cert["name_ta"]))}</span></nav><div class="vwa-eyebrow">{e(cert["duration_label"])}</div><h1 class="vwa-h1">{bi(e(cert["name_en"]), e(cert["name_ta"]))}</h1><p class="vwa-lead">{e(cert["summary_en"])}</p></div></section>
         <section class="vwa-section-sm"><div class="vwa-container"><div class="vwa-level-row-list">{''.join(lvl_rows)}</div></div></section>
         <section class="vwa-section vwa-section-tint"><div class="vwa-container"><h2 class="vwa-h2" style="margin-bottom:24px;">{bi("Mandatory Core Books", "கட்டாய அடிப்படை நூல்கள்")}</h2><div class="vwa-book-grid">{hub_books}</div></div></section>
