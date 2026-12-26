@@ -36,7 +36,7 @@ PLANNED_63_79 = [
     {"key": "63", "tier": "Research", "title_ta": "சைவவியல்", "title_en": "Saivaviyal — Complete Shaivism & Twelve Thirumurais", "cover_image": "shiva_tripundram.jpg"},
     {"key": "64", "tier": "Research", "title_ta": "வைணவவியல்", "title_en": "Vaishnavaviyal — Twelve Azhwars, Pancharatra & Prapatti", "cover_image": "universal_anjali_prayer.jpg"},
     {"key": "65", "tier": "Research", "title_ta": "கௌமாரவியல்", "title_en": "Kaumaraviyal — Lord Murugan, Arupadaiveedu & Kanda Puranam", "cover_image": "sacred_peacock_grove.jpg"},
-    {"key": "66", "tier": "Research", "title_ta": "காணாபத்தியவியல்", "title_en": "Ganapathiyaviyal — Vinayagar Agaval & 32 Forms of Ganapati", "cover_image": "temple_bell_morning.jpg"},
+    {"key": "66", "tier": "Research", "title_ta": "கணாபத்தியியல்", "title_en": "Ganapathiyaviyal — Vinayagar Agaval & 32 Forms of Ganapati", "cover_image": "temple_bell_morning.jpg"},
     {"key": "67", "tier": "Research", "title_ta": "சௌரவியல்", "title_en": "Sauraviyal — Vedic Surya, Gayatri & Aditya Hridayam", "cover_image": "grade12_vallalar_light_dissolution.jpg"},
     {"key": "68", "tier": "Research", "title_ta": "குருஞானவியல்", "title_en": "Gurugnanaviyal — Adi Shankara, Maha Periyava, Siddhars & Ramana", "cover_image": "dharma_09_guru_dakshina_reverence.jpg"},
     {"key": "69", "tier": "Research", "title_ta": "யாகவியல்", "title_en": "Yagaviyal — Vedic Yajna, Agnihotra & Pancha Maha Yajna", "cover_image": "grade6_pancha_maha_yajna.jpg"},
