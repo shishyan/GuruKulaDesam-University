@@ -1519,7 +1519,7 @@ def main():
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
     <script src="{rd_r}/assets/js/univ-portal.js?v=9.5"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=9.5"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=9.6"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;

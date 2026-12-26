@@ -862,20 +862,24 @@ ${parts.join("\n\n")}`;
   async function callOpenAICompatible(endpoint, apiKey, modelId, messages, opts = {}) {
     const headers = { "Content-Type": "application/json" };
     if (apiKey) headers["Authorization"] = `Bearer ${apiKey}`;
+    const bodyObj = {
+      model: modelId || "auto",
+      max_tokens: opts.maxTokens || 720,
+      temperature: 0.35,
+      messages,
+    };
+    if (opts.edgeContext && typeof opts.edgeContext === "object") {
+      bodyObj.context = opts.edgeContext;
+    }
     const resp = await fetch(endpoint, {
       method: "POST",
       headers,
-      body: JSON.stringify({
-        model: modelId || "auto",
-        max_tokens: opts.maxTokens || 720,
-        temperature: 0.4,
-        messages,
-      }),
+      body: JSON.stringify(bodyObj),
     });
     const data = await resp.json();
     const content = data?.content || data?.choices?.[0]?.message?.content || "";
     if (!resp.ok || !content) throw new Error(data?.error?.message || data?.error || `HTTP ${resp.status}`);
-    return { text: content, label: data.model_label || modelId || "Server AI" };
+    return { text: content, label: data.model_label || modelId || "Server AI", cache: data.cache || "" };
   }
 
   function buildReaderContextSummary(q) {
@@ -953,11 +957,20 @@ ${parts.join("\n\n")}`;
       return { text: r.text, hits, engineLabel: r.label };
     }
 
-    // 2. Primary Server AI Worker (https://ai.gurukuladesam.org/api/chat — handles GCP LLM / Cloudflare Workers AI)
+    // 2. Primary Server AI Worker (https://ai.gurukuladesam.org/api/chat — Ultra Edge Cache + GCP LLM / Cloudflare AI)
     // Strictly ZERO client-side WebGPU or ONNX model downloads so old PCs & phones stay fast and light!
+    const apiCtx = (window.GKD_PORTAL_API && window.GKD_PORTAL_API.getCurrentContext) ? window.GKD_PORTAL_API.getCurrentContext() : null;
+    const activeRole = (window.GkdAuth && window.GkdAuth.getRole && window.GkdAuth.getRole()) || document.documentElement.dataset.role || "student";
+    const edgeContext = opts.edgeContext || {
+      bookKey: (apiCtx && apiCtx.bookKey) || "",
+      chapterNum: (apiCtx && apiCtx.chapterNumber) || 0,
+      lessonNum: (apiCtx && apiCtx.lesson && apiCtx.lesson.num) || "",
+      lang: isTa() ? "ta" : "en",
+      role: activeRole,
+    };
     const modelId = engineSpec.startsWith("cloud:") ? engineSpec.slice(6) : (engineSpec === "auto" ? "auto" : engineSpec);
-    const r = await callOpenAICompatible(CHAT_API, "", modelId || "auto", messages, opts);
-    return { text: r.text, hits, engineLabel: r.label };
+    const r = await callOpenAICompatible(CHAT_API, "", modelId || "auto", messages, { ...opts, edgeContext });
+    return { text: r.text, hits, engineLabel: r.label, cache: r.cache };
   }
 
   /* =====================================================================

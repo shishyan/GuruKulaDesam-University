@@ -1004,7 +1004,7 @@
     // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.5`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.6`;
       s.defer = true;
       document.body.appendChild(s);
     }

@@ -407,6 +407,14 @@
 
     const resolved = resolveTargetChapterAndLesson(question, ctx);
     const chapterContext = buildBookChapterContext(ctx, resolved);
+    const activeRole = (window.GkdAuth && window.GkdAuth.getRole && window.GkdAuth.getRole()) || document.documentElement.dataset.role || "student";
+    const edgeContext = {
+      bookKey: ctx.bookKey || "",
+      chapterNum: (resolved.chapter && resolved.chapter.num) || ctx.chapterNumber || 1,
+      lessonNum: (resolved.matchedLesson && resolved.matchedLesson.num) || (ctx.lesson && ctx.lesson.num) || "",
+      lang,
+      role: activeRole,
+    };
 
     try {
       const chosenEngine = cfg.engineSpec || (cfg.model === "zero" ? "zero" : "cloud:auto");
@@ -415,6 +423,7 @@
           agentId: cfg.agentId || "v1",
           engine: chosenEngine,
           extraContext: chapterContext,
+          edgeContext,
           skipSkillRetrieval: true,
           maxTokens: 640,
         });
@@ -433,6 +442,7 @@
           body: JSON.stringify({
             model: "auto",
             max_tokens: 520,
+            context: edgeContext,
             messages: [
               { role: "system", content: sys },
               { role: "user", content: question }
