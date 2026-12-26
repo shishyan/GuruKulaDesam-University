@@ -226,7 +226,8 @@
           maxTokens: 640,
         });
         if (res && res.text) {
-          return { text: res.text, visual: visualHtml };
+          const fmt = window.GKD_TEACHER.formatStudentReply ? window.GKD_TEACHER.formatStudentReply(res.text) : res.text;
+          return { text: fmt, visual: visualHtml };
         }
       } else {
         const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
@@ -324,17 +325,10 @@
               <span class="t-en">AI Teacher · Acharya Guide</span><span class="t-ta">AI ஆசிரியர் · வழிகாட்டி</span>
             </div>
             <div style="font-size:0.74rem;color:var(--emerald);font-weight:600;">
-              <span class="t-en">Online · Text · Voice · Visual</span><span class="t-ta">இணைப்பில் · உரை · குரல் · காட்சி</span>
+              <span class="t-en">Online · Text &amp; Visual Guide</span><span class="t-ta">இணைப்பில் · உரை &amp; காட்சி வழிகாட்டி</span>
             </div>
           </div>
         </div>
-        <button type="button" id="vwaAiStopVoice" class="vwa-slim-btn" style="font-size:0.72rem;padding:4px 8px;" title="Stop voice">Mute</button>
-      </div>
-
-      <div class="vwa-ai-modes" role="tablist" aria-label="AI Teacher Answer Mode">
-        <button type="button" class="vwa-ai-mode-btn active" data-ai-mode="text"><span class="t-en">Text</span><span class="t-ta">உரை</span></button>
-        <button type="button" class="vwa-ai-mode-btn" data-ai-mode="voice"><span class="t-en">Voice</span><span class="t-ta">குரல்</span></button>
-        <button type="button" class="vwa-ai-mode-btn" data-ai-mode="visual"><span class="t-en">Visual</span><span class="t-ta">காட்சி</span></button>
       </div>
 
       <div class="vwa-ai-chips">
@@ -346,13 +340,12 @@
 
       <div class="vwa-ai-messages" id="vwaAiMessages" aria-live="polite">
         <div class="vwa-ai-msg bot">
-          <div class="t-en">Namaskaram! I am your AI Teacher. While you read this chapter, ask me anything—I can explain in simple English or Tamil, draw a visual diagram, or speak aloud in Voice Mode.</div>
-          <div class="t-ta">வணக்கம்! நான் உங்கள் AI ஆசிரியர். இந்த இயலைப் படிக்கும்போது எதை வேண்டுமானாலும் கேளுங்கள்—எளிய விளக்கம், காட்சி வரைபடம் அல்லது குரல் முறையில் உதவுவேன்.</div>
+          <div class="t-en">Namaskaram! I am your AI Teacher. While you read this chapter, type any question below—I can explain in simple English or Tamil, draw a visual diagram, or quiz you.</div>
+          <div class="t-ta">வணக்கம்! நான் உங்கள் AI ஆசிரியர். இந்த இயலைப் படிக்கும்போது எதை வேண்டுமானாலும் தட்டச்சு செய்து கேளுங்கள்—எளிய விளக்கம், காட்சி வரைபடம் அல்லது வினாக்களுடன் உதவுவேன்.</div>
         </div>
       </div>
 
       <form class="vwa-ai-form" id="vwaAiForm">
-        <button type="button" id="vwaAiMicBtn" class="vwa-slim-btn" title="Speak your question">Mic</button>
         <input id="vwaAiInput" type="text" placeholder="Ask AI Teacher anything..." data-placeholder-en="Ask AI Teacher anything..." data-placeholder-ta="AI ஆசிரியரிடம் கேளுங்கள்...">
         <button type="submit" class="vwa-btn vwa-btn-crimson vwa-btn-sm"><span class="t-en">Ask</span><span class="t-ta">கேள்</span></button>
       </form>
@@ -368,14 +361,6 @@
         ? window.GKD_TEACHER.renderMarkdown(text)
         : `<div style="white-space:pre-line;">${esc(text)}</div>`;
       div.innerHTML = `${bodyHtml}${visualHtml || ""}`;
-      if (role === "bot") {
-        const readBtn = document.createElement("button");
-        readBtn.type = "button";
-        readBtn.className = "vwa-ai-speak-mini";
-        readBtn.textContent = getLang() === "ta" ? "ஒலி வடிவில் கேள்" : "Listen Aloud";
-        readBtn.onclick = () => speakText(text);
-        div.appendChild(readBtn);
-      }
       msgs.appendChild(div);
       msgs.scrollTop = msgs.scrollHeight;
     };
@@ -388,24 +373,7 @@
       const res = await generateAiReply(cleanQ, ctx);
       appendMsg("bot", res.text, res.visual);
       logParentQA(cleanQ, res.text, ctx.bookTitleEn || ctx.bookTitleTa, (ctx.lesson && (ctx.lesson.title_en || ctx.lesson.title_ta)) || "");
-      if (activeMode === "voice" || getConfig().autoSpeak) {
-        speakText(res.text);
-      }
     };
-
-    host.querySelectorAll("[data-ai-mode]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeMode = btn.dataset.aiMode || "text";
-        host.querySelectorAll("[data-ai-mode]").forEach((x) => x.classList.toggle("active", x === btn));
-        if (activeMode === "visual") {
-          handleAsk("Show a visual diagram of this lesson");
-        } else if (activeMode === "voice") {
-          const ctx = getLessonContext();
-          const l = ctx.lesson || {};
-          speakText(getLang() === "ta" ? `வணக்கம். இப்போது நாம் ${l.title_ta || "இப்பாடத்தைப்"} படிக்கிறோம். உங்கள் கேள்வியை மைக் பொத்தானை அழுத்திக் கேளுங்கள்.` : `Namaskaram! Voice mode is active for ${l.title_en || "this lesson"}. Tap the Mic button to ask your question aloud.`);
-        }
-      });
-    });
 
     host.querySelectorAll("[data-ai-prompt]").forEach((btn) => {
       btn.addEventListener("click", () => handleAsk(btn.dataset.aiPrompt));
@@ -418,45 +386,15 @@
       handleAsk(q);
     });
 
-    document.getElementById("vwaAiStopVoice").addEventListener("click", stopSpeaking);
-
-    // Universal Neural Microphone Input (MediaRecorder -> Whisper v3 Turbo)
-    const micBtn = document.getElementById("vwaAiMicBtn");
-    if (micBtn) {
-      micBtn.addEventListener("click", () => {
-        if (window.GKD_VOICE && window.GKD_VOICE.startMic) {
-          window.GKD_VOICE.startMic({
-            onInterim: (txt) => { input.placeholder = txt; },
-            onFinal: (tr) => {
-              input.placeholder = getLang() === "ta" ? "AI ஆசிரியரிடம் கேளுங்கள்..." : "Ask AI Teacher anything...";
-              if (tr) { activeMode = "voice"; handleAsk(tr); }
-            },
-            onState: (st, detail) => {
-              isListening = st === "listening";
-              micBtn.classList.toggle("active", st === "listening");
-              micBtn.textContent = st === "listening" ? "Stop" : (st === "transcribing" ? "…" : "Mic");
-              if (st === "error" && detail === "not-allowed") {
-                appendMsg("bot", "Please allow microphone permission in your browser bar to speak aloud.", "");
-              }
-            }
-          });
-        }
-      });
-    }
-
     // Expose global trigger so any "Explain in English (AI Teacher)" button inside a lesson opens & answers immediately!
     window.VWA_AI_TEACHER = {
       ask: (prompt, mode) => {
-        if (mode) {
-          activeMode = mode;
-          host.querySelectorAll("[data-ai-mode]").forEach((x) => x.classList.toggle("active", x.dataset.aiMode === mode));
-        }
+        if (mode && mode !== "voice") activeMode = mode;
         host.classList.remove("collapsed");
         const sh = document.getElementById("vwaStudioShell");
         if (sh) sh.classList.remove("ai-collapsed");
         handleAsk(prompt);
       },
-      speak: speakText,
       stop: stopSpeaking,
     };
   }

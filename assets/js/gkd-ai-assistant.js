@@ -846,12 +846,15 @@
     const activeRole = (window.GkdAuth && window.GkdAuth.getRole && window.GkdAuth.getRole()) || document.documentElement.dataset.role || "admin";
 
     if (compactLocal) {
-      const topHit = hits[0] ? `${hits[0].chapter.title}: ${(hits[0].chapter.core_idea || "").slice(0, 260)}` : "";
-      const extra = extraLessonContext ? `\nLesson: ${extraLessonContext.slice(0, 320)}` : "";
+      const topHit = hits[0] ? `${hits[0].chapter.title}: ${(hits[0].chapter.core_idea || "").slice(0, 220)}` : "";
+      const extra = extraLessonContext ? `\nLesson: ${extraLessonContext.slice(0, 260)}` : "";
       return `You are ${agent.en} at Guru Kula Desam (gurukuladesam.org — Duty. Dignity. Discipline.).
 Active User Role: ${activeRole.toUpperCase()}. ${langInstruction}
-Think clearly and answer the user's exact question directly with wisdom, structure, and practical clarity (under 160 words unless asked for more). Cite relevant scriptures or site paths (/books/, /courses/, /boards/, /levels/, /audio/) naturally. Never invent verse numbers or medical diagnoses.
-Page: ${pageCtx.title}${topHit ? `\nGrounded Context: ${topHit}` : ""}${extra}`;
+FORMAT (STRICT — NEVER A WALL OF TEXT):
+1. Start with a 1-sentence **Summary**.
+2. Then list 3-4 concise bullet points (- **Concept:** clear explanation).
+3. End with 1 short **Takeaway** (total under 140 words).
+Page: ${pageCtx.title}${topHit ? `\nContext: ${topHit}` : ""}${extra}`;
     }
 
     const parts = [
@@ -870,15 +873,38 @@ Page: ${pageCtx.title}${topHit ? `\nGrounded Context: ${topHit}` : ""}${extra}`;
     }
     return `You are the deeply thoughtful, reasoning Vedic Acharya & Mentor (${agent.en}) inside https://gurukuladesam.org (Guru Kula Desam — Duty. Dignity. Discipline.).
 ACTIVE USER ROLE: ${activeRole.toUpperCase()} (tailor your tone, examples, and recommended pages specifically for a ${activeRole}).
-REASONING & TEACHING RULES:
+REASONING & FORMATTING RULES (STRICT — NEVER WRITE A WALL OF TEXT):
 1. ${langInstruction}
-2. THINK DEEPLY AND ANSWER DIRECTLY: Analyze the user's exact question carefully, synthesize insights cleanly like a frontier scholar-mentor, and give concrete, immediately usable guidance. Never dump raw markdown fragments or generic boilerplate.
-3. Structure answers crisply (direct thesis first, 2–4 actionable points or scriptural insights, concise closing step). Aim for 120–240 words unless deep scholarly analysis is requested.
-4. Ground references in the active page/lesson context and verified skill chapters below. Include direct relative site links (like /boards/, /books/, /courses/, /levels/, /assessment/, /reader/, /audio/, /videos/, /settings/) whenever directly helpful.
-5. Never invent verse numbers, URLs, or medical diagnoses (keep Ayurveda & counseling strictly educational/lifestyle).
-6. CRISIS SAFETY GATE: For self-harm, suicide, severe alcohol/substance withdrawal (seizures, delirium tremens, hallucinations), domestic violence, or abuse, IMMEDIATELY lead with Level 4 Human Counselor (Founder/Guru) + India Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.
+2. ALWAYS format every reply with scannable structure for students:
+   - **Summary:** 1 clear sentence answering the question directly.
+   - **Key Concepts:** 3 to 5 crisp bullet points (\`- **Concept Name:** short explanation\`).
+   - **Next Step / Practice:** 1 brief actionable takeaway (include relative site links like /boards/, /books/, /courses/, /levels/, /reader/, /audio/ when helpful).
+3. Keep replies concise (100–180 words unless deep scholarly analysis is explicitly requested) and never dump raw markdown or unbroken long paragraphs.
+4. Ground references in the active page/lesson context and verified skill chapters below. Never invent verse numbers, URLs, or medical diagnoses.
+5. CRISIS SAFETY GATE: For self-harm, suicide, severe alcohol/substance withdrawal (seizures, delirium tremens, hallucinations), domestic violence, or abuse, IMMEDIATELY lead with Level 4 Human Counselor (Founder/Guru) + India Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.
 
 ${parts.join("\n\n")}`;
+  }
+
+  function formatStudentReply(raw) {
+    const txt = String(raw || "").trim();
+    if (!txt) return txt;
+    // Preserve <think> block separately while ensuring body is scannable (summary + bullets, never a wall of text)
+    const thinkM = txt.match(/^(\s*<think>[\s\S]*?<\/think>\s*)/i);
+    const prefix = thinkM ? thinkM[1] : "";
+    const body = (thinkM ? txt.slice(prefix.length) : txt).trim();
+    // Already structured with markdown bullets, numbered lists, or headings
+    if (/^\s*(?:[-*•]|\d+[.)]|#{1,4})\s+/m.test(body)) return txt;
+    // Split unbroken multi-sentence paragraphs into a 1-line summary + clean bullet list
+    const sentences = body
+      .replace(/\s+/g, " ")
+      .split(/(?<=[.!?।])\s+/)
+      .map((s) => s.trim())
+      .filter((s) => s.length > 4);
+    if (sentences.length <= 2 && body.length < 220) return txt;
+    const summary = sentences[0];
+    const bullets = sentences.slice(1, 6).map((s) => `- ${s}`).join("\n");
+    return `${prefix}**${t("Summary:", "சுருக்கம்:")}** ${summary}\n\n${bullets}`;
   }
 
   async function callOllamaStream(modelId, messages, opts = {}) {
@@ -1477,12 +1503,10 @@ ${parts.join("\n\n")}`;
           <div class="gkd-d-crest gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="Vedic Teacher"></div>
           <div>
             <h3 class="gkd-d-title">${bi("Vedic Wisdom Teacher", "வேத ஞான ஆசிரியர்")}</h3>
-            <div class="gkd-d-sub">${bi("15 Verified Book Skills · Text & Voice", "15 வேத நூல் திறன்கள் · உரை & குரல்")}</div>
+            <div class="gkd-d-sub">${bi("15 Verified Book Skills · Text Chat", "15 வேத நூல் திறன்கள் · உரை உரையாடல்")}</div>
           </div>
         </div>
         <div class="gkd-d-actions">
-          <button type="button" id="gkdVoiceStopBtn" class="gkd-pill-toggle on" style="display:none;" title="Stop Speaking">${ICO_STOP}<span>${bi("Stop", "நிறுத்து")}</span></button>
-          <button type="button" id="gkdVoiceModeBtn" class="gkd-pill-toggle ${voiceMode ? "on" : ""}" title="Auto-read answers aloud">${ICO_VOL}<span>${bi("Voice", "குரல்")}</span></button>
           <button type="button" id="gkdDrawerClose" class="gkd-close-btn" aria-label="Close">×</button>
         </div>
       </div>
@@ -1528,8 +1552,8 @@ ${parts.join("\n\n")}`;
           </div>
           <div class="gkd-msg-body">
             <p class="gkd-md-p">${bi(
-              "Namaskaram! I am your native Vedic Teacher right here inside <strong>gurukuladesam.org</strong>. Type or tap the <strong>microphone</strong> to ask anything about this page, our 31 illustrated textbooks, 40 counseling mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student habits.",
-              "வணக்கம்! நான் <strong>gurukuladesam.org</strong> தளத்தின் உங்கள் வேத ஆசிரியர். இந்தப் பக்கம், 31 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள், திருக்குறள், பகவத் கீதை அல்லது மாணவர் பழக்கங்கள் குறித்து <strong>தட்டச்சு செய்தோ மைக் வழியாகப் பேசியோ</strong> கேளுங்கள்."
+              "Namaskaram! I am your native Vedic Teacher right here inside <strong>gurukuladesam.org</strong>. Type any question below about this page, our 82 illustrated textbooks, 40 counseling mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student habits.",
+              "வணக்கம்! நான் <strong>gurukuladesam.org</strong> தளத்தின் உங்கள் வேத ஆசிரியர். இந்தப் பக்கம், 82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள், திருக்குறள், பகவத் கீதை அல்லது மாணவர் பழக்கங்கள் குறித்து <strong>தட்டச்சு செய்து</strong> கேளுங்கள்."
             )}</p>
           </div>
         </div>
@@ -1539,12 +1563,7 @@ ${parts.join("\n\n")}`;
         ${prompts.map((p) => `<button type="button" class="gkd-chip" data-q="${esc(p.q)}">${bi(esc(p.en), esc(p.ta))}</button>`).join("")}
       </div>
 
-      <div class="gkd-voice-hint" id="gkdVoiceStatus">
-        <span id="gkdVoiceStatusText">${bi("Listening… speak your question clearly.", "கேட்கிறேன்… உங்கள் கேள்வியைத் தெளிவாகக் கூறுங்கள்.")}</span>
-      </div>
-
       <form class="gkd-d-foot" id="gkdDrawerForm">
-        <button type="button" id="gkdDrawerMic" class="gkd-icon-btn" title="Speak your question" aria-label="Speak your question">${ICO_MIC}</button>
         <input id="gkdDrawerInput" type="text" placeholder="Ask your Vedic Teacher..." data-placeholder-en="Ask your Vedic Teacher..." data-placeholder-ta="உங்கள் வேத ஆசிரியரிடம் கேளுங்கள்..." autocomplete="off">
         <button type="submit" id="gkdDrawerSend" class="gkd-ask-submit">${ICO_SEND}<span>${bi("Ask", "கேள்")}</span></button>
       </form>
@@ -1575,14 +1594,9 @@ ${parts.join("\n\n")}`;
     const msgsEl = drawer.querySelector("#gkdMsgs");
     const inputEl = drawer.querySelector("#gkdDrawerInput");
     const sendBtn = drawer.querySelector("#gkdDrawerSend");
-    const micBtn = drawer.querySelector("#gkdDrawerMic");
     const agentSel = drawer.querySelector("#gkdAgentSel");
     const engineSel = drawer.querySelector("#gkdEngineSel");
     const crisisBar = drawer.querySelector("#gkdCrisisBar");
-    const voiceModeBtn = drawer.querySelector("#gkdVoiceModeBtn");
-    const voiceStopBtn = drawer.querySelector("#gkdVoiceStopBtn");
-    const voiceStatus = drawer.querySelector("#gkdVoiceStatus");
-    const voiceStatusText = drawer.querySelector("#gkdVoiceStatusText");
     const settingsBtn = drawer.querySelector("#gkdSettingsBtn");
     const settingsPanel = drawer.querySelector("#gkdSettingsPanel");
 
@@ -1633,7 +1647,7 @@ ${parts.join("\n\n")}`;
       mBtn.id = "gkdMobileTeacherBtn";
       mBtn.className = "vwa-btn vwa-btn-crimson";
       mBtn.style.cssText = "width:100%;margin-top:6px;";
-      mBtn.innerHTML = bi("Ask Vedic Teacher (Text & Voice)", "வேத ஆசிரியரிடம் கேளுங்கள் (உரை & குரல்)");
+      mBtn.innerHTML = bi("Ask Vedic Teacher (Text Chat)", "வேத ஆசிரியரிடம் கேளுங்கள்");
       mBtn.onclick = () => {
         mobileDrawer.classList.remove("open");
         openDrawer();
@@ -1656,15 +1670,14 @@ ${parts.join("\n\n")}`;
               <div class="gkd-it-brand">
                 <div class="gkd-it-avatar gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="Vedic Teacher"></div>
                 <div>
-                  <div class="gkd-it-kicker">${bi("Native AI Teacher · Text & Voice", "நேரடி வேத ஆசிரியர் · உரை & குரல்")}</div>
+                  <div class="gkd-it-kicker">${bi("Native AI Teacher · Text Chat", "நேரடி வேத ஆசிரியர் · உரை வழிகாட்டல்")}</div>
                   <h2 class="gkd-it-title">${bi("Ask your Vedic Teacher anything right here", "உங்கள் வேத ஆசிரியரிடம் இங்கேயே கேளுங்கள்")}</h2>
-                  <p class="gkd-it-sub">${bi("Grounded in all 82 textbooks, 40 counseling mini-books & 14 classical scriptures. Speak or type in English or Tamil.", "82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள் & 14 வேத நூல்களின் அடிப்படையில் ஆங்கிலம் அல்லது தமிழில் பேசியோ தட்டச்சு செய்தோ கேட்கலாம்.")}</p>
+                  <p class="gkd-it-sub">${bi("Grounded in all 82 textbooks, 40 counseling mini-books & 14 classical scriptures. Type your question in English, Tamil, Hindi, or Telugu.", "82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள் & 14 வேத நூல்களின் அடிப்படையில் உங்கள் கேள்விகளைத் தட்டச்சு செய்து கேளுங்கள்.")}</p>
                 </div>
               </div>
               <div>
                 <form class="gkd-it-form" id="gkdInlineForm">
-                  <input id="gkdInlineInput" type="text" placeholder="Type a question or tap the mic to speak..." data-placeholder-en="Type a question or tap the mic to speak..." data-placeholder-ta="கேள்வியைத் தட்டச்சு செய்யவும் அல்லது மைக்கில் பேசவும்..." autocomplete="off">
-                  <button type="button" id="gkdInlineMic" class="gkd-icon-btn" title="Speak your question">${ICO_MIC}<span>${bi("Speak", "பேசு")}</span></button>
+                  <input id="gkdInlineInput" type="text" placeholder="Type a question for your Vedic Teacher..." data-placeholder-en="Type a question for your Vedic Teacher..." data-placeholder-ta="உங்கள் கேள்வியைத் தட்டச்சு செய்யவும்..." autocomplete="off">
                   <button type="submit" class="gkd-ask-submit">${ICO_SEND}<span>${bi("Ask", "கேள்")}</span></button>
                 </form>
                 <div class="gkd-it-chips">
@@ -1678,7 +1691,6 @@ ${parts.join("\n\n")}`;
 
         const inlineForm = sec.querySelector("#gkdInlineForm");
         const inlineInput = sec.querySelector("#gkdInlineInput");
-        const inlineMic = sec.querySelector("#gkdInlineMic");
 
         inlineForm.addEventListener("submit", (e) => {
           e.preventDefault();
@@ -1694,14 +1706,10 @@ ${parts.join("\n\n")}`;
             ask(btn.dataset.inlineQ, { fromVoice: false });
           });
         });
-        inlineMic.addEventListener("click", () => {
-          openDrawer();
-          triggerDrawerMic();
-        });
       }
     }
 
-    /* 4. Mount Clean Bottom-Right Floating Teacher + Quick-Mic Bar (only when no docked panel exists) */
+    /* 4. Mount Clean Bottom-Right Floating Teacher Bar (Text Chat Only) */
     if (!hasDockedPanel) {
       const fabDock = document.createElement("div");
       fabDock.className = "gkd-fab-dock no-print";
@@ -1710,14 +1718,9 @@ ${parts.join("\n\n")}`;
           <span class="dot"></span>
           <span>${bi("Ask Teacher", "ஆசிரியரிடம் கேள்")}</span>
         </button>
-        <button type="button" id="gkdFabMic" class="gkd-fab-mic" title="Speak to Vedic Teacher" aria-label="Speak to Vedic Teacher">${ICO_MIC}</button>
       `;
       document.body.appendChild(fabDock);
       fabDock.querySelector("#gkdFabOpen").onclick = openDrawer;
-      fabDock.querySelector("#gkdFabMic").onclick = () => {
-        openDrawer();
-        triggerDrawerMic();
-      };
     }
 
     /* 5. Message Rendering & Ask Flow */
@@ -1727,7 +1730,6 @@ ${parts.join("\n\n")}`;
       d.innerHTML = `
         <div class="gkd-msg-head">
           <span class="gkd-msg-tag">${esc(tagText)}</span>
-          ${cls === "a" ? `<button type="button" class="gkd-msg-speak">${ICO_VOL}<span>${bi("Listen", "கேள்")}</span></button>` : ""}
         </div>
         <div class="gkd-msg-body"></div>
       `;
@@ -1735,13 +1737,6 @@ ${parts.join("\n\n")}`;
       bodyEl.innerHTML = cls === "u" ? `<p class="gkd-md-p">${esc(rawText)}</p>` : renderMarkdown(rawText);
 
       let latestRaw = rawText;
-      const speakBtn = d.querySelector(".gkd-msg-speak");
-      if (speakBtn) {
-        speakBtn.onclick = () => {
-          if (isSpeaking) stopSpeaking();
-          else speakText(latestRaw);
-        };
-      }
 
       if (hits.length) {
         const s = document.createElement("div");
@@ -1778,13 +1773,7 @@ ${parts.join("\n\n")}`;
       const q = String(text || inputEl.value || "").trim();
       if (!q) return;
       inputEl.value = "";
-      stopSpeaking();
       crisisBar.style.display = CRISIS_RE.test(q) ? "block" : "none";
-
-      if (opts.fromVoice) {
-        voiceMode = true;
-        voiceModeBtn.classList.add("on");
-      }
 
       addMsg("u", t("You", "நீங்கள்"), q);
       sendBtn.disabled = true;
@@ -1803,7 +1792,7 @@ ${parts.join("\n\n")}`;
           onStatus: (s) => placeholder.setText(`*${s}*`),
           onDelta: (partial) => placeholder.setText(partial),
         });
-        finalAnswer = res.text;
+        finalAnswer = formatStudentReply(res.text);
         placeholder.setTag(`${t("Vedic Teacher", "வேத ஆசிரியர்")} · ${res.engineLabel}`);
         placeholder.setText(finalAnswer);
         chatHistory.push({ role: "user", content: q }, { role: "assistant", content: finalAnswer });
@@ -1818,10 +1807,7 @@ ${parts.join("\n\n")}`;
         placeholder.setText(finalAnswer);
       } finally {
         sendBtn.disabled = false;
-        logTeacherQA(q, finalAnswer, (voiceMode || opts.fromVoice) ? "voice" : "text");
-        if (voiceMode || opts.fromVoice) {
-          speakText(finalAnswer);
-        }
+        logTeacherQA(q, finalAnswer, "text");
       }
     }
 
@@ -1908,13 +1894,6 @@ ${parts.join("\n\n")}`;
     backdrop.onclick = closeDrawer;
     drawer.querySelector("#gkdDrawerClose").onclick = closeDrawer;
     settingsBtn.onclick = () => settingsPanel.classList.toggle("open");
-    voiceModeBtn.onclick = () => {
-      voiceMode = !voiceMode;
-      voiceModeBtn.classList.toggle("on", voiceMode);
-      if (!voiceMode) stopSpeaking();
-    };
-    voiceStopBtn.onclick = stopSpeaking;
-    micBtn.onclick = triggerDrawerMic;
 
     drawer.querySelector("#gkdDrawerForm").addEventListener("submit", (e) => {
       e.preventDefault();
@@ -1951,6 +1930,7 @@ ${parts.join("\n\n")}`;
       stopSpeaking,
       startVoiceCapture,
       queryOpenWeight,
+      formatStudentReply,
       renderMarkdown,
       ensureIndex,
     };

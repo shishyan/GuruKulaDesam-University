@@ -383,17 +383,10 @@
               ${t("AI Guru Counselor", "AI குரு ஆலோசகர்")}
             </div>
             <div style="font-size:0.73rem;color:var(--emerald);font-weight:600;">
-              ${t("Private 1-on-1 · Neural Voice & Text", "தனிப்பட்ட ஆலோசனை · குரல் & உரை")}
+              ${t("Private 1-on-1 · Text Guidance", "தனிப்பட்ட ஆலோசனை · உரை வழிகாட்டல்")}
             </div>
           </div>
         </div>
-        <button type="button" id="vwaCStopVoice" class="vwa-slim-btn" style="font-size:0.72rem;padding:4px 8px;">${t("Stop Audio", "நிறுத்து")}</button>
-      </div>
-
-      <div class="vwa-ai-modes">
-        <button type="button" class="vwa-ai-mode-btn ${aiMode === "text" ? "active" : ""}" data-cmode="text">${t("Text", "உரை")}</button>
-        <button type="button" class="vwa-ai-mode-btn ${aiMode === "voice" ? "active" : ""}" data-cmode="voice">${t("Voice", "குரல்")}</button>
-        <button type="button" class="vwa-ai-mode-btn ${aiMode === "visual" ? "active" : ""}" data-cmode="visual">${t("Visual", "காட்சி")}</button>
       </div>
 
       <div class="vwa-ai-chips">
@@ -406,15 +399,14 @@
       <div class="vwa-ai-messages" id="vwaCMessages" aria-live="polite">
         <div class="vwa-ai-msg bot">
           ${t(
-            `Namaskaram. You are safe here. As you walk through "${activeBook.book_title_en}", speak or type anytime an urge feels heavy — zero judgment, calm Vedic clarity, and practical next steps.`,
-            `வணக்கம். இங்கே நீங்கள் பாதுகாப்பாக உள்ளீர்கள். "${activeBook.book_title_ta}" பயணத்தில் மனம் சஞ்சலப்படும்போது எப்போது வேண்டுமானாலும் பேசலாம் அல்லது எழுதலாம்.`
+            `Namaskaram. You are safe here. As you walk through "${activeBook.book_title_en}", type anytime an urge feels heavy — zero judgment, calm Vedic clarity, and practical next steps.`,
+            `வணக்கம். இங்கே நீங்கள் பாதுகாப்பாக உள்ளீர்கள். "${activeBook.book_title_ta}" பயணத்தில் மனம் சஞ்சலப்படும்போது எப்போது வேண்டுமானாலும் எழுதிக் கேட்கலாம்.`
           )}
         </div>
       </div>
 
       <form class="vwa-ai-form" id="vwaCForm">
-        <button type="button" id="vwaCMicBtn" class="vwa-slim-btn" title="Tap to record voice, tap again to send">${t("Mic", "குரல்")}</button>
-        <input id="vwaCInput" type="text" placeholder="${t("Talk openly with your Counselor...", "ஆலோசகரிடம் வெளிப்படையாகக் கேளுங்கள்...")}">
+        <input id="vwaCInput" type="text" placeholder="${t("Type openly with your Counselor...", "ஆலோசகரிடம் வெளிப்படையாகக் கேளுங்கள்...")}">
         <button type="submit" class="vwa-btn vwa-btn-crimson vwa-btn-sm">${t("Ask", "கேள்")}</button>
       </form>
     `;
@@ -429,14 +421,6 @@
         ? window.GKD_TEACHER.renderMarkdown(txt)
         : `<div style="white-space:pre-line;">${esc(txt)}</div>`;
       d.innerHTML = `${bodyHtml}${vis || ""}`;
-      if (role === "bot") {
-        const sb = document.createElement("button");
-        sb.type = "button";
-        sb.className = "vwa-ai-speak-mini";
-        sb.textContent = t("Listen Aloud", "ஒலி வடிவில் கேள்");
-        sb.onclick = () => speakText(txt, txt, "Counselor Reply");
-        d.appendChild(sb);
-      }
       msgs.appendChild(d);
       msgs.scrollTop = msgs.scrollHeight;
       return d;
@@ -446,55 +430,16 @@
       const clean = String(q || "").trim();
       if (!clean) return;
       addMsg("user", clean, "");
-      const thinking = addMsg("bot", t("Listening with care…", "கவனமாகக் கேட்கிறேன்…"), "");
+      const thinking = addMsg("bot", t("Thinking with care…", "கவனமாகச் சிந்திக்கிறேன்…"), "");
       const res = await generateCounselorReply(clean);
       thinking.remove();
       addMsg("bot", res.text, res.visual);
       const ses = activeBook.sessions[activeSessionIdx];
       logParentCounselQA(clean, res.text, activeBook.book_title_en, ses ? `S${ses.session_num}: ${ses.title_en}` : "");
-      if (aiMode === "voice") speakText(res.text, res.text, "Counselor Voice");
     };
 
-    host.querySelectorAll("[data-cmode]").forEach((b) => {
-      b.onclick = () => {
-        aiMode = b.dataset.cmode;
-        host.querySelectorAll("[data-cmode]").forEach((x) => x.classList.toggle("active", x === b));
-        if (aiMode === "visual") ask("Show the Highway of Life recovery map");
-        else if (aiMode === "voice") {
-          speakText(
-            t("Voice counseling mode is active. Tap Mic, speak naturally, and tap Stop to send.", "குரல் ஆலோசனை முறை இயக்கப்பட்டது."),
-            "Voice counseling mode is active. Tap Mic, speak naturally, and tap Stop to send.",
-            "Voice Mode"
-          );
-        }
-      };
-    });
     host.querySelectorAll("[data-cprompt]").forEach((b) => { b.onclick = () => ask(b.dataset.cprompt); });
     document.getElementById("vwaCForm").onsubmit = (e) => { e.preventDefault(); const q = inp.value; inp.value = ""; ask(q); };
-    document.getElementById("vwaCStopVoice").onclick = stopSpeaking;
-
-    const micBtn = document.getElementById("vwaCMicBtn");
-    if (micBtn) {
-      micBtn.onclick = () => {
-        if (window.GKD_VOICE && window.GKD_VOICE.startMic) {
-          window.GKD_VOICE.startMic({
-            onInterim: (msg) => { inp.placeholder = msg; },
-            onFinal: (tr) => {
-              inp.placeholder = t("Talk openly with your Counselor...", "ஆலோசகரிடம் வெளிப்படையாகக் கேளுங்கள்...");
-              if (tr) { aiMode = "voice"; ask(tr); }
-            },
-            onState: (st, detail) => {
-              isListening = st === "listening";
-              micBtn.classList.toggle("active", st === "listening");
-              micBtn.textContent = st === "listening" ? t("Stop", "நிறுத்து") : (st === "transcribing" ? "…" : t("Mic", "குரல்"));
-              if (st === "error" && detail === "not-allowed") {
-                addMsg("bot", t("Please allow microphone access in your browser bar to speak with your Counselor.", "மைக் அனுமதியை வழங்கவும்."), "");
-              }
-            }
-          });
-        }
-      };
-    }
   }
 
   /* =====================================================================

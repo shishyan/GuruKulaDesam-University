@@ -1511,7 +1511,7 @@ def main():
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
     <script src="{rd_r}/assets/js/univ-portal.js?v=6.0"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=6.0"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=9.4"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;
@@ -1672,7 +1672,7 @@ def main():
                 </section>
                 ''',
                 academy,
-                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=7.0"></script>',
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=9.4"></script>',
             ),
         )
         generated.append(cm_path)
