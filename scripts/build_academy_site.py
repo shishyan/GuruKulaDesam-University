@@ -488,7 +488,7 @@ def render_shell(
   <script>window.VWA_ROOT = "{r}";</script>
   <script src="{r}/assets/js/editorial.js?v=11.1"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
-  <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.0" defer></script>
+  <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.1" defer></script>
   {extra_scripts}
 </body>
 </html>
@@ -983,6 +983,7 @@ def main():
 
         <section class="vwa-section-sm">
           <div class="vwa-container">
+            <div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="0" style="margin-bottom:26px;"></div>
             <div class="vwa-finder-box" id="vwaLevelFinder">
               <div id="placement-finder" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px;">
                 <div>
@@ -1050,6 +1051,7 @@ def main():
 
         <section class="vwa-section">
           <div class="vwa-container">
+            <div class="gkd-ch-infographic-mount" data-ig-pack="levels" data-ig-index="{idx}" style="margin-bottom:26px;"></div>
             <div class="vwa-section-head"><div><div class="vwa-eyebrow">{bi("Mandatory Core", "கட்டாய அடிப்படை")}</div><h2 class="vwa-h2">{bi(f"Core Books for Level {ln} ({len(l['mandatory_books'])})", f"நிலை {ln} கட்டாய நூல்கள் ({len(l['mandatory_books'])})")}</h2></div></div>
             <div class="vwa-book-grid">{core_cards}</div>
           </div>
@@ -1643,7 +1645,7 @@ def main():
         <a class="vwa-btn vwa-btn-crimson" href="{co_r}/assessment/">{bi("Match Mini-Books via Assessment →", "மதிப்பீடு மூலம் பரிந்துரை →")}</a>
       </div>
     </section>
-    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 40 Counseling Mini-Books…", "40 ஆலோசனைச் சிறுநூல்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
+    <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="1" style="margin-bottom:22px;"></div><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 40 Counseling Mini-Books…", "40 ஆலோசனைச் சிறுநூல்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
     ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=7.0"></script>'))
     generated.append(co_path)
 
@@ -1668,6 +1670,7 @@ def main():
                       <a href="{cm_r}/courses/">{bi("40 Counseling Mini-Books", "40 ஆலோசனைச் சிறுநூல்கள்")}</a> <span>/</span>
                       <span>{bi(e(c_item["title_en"]), e(c_item["title_ta"]))}</span>
                     </nav>
+                    <div class="gkd-ch-infographic-mount" data-ig-pack="course_{e(cid)}" data-ig-index="0" style="margin-bottom:20px;"></div>
                     <div class="vwa-counsel-studio">
                       <div id="vwaCounselingBook" data-course-id="{e(cid)}">
                         <div class="vwa-card">{bi("Loading Counseling Mini-Book…", "ஆலோசனைச் சிறுநூல் ஏற்றப்படுகிறது…")}</div>
@@ -1702,7 +1705,7 @@ def main():
     # =====================================================================
     # 9. BACKWARDS-COMPATIBLE CERTIFICATION HUBS (/school/, /college/, /university/)
     # =====================================================================
-    for rel_path, cert in [("school/index.html", academy["certifications"][0]), ("college/index.html", academy["certifications"][1]), ("university/index.html", academy["certifications"][2])]:
+    for hub_i, (rel_path, cert) in enumerate([("school/index.html", academy["certifications"][0]), ("college/index.html", academy["certifications"][1]), ("university/index.html", academy["certifications"][2])]):
         r = rel_root(rel_path)
         lvl_rows = []
         hub_keys = []
@@ -1717,7 +1720,7 @@ def main():
         hub_books = "\n".join(render_book_card(book_map[k], level_by_book, levels_map, r) for k in hub_keys if k in book_map)
         write_page(rel_path, render_shell(rel_path, f"{cert['name_en']} | Guru Kula Desam — Duty. Dignity. Discipline.", cert["summary_en"], "levels", f'''
         <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:var(--bg-soft);"><div class="vwa-container"><nav class="vwa-breadcrumb"><a href="{r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi(e(cert["name_en"]), e(cert["name_ta"]))}</span></nav><div class="vwa-eyebrow">{e(cert["duration_label"])}</div><h1 class="vwa-h1">{bi(e(cert["name_en"]), e(cert["name_ta"]))}</h1><p class="vwa-lead">{e(cert["summary_en"])}</p></div></section>
-        <section class="vwa-section-sm"><div class="vwa-container"><div class="vwa-level-row-list">{''.join(lvl_rows)}</div></div></section>
+        <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="{hub_i + 2}" style="margin-bottom:22px;"></div><div class="vwa-level-row-list">{''.join(lvl_rows)}</div></div></section>
         <section class="vwa-section vwa-section-tint"><div class="vwa-container"><h2 class="vwa-h2" style="margin-bottom:24px;">{bi("Mandatory Core Books", "கட்டாய அடிப்படை நூல்கள்")}</h2><div class="vwa-book-grid">{hub_books}</div></div></section>
         ''', academy))
         generated.append(rel_path)

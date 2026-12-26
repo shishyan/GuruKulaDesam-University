@@ -36,7 +36,7 @@
     { key: "flow", tpl: "sequence-snake-steps-compact-card", label: { en: "Flow", ta: "ஓட்டம்", hi: "प्रवाह", te: "ప్రవాహం" } },
     { key: "cards", tpl: "list-grid-badge-card", label: { en: "Cards", ta: "அட்டைகள்", hi: "कार्ड", te: "కార్డులు" } },
     { key: "mindmap", tpl: "hierarchy-mindmap-branch-gradient-capsule-item", label: { en: "Mind Map", ta: "மனவரைபடம்", hi: "माइंड मैप", te: "మైండ్ మ్యాప్" } },
-    { key: "track", tpl: "sequence-color-snake-steps-horizontal-icon-line", label: { en: "Track", ta: "பாதை", hi: "पथ", te: "మార్గం" } },
+    { key: "track", tpl: "sequence-roadmap-vertical-simple", label: { en: "Track", ta: "பாதை", hi: "पथ", te: "మార్గం" } },
   ];
 
   const TPL_TO_VIEW = {};
@@ -152,10 +152,11 @@
     return VENDOR_PROMISE;
   }
 
-  function loadBookInfographics(bookKey) {
-    const k = String(bookKey);
+  function loadInfographicPack(packId) {
+    const k = String(packId);
     if (BOOK_CACHE.has(k)) return BOOK_CACHE.get(k);
-    const p = fetch(`${getRoot()}/data/chapter_infographics/book_${encodeURIComponent(k)}.json?v=1.0`)
+    const fname = k.includes("/") ? k : (k.startsWith("book_") || k.startsWith("course_") || k === "levels" || k === "site_hubs" ? k : `book_${k}`);
+    const p = fetch(`${getRoot()}/data/chapter_infographics/${fname}.json?v=1.1`)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null);
     BOOK_CACHE.set(k, p);
@@ -167,7 +168,7 @@
     const tpl = view.tpl;
     const palette = (bookPalette && bookPalette.length ? bookPalette : ["#4f46e5", "#0284c7", "#0d9488", "#d97706", "#7c3aed", "#e11d48"]).join(" ");
     const font = fontForLang(lang);
-    const items = (ch.items || []).slice(0, tpl === "sequence-color-snake-steps-horizontal-icon-line" ? 6 : 7);
+    const items = (ch.items || []).slice(0, 8);
 
     const lines = [`infographic ${tpl}`, "data"];
     if (tpl.startsWith("hierarchy-")) {
@@ -237,10 +238,10 @@
   }
 
   function computeHeight(viewKey, itemCount) {
-    if (viewKey === "mindmap") return itemCount >= 7 ? 420 : 370;
-    if (viewKey === "cards") return itemCount > 6 ? 410 : 310;
-    if (viewKey === "track") return 340;
-    return itemCount > 6 ? 420 : 330; // snake flow
+    if (viewKey === "mindmap") return itemCount >= 7 ? 430 : 370;
+    if (viewKey === "cards") return itemCount > 6 ? 430 : 310;
+    if (viewKey === "track") return Math.max(460, itemCount * 92); // sequence-roadmap-vertical-simple: zero overlap!
+    return itemCount > 6 ? 430 : 330; // snake flow
   }
 
   function injectStyles() {
@@ -299,13 +300,13 @@
   }
 
   async function renderMount(el, forceViewKey) {
-    const bookKey = el.dataset.bookKey;
-    const chIndex = parseInt(el.dataset.chIndex || "0", 10);
-    if (!bookKey) return;
+    const packId = el.dataset.igPack || (el.dataset.bookKey ? `book_${el.dataset.bookKey}` : "");
+    const chIndex = parseInt(el.dataset.igIndex != null ? el.dataset.igIndex : (el.dataset.chIndex || "0"), 10);
+    if (!packId) return;
 
     const lang = getLang();
     const ui = UI[lang] || UI.en;
-    const [AntV, bookData] = await Promise.all([ensureVendor(), loadBookInfographics(bookKey)]);
+    const [AntV, bookData] = await Promise.all([ensureVendor(), loadInfographicPack(packId)]);
     if (!bookData || !bookData.chapters || !bookData.chapters[chIndex]) return;
 
     const ch = bookData.chapters[chIndex];
@@ -323,7 +324,10 @@
     const root = getRoot();
     const chTitle = pickL(ch.title, lang);
     const bigIdea = pickL(ch.big_idea, lang);
-    const artUrl = ch.hero_image ? `${root}/assets/chapters/${encodeURIComponent(ch.hero_image)}` : "";
+    const customKicker = ch.kicker ? pickL(ch.kicker, lang) : ui.kicker;
+    const artUrl = ch.art_path
+      ? `${root}/${ch.art_path.replace(/^\/+/, "")}`
+      : (ch.hero_image ? `${root}/assets/chapters/${encodeURIComponent(ch.hero_image)}` : "");
 
     const pillsHtml = VIEWS.map((v) =>
       `<button type="button" class="gkd-ig-pill ${v.key === viewKey ? "active" : ""}" data-ig-view="${v.key}">${esc(v.label[lang] || v.label.en)}</button>`
@@ -359,7 +363,7 @@
           <div class="gkd-ig-hdr-left">
             ${artUrl ? `<img class="gkd-ig-thumb" src="${artUrl}" alt="${esc(chTitle)}" loading="lazy" onerror="this.style.display='none'">` : ""}
             <div style="min-width:0;">
-              <div class="gkd-ig-kicker">${esc(ui.kicker)}</div>
+              <div class="gkd-ig-kicker">${esc(customKicker)}</div>
               <div class="gkd-ig-title">${esc(chTitle)}</div>
               ${bigIdea ? `<div class="gkd-ig-sub">${esc(bigIdea)}</div>` : ""}
             </div>
@@ -407,7 +411,7 @@
     el.querySelectorAll("[data-ig-zoom]").forEach((btn) => {
       btn.addEventListener("click", (ev) => {
         ev.stopPropagation();
-        openModal(bookKey, chIndex, el.dataset.activeView || viewKey);
+        openModal(packId, chIndex, el.dataset.activeView || viewKey);
       });
     });
 
@@ -419,7 +423,7 @@
           const url = await mainIg.toDataURL({ type: "svg" });
           const a = document.createElement("a");
           a.href = url;
-          a.download = `book_${bookKey}_ch${ch.ch_num}_infographic_${lang}.svg`;
+          a.download = `${packId}_v${ch.ch_num || (chIndex + 1)}_infographic_${lang}.svg`;
           document.body.appendChild(a);
           a.click();
           a.remove();
@@ -564,7 +568,7 @@
 
   async function renderModalContent(resetFit) {
     if (!MODAL_EL) return;
-    const [AntV, bookData] = await Promise.all([ensureVendor(), loadBookInfographics(MODAL_STATE.bookKey)]);
+    const [AntV, bookData] = await Promise.all([ensureVendor(), loadInfographicPack(MODAL_STATE.bookKey)]);
     if (!bookData || !bookData.chapters[MODAL_STATE.chIndex]) return;
     const ch = bookData.chapters[MODAL_STATE.chIndex];
     const lang = MODAL_STATE.lang;

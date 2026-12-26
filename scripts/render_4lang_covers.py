@@ -19,6 +19,7 @@ import html
 import io
 import json
 import shutil
+import unicodedata
 from pathlib import Path
 from PIL import Image, ImageStat
 from playwright.sync_api import sync_playwright
@@ -107,6 +108,11 @@ def analyze_and_encode(path: Path) -> tuple[str, float, float]:
     return uri, top_luma, bot_luma
 
 
+def visual_len(s: str) -> int:
+    """Count visual base characters (ignoring Indic vowel/virama combining marks)."""
+    return sum(1 for ch in s if unicodedata.category(ch) not in ("Mn", "Mc", "Cf"))
+
+
 def split_title_lines(title: str, lang: str) -> list[str]:
     text = title.strip()
     if lang == "en":
@@ -114,51 +120,42 @@ def split_title_lines(title: str, lang: str) -> list[str]:
     words = text.split()
     if len(words) <= 1:
         return [text]
+    vlen = visual_len(text)
     if lang == "en":
-        if len(text) <= 11:
+        if vlen <= 13:
             return [text]
-        # Balance into 2 lines
-        best_i, best_diff = 1, 999
-        for i in range(1, len(words)):
-            l1 = " ".join(words[:i])
-            l2 = " ".join(words[i:])
-            diff = abs(len(l1) - len(l2))
-            if diff < best_diff:
-                best_diff = diff
-                best_i = i
-        return [" ".join(words[:best_i]), " ".join(words[best_i:])]
     else:
-        if len(text) <= 13:
+        if vlen <= 12:
             return [text]
-        best_i, best_diff = 1, 999
-        for i in range(1, len(words)):
-            l1 = " ".join(words[:i])
-            l2 = " ".join(words[i:])
-            diff = abs(len(l1) - len(l2))
-            if diff < best_diff:
-                best_diff = diff
-                best_i = i
-        return [" ".join(words[:best_i]), " ".join(words[best_i:])]
+    best_i, best_diff = 1, 999
+    for i in range(1, len(words)):
+        l1 = " ".join(words[:i])
+        l2 = " ".join(words[i:])
+        diff = abs(visual_len(l1) - visual_len(l2))
+        if diff < best_diff:
+            best_diff = diff
+            best_i = i
+    return [" ".join(words[:best_i]), " ".join(words[best_i:])]
 
 
 def choose_font_size(lines: list[str], lang: str) -> int:
-    longest = max(len(ln) for ln in lines)
+    longest = max(visual_len(ln) for ln in lines)
     if lang == "en":
         if len(lines) == 1:
-            return 52 if longest <= 8 else (44 if longest <= 11 else 36)
-        return 48 if longest <= 9 else (41 if longest <= 12 else (35 if longest <= 15 else 30))
+            return 60 if longest <= 8 else (52 if longest <= 11 else 44)
+        return 54 if longest <= 9 else (46 if longest <= 12 else (40 if longest <= 15 else 34))
     elif lang == "ta":
         if len(lines) == 1:
-            return 62 if longest <= 8 else (52 if longest <= 11 else (44 if longest <= 14 else 38))
-        return 50 if longest <= 10 else (42 if longest <= 13 else 36)
+            return 68 if longest <= 7 else (58 if longest <= 9 else (50 if longest <= 12 else 42))
+        return 56 if longest <= 8 else (48 if longest <= 11 else 40)
     elif lang == "hi":
         if len(lines) == 1:
-            return 60 if longest <= 9 else (50 if longest <= 12 else 42)
-        return 50 if longest <= 10 else (42 if longest <= 13 else 36)
+            return 74 if longest <= 8 else (64 if longest <= 11 else (54 if longest <= 14 else 46))
+        return 62 if longest <= 9 else (54 if longest <= 12 else 46)
     else:  # te
         if len(lines) == 1:
-            return 56 if longest <= 9 else (46 if longest <= 12 else 38)
-        return 46 if longest <= 10 else (38 if longest <= 13 else 33)
+            return 70 if longest <= 8 else (60 if longest <= 11 else (52 if longest <= 14 else 44))
+        return 58 if longest <= 9 else (50 if longest <= 12 else 42)
 
 
 def build_cover_html(art_uri: str, lang: str, title: str, top_luma: float, bot_luma: float) -> str:
@@ -271,22 +268,22 @@ def build_cover_html(art_uri: str, lang: str, title: str, top_luma: float, bot_l
   }}
   .title-zone {{
     position: absolute;
-    top: 44px;
-    left: 24px;
-    right: 24px;
+    top: 28px;
+    left: 22px;
+    right: 22px;
     z-index: 10;
     text-align: center;
   }}
   .title-svg {{ width: 100%; height: {svg_h}px; display: block; overflow: visible; }}
   .publisher {{
     position: absolute;
-    bottom: 30px;
-    left: 32px;
-    right: 32px;
+    bottom: 26px;
+    left: 28px;
+    right: 28px;
     z-index: 10;
     text-align: center;
     font-family: {lf["pub"]};
-    font-size: 16.5px;
+    font-size: {'20px' if lang == 'en' else '23px'};
     font-weight: 700;
     letter-spacing: {lf["pub_ls"]};
     color: {pub_color};

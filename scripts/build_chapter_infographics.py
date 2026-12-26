@@ -30,7 +30,7 @@ TEMPLATES = [
     "sequence-snake-steps-compact-card",
     "list-grid-badge-card",
     "hierarchy-mindmap-branch-gradient-capsule-item",
-    "sequence-color-snake-steps-horizontal-icon-line",
+    "sequence-roadmap-vertical-simple",
 ]
 
 # Curated vibrant jewel-tone palettes (high contrast on pure white, student-friendly)
@@ -108,15 +108,12 @@ def pick_template(ch_title_en: str, ch_idx: int, n_items: int) -> str:
     if any(k in low for k in ("mind", "cosmos", "universe", "structure", "hierarchy", "lineage", "overview", "synthesis", "classification", "padartha", "system")):
         cand = "hierarchy-mindmap-branch-gradient-capsule-item"
     elif any(k in low for k in ("path", "journey", "step", "stage", "yoga", "routine", "cycle", "time", "evolution", "practice", "life", "sadhana", "pilgrim", "story", "history", "chronicle")):
-        cand = "sequence-snake-steps-compact-card" if ch_idx % 2 == 0 else "sequence-color-snake-steps-horizontal-icon-line"
+        cand = "sequence-snake-steps-compact-card" if ch_idx % 2 == 0 else "sequence-roadmap-vertical-simple"
     elif any(k in low for k in ("element", "art", "virtue", "pillar", "form", "science", "branch", "canon", "scripture", "rasa", "guna", "temple", "hymn", "song", "mantra")):
         cand = "list-grid-badge-card"
     else:
         cand = TEMPLATES[ch_idx % len(TEMPLATES)]
 
-    # If chapter has 7+ items and template is track, keep it crisp (track looks cleanest with <= 6; mindmap/grid/snake excel at 6-7)
-    if cand == "sequence-color-snake-steps-horizontal-icon-line" and n_items > 6:
-        cand = "sequence-snake-steps-compact-card" if ch_idx % 2 == 0 else "hierarchy-mindmap-branch-gradient-capsule-item"
     return cand
 
 
