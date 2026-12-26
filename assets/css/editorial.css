@@ -57,9 +57,6 @@ html[data-lang="en"] :is(.t-ta, .t-hi, .t-te) { display: none !important; }
 html[data-lang="ta"] :is(.t-en, .t-hi, .t-te) { display: none !important; }
 html[data-lang="hi"] :is(.t-en, .t-ta, .t-te) { display: none !important; }
 html[data-lang="te"] :is(.t-en, .t-ta, .t-hi) { display: none !important; }
-/* Keep crisp English hardcover art visible for Hindi & Telugu until dedicated HI/TE covers exist */
-html[data-lang="hi"] .gkd-cover-dual img.t-en,
-html[data-lang="te"] .gkd-cover-dual img.t-en { display: block !important; }
 
 /* Modern Tamil Typographic Polish */
 html[data-lang="ta"] body.vwa-site,
@@ -4958,11 +4955,11 @@ section.vwa-section-sm[style*="linear-gradient"] {
   background: linear-gradient(90deg, transparent, rgba(201, 148, 34, 0.65), transparent);
 }
 
-/* Clean Dual-Image Engraved Book Covers (ZERO Duplicate Titles!) */
+/* Clean 4-Language Collector Book Covers (Exact 2:3 Aspect — Zero Crop!) */
 .vwa-book-cover-wrap {
   padding: 10px !important;
   background: linear-gradient(160deg, #F5F8FF 0%, #EAF0FA 100%) !important;
-  aspect-ratio: 600 / 840 !important;
+  aspect-ratio: 2 / 3 !important;
   height: auto !important;
   display: block !important;
 }
@@ -4983,7 +4980,7 @@ section.vwa-section-sm[style*="linear-gradient"] {
 .gkd-wb-fp-cover.gkd-cover-dual img {
   width: 100% !important;
   height: 100% !important;
-  aspect-ratio: 600 / 840 !important;
+  aspect-ratio: 2 / 3 !important;
   object-fit: cover !important;
   object-position: center center !important;
   transform: scale(1) !important;
@@ -4995,7 +4992,7 @@ section.vwa-section-sm[style*="linear-gradient"] {
   transform: scale(1.02) !important;
 }
 .vwa-cover-trio a {
-  aspect-ratio: 600 / 840 !important;
+  aspect-ratio: 2 / 3 !important;
   border-radius: 6px 14px 14px 6px !important;
   overflow: hidden;
   border: 1px solid rgba(224, 174, 56, 0.45) !important;
@@ -5005,7 +5002,7 @@ section.vwa-section-sm[style*="linear-gradient"] {
   background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
-  aspect-ratio: 600 / 840 !important;
+  aspect-ratio: 2 / 3 !important;
   overflow: visible !important;
 }
 .gkd-wb-frontpage {
@@ -5017,7 +5014,7 @@ section.vwa-section-sm[style*="linear-gradient"] {
   box-shadow: 0 18px 42px rgba(8, 16, 34, 0.08) !important;
 }
 .gkd-wb-fp-cover {
-  aspect-ratio: 600 / 840 !important;
+  aspect-ratio: 2 / 3 !important;
   width: 210px !important;
   height: auto !important;
 }

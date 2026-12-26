@@ -122,10 +122,14 @@ def render_cover_visual(book: dict, r: str, large: bool = False) -> str:
     title_ta = book["title_ta"]
     en_img = ROOT / "assets" / "covers" / "en" / f"book_{key}_en.jpg"
     ta_img = ROOT / "assets" / "covers" / "ta" / f"book_{key}_ta.jpg"
+    hi_img = ROOT / "assets" / "covers" / "hi" / f"book_{key}_hi.jpg"
+    te_img = ROOT / "assets" / "covers" / "te" / f"book_{key}_te.jpg"
     if en_img.exists() and ta_img.exists():
+        hi_tag = f'\n      <img class="t-hi" src="{r}/assets/covers/hi/book_{e(key)}_hi.jpg?v=12.0" alt="{e(short_en)}" loading="lazy">' if hi_img.exists() else f'\n      <img class="t-hi" src="{r}/assets/covers/en/book_{e(key)}_en.jpg?v=12.0" alt="{e(short_en)}" loading="lazy">'
+        te_tag = f'\n      <img class="t-te" src="{r}/assets/covers/te/book_{e(key)}_te.jpg?v=12.0" alt="{e(short_en)}" loading="lazy">' if te_img.exists() else f'\n      <img class="t-te" src="{r}/assets/covers/en/book_{e(key)}_en.jpg?v=12.0" alt="{e(short_en)}" loading="lazy">'
         return f'''<span class="gkd-cover-dual">
-      <img class="t-en" src="{r}/assets/covers/en/book_{e(key)}_en.jpg?v=9.0" alt="{e(short_en)}" loading="lazy">
-      <img class="t-ta" src="{r}/assets/covers/ta/book_{e(key)}_ta.jpg?v=9.0" alt="{e(title_ta)}" loading="lazy">
+      <img class="t-en" src="{r}/assets/covers/en/book_{e(key)}_en.jpg?v=12.0" alt="{e(short_en)}" loading="lazy">
+      <img class="t-ta" src="{r}/assets/covers/ta/book_{e(key)}_ta.jpg?v=12.0" alt="{e(title_ta)}" loading="lazy">{hi_tag}{te_tag}
     </span>'''
     cov = COVER_FILES.get(key)
     if cov and (ROOT / cov).exists():
@@ -484,6 +488,7 @@ def render_shell(
   <script>window.VWA_ROOT = "{r}";</script>
   <script src="{r}/assets/js/editorial.js?v=11.1"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
+  <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.0" defer></script>
   {extra_scripts}
 </body>
 </html>
@@ -1168,6 +1173,7 @@ def main():
               </summary>
               <div class="vwa-ch-body">
                 {ch_intro}
+                <div class="gkd-ch-infographic-mount" data-book-key="{e(key)}" data-ch-index="{ci}"></div>
                 <ul class="vwa-lesson-list">{''.join(les_items)}</ul>
                 <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
                   <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/reader/?book={e(key)}&ch={ci+1}">{bi(f"Read Full Chapter {ci+1}", f"இயல் {ci+1} முழுதும் படி")}</a>

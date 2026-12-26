@@ -1,0 +1,417 @@
+{
+  "version": "2026.1",
+  "total_books": 82,
+  "total_chapters": 571,
+  "books": {
+    "A": {
+      "slug": "anbiyal",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_A.json"
+    },
+    "B": {
+      "slug": "ezhuthiyal",
+      "chapters": 6,
+      "file": "data/chapter_infographics/book_B.json"
+    },
+    "C": {
+      "slug": "enniyal",
+      "chapters": 5,
+      "file": "data/chapter_infographics/book_C.json"
+    },
+    "1": {
+      "slug": "panbiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_1.json"
+    },
+    "2": {
+      "slug": "gunaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_2.json"
+    },
+    "3": {
+      "slug": "kanmaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_3.json"
+    },
+    "4": {
+      "slug": "thanmaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_4.json"
+    },
+    "5": {
+      "slug": "andaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_5.json"
+    },
+    "6": {
+      "slug": "bhakthiyiyal",
+      "chapters": 8,
+      "file": "data/chapter_infographics/book_6.json"
+    },
+    "7": {
+      "slug": "vazhviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_7.json"
+    },
+    "8": {
+      "slug": "poruliyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_8.json"
+    },
+    "9": {
+      "slug": "inbaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_9.json"
+    },
+    "10": {
+      "slug": "meiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_10.json"
+    },
+    "11": {
+      "slug": "gnanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_11.json"
+    },
+    "12": {
+      "slug": "yogaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_12.json"
+    },
+    "13": {
+      "slug": "sutraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_13.json"
+    },
+    "14": {
+      "slug": "vedangaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_14.json"
+    },
+    "15": {
+      "slug": "ramayanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_15.json"
+    },
+    "16": {
+      "slug": "bharataviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_16.json"
+    },
+    "17": {
+      "slug": "ilakkanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_17.json"
+    },
+    "18": {
+      "slug": "shastraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_18.json"
+    },
+    "19": {
+      "slug": "veda-mantraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_19.json"
+    },
+    "20": {
+      "slug": "agamaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_20.json"
+    },
+    "21": {
+      "slug": "bhashyaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_21.json"
+    },
+    "22": {
+      "slug": "upavedaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_22.json"
+    },
+    "23": {
+      "slug": "purana-vasishthaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_23.json"
+    },
+    "24": {
+      "slug": "madalaya-marabiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_24.json"
+    },
+    "25": {
+      "slug": "vada-shastra",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_25.json"
+    },
+    "26": {
+      "slug": "olai-chuvadiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_26.json"
+    },
+    "27": {
+      "slug": "samarasa-sampradaya",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_27.json"
+    },
+    "28": {
+      "slug": "kovil-agama-dharma",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_28.json"
+    },
+    "29": {
+      "slug": "agamaviyal-28",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_29.json"
+    },
+    "30": {
+      "slug": "sastraviyal-encyclopedia",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_30.json"
+    },
+    "31": {
+      "slug": "sutraviyal-encyclopedia",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_31.json"
+    },
+    "32": {
+      "slug": "mantraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_32.json"
+    },
+    "33": {
+      "slug": "tantraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_33.json"
+    },
+    "34": {
+      "slug": "kalaiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_34.json"
+    },
+    "35": {
+      "slug": "kaviyaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_35.json"
+    },
+    "36": {
+      "slug": "oviyaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_36.json"
+    },
+    "37": {
+      "slug": "sirpaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_37.json"
+    },
+    "38": {
+      "slug": "unaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_38.json"
+    },
+    "39": {
+      "slug": "atmaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_39.json"
+    },
+    "40": {
+      "slug": "brahmaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_40.json"
+    },
+    "41": {
+      "slug": "sakthiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_41.json"
+    },
+    "42": {
+      "slug": "mukthiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_42.json"
+    },
+    "43": {
+      "slug": "isaiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_43.json"
+    },
+    "44": {
+      "slug": "nadakaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_44.json"
+    },
+    "45": {
+      "slug": "narthanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_45.json"
+    },
+    "46": {
+      "slug": "itihasaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_46.json"
+    },
+    "47": {
+      "slug": "puranaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_47.json"
+    },
+    "48": {
+      "slug": "upadesaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_48.json"
+    },
+    "49": {
+      "slug": "maruthuvayiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_49.json"
+    },
+    "50": {
+      "slug": "chintamaniyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_50.json"
+    },
+    "51": {
+      "slug": "ilakkiyaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_51.json"
+    },
+    "52": {
+      "slug": "ilakkanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_52.json"
+    },
+    "53": {
+      "slug": "thalapuranaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_53.json"
+    },
+    "54": {
+      "slug": "moorthiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_54.json"
+    },
+    "55": {
+      "slug": "sanmargaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_55.json"
+    },
+    "56": {
+      "slug": "poorvikaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_56.json"
+    },
+    "57": {
+      "slug": "siddhanthaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_57.json"
+    },
+    "58": {
+      "slug": "sengunthaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_58.json"
+    },
+    "59": {
+      "slug": "keerthanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_59.json"
+    },
+    "60": {
+      "slug": "adheenaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_60.json"
+    },
+    "61": {
+      "slug": "oliyiyal-nada",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_61.json"
+    },
+    "62": {
+      "slug": "oliyiyal-jyoti",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_62.json"
+    },
+    "63": {
+      "slug": "saivaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_63.json"
+    },
+    "64": {
+      "slug": "vaishnavaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_64.json"
+    },
+    "65": {
+      "slug": "kaumaraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_65.json"
+    },
+    "66": {
+      "slug": "ganapathiyaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_66.json"
+    },
+    "67": {
+      "slug": "sauraviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_67.json"
+    },
+    "68": {
+      "slug": "gurugnanaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_68.json"
+    },
+    "69": {
+      "slug": "yagaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_69.json"
+    },
+    "70": {
+      "slug": "sathakaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_70.json"
+    },
+    "71": {
+      "slug": "vinniyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_71.json"
+    },
+    "72": {
+      "slug": "kanithaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_72.json"
+    },
+    "73": {
+      "slug": "agathiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_73.json"
+    },
+    "74": {
+      "slug": "manaiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_74.json"
+    },
+    "75": {
+      "slug": "theerthamiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_75.json"
+    },
+    "76": {
+      "slug": "virathamiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_76.json"
+    },
+    "77": {
+      "slug": "panpattiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_77.json"
+    },
+    "78": {
+      "slug": "boothaviyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_78.json"
+    },
+    "79": {
+      "slug": "atchiyiyal",
+      "chapters": 7,
+      "file": "data/chapter_infographics/book_79.json"
+    }
+  }
+}

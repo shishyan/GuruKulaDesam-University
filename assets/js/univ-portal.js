@@ -692,6 +692,28 @@
     const leadTitle = en ? (les.title_en || les.title_ta) : les.title_ta;
     const subTitle = en ? (les.title_en ? les.title_ta : "") : (les.title_en || "");
 
+    const lesImg1 = les.image ? `${BASE}/assets/chapters/${esc(String(les.image).replace(/\.[^.]+$/, ".jpg"))}` : "";
+    const lesImg2 = (les.image_2 && les.image_2 !== les.image) ? `${BASE}/assets/chapters/${esc(String(les.image_2).replace(/\.[^.]+$/, ".jpg"))}` : "";
+    const visualStripHtml = (lesImg1 || les.key_takeaway || les.story_moral) ? `
+        <div class="gkd-les-visual-strip" style="display:grid;grid-template-columns:${lesImg1 ? (lesImg2 ? "1fr 1fr" : "minmax(180px,260px) 1fr") : "1fr"};gap:14px;align-items:stretch;margin:12px 0 14px;padding:14px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#eef2ff 55%,#f0fdfa 100%);border:1px solid #cbd5e1;">
+          ${lesImg1 ? `
+            <div style="display:flex;gap:10px;${lesImg2 ? "grid-column:1 / -1;" : ""}">
+              <figure style="margin:0;flex:1;overflow:hidden;border-radius:10px;border:2px solid #ffffff;box-shadow:0 4px 12px rgba(15,23,42,0.12);background:#ffffff;">
+                <img src="${lesImg1}" alt="${esc(leadTitle)}" loading="lazy" style="width:100%;height:${lesImg2 ? "180px" : "165px"};object-fit:cover;display:block;" onerror="this.closest('figure').style.display='none'">
+              </figure>
+              ${lesImg2 ? `
+              <figure style="margin:0;flex:1;overflow:hidden;border-radius:10px;border:2px solid #ffffff;box-shadow:0 4px 12px rgba(15,23,42,0.12);background:#ffffff;">
+                <img src="${lesImg2}" alt="${esc(les.story_title || leadTitle)}" loading="lazy" style="width:100%;height:180px;object-fit:cover;display:block;" onerror="this.closest('figure').style.display='none'">
+              </figure>` : ""}
+            </div>` : ""}
+          ${(les.key_takeaway || les.story_moral) ? `
+            <div style="${lesImg2 ? "grid-column:1 / -1;" : ""}display:flex;flex-direction:column;justify-content:center;gap:8px;background:#ffffff;border-radius:10px;padding:12px 14px;border:1px solid #e2e8f0;">
+              <div style="font-size:0.70rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#4f46e5;">✦ ${t("At-a-Glance Core Insight", "விரைவுக் காட்சிப் புரிதல்")}</div>
+              ${les.key_takeaway ? `<div style="font-size:0.90rem;font-weight:700;color:#0f172a;line-height:1.45;">${esc(les.key_takeaway)}</div>` : ""}
+              ${(les.story_moral && les.story_moral !== les.key_takeaway) ? `<div style="font-size:0.82rem;color:#0f766e;font-weight:600;line-height:1.4;border-left:3px solid #0d9488;padding-left:9px;">★ ${esc(les.story_moral)}</div>` : ""}
+            </div>` : ""}
+        </div>` : "";
+
     return `
       <article class="gkd-wb-lesson-article ${isDone ? "is-done" : ""}" id="wbLessonCard-${lesIdx}">
         <div class="gkd-wb-article-head">
@@ -709,6 +731,7 @@
             </button>
           </div>
         </div>
+        ${visualStripHtml}
 
         ${verseTa ? `
           <div class="gkd-verse-box">
@@ -1033,6 +1056,8 @@
             </div>
           </section>
 
+          <div class="gkd-ch-infographic-mount" data-book-key="${esc(curBookKey)}" data-ch-index="${curChIdx}" data-mode="reader"></div>
+
           ${mainArticlesHtml}
 
           ${bottomNavHtml}
@@ -1175,6 +1200,13 @@
         }
       };
     });
+
+    if (window.GKDChapterInfographics && window.GKDChapterInfographics.scan) {
+      window.GKDChapterInfographics.scan(box);
+    }
+    if (window.GKDScrollAtlas && window.GKDScrollAtlas.scan) {
+      window.GKDScrollAtlas.scan(box);
+    }
   }
 
   function stepLesson(delta) {
