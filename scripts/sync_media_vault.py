@@ -400,30 +400,115 @@ def main():
             "videos": vids_sorted[:150],
         })
 
-    drive_audio_groups = {}
+    # 3. Clean Pure-Audio Collections strictly from Google Drive (zero YouTube video embeds on /audio/)
+    pure_audio_buckets = {
+        "devotional_songs": {
+            "id": "gdrive-tamil-devotional-songs",
+            "title_en": "Tamil Devotional Songs & Sacred Hymns",
+            "title_ta": "தமிழ் பக்திப் பாடல்கள் & திருமுறைகள்",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+        "thirukkural_songs": {
+            "id": "gdrive-thirukkural-songs",
+            "title_en": "Thirukkural Musical Chapters (125 Adhikarams)",
+            "title_ta": "திருக்குறள் இசைப் பாடல்கள் (125 அதிகாரங்கள்)",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+        "bharathiyar_songs": {
+            "id": "gdrive-bharathiyar-songs",
+            "title_en": "Mahakavi Bharathiyar Songs",
+            "title_ta": "மகாகவி பாரதியார் பாடல்கள்",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+        "sacred_music": {
+            "id": "gdrive-sacred-music",
+            "title_en": "Sacred Instrumental & Meditation Music",
+            "title_ta": "பக்தி & தியான இசைத் தொகுப்பு",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+        "tamil_podcasts": {
+            "id": "gdrive-tamil-podcasts",
+            "title_en": "Tamil Spiritual Podcasts (Vaikunda Ekadasi & Stories)",
+            "title_ta": "தமிழ் ஆன்மீக ஆடியோ தொடர்கள் (வைகுண்ட ஏகாதசி)",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+        "global_podcasts": {
+            "id": "gdrive-global-podcasts",
+            "title_en": "Karmic Genie & Influenzian Audio Podcasts",
+            "title_ta": "கார்மிக் ஜீனி & இன்ஃப்ளூயன்சியன் ஆடியோ தொடர்கள்",
+            "cat_en": "Google Drive Pure Audio",
+            "cat_ta": "Google Drive நேரடி ஆடியோ",
+            "tracks": [],
+        },
+    }
+
+    skip_audio_tokens = (
+        "voice_only", "clause_", "act1_", "act2_", "act3_", "production_audio",
+        "tamil-daily-life", "audition", "recording (", "english voice", "consent_voice",
+        "background", "intro.wav", "outro.wav", "interlude", "lotus_voice",
+    )
+
     for a in drive_audios:
-        # Clean group name by parent folder
-        parts = a["path"].split("/")
-        grp = parts[1] if len(parts) >= 3 else a["folder"]
-        drive_audio_groups.setdefault(grp, []).append({
-            "title": a["title"],
+        pl = a["path"].lower()
+        nl = a["name"].lower()
+        if any(sk in pl or sk in nl for sk in skip_audio_tokens):
+            continue
+        # Clean display title
+        clean_title = a["title"]
+        parent = a["path"].split("/")[1] if len(a["path"].split("/")) >= 3 else a["folder"]
+        rec = {
+            "title": clean_title,
+            "album": parent.replace("_", " "),
             "drive_id": a["drive_id"],
             "drive_preview": a["preview_url"],
+            "drive_download": f"https://drive.google.com/uc?export=download&id={a['drive_id']}",
+            "ext": nl.rsplit(".", 1)[-1].upper() if "." in nl else "AUDIO",
             "size_mb": a["size_mb"],
-            "folder": a["folder"],
-        })
+        }
+        if "thirukkural" in pl:
+            pure_audio_buckets["thirukkural_songs"]["tracks"].append(rec)
+        elif "bharathiyar" in pl:
+            pure_audio_buckets["bharathiyar_songs"]["tracks"].append(rec)
+        elif "devotional" in pl or "deovtional" in pl:
+            pure_audio_buckets["devotional_songs"]["tracks"].append(rec)
+        elif a["path"].startswith("gdrive:Music/"):
+            pure_audio_buckets["sacred_music"]["tracks"].append(rec)
+        elif "vaikunda" in pl or "podcast" in pl:
+            pure_audio_buckets["tamil_podcasts"]["tracks"].append(rec)
+        elif a["path"].startswith("gdrive:KarmicGenie/") or a["path"].startswith("gdrive:Influenzian/"):
+            pure_audio_buckets["global_podcasts"]["tracks"].append(rec)
 
     drive_audio_albums = []
-    for grp, tracks in sorted(drive_audio_groups.items(), key=lambda kv: -len(kv[1])):
-        if len(tracks) == 0:
-            continue
-        tracks_sorted = sorted(tracks, key=lambda x: x["title"].lower())
-        drive_audio_albums.append({
-            "id": f"gdrive-audio-{re.sub(r'[^a-z0-9]+', '-', grp.lower()).strip('-')}",
-            "title": grp.replace("_", " "),
-            "count": len(tracks_sorted),
-            "tracks": tracks_sorted[:150],
-        })
+    for key in ["devotional_songs", "thirukkural_songs", "bharathiyar_songs", "sacred_music", "tamil_podcasts", "global_podcasts"]:
+        b = pure_audio_buckets[key]
+        # Prefer .mp3 / .m4a over huge duplicate .wav when same title exists, keep all unique titles
+        seen_t = {}
+        for tr in sorted(b["tracks"], key=lambda x: (0 if x["ext"] in ("MP3", "M4A", "OGG") else 1, x["title"].lower())):
+            nk = normalize_key(tr["title"])
+            if nk and nk not in seen_t:
+                seen_t[nk] = tr
+        dedup = sorted(seen_t.values(), key=lambda x: x["title"].lower())
+        if dedup:
+            drive_audio_albums.append({
+                "id": b["id"],
+                "title_en": b["title_en"],
+                "title_ta": b["title_ta"],
+                "title": b["title_ta"],
+                "cat_en": b["cat_en"],
+                "cat_ta": b["cat_ta"],
+                "count": len(dedup),
+                "tracks": dedup,
+            })
 
     payload = {
         "version": "1.0",

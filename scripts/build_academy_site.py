@@ -1498,7 +1498,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=8.1"></script>',
+            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=8.2"></script>',
         ),
     )
     generated.append(vid_path)
@@ -1534,7 +1534,7 @@ def main():
             </section>
             ''',
             academy,
-            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=8.1"></script>',
+            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=8.2"></script>',
         ),
     )
     generated.append(aud_path)
