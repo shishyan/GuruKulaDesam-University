@@ -3,16 +3,16 @@
   "slug": "ilakkanaviyal",
   "artwork_web": "assets/chapters/scholar_palm_manuscript.jpg",
   "title": {
-    "en": "Ilakkanaviyal — Tolkappiyam, Nannul & Sahitya",
+    "en": "Grammar & Poetics — Tolkappiyam, Nannul & Sahitya",
     "ta": "இலக்கணவியல் — தொல்காப்பியம், நன்னூல் & சாகித்யம்",
-    "hi": "इलक्कणवियल — तोलकाप्पियम, नन्नूल व साहित्यशास्त्र",
-    "te": "ఇలక్కణవియల్ — తొల్కాప్పియం, నన్నూల్ & సాహిత్యశాస్త్రం"
+    "hi": "व्याकरण एवं काव्यशास्त्र — तोलकाप्पियम, नन्नूल व साहित्यशास्त्र",
+    "te": "వ్యాకరణ కావ్య శాస్త్రం — తొల్కాప్పియం, నన్నూల్ & సాహిత్యశాస్త్రం"
   },
   "subtitle_footer": {
-    "en": "ILAKKANAVIYAL · UG-5 SEMESTER 5 TEXTBOOK",
+    "en": "GRAMMAR & POETICS · UG-5 SEMESTER 5 TEXTBOOK",
     "ta": "இலக்கணவியல் · இளங்கலை-5 பருவம் 5 பாடநூல்",
-    "hi": "इलक्कणवियल · स्नातक-5 सत्र 5 पाठ्यपुस्तक",
-    "te": "ఇలక్కణవియల్ · డిగ్రీ-5 సెమిస్టర్ 5 పాఠ్యపుస్తకం"
+    "hi": "व्याकरण एवं काव्यशास्त्र · स्नातक-5 सत्र 5 पाठ्यपुस्तक",
+    "te": "వ్యాకరణ కావ్య శాస్త్రం · డిగ్రీ-5 సెమిస్టర్ 5 పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Tolkappiyam · Nannul · Yapparungala Karigai · Dandiyalankaram · Parimelazhagar · Dhvanyaloka",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-5 ILAKKANAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-5 GRAMMAR & POETICS",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-5 இலக்கணவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-5 इलक्कणवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-5 ఇలక్కణవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-5 व्याकरण एवं काव्यशास्त्र",
+      "te": "జీవన సమన్వయం · డిగ్రీ-5 వ్యాకరణ కావ్య శాస్త్రం"
     },
     "title": {
       "en": "Tamil & Sanskrit Poetics in Linguistic Mastery",

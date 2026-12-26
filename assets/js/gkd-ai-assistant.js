@@ -1528,7 +1528,7 @@ ${parts.join("\n\n")}`;
       navBtn.className = "gkd-nav-teacher-btn no-print";
       navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${bi("Ask Teacher", "ஆசிரியர்")}</span>`;
       navBtn.onclick = openDrawer;
-      const langSwitch = headerActions.querySelector(".vwa-lang-switch");
+      const langSwitch = headerActions.querySelector(".vwa-lang-drop, .vwa-lang-switch");
       if (langSwitch) headerActions.insertBefore(navBtn, langSwitch);
       else headerActions.prepend(navBtn);
     }

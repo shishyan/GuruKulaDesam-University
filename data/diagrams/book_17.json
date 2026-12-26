@@ -1,8 +1,8 @@
 {
   "book_key": "17",
   "slug": "ilakkanaviyal",
-  "title": "Ilakkanaviyal — Tolkappiyam, Nannul & Sahitya",
-  "subtitle_footer": "ILAKKANAVIYAL · UG-5 SEMESTER 5 TEXTBOOK",
+  "title": "Grammar & Poetics — Tolkappiyam, Nannul & Sahitya",
+  "subtitle_footer": "GRAMMAR & POETICS · UG-5 SEMESTER 5 TEXTBOOK",
   "sources": "Tolkappiyam · Nannul · Yapparungala Karigai · Dandiyalankaram · Parimelazhagar · Dhvanyaloka",
   "root": {
     "badge": "LEVEL 1 · UG-5 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · UG-5 ILAKKANAVIYAL",
+    "badge": "LIVING SYNTHESIS · UG-5 GRAMMAR & POETICS",
     "title": "Tamil & Sanskrit Poetics in Linguistic Mastery",
     "lines": [
       "Connects Tolkappiyam, Nannul & Sangam verse with Urai scholars",

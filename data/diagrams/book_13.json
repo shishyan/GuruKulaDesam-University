@@ -1,8 +1,8 @@
 {
   "book_key": "13",
   "slug": "sutraviyal",
-  "title": "Sutraviyal — Indian Logic & Six Darshana Sutras",
-  "subtitle_footer": "SUTRAVIYAL · UG-1 SEMESTER 1 TEXTBOOK",
+  "title": "Aphorisms & Logic — Indian Logic & Six Darshana Sutras",
+  "subtitle_footer": "APHORISMS & LOGIC · UG-1 SEMESTER 1 TEXTBOOK",
   "sources": "Tarkasangraha · Nyaya & Vaisheshika Sutras · Samkhyakarika · Arthasangraha · Vedantasara",
   "root": {
     "badge": "LEVEL 1 · UG-1 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · UG-1 SUTRAVIYAL",
+    "badge": "LIVING SYNTHESIS · UG-1 APHORISMS & LOGIC",
     "title": "From Analytical Realism to Vedanta Inquiry",
     "lines": [
       "Builds mastery across Nyaya, Vaisheshika, Samkhya & Mimamsa",

@@ -3,16 +3,16 @@
   "slug": "gnanaviyal",
   "artwork_web": "assets/chapters/grade5_manikkavasagar_thiruvasagam.jpg",
   "title": {
-    "en": "Gnanaviyal — Principal Upanishads & Darshanas",
+    "en": "Supreme Wisdom — Principal Upanishads & Darshanas",
     "ta": "ஞானவியல் — முதன்மை உபநிடதங்களும் ஆறு தரிசனங்களும்",
-    "hi": "ज्ञानवियल — प्रमुख उपनिषद् व षड्दर्शन",
-    "te": "జ్ఞానవియల్ — ప్రధాన ఉపనిషత్తులు & షడ్దర్శనాలు"
+    "hi": "ज्ञान विज्ञान — प्रमुख उपनिषद् व षड्दर्शन",
+    "te": "జ్ఞాన శాస్త్రం — ప్రధాన ఉపనిషత్తులు & షడ్దర్శనాలు"
   },
   "subtitle_footer": {
-    "en": "GNANAVIYAL · GRADE 11 SACRED TEXTBOOK",
+    "en": "SUPREME WISDOM · GRADE 11 SACRED TEXTBOOK",
     "ta": "ஞானவியல் · வகுப்பு 11 புனிதப் பாடநூல்",
-    "hi": "ज्ञानवियल · कक्षा 11 पवित्र पाठ्यपुस्तक",
-    "te": "జ్ఞానవియల్ · 11వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "ज्ञान विज्ञान · कक्षा 11 पवित्र पाठ्यपुस्तक",
+    "te": "జ్ఞాన శాస్త్రం · 11వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "11 Principal Upanishads · Brahma Sutras · Sivagnana Bodham · Six Darshanas · Gita",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 11 GNANAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 11 SUPREME WISDOM",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 11 ஞானவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 11 ज्ञानवियल",
-      "te": "జీవన సమన్వయం · 11వ తరగతి జ్ఞానవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 11 ज्ञान विज्ञान",
+      "te": "జీవన సమన్వయం · 11వ తరగతి జ్ఞాన శాస్త్రం"
     },
     "title": {
       "en": "Reason, Revelation & Global Wisdom in Harmony",

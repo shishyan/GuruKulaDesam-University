@@ -3,16 +3,16 @@
   "slug": "bhakthiyiyal",
   "artwork_web": "assets/chapters/grade7_periyapuranam_sekkizhar.jpg",
   "title": {
-    "en": "Bhakthiyiyal — Bhakti Path, Saranagathi & Mantras",
+    "en": "Science of Devotion — Bhakti Path, Saranagathi & Mantras",
     "ta": "பக்தியியல் — பக்தி நெறி, சரணாகதி & வேத மந்திரங்கள்",
-    "hi": "भक्तियियल — भक्ति मार्ग, शरणागति व मन्त्र",
-    "te": "భక్తియల్ — భక్తి మార్గం, శరణాగతి & మంత్రాలు"
+    "hi": "भक्ति शास्त्र — भक्ति मार्ग, शरणागति व मन्त्र",
+    "te": "భక్తి శాస్త్రం — భక్తి మార్గం, శరణాగతి & మంత్రాలు"
   },
   "subtitle_footer": {
-    "en": "BHAKTHIYIYAL · GRADE 6 SACRED TEXTBOOK",
+    "en": "SCIENCE OF DEVOTION · GRADE 6 SACRED TEXTBOOK",
     "ta": "பக்தியியல் · வகுப்பு 6 புனிதப் பாடநூல்",
-    "hi": "भक्तियियल · कक्षा 6 पवित्र पाठ्यपुस्तक",
-    "te": "భక్తియల్ · 6వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "भक्ति शास्त्र · कक्षा 6 पवित्र पाठ्यपुस्तक",
+    "te": "భక్తి శాస్త్రం · 6వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Guru Gita · Kanninun Siruthambu · Bhagavad Gita 18.66 · Thirumurai · Divya Prabandham · Vedas",
@@ -773,10 +773,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 6 BHAKTHIYIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 6 SCIENCE OF DEVOTION",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 6 பக்தியியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 6 भक्तियियल",
-      "te": "జీవన సమన్వయం · 6వ తరగతి భక్తియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 6 भक्ति शास्त्र",
+      "te": "జీవన సమన్వయం · 6వ తరగతి భక్తి శాస్త్రం"
     },
     "title": {
       "en": "Saranagathi Uniting Guru, Mantra, Hymn & Life",

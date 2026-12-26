@@ -3,16 +3,16 @@
   "slug": "poruliyal",
   "artwork_web": "assets/chapters/dharma_10_truthful_merchant_dharma.jpg",
   "title": {
-    "en": "Poruliyal — Dharmic Wealth, Leadership & Governance",
+    "en": "Economics & Prosperity — Dharmic Wealth, Leadership & Governance",
     "ta": "பொருளியல் — அறம் சார் பொருள், தலைமைப் பண்பு & ஆட்சிநெறி",
-    "hi": "पोरुलियल — धर्मनिष्ठ अर्थ, नेतृत्व व शासन",
-    "te": "పొరుళియల్ — ధార్మిక సంపద, నాయకత్వం & పాలన"
+    "hi": "अर्थशास्त्र — धर्मनिष्ठ अर्थ, नेतृत्व व शासन",
+    "te": "అర్థశాస్త్రం — ధార్మిక సంపద, నాయకత్వం & పాలన"
   },
   "subtitle_footer": {
-    "en": "PORULIYAL · GRADE 8 SACRED TEXTBOOK",
+    "en": "ECONOMICS & PROSPERITY · GRADE 8 SACRED TEXTBOOK",
     "ta": "பொருளியல் · வகுப்பு 8 புனிதப் பாடநூல்",
-    "hi": "पोरुलियल · कक्षा 8 पवित्र पाठ्यपुस्तक",
-    "te": "పొరుళియల్ · 8వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "अर्थशास्त्र · कक्षा 8 पवित्र पाठ्यपुस्तक",
+    "te": "అర్థశాస్త్రం · 8వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Thirukkural Porutpal · Arthashastra · Vidura Niti · Chanakya Niti · Bhagavad Gita",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 8 PORULIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 8 ECONOMICS & PROSPERITY",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 8 பொருளியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 8 पोरुलियल",
-      "te": "జీవన సమన్వయం · 8వ తరగతి పొరుళియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 8 अर्थशास्त्र",
+      "te": "జీవన సమన్వయం · 8వ తరగతి అర్థశాస్త్రం"
     },
     "title": {
       "en": "Prosperity Governed by Ethics & Trusteeship",

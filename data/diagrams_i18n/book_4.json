@@ -3,16 +3,16 @@
   "slug": "thanmaviyal",
   "artwork_web": "assets/chapters/royal_administration_dharma.jpg",
   "title": {
-    "en": "Thanmaviyal — Sanatana Dharma & Illara Dharma",
+    "en": "Science of Dharma — Sanatana Dharma & Illara Dharma",
     "ta": "தன்மவியல் — சனாதன தர்மம் & இல்லற அறம்",
-    "hi": "तन्मवियल — सनातन धर्म व गृहस्थ धर्म",
-    "te": "తన్మవియల్ — సనాతన ధర్మం & గృహస్థ ధర్మం"
+    "hi": "धर्म शास्त्र — सनातन धर्म व गृहस्थ धर्म",
+    "te": "ధర్మ శాస్త్రం — సనాతన ధర్మం & గృహస్థ ధర్మం"
   },
   "subtitle_footer": {
-    "en": "THANMAVIYAL · GRADE 4 SACRED TEXTBOOK",
+    "en": "SCIENCE OF DHARMA · GRADE 4 SACRED TEXTBOOK",
     "ta": "தன்மவியல் · வகுப்பு 4 புனிதப் பாடநூல்",
-    "hi": "तन्मवियल · कक्षा 4 पवित्र पाठ्यपुस्तक",
-    "te": "తన్మవియల్ · 4వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "धर्म शास्त्र · कक्षा 4 पवित्र पाठ्यपुस्तक",
+    "te": "ధర్మ శాస్త్రం · 4వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Dharma Shastra · Sanatana Dharma · Thirukkural Illaraviyal · Ramayana · Mahabharata",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 4 THANMAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 4 SCIENCE OF DHARMA",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 4 தன்மவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 4 तन्मवियल",
-      "te": "జీవన సమన్వయం · 4వ తరగతి తన్మవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 4 धर्म शास्त्र",
+      "te": "జీవన సమన్వయం · 4వ తరగతి ధర్మ శాస్త్రం"
     },
     "title": {
       "en": "Dharma Lived Concentrically From Desk to Cosmos",

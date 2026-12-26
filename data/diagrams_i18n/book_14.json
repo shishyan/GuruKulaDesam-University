@@ -3,16 +3,16 @@
   "slug": "vedangaviyal",
   "artwork_web": "assets/chapters/scholar_palm_manuscript.jpg",
   "title": {
-    "en": "Vedangaviyal — The Six Vedangas & Sacred Sciences",
+    "en": "Vedic Limbs & Sciences — The Six Vedangas & Sacred Sciences",
     "ta": "வேதாங்கவியல் — ஆறு வேதாங்கங்களும் புனித அறிவியல்களும்",
-    "hi": "वेदांगवियल — षड् वेदांग व पवित्र विज्ञान",
-    "te": "వేదాంగవియల్ — ఆరు వేదాంగాలు & పవిత్ర విజ్ఞాన శాస్త్రాలు"
+    "hi": "वेदांग विज्ञान — षड् वेदांग व पवित्र विज्ञान",
+    "te": "వేదాంగ శాస్త్రం — ఆరు వేదాంగాలు & పవిత్ర విజ్ఞాన శాస్త్రాలు"
   },
   "subtitle_footer": {
-    "en": "VEDANGAVIYAL · UG-2 SEMESTER 2 TEXTBOOK",
+    "en": "VEDIC LIMBS & SCIENCES · UG-2 SEMESTER 2 TEXTBOOK",
     "ta": "வேதாங்கவியல் · இளங்கலை-2 பருவம் 2 பாடநூல்",
-    "hi": "वेदांगवियल · स्नातक-2 सत्र 2 पाठ्यपुस्तक",
-    "te": "వేదాంగవియల్ · డిగ్రీ-2 సెమిస్టర్ 2 పాఠ్యపుస్తకం"
+    "hi": "वेदांग विज्ञान · स्नातक-2 सत्र 2 पाठ्यपुस्तक",
+    "te": "వేదాంగ శాస్త్రం · డిగ్రీ-2 సెమిస్టర్ 2 పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Paniniya Shiksha · Pingala Chandas · Ashtadhyayi · Nirukta · Surya Siddhanta · Shulba Sutras",
@@ -773,10 +773,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-2 VEDANGAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-2 VEDIC LIMBS & SCIENCES",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-2 வேதாங்கவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-2 वेदांगवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-2 వేదాంగవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-2 वेदांग विज्ञान",
+      "te": "జీవన సమన్వయం · డిగ్రీ-2 వేదాంగ శాస్త్రం"
     },
     "title": {
       "en": "Sound, Syntax, Time & Geometry Guarding Truth",

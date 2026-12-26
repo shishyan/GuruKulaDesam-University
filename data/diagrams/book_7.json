@@ -1,8 +1,8 @@
 {
   "book_key": "7",
   "slug": "vazhviyal",
-  "title": "Vazhviyal — Art of Daily Living & Civic Wisdom",
-  "subtitle_footer": "VAZHVIYAL · GRADE 7 SACRED TEXTBOOK",
+  "title": "Art of Living — Art of Daily Living & Civic Wisdom",
+  "subtitle_footer": "ART OF LIVING · GRADE 7 SACRED TEXTBOOK",
   "sources": "Thirukkural · Naladiyar · Avvaiyar Moodhurai · Bhagavad Gita · Thirumantiram",
   "root": {
     "badge": "LEVEL 1 · GRADE 7 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · GRADE 7 VAZHVIYAL",
+    "badge": "LIVING SYNTHESIS · GRADE 7 ART OF LIVING",
     "title": "Practical Self-Governance in a Distracted World",
     "lines": [
       "Translates Kural & Gita into focus, health & financial sanity",

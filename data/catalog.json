@@ -20,7 +20,7 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் A • Pre-KG",
       "title_ta": "அன்பியல்",
-      "title_en": "Anbiyal — Humantics A–Z & Tamil Uyir Virtues Picture Book",
+      "title_en": "Science of Love — Humantics A–Z & Tamil Uyir Virtues Picture Book",
       "chapters": 6,
       "lessons": 39,
       "has_json": true,
@@ -39,7 +39,12 @@
       "revision": "2026.12.24.02",
       "slug": "anbiyal",
       "primary_level": 1,
-      "cover": "assets/covers/cover_gradeA.jpg"
+      "cover": "assets/covers/cover_gradeA.jpg",
+      "short_en": "Science of Love",
+      "short_hi": "प्रेम विज्ञान",
+      "short_te": "ప్రేమ శాస్త్రం",
+      "title_hi": "प्रेम विज्ञान",
+      "title_te": "ప్రేమ శాస్త్రం"
     },
     {
       "key": "B",
@@ -47,7 +52,7 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் B • LKG",
       "title_ta": "எழுத்தியல்",
-      "title_en": "Ezhuthiyal — Tamil Mei & Aathichoodi Uyirmei Virtues",
+      "title_en": "Science of Letters — Tamil Mei & Aathichoodi Uyirmei Virtues",
       "chapters": 6,
       "lessons": 36,
       "has_json": true,
@@ -66,7 +71,12 @@
       "revision": "2026.12.24.02",
       "slug": "ezhuthiyal",
       "primary_level": 1,
-      "cover": "assets/covers/cover_gradeB.jpg"
+      "cover": "assets/covers/cover_gradeB.jpg",
+      "short_en": "Science of Letters",
+      "short_hi": "अक्षर विज्ञान",
+      "short_te": "అక్షర శాస్త్రం",
+      "title_hi": "अक्षर विज्ञान",
+      "title_te": "అక్షర శాస్త్రం"
     },
     {
       "key": "C",
@@ -74,7 +84,7 @@
       "tier": "Pre-School",
       "tier_ta": "பாலர் C • UKG",
       "title_ta": "எண்ணியல்",
-      "title_en": "Enniyal — Kondrai Vendhan & Sacred Numbers 1–10",
+      "title_en": "Science of Numbers — Kondrai Vendhan & Sacred Numbers 1–10",
       "chapters": 5,
       "lessons": 34,
       "has_json": true,
@@ -93,7 +103,12 @@
       "revision": "2026.12.24.02",
       "slug": "enniyal",
       "primary_level": 1,
-      "cover": "assets/covers/cover_gradeC.jpg"
+      "cover": "assets/covers/cover_gradeC.jpg",
+      "short_en": "Science of Numbers",
+      "short_hi": "संख्या विज्ञान",
+      "short_te": "సంఖ్యా శాస్త్రం",
+      "title_hi": "संख्या विज्ञान",
+      "title_te": "సంఖ్యా శాస్త్రం"
     },
     {
       "key": "1",
@@ -101,7 +116,7 @@
       "tier": "School",
       "tier_ta": "தரம் 1",
       "title_ta": "பண்பியல்",
-      "title_en": "Panbiyal — Virtues & Foundations of a Golden Heart",
+      "title_en": "Character & Virtue — Virtues & Foundations of a Golden Heart",
       "sources_line": "ஆத்திசூடி • கொன்றை வேந்தன் • பெரியாழ்வார் தாலாட்டு • திருக்குறள் • திருமந்திரம் • திருவருட்பா • பால புராணம்",
       "chapters": 7,
       "lessons": 49,
@@ -120,7 +135,12 @@
       "revision": "2026.12.24.02",
       "slug": "panbiyal",
       "primary_level": 1,
-      "cover": "assets/covers/cover_grade1.jpg"
+      "cover": "assets/covers/cover_grade1.jpg",
+      "short_en": "Character & Virtue",
+      "short_hi": "सद्गुण शास्त्र",
+      "short_te": "సద్గుణ శాస్త్రం",
+      "title_hi": "सद्गुण शास्त्र",
+      "title_te": "సద్గుణ శాస్త్రం"
     },
     {
       "key": "2",
@@ -128,7 +148,7 @@
       "tier": "School",
       "tier_ta": "தரம் 2",
       "title_ta": "குணவியல்",
-      "title_en": "Gunaviyal — Innate Nature, Trigunas & Channeling Natural Traits",
+      "title_en": "Nature & Temperament — Innate Nature, Trigunas & Channeling Natural Traits",
       "sources_line": "பகவத் கீதை (குணத்ரய விபாக யோகம்) • திருக்குறள் • நாலடியார் • ஆத்திசூடி • மூதுரை • திருப்பாவை • பஞ்சதந்திரம் • இதிகாச புராணங்கள்",
       "chapters": 7,
       "lessons": 49,
@@ -147,7 +167,12 @@
       "revision": "2026.12.24.02",
       "slug": "gunaviyal",
       "primary_level": 2,
-      "cover": "assets/covers/cover_grade2.jpg"
+      "cover": "assets/covers/cover_grade2.jpg",
+      "short_en": "Nature & Temperament",
+      "short_hi": "गुण विज्ञान",
+      "short_te": "గుణ శాస్త్రం",
+      "title_hi": "गुण विज्ञान",
+      "title_te": "గుణ శాస్త్రం"
     },
     {
       "key": "3",
@@ -155,7 +180,7 @@
       "tier": "School",
       "tier_ta": "தரம் 3",
       "title_ta": "கன்மவியல்",
-      "title_en": "Kanmaviyal — Karma & Manu Neethi Sashtra",
+      "title_en": "Science of Karma — Karma & Manu Neethi Sashtra",
       "sources_line": "மனுநீதி சாஸ்திரம் (மனுஸ்மிருதி), கருட புராணம், மகாபாரதம் & திருக்குறள்",
       "chapters": 7,
       "lessons": 49,
@@ -174,7 +199,12 @@
       "revision": "2026.12.24.02",
       "slug": "kanmaviyal",
       "primary_level": 2,
-      "cover": "assets/covers/cover_grade3.jpg"
+      "cover": "assets/covers/cover_grade3.jpg",
+      "short_en": "Science of Karma",
+      "short_hi": "कर्म विज्ञान",
+      "short_te": "కర్మ శాస్త్రం",
+      "title_hi": "कर्म विज्ञान",
+      "title_te": "కర్మ శాస్త్రం"
     },
     {
       "key": "4",
@@ -182,7 +212,7 @@
       "tier": "School",
       "tier_ta": "தரம் 4",
       "title_ta": "தன்மவியல்",
-      "title_en": "Thanmaviyal — Sanatana Dharma, Dharma Shastra & Illara Dharma",
+      "title_en": "Science of Dharma — Sanatana Dharma, Dharma Shastra & Illara Dharma",
       "sources_line": "தர்ம சாஸ்திரம், சனாதன தர்மம், திருக்குறள் இல்லறவியல், இராமாயணம் & மகாபாரதம்",
       "chapters": 7,
       "lessons": 49,
@@ -201,7 +231,12 @@
       "revision": "2026.12.24.02",
       "slug": "thanmaviyal",
       "primary_level": 3,
-      "cover": "assets/covers/cover_grade4.jpg"
+      "cover": "assets/covers/cover_grade4.jpg",
+      "short_en": "Science of Dharma",
+      "short_hi": "धर्म शास्त्र",
+      "short_te": "ధర్మ శాస్త్రం",
+      "title_hi": "धर्म शास्त्र",
+      "title_te": "ధర్మ శాస్త్రం"
     },
     {
       "key": "5",
@@ -209,7 +244,7 @@
       "tier": "School",
       "tier_ta": "தரம் 5",
       "title_ta": "அண்டவியல்",
-      "title_en": "Andaviyal — Vedic Universe & Cosmic Harmony",
+      "title_en": "Cosmology — Vedic Universe & Cosmic Harmony",
       "sources_line": "திருமந்திரம் • பன்னிரு திருமுறை • திவ்வியப் பிரபந்தம் • தைத்திரீய உபநிடதம் • 28 ஆகமங்கள் • வேதாங்க ஜ்யோதிஷம் • நாசதீய சூக்தம்",
       "chapters": 7,
       "lessons": 49,
@@ -228,7 +263,12 @@
       "revision": "2026.12.24.02",
       "slug": "andaviyal",
       "primary_level": 3,
-      "cover": "assets/covers/cover_grade5.jpg"
+      "cover": "assets/covers/cover_grade5.jpg",
+      "short_en": "Cosmology",
+      "short_hi": "ब्रह्माण्ड विज्ञान",
+      "short_te": "విశ్వశాస్త్రం",
+      "title_hi": "ब्रह्माण्ड विज्ञान",
+      "title_te": "విశ్వశాస్త్రం"
     },
     {
       "key": "6",
@@ -236,7 +276,7 @@
       "tier": "School",
       "tier_ta": "தரம் 6",
       "title_ta": "பக்தியியல்",
-      "title_en": "Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams & Mantras",
+      "title_en": "Science of Devotion — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams & Mantras",
       "sources_line": "குரு கீதை, கண்ணிநுண் சிறுத்தாம்பு, ராமாயண–மகாபாரத பதி பக்தி, பகவத் கீதை (18.66), திருமுறை, திவ்வியப் பிரபந்தம் & வேத மந்திரங்கள்",
       "chapters": 8,
       "lessons": 56,
@@ -255,7 +295,12 @@
       "revision": "2026.12.24.02",
       "slug": "bhakthiyiyal",
       "primary_level": 3,
-      "cover": "assets/covers/cover_grade6.jpg"
+      "cover": "assets/covers/cover_grade6.jpg",
+      "short_en": "Science of Devotion",
+      "short_hi": "भक्ति शास्त्र",
+      "short_te": "భక్తి శాస్త్రం",
+      "title_hi": "भक्ति शास्त्र",
+      "title_te": "భక్తి శాస్త్రం"
     },
     {
       "key": "7",
@@ -263,7 +308,7 @@
       "tier": "School",
       "tier_ta": "தரம் 7",
       "title_ta": "வாழ்வியல்",
-      "title_en": "Vazhviyal — Art of Daily Living & Civic Wisdom",
+      "title_en": "Art of Living — Art of Daily Living & Civic Wisdom",
       "sources_line": "திருக்குறள், நாலடியார், ஔவையார் மூதுரை, பகவத் கீதை & திருமந்திரம்",
       "chapters": 7,
       "lessons": 49,
@@ -282,7 +327,12 @@
       "revision": "2026.12.24.02",
       "slug": "vazhviyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_grade7.jpg"
+      "cover": "assets/covers/cover_grade7.jpg",
+      "short_en": "Art of Living",
+      "short_hi": "जीवन शास्त्र",
+      "short_te": "జీవన శాస్త్రం",
+      "title_hi": "जीवन शास्त्र",
+      "title_te": "జీవన శాస్త్రం"
     },
     {
       "key": "8",
@@ -290,7 +340,7 @@
       "tier": "School",
       "tier_ta": "தரம் 8",
       "title_ta": "பொருளியல்",
-      "title_en": "Poruliyal — Dharmic Wealth, Leadership & Governance",
+      "title_en": "Economics & Prosperity — Dharmic Wealth, Leadership & Governance",
       "sources_line": "திருக்குறள் பொருட்பால், அர்த்தசாஸ்திர அறம், விதுர நீதி, சாணக்கிய நீதி & பகவத் கீதை",
       "chapters": 7,
       "lessons": 49,
@@ -309,7 +359,12 @@
       "revision": "2026.12.24.02",
       "slug": "poruliyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_grade8_poruliyal.jpg"
+      "cover": "assets/covers/cover_grade8_poruliyal.jpg",
+      "short_en": "Economics & Prosperity",
+      "short_hi": "अर्थशास्त्र",
+      "short_te": "అర్థశాస్త్రం",
+      "title_hi": "अर्थशास्त्र",
+      "title_te": "అర్థశాస్త్రం"
     },
     {
       "key": "9",
@@ -317,7 +372,7 @@
       "tier": "School",
       "tier_ta": "தரம் 9",
       "title_ta": "இன்பவியல்",
-      "title_en": "Inbaviyal — Sacred Joy, Rasa, Aesthetics & Emotional Mastery",
+      "title_en": "Aesthetics & Sacred Joy — Sacred Joy, Rasa, Aesthetics & Emotional Mastery",
       "sources_line": "சங்க அகநூல்கள், திருக்குறள், நாட்டிய சாஸ்திரம், திருமுறை இசை, தைத்திரீய ஆனந்தவல்லி & பகவத் கீதை",
       "chapters": 7,
       "lessons": 49,
@@ -336,7 +391,12 @@
       "revision": "2026.12.24.02",
       "slug": "inbaviyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_grade9_inbaviyal.jpg"
+      "cover": "assets/covers/cover_grade9_inbaviyal.jpg",
+      "short_en": "Aesthetics & Sacred Joy",
+      "short_hi": "रस एवं आनन्द शास्त्र",
+      "short_te": "ఆనంద రస శాస్త్రం",
+      "title_hi": "रस एवं आनन्द शास्त्र",
+      "title_te": "ఆనంద రస శాస్త్రం"
     },
     {
       "key": "10",
@@ -344,7 +404,7 @@
       "tier": "School",
       "tier_ta": "தரம் 10",
       "title_ta": "மெய்யியல்",
-      "title_en": "Meiyiyal — Truth Inquiry, Discernment & Unshakeable Mind",
+      "title_en": "Philosophy of Truth — Truth Inquiry, Discernment & Unshakeable Mind",
       "sources_line": "முக்கிய உபநிடதங்கள், திருக்குறள் மெய்யுணர்தல், திருமந்திரம், பகவத் கீதை & சித்தர் ஞானம்",
       "chapters": 7,
       "lessons": 49,
@@ -363,7 +423,12 @@
       "revision": "2026.12.24.02",
       "slug": "meiyiyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_grade10.jpg"
+      "cover": "assets/covers/cover_grade10.jpg",
+      "short_en": "Philosophy of Truth",
+      "short_hi": "तत्त्वदर्शन",
+      "short_te": "తత్త్వశాస్త్రం",
+      "title_hi": "तत्त्वदर्शन",
+      "title_te": "తత్త్వశాస్త్రం"
     },
     {
       "key": "11",
@@ -371,7 +436,7 @@
       "tier": "School",
       "tier_ta": "தரம் 11",
       "title_ta": "ஞானவியல்",
-      "title_en": "Gnanaviyal — Principal Upanishads, Darshanas & Supreme Wisdom",
+      "title_en": "Supreme Wisdom — Principal Upanishads, Darshanas & Supreme Wisdom",
       "sources_line": "11 முதன்மை உபநிடதங்கள், பிரம்ம சூத்திரம், சிவஞான போதம், ஆறு தரிசனங்கள் & பகவத் கீதை",
       "chapters": 7,
       "lessons": 49,
@@ -390,7 +455,12 @@
       "revision": "2026.12.24.02",
       "slug": "gnanaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_grade11.jpg"
+      "cover": "assets/covers/cover_grade11.jpg",
+      "short_en": "Supreme Wisdom",
+      "short_hi": "ज्ञान विज्ञान",
+      "short_te": "జ్ఞాన శాస్త్రం",
+      "title_hi": "ज्ञान विज्ञान",
+      "title_te": "జ్ఞాన శాస్త్రం"
     },
     {
       "key": "12",
@@ -398,7 +468,7 @@
       "tier": "School",
       "tier_ta": "தரம் 12",
       "title_ta": "யோகவியல்",
-      "title_en": "Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) & Elevated Union with the Source",
+      "title_en": "Science of Yoga — Iyamam (Daily Duties), Niyamam (Nithya Karmas) & Elevated Union with the Source",
       "sources_line": "பதஞ்சலி யோக சூத்திரம் (196 சூத்திரங்கள்) • வியாச பாஷ்யம் • திருமந்திரம் (தச இயமம் & தச நியமம்) • பகவத் கீதை • சாண்டில்ய உபநிடதம்",
       "chapters": 7,
       "lessons": 49,
@@ -417,7 +487,12 @@
       "revision": "2026.12.24.02",
       "slug": "yogaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_grade12.jpg"
+      "cover": "assets/covers/cover_grade12.jpg",
+      "short_en": "Science of Yoga",
+      "short_hi": "योग विज्ञान",
+      "short_te": "యోగ శాస్త్రం",
+      "title_hi": "योग विज्ञान",
+      "title_te": "యోగ శాస్త్రం"
     },
     {
       "key": "13",
@@ -425,7 +500,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-1 • பருவம் 1)",
       "title_ta": "சூத்திரவியல்",
-      "title_en": "Sutraviyal — Foundations of Indian Logic, Epistemology & Six Darshana Sutras",
+      "title_en": "Aphorisms & Logic — Foundations of Indian Logic, Epistemology & Six Darshana Sutras",
       "sources_line": "தர்க்க சங்கிரகம் • நியாய சூத்திரம் • வைசேஷிக சூத்திரம் • சாங்கிய காரிகை • அர்த்த சங்கிரகம் • வேதாந்த சாரம் • பிரம்ம சூத்திரம்",
       "chapters": 7,
       "lessons": 49,
@@ -444,7 +519,12 @@
       "revision": "2026.12.24.02",
       "slug": "sutraviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book13.jpg"
+      "cover": "assets/covers/cover_book13.jpg",
+      "short_en": "Aphorisms & Logic",
+      "short_hi": "सूत्र एवं न्याय शास्त्र",
+      "short_te": "సూత్ర న్యాయ శాస్త్రం",
+      "title_hi": "सूत्र एवं न्याय शास्त्र",
+      "title_te": "సూత్ర న్యాయ శాస్త్రం"
     },
     {
       "key": "14",
@@ -452,7 +532,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-2 • பருவம் 2)",
       "title_ta": "வேதாங்கவியல்",
-      "title_en": "Vedangaviyal — The Six Vedangas: Shiksha, Chandas, Vyakarana, Nirukta, Jyotisha & Kalpa",
+      "title_en": "Vedic Limbs & Sciences — The Six Vedangas: Shiksha, Chandas, Vyakarana, Nirukta, Jyotisha & Kalpa",
       "sources_line": "பாணினீய சிக்ஷா • பிங்கள சந்தஸ் • பாணினி அஷ்டாத்யாயீ • யாஸ்க நிருக்தம் • வேதாங்க ஜ்யோதிஷம் • சூரிய சித்தாந்தம் • ஆபஸ்தம்ப & பௌதாயன சுல்ப சூத்திரங்கள்",
       "chapters": 7,
       "lessons": 49,
@@ -471,7 +551,12 @@
       "revision": "2026.12.24.02",
       "slug": "vedangaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book14.jpg"
+      "cover": "assets/covers/cover_book14.jpg",
+      "short_en": "Vedic Limbs & Sciences",
+      "short_hi": "वेदांग विज्ञान",
+      "short_te": "వేదాంగ శాస్త్రం",
+      "title_hi": "वेदांग विज्ञान",
+      "title_te": "వేదాంగ శాస్త్రం"
     },
     {
       "key": "15",
@@ -479,7 +564,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-3 • பருவம் 3)",
       "title_ta": "இராமாயணவியல்",
-      "title_en": "Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) & Kamba Ramayanam (6 Kandas)",
+      "title_en": "Ramayana Studies — Complete Unabridged Valmiki Ramayana (7 Kandas) & Kamba Ramayanam (6 Kandas)",
       "sources_line": "வால்மீகி இராமாயணம் (ஏழு காண்டங்கள் • 24,000 சுலோகங்கள்) • கம்பராமாயணம் (ஆறு காண்டங்கள் • 10,569 விருத்தங்கள்) • கோவிந்தராஜர் உரை",
       "chapters": 7,
       "lessons": 49,
@@ -498,7 +583,12 @@
       "revision": "2026.12.24.02",
       "slug": "ramayanaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book15.jpg"
+      "cover": "assets/covers/cover_book15.jpg",
+      "short_en": "Ramayana Studies",
+      "short_hi": "रामायण विमर्श",
+      "short_te": "రామాయణ శాస్త్రం",
+      "title_hi": "रामायण विमर्श",
+      "title_te": "రామాయణ శాస్త్రం"
     },
     {
       "key": "16",
@@ -506,7 +596,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-4 • பருவம் 4)",
       "title_ta": "பாரதவியல்",
-      "title_en": "Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) & Villiputhurar Bharatam",
+      "title_en": "Mahabharata Studies — Complete Vyasa Mahabharata (18 Parvas) & Villiputhurar Bharatam",
       "sources_line": "வியாச மகாபாரதம் (18 பர்வங்கள் • 1,00,000 சுலோகங்கள்) • வில்லிபுத்தூரார் பாரதம் • விதுர நீதி • சனத்சுஜாதீயம் • சாந்தி & அனுசாசன பர்வம்",
       "chapters": 7,
       "lessons": 49,
@@ -525,7 +615,12 @@
       "revision": "2026.12.24.02",
       "slug": "bharataviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book16.jpg"
+      "cover": "assets/covers/cover_book16.jpg",
+      "short_en": "Mahabharata Studies",
+      "short_hi": "महाभारत विमर्श",
+      "short_te": "మహాభారత శాస్త్రం",
+      "title_hi": "महाभारत विमर्श",
+      "title_te": "మహాభారత శాస్త్రం"
     },
     {
       "key": "17",
@@ -533,7 +628,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-5 • பருவம் 5)",
       "title_ta": "இலக்கணவியல்",
-      "title_en": "Ilakkanaviyal — Tolkappiyam, Nannul, Sangam Poetics, Urai Marabu & Sanskrit Sahitya",
+      "title_en": "Grammar & Poetics — Tolkappiyam, Nannul, Sangam Poetics, Urai Marabu & Sanskrit Sahitya",
       "sources_line": "தொல்காப்பியம் (எழுத்து–சொல்–பொருள்) • நன்னூல் • யாப்பருங்கலக் காரிகை • தண்டியலங்காரம் • பரிமேலழகர் உரை • சாகித்ய தர்ப்பணம் • த்வன்யாலோகம்",
       "chapters": 7,
       "lessons": 49,
@@ -552,7 +647,12 @@
       "revision": "2026.12.24.02",
       "slug": "ilakkanaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book17.jpg"
+      "cover": "assets/covers/cover_book17.jpg",
+      "short_en": "Grammar & Poetics",
+      "short_hi": "व्याकरण एवं काव्यशास्त्र",
+      "short_te": "వ్యాకరణ కావ్య శాస్త్రం",
+      "title_hi": "व्याकरण एवं काव्यशास्त्र",
+      "title_te": "వ్యాకరణ కావ్య శాస్త్రం"
     },
     {
       "key": "18",
@@ -560,7 +660,7 @@
       "tier": "UG",
       "tier_ta": "இளங்கலை (UG-6 • பருவம் 6)",
       "title_ta": "சாத்திரவியல்",
-      "title_en": "Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta & Dharma Smriti",
+      "title_en": "Sacred Treatises — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta & Dharma Smriti",
       "sources_line": "14 மெய்கண்ட சாத்திரங்கள் • சிவஞான போதம் & சித்தியார் • தத்துவ த்ரயம் • முமுக்ஷுப்படி • ரகசியத்ரய சாரம் • யாக்ஞவல்கிய & பராசர ஸ்மிருதி",
       "chapters": 7,
       "lessons": 49,
@@ -579,7 +679,12 @@
       "revision": "2026.12.24.02",
       "slug": "shastraviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book18.jpg"
+      "cover": "assets/covers/cover_book18.jpg",
+      "short_en": "Sacred Treatises",
+      "short_hi": "शास्त्र विज्ञान",
+      "short_te": "శాస్త్ర విజ్ఞానం",
+      "title_hi": "शास्त्र विज्ञान",
+      "title_te": "శాస్త్ర విజ్ఞానం"
     },
     {
       "key": "19",
@@ -587,7 +692,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-1 • பருவம் 1)",
       "title_ta": "வேதமந்திரவியல்",
-      "title_en": "Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas & Aranyakas",
+      "title_en": "Vedic Hymns & Mantras — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas & Aranyakas",
       "sources_line": "ரிக்–யஜுர்–சாம–அதர்வண வேத சம்ஹிதைகள் • சாயண பாஷ்யம் • தைத்திரீய & சதபத பிராமணம் • ஆரண்யகம் • ருத்ரம்–சமகம் • வேத சூக்தங்கள்",
       "chapters": 7,
       "lessons": 49,
@@ -606,7 +711,12 @@
       "revision": "2026.12.24.02",
       "slug": "veda-mantraviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book19.jpg"
+      "cover": "assets/covers/cover_book19.jpg",
+      "short_en": "Vedic Hymns & Mantras",
+      "short_hi": "वेदमन्त्र विज्ञान",
+      "short_te": "వేదమంత్ర శాస్త్రం",
+      "title_hi": "वेदमन्त्र विज्ञान",
+      "title_te": "వేదమంత్ర శాస్త్రం"
     },
     {
       "key": "20",
@@ -614,7 +724,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-2 • பருவம் 2)",
       "title_ta": "ஆகமவியல்",
-      "title_en": "Agamaviyal — The 28 Saiva, Pancharatra, Vaikhanasa & Shakta Agamas",
+      "title_en": "Temple Agamas — The 28 Saiva, Pancharatra, Vaikhanasa & Shakta Agamas",
       "sources_line": "28 சைவ ஆகமங்கள் (காமிகம்–காரணம்–அஜிதம்–மகுடம்) • பாஞ்சராத்ர ஆகமம் • வைகானச ஆகமம் • சாக்த ஸ்ரீவித்யா ஆகமம் • பாஸ்கரராயர் உரை",
       "chapters": 7,
       "lessons": 49,
@@ -633,7 +743,12 @@
       "revision": "2026.12.24.02",
       "slug": "agamaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book20.jpg"
+      "cover": "assets/covers/cover_book20.jpg",
+      "short_en": "Temple Agamas",
+      "short_hi": "आगम शास्त्र",
+      "short_te": "ఆగమ శాస్త్రం",
+      "title_hi": "आगम शास्त्र",
+      "title_te": "ఆగమ శాస్త్రం"
     },
     {
       "key": "21",
@@ -641,7 +756,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-3 • பருவம் 3)",
       "title_ta": "பாடியவியல்",
-      "title_en": "Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita & Saiva Siddhanta)",
+      "title_en": "Scriptural Commentaries — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita & Saiva Siddhanta)",
       "sources_line": "சங்கர பாஷ்யம் • இராமானுஜரின் ஸ்ரீபாஷ்யம் • மத்வரின் சர்வமூல பாஷ்யம் • ஸ்ரீகண்ட பாஷ்யம் • ஈடு முப்பத்தாறாயிரப்படி",
       "chapters": 7,
       "lessons": 49,
@@ -660,7 +775,12 @@
       "revision": "2026.12.24.02",
       "slug": "bhashyaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book21.jpg"
+      "cover": "assets/covers/cover_book21.jpg",
+      "short_en": "Scriptural Commentaries",
+      "short_hi": "भाष्य विज्ञान",
+      "short_te": "భాష్య శాస్త్రం",
+      "title_hi": "भाष्य विज्ञान",
+      "title_te": "భాష్య శాస్త్రం"
     },
     {
       "key": "22",
@@ -668,7 +788,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-4 • பருவம் 4)",
       "title_ta": "உபவேதவியல்",
-      "title_en": "Upavedaviyal — Ayurveda & Siddha Vaidyam, Shilpa & Vastu, Gandharva & Pann-Isai, Jyotisha & Varma",
+      "title_en": "Applied Vedic Sciences — Ayurveda & Siddha Vaidyam, Shilpa & Vastu, Gandharva & Pann-Isai, Jyotisha & Varma",
       "sources_line": "சரக–சுசுருத சம்ஹிதை • அகத்தியர்–தேரையர் சித்த மருத்துவம் • மயமதம்–மானசாரம் • நாட்டிய சாத்திரம் & பண்ணிசை • சூரிய சித்தாந்தம் • வர்மக்கலை",
       "chapters": 7,
       "lessons": 49,
@@ -687,7 +807,12 @@
       "revision": "2026.12.24.02",
       "slug": "upavedaviyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_book22.jpg"
+      "cover": "assets/covers/cover_book22.jpg",
+      "short_en": "Applied Vedic Sciences",
+      "short_hi": "उपवेद विज्ञान",
+      "short_te": "ఉపవేద శాస్త్రం",
+      "title_hi": "उपवेद विज्ञान",
+      "title_te": "ఉపవేద శాస్త్రం"
     },
     {
       "key": "23",
@@ -695,7 +820,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-5 • பருவம் 5)",
       "title_ta": "புராண-வாசிஷ்டவியல்",
-      "title_en": "Purana-Vasishthaviyal — Yoga Vasishtha, Adhyatma Ramayana, 18 Maha Puranas & Tamil Puranas",
+      "title_en": "Puranas & Yoga Vasishtha — Yoga Vasishtha, Adhyatma Ramayana, 18 Maha Puranas & Tamil Puranas",
       "sources_line": "யோக வாசிஷ்டம் (6 பிரகரணங்கள் • 32,000 சுலோகங்கள்) • அத்யாத்ம இராமாயணம் • 18 மகா புராணங்கள் • பெரிய புராணம் • திருவிளையாடல் & கந்தபுராணம்",
       "chapters": 7,
       "lessons": 49,
@@ -714,7 +839,12 @@
       "revision": "2026.12.24.02",
       "slug": "purana-vasishthaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book23.jpg"
+      "cover": "assets/covers/cover_book23.jpg",
+      "short_en": "Puranas & Yoga Vasishtha",
+      "short_hi": "पुराण एवं योगवासिष्ठ",
+      "short_te": "పురాణ యోగవాసిష్ఠ శాస్త్రం",
+      "title_hi": "पुराण एवं योगवासिष्ठ",
+      "title_te": "పురాణ యోగవాసిష్ఠ శాస్త్రం"
     },
     {
       "key": "24",
@@ -722,7 +852,7 @@
       "tier": "PG",
       "tier_ta": "முதுகலை (PG-6 • பருவம் 6)",
       "title_ta": "மடாலய-மரபியல்",
-      "title_en": "Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams & Sampradayas",
+      "title_en": "Monastic Traditions — All Living Indian Mathams, Tamil Aadheenams & Sampradayas",
       "sources_line": "சங்கர பீடங்கள் • தமிழ் சைவ ஆதீனங்கள் • ஸ்ரீவைஷ்ணவ & மத்வ மடங்கள் • சாக்த–வீரசைவ–கௌடிய–வல்லப–நாத–சித்தர்–வள்ளலார்–ரமண மரபுகள்",
       "chapters": 7,
       "lessons": 49,
@@ -741,7 +871,12 @@
       "revision": "2026.12.24.02",
       "slug": "madalaya-marabiyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book24.jpg"
+      "cover": "assets/covers/cover_book24.jpg",
+      "short_en": "Monastic Traditions",
+      "short_hi": "मठ एवं सम्प्रदाय परम्परा",
+      "short_te": "మఠ సంప్రదాయ శాస్త్రం",
+      "title_hi": "मठ एवं सम्प्रदाय परम्परा",
+      "title_te": "మఠ సంప్రదాయ శాస్త్రం"
     },
     {
       "key": "25",
@@ -749,7 +884,7 @@
       "tier": "PhD",
       "tier_ta": "முனைவர் ஆய்வு (PhD-1)",
       "title_ta": "வாத-சாத்திர ஆய்வு",
-      "title_en": "Vada-Shastra Research — Advaita Siddhi, Nyayamrita, Shatadushani, Nyaya Sudha & Sivagnana Mapadiyam",
+      "title_en": "Philosophical Debate Research — Advaita Siddhi, Nyayamrita, Shatadushani, Nyaya Sudha & Sivagnana Mapadiyam",
       "sources_line": "அத்வைத சித்தி • நியாயாம்ருதம் • சததூஷணி • கண்டனகண்டகாத்யம் • நியாய சுதா • பாமதி–விவரணம் • சிவஞான மாபாடியம்",
       "chapters": 7,
       "lessons": 49,
@@ -768,7 +903,12 @@
       "revision": "2026.12.24.02",
       "slug": "vada-shastra",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book25.jpg"
+      "cover": "assets/covers/cover_book25.jpg",
+      "short_en": "Philosophical Debate Research",
+      "short_hi": "वाद-शास्त्र शोध",
+      "short_te": "వాద-శాస్త్ర పరిశోధన",
+      "title_hi": "वाद-शास्त्र शोध",
+      "title_te": "వాద-శాస్త్ర పరిశోధన"
     },
     {
       "key": "26",
@@ -776,7 +916,7 @@
       "tier": "PhD",
       "tier_ta": "முனைவர் ஆய்வு (PhD-2)",
       "title_ta": "ஓலைச்சுவடியியல் & உரைமரபு",
-      "title_en": "Olai-Chuvadiyiyal — Palm-Leaf Manuscriptology, Paleography, Textual Criticism & Urai Marabu",
+      "title_en": "Manuscriptology & Commentaries — Palm-Leaf Manuscriptology, Paleography, Textual Criticism & Urai Marabu",
       "sources_line": "தஞ்சாவூர் தமிழ்ப் பல்கலைக்கழக சுவடி மரபு • மதுரைத் தமிழ்ச் சங்கம் • உ.வே.சா பதிப்பு நெறி • தமிழ்-பிராமி, வட்டெழுத்து & கிரந்தம்",
       "chapters": 7,
       "lessons": 49,
@@ -795,7 +935,12 @@
       "revision": "2026.12.24.02",
       "slug": "olai-chuvadiyiyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book26.jpg"
+      "cover": "assets/covers/cover_book26.jpg",
+      "short_en": "Manuscriptology & Commentaries",
+      "short_hi": "पाण्डुलिपि एवं टीका परम्परा",
+      "short_te": "తాళపత్ర గ్రంథ పరిశోధన",
+      "title_hi": "पाण्डुलिपि एवं टीका परम्परा",
+      "title_te": "తాళపత్ర గ్రంథ పరిశోధన"
     },
     {
       "key": "27",
@@ -803,7 +948,7 @@
       "tier": "PhD",
       "tier_ta": "முனைவர் ஆய்வு (PhD-3)",
       "title_ta": "சமரச-சம்பிரதாய ஆய்வு",
-      "title_en": "Samarasa-Sampradaya Research — Pan-Indian Matham Comparative Theology & Samanvaya",
+      "title_en": "Comparative Traditions Research — Pan-Indian Matham Comparative Theology & Samanvaya",
       "sources_line": "சமன்வய சாத்திரம் • வேத–ஆகம ஒருமை • அத்வைதம்–விசிஷ்டாத்வைதம்–துவைதம்–சைவ சித்தாந்தம்–சாக்தம்–சமரச சுத்த சன்மார்க்கம்",
       "chapters": 7,
       "lessons": 49,
@@ -822,7 +967,12 @@
       "revision": "2026.12.24.02",
       "slug": "samarasa-sampradaya",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book27.jpg"
+      "cover": "assets/covers/cover_book27.jpg",
+      "short_en": "Comparative Traditions Research",
+      "short_hi": "समरस सम्प्रदाय शोध",
+      "short_te": "సమరస సంప్రదాయ పరిశోధన",
+      "title_hi": "समरस सम्प्रदाय शोध",
+      "title_te": "సమరస సంప్రదాయ పరిశోధన"
     },
     {
       "key": "28",
@@ -830,7 +980,7 @@
       "tier": "PhD",
       "tier_ta": "முனைவர் ஆய்வு (PhD-4)",
       "title_ta": "கோயில்-ஆகம-தர்ம ஆய்வு",
-      "title_en": "Kovil-Agama-Dharma Research — Living Temple Architecture, Iconography, Epigraphy & Preservation",
+      "title_en": "Temple Architecture & Heritage Research — Living Temple Architecture, Iconography, Epigraphy & Preservation",
       "sources_line": "மயமதம்–மானசாரம் • சைவ–வைணவ ஆகம ஆலய நெறி • சோழ–பாண்டிய கல்வெட்டுகள் • திருமுறைப் பண்ணிசை & அரையர் சேவை • தலவிருட்ச சூழலியல்",
       "chapters": 7,
       "lessons": 49,
@@ -849,7 +999,12 @@
       "revision": "2026.12.24.02",
       "slug": "kovil-agama-dharma",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book28.jpg"
+      "cover": "assets/covers/cover_book28.jpg",
+      "short_en": "Temple Architecture & Heritage Research",
+      "short_hi": "मन्दिर आगम एवं धर्म शोध",
+      "short_te": "ఆలయ ఆగమ ధర్మ పరిశోధన",
+      "title_hi": "मन्दिर आगम एवं धर्म शोध",
+      "title_te": "ఆలయ ఆగమ ధర్మ పరిశోధన"
     },
     {
       "key": "29",
@@ -857,7 +1012,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (28 ஆகமங்கள்)",
       "title_ta": "ஆகமவியல் (28 சைவ ஆகமங்கள்)",
-      "title_en": "Agamaviyal — Complete 28 Indian Vedic Shaiva Agamas Research Edition",
+      "title_en": "Twenty-Eight Shaiva Agamas — Complete 28 Indian Vedic Shaiva Agamas Research Edition",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -876,7 +1031,12 @@
       "revision": "2026.12.25.03",
       "slug": "agamaviyal-28",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book29.jpg"
+      "cover": "assets/covers/cover_book29.jpg",
+      "short_en": "Twenty-Eight Shaiva Agamas",
+      "short_hi": "अट्ठाईस शैव आगम",
+      "short_te": "ఇరవై ఎనిమిది శైవ ఆగమాలు",
+      "title_hi": "अट्ठाईस शैव आगम",
+      "title_te": "ఇరవై ఎనిమిది శైవ ఆగమాలు"
     },
     {
       "key": "30",
@@ -884,7 +1044,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சாத்திரவியல்)",
       "title_ta": "சாத்திரவியல்",
-      "title_en": "Sastraviyal — Comprehensive Vedic Shastras, Six Darshanas, Vedangas & Dharmashastra",
+      "title_en": "Vedic Shastra Encyclopedia — Comprehensive Vedic Shastras, Six Darshanas, Vedangas & Dharmashastra",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -903,7 +1063,12 @@
       "revision": "2026.12.25.03",
       "slug": "sastraviyal-encyclopedia",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book30.jpg"
+      "cover": "assets/covers/cover_book30.jpg",
+      "short_en": "Vedic Shastra Encyclopedia",
+      "short_hi": "समग्र शास्त्र कोष",
+      "short_te": "సమగ్ర శాస్త్ర విజ్ఞానం",
+      "title_hi": "समग्र शास्त्र कोष",
+      "title_te": "సమగ్ర శాస్త్ర విజ్ఞానం"
     },
     {
       "key": "31",
@@ -911,7 +1076,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சூத்திரவியல்)",
       "title_ta": "சூத்திரவியல்",
-      "title_en": "Sutraviyal — Master Sutra Corpus: Brahma, Yoga, Darshana, Bhakti & Shiva Sutras",
+      "title_en": "Master Sutra Corpus — Master Sutra Corpus: Brahma, Yoga, Darshana, Bhakti & Shiva Sutras",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -930,7 +1095,12 @@
       "revision": "2026.12.25.03",
       "slug": "sutraviyal-encyclopedia",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book31.jpg"
+      "cover": "assets/covers/cover_book31.jpg",
+      "short_en": "Master Sutra Corpus",
+      "short_hi": "बृहत् सूत्र संहिता",
+      "short_te": "మహా సూత్ర సంహిత",
+      "title_hi": "बृहत् सूत्र संहिता",
+      "title_te": "మహా సూత్ర సంహిత"
     },
     {
       "key": "32",
@@ -938,7 +1108,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (மந்திரவியல்)",
       "title_ta": "மந்திரவியல்",
-      "title_en": "Mantraviyal — Vedic & Agamic Mantra Shastra: Nada, Bija, Gayatri, Panchakshara & Chandas",
+      "title_en": "Science of Mantras — Vedic & Agamic Mantra Shastra: Nada, Bija, Gayatri, Panchakshara & Chandas",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -957,7 +1127,12 @@
       "revision": "2026.12.25.03",
       "slug": "mantraviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book32.jpg"
+      "cover": "assets/covers/cover_book32.jpg",
+      "short_en": "Science of Mantras",
+      "short_hi": "मन्त्र शास्त्र",
+      "short_te": "మంత్ర శాస్త్రం",
+      "title_hi": "मन्त्र शास्त्र",
+      "title_te": "మంత్ర శాస్త్రం"
     },
     {
       "key": "33",
@@ -965,7 +1140,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (தந்திரவியல்)",
       "title_ta": "தந்திரவியல்",
-      "title_en": "Tantraviyal — Authentic Vedic-Agamic Tantra Science: Yantra, Chakras, Kundalini & Sri Vidya",
+      "title_en": "Science of Tantra — Authentic Vedic-Agamic Tantra Science: Yantra, Chakras, Kundalini & Sri Vidya",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -984,7 +1159,12 @@
       "revision": "2026.12.25.03",
       "slug": "tantraviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book33.jpg"
+      "cover": "assets/covers/cover_book33.jpg",
+      "short_en": "Science of Tantra",
+      "short_hi": "तन्त्र विज्ञान",
+      "short_te": "తంత్ర శాస్త్రం",
+      "title_hi": "तन्त्र विज्ञान",
+      "title_te": "తంత్ర శాస్త్రం"
     },
     {
       "key": "34",
@@ -992,7 +1172,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கலையியல்)",
       "title_ta": "கலையியல்",
-      "title_en": "Kalaiyiyal — The 64 Classical Indian Arts (Chatushashti Kalaigal / ஆயகலைகள் 64)",
+      "title_en": "The Sixty-Four Classical Arts — The 64 Classical Indian Arts (Chatushashti Kalaigal / ஆயகலைகள் 64)",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1011,7 +1191,12 @@
       "revision": "2026.12.25.03",
       "slug": "kalaiyiyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book34.jpg"
+      "cover": "assets/covers/cover_book34.jpg",
+      "short_en": "The Sixty-Four Classical Arts",
+      "short_hi": "चौंसठ कला विज्ञान",
+      "short_te": "అరవై నాలుగు కళా శాస్త్రం",
+      "title_hi": "चौंसठ कला विज्ञान",
+      "title_te": "అరవై నాలుగు కళా శాస్త్రం"
     },
     {
       "key": "35",
@@ -1019,7 +1204,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (காவியவியல்)",
       "title_ta": "காவியவியல்",
-      "title_en": "Kaviyaviyal — Classical Sanskrit & Tamil Mahakavyas, Five Great Epics, Alankara & Dhvani",
+      "title_en": "Classical Epic Poetry — Classical Sanskrit & Tamil Mahakavyas, Five Great Epics, Alankara & Dhvani",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1038,7 +1223,12 @@
       "revision": "2026.12.25.03",
       "slug": "kaviyaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book35.jpg"
+      "cover": "assets/covers/cover_book35.jpg",
+      "short_en": "Classical Epic Poetry",
+      "short_hi": "महाकाव्य शास्त्र",
+      "short_te": "కావ్య శాస్త్రం",
+      "title_hi": "महाकाव्य शास्त्र",
+      "title_te": "కావ్య శాస్త్రం"
     },
     {
       "key": "36",
@@ -1046,7 +1236,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஓவியவியல்)",
       "title_ta": "ஓவியவியல்",
-      "title_en": "Oviyaviyal — Sacred Painting Science: Chitrasutra, Shadanga, Ajanta, Sittanavasal & Tanjore Art",
+      "title_en": "Sacred Painting — Sacred Painting Science: Chitrasutra, Shadanga, Ajanta, Sittanavasal & Tanjore Art",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1065,7 +1255,12 @@
       "revision": "2026.12.25.03",
       "slug": "oviyaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book36.jpg"
+      "cover": "assets/covers/cover_book36.jpg",
+      "short_en": "Sacred Painting",
+      "short_hi": "चित्रकला शास्त्र",
+      "short_te": "చిత్రకళా శాస్త్రం",
+      "title_hi": "चित्रकला शास्त्र",
+      "title_te": "చిత్రకళా శాస్త్రం"
     },
     {
       "key": "37",
@@ -1073,7 +1268,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சிற்பவியல்)",
       "title_ta": "சிற்பவியல்",
-      "title_en": "Sirpaviyal — Shilpa Shastra, Manasara, Mayamata, Talamana Iconometry & Chola Bronzes",
+      "title_en": "Sacred Sculpture — Shilpa Shastra, Manasara, Mayamata, Talamana Iconometry & Chola Bronzes",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1092,7 +1287,12 @@
       "revision": "2026.12.25.03",
       "slug": "sirpaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book37.jpg"
+      "cover": "assets/covers/cover_book37.jpg",
+      "short_en": "Sacred Sculpture",
+      "short_hi": "शिल्प शास्त्र",
+      "short_te": "శిల్ప శాస్త్రం",
+      "title_hi": "शिल्प शास्त्र",
+      "title_te": "శిల్ప శాస్త్రం"
     },
     {
       "key": "38",
@@ -1100,7 +1300,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (உணவியல்)",
       "title_ta": "உணவியல்",
-      "title_en": "Unaviyal — Vedic Ahara Shastra, Triguna Nutrition, Six Rasas, Ayurveda & Siddha Food Medicine",
+      "title_en": "Sacred Nutrition & Dietetics — Vedic Ahara Shastra, Triguna Nutrition, Six Rasas, Ayurveda & Siddha Food Medicine",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1119,7 +1319,12 @@
       "revision": "2026.12.25.03",
       "slug": "unaviyal",
       "primary_level": 4,
-      "cover": "assets/covers/cover_book38.jpg"
+      "cover": "assets/covers/cover_book38.jpg",
+      "short_en": "Sacred Nutrition & Dietetics",
+      "short_hi": "आहार विज्ञान",
+      "short_te": "ఆహార శాస్త్రం",
+      "title_hi": "आहार विज्ञान",
+      "title_te": "ఆహార శాస్త్రం"
     },
     {
       "key": "39",
@@ -1127,7 +1332,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஆத்மவியல்)",
       "title_ta": "ஆத்மவியல்",
-      "title_en": "Atmaviyal — Science of the Self (Atma Vidya): Panchakosha, Avasthatraya & Self-Inquiry",
+      "title_en": "Science of the Self — Science of the Self (Atma Vidya): Panchakosha, Avasthatraya & Self-Inquiry",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1146,7 +1351,12 @@
       "revision": "2026.12.25.03",
       "slug": "atmaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book39.jpg"
+      "cover": "assets/covers/cover_book39.jpg",
+      "short_en": "Science of the Self",
+      "short_hi": "आत्मविद्या",
+      "short_te": "ఆత్మవిద్య",
+      "title_hi": "आत्मविद्या",
+      "title_te": "ఆత్మవిద్య"
     },
     {
       "key": "40",
@@ -1154,7 +1364,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பிரம்மவியல்)",
       "title_ta": "பிரம்மவியல்",
-      "title_en": "Brahmaviyal — Brahma Vidya: Nirguna & Saguna Brahman, Four Mahavakyas & Vedanta Synthesis",
+      "title_en": "Science of the Absolute — Brahma Vidya: Nirguna & Saguna Brahman, Four Mahavakyas & Vedanta Synthesis",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1173,7 +1383,12 @@
       "revision": "2026.12.25.03",
       "slug": "brahmaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book40.jpg"
+      "cover": "assets/covers/cover_book40.jpg",
+      "short_en": "Science of the Absolute",
+      "short_hi": "ब्रह्मविद्या",
+      "short_te": "బ్రహ్మవిద్య",
+      "title_hi": "ब्रह्मविद्या",
+      "title_te": "బ్రహ్మవిద్య"
     },
     {
       "key": "41",
@@ -1181,7 +1396,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சக்தியியல்)",
       "title_ta": "சக்தியியல்",
-      "title_en": "Sakthiyiyal — Shakta Philosophy & Divine Energy: Para Shakti, Devi Mahatmyam & Lalita Sahasranama",
+      "title_en": "Science of Divine Power — Shakta Philosophy & Divine Energy: Para Shakti, Devi Mahatmyam & Lalita Sahasranama",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1200,7 +1415,12 @@
       "revision": "2026.12.25.03",
       "slug": "sakthiyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book41.jpg"
+      "cover": "assets/covers/cover_book41.jpg",
+      "short_en": "Science of Divine Power",
+      "short_hi": "शक्ति दर्शन",
+      "short_te": "శక్తి శాస్త్రం",
+      "title_hi": "शक्ति दर्शन",
+      "title_te": "శక్తి శాస్త్రం"
     },
     {
       "key": "42",
@@ -1208,7 +1428,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (முக்தியியல்)",
       "title_ta": "முக்தியியல்",
-      "title_en": "Mukthiyiyal — Science of Liberation (Moksha Shastra): Fourfold Mukti, Jivanmukti & Videhamukti",
+      "title_en": "Science of Liberation — Science of Liberation (Moksha Shastra): Fourfold Mukti, Jivanmukti & Videhamukti",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1227,7 +1447,12 @@
       "revision": "2026.12.25.03",
       "slug": "mukthiyiyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book42.jpg"
+      "cover": "assets/covers/cover_book42.jpg",
+      "short_en": "Science of Liberation",
+      "short_hi": "मोक्ष शास्त्र",
+      "short_te": "మోక్ష శాస్త్రం",
+      "title_hi": "मोक्ष शास्त्र",
+      "title_te": "మోక్ష శాస్త్రం"
     },
     {
       "key": "43",
@@ -1235,7 +1460,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (இசையியல் + யாழிசையியல்)",
       "title_ta": "இசையியல்",
-      "title_en": "Isaiyiyal — Sacred Music, Swami Vipulananda's Yal Nul, 103 Panns, Sama Veda & Nada Yoga",
+      "title_en": "Sacred Musicology — Sacred Music, Swami Vipulananda's Yal Nul, 103 Panns, Sama Veda & Nada Yoga",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1254,7 +1479,12 @@
       "revision": "2026.12.26.01",
       "slug": "isaiyiyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book43.jpg"
+      "cover": "assets/covers/cover_book43.jpg",
+      "short_en": "Sacred Musicology",
+      "short_hi": "संगीत शास्त्र",
+      "short_te": "సంగీత శాస్త్రం",
+      "title_hi": "संगीत शास्त्र",
+      "title_te": "సంగీత శాస్త్రం"
     },
     {
       "key": "44",
@@ -1262,7 +1492,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (நாடகவியல்)",
       "title_ta": "நாடகவியல்",
-      "title_en": "Nadakaviyal — Sacred Theatre & Drama: Bharata's Natya Shastra, Dasharupaka, Navarasas & Koothu",
+      "title_en": "Sacred Theatre & Drama — Sacred Theatre & Drama: Bharata's Natya Shastra, Dasharupaka, Navarasas & Koothu",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1281,7 +1511,12 @@
       "revision": "2026.12.25.03",
       "slug": "nadakaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book44.jpg"
+      "cover": "assets/covers/cover_book44.jpg",
+      "short_en": "Sacred Theatre & Drama",
+      "short_hi": "नाट्य शास्त्र",
+      "short_te": "నాట్య శాస్త్రం",
+      "title_hi": "नाट्य शास्त्र",
+      "title_te": "నాట్య శాస్త్రం"
     },
     {
       "key": "45",
@@ -1289,7 +1524,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (நர்த்தனவியல்)",
       "title_ta": "நர்த்தனவியல்",
-      "title_en": "Narthanaviyal — Sacred Classical Dance: Nataraja Cosmic Tandava, Bharatarnava, 108 Karanas & Koothu",
+      "title_en": "Sacred Classical Dance — Sacred Classical Dance: Nataraja Cosmic Tandava, Bharatarnava, 108 Karanas & Koothu",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1308,7 +1543,12 @@
       "revision": "2026.12.26.01",
       "slug": "narthanaviyal",
       "primary_level": 5,
-      "cover": "assets/covers/cover_book45.jpg"
+      "cover": "assets/covers/cover_book45.jpg",
+      "short_en": "Sacred Classical Dance",
+      "short_hi": "नर्तन शास्त्र",
+      "short_te": "నృత్య శాస్త్రం",
+      "title_hi": "नर्तन शास्त्र",
+      "title_te": "నృత్య శాస్త్రం"
     },
     {
       "key": "46",
@@ -1316,7 +1556,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (இதிகாசவியல்)",
       "title_ta": "இதிகாசவியல்",
-      "title_en": "Itihasaviyal — The Great Epics: Ramayana, Mahabharata, Bhagavad Gita & Dharmic Statecraft",
+      "title_en": "Epic History & Statecraft — The Great Epics: Ramayana, Mahabharata, Bhagavad Gita & Dharmic Statecraft",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1335,7 +1575,12 @@
       "revision": "2026.12.25.03",
       "slug": "itihasaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book46.jpg"
+      "cover": "assets/covers/cover_book46.jpg",
+      "short_en": "Epic History & Statecraft",
+      "short_hi": "इतिहास शास्त्र",
+      "short_te": "ఇతిహాస శాస్త్రం",
+      "title_hi": "इतिहास शास्त्र",
+      "title_te": "ఇతిహాస శాస్త్రం"
     },
     {
       "key": "47",
@@ -1343,7 +1588,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (புராணவியல்)",
       "title_ta": "புராணவியல்",
-      "title_en": "Puranaviyal — The 18 Mahapuranas, Panchalakshana, Avatars, Periyapuranam & Sthala Puranas",
+      "title_en": "Sacred Chronicles & Puranas — The 18 Mahapuranas, Panchalakshana, Avatars, Periyapuranam & Sthala Puranas",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1362,7 +1607,12 @@
       "revision": "2026.12.25.03",
       "slug": "puranaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book47.jpg"
+      "cover": "assets/covers/cover_book47.jpg",
+      "short_en": "Sacred Chronicles & Puranas",
+      "short_hi": "पुराण विज्ञान",
+      "short_te": "పురాణ శాస్త్రం",
+      "title_hi": "पुराण विज्ञान",
+      "title_te": "పురాణ శాస్త్రం"
     },
     {
       "key": "48",
@@ -1370,7 +1620,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (உபதேசவியல் — 108 உபநிடதங்கள்)",
       "title_ta": "உபதேசவியல் (108 உபநிடதங்கள்)",
-      "title_en": "Upadesaviyal — Complete 108 Upanishads (Adyar Upanishad Brahma Yogin Canon), Dashopanishads & Guru Upadesa",
+      "title_en": "Sacred Teachings & Upanishads — Complete 108 Upanishads (Adyar Upanishad Brahma Yogin Canon), Dashopanishads & Guru Upadesa",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1389,7 +1639,12 @@
       "revision": "2026.12.26.01",
       "slug": "upadesaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book48.jpg"
+      "cover": "assets/covers/cover_book48.jpg",
+      "short_en": "Sacred Teachings & Upanishads",
+      "short_hi": "उपदेश एवं उपनिषद् विज्ञान",
+      "short_te": "ఉపదేశ ఉపనిషత్ శాస్త్రం",
+      "title_hi": "उपदेश एवं उपनिषद् विज्ञान",
+      "title_te": "ఉపదేశ ఉపనిషత్ శాస్త్రం"
     },
     {
       "key": "49",
@@ -1397,7 +1652,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (மருத்துவயியல்)",
       "title_ta": "மருத்துவயியல்",
-      "title_en": "Maruthuvayiyal — Royal Jaffna Pararajasekaram, Tamil Siddha & Classical Wellness Heritage",
+      "title_en": "Traditional Medicine & Wellness — Royal Jaffna Pararajasekaram, Tamil Siddha & Classical Wellness Heritage",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1416,7 +1671,12 @@
       "revision": "2026.12.26.01",
       "slug": "maruthuvayiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book49.jpg"
+      "cover": "assets/covers/cover_book49.jpg",
+      "short_en": "Traditional Medicine & Wellness",
+      "short_hi": "आयुर्वेद एवं सिद्ध चिकित्सा",
+      "short_te": "వైద్య ఆరోగ్య శాస్త్రం",
+      "title_hi": "आयुर्वेद एवं सिद्ध चिकित्सा",
+      "title_te": "వైద్య ఆరోగ్య శాస్త్రం"
     },
     {
       "key": "50",
@@ -1424,7 +1684,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சிந்தாமணியியல்)",
       "title_ta": "சிந்தாமணியியல்",
-      "title_en": "Chintamaniyiyal — Tamil-Vedic Encyclopedic Tradition: Abithana Chintamani & Indhu Kalaikkalanjiyam",
+      "title_en": "Encyclopedic Wisdom — Tamil-Vedic Encyclopedic Tradition: Abithana Chintamani & Indhu Kalaikkalanjiyam",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1443,7 +1703,12 @@
       "revision": "2026.12.26.01",
       "slug": "chintamaniyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book50.jpg"
+      "cover": "assets/covers/cover_book50.jpg",
+      "short_en": "Encyclopedic Wisdom",
+      "short_hi": "विश्वकोश एवं चिन्तामणि परम्परा",
+      "short_te": "విజ్ఞాన సర్వస్వ సంప్రదాయం",
+      "title_hi": "विश्वकोश एवं चिन्तामणि परम्परा",
+      "title_te": "విజ్ఞాన సర్వస్వ సంప్రదాయం"
     },
     {
       "key": "51",
@@ -1451,7 +1716,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (இலக்கியவியல்)",
       "title_ta": "இலக்கியவியல்",
-      "title_en": "Ilakkiyaviyal — Classical Tamil Literature: Sangam Canons, Epics, 96 Prabandhams & Sitrilakkiyam",
+      "title_en": "Classical Literature — Classical Tamil Literature: Sangam Canons, Epics, 96 Prabandhams & Sitrilakkiyam",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1470,7 +1735,12 @@
       "revision": "2026.12.26.01",
       "slug": "ilakkiyaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book51.jpg"
+      "cover": "assets/covers/cover_book51.jpg",
+      "short_en": "Classical Literature",
+      "short_hi": "शास्त्रीय साहित्य",
+      "short_te": "సంప్రదాయ సాహిత్యం",
+      "title_hi": "शास्त्रीय साहित्य",
+      "title_te": "సంప్రదాయ సాహిత్యం"
     },
     {
       "key": "52",
@@ -1478,7 +1748,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (இலக்கணவியல்)",
       "title_ta": "இலக்கணவியல்",
-      "title_en": "Ilakkanaviyal — Five-Fold Tamil Grammar, Tolkappiyam, Prosody, Root Etymology & Tamil Logic",
+      "title_en": "Five-Fold Grammar & Logic — Five-Fold Tamil Grammar, Tolkappiyam, Prosody, Root Etymology & Tamil Logic",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1497,7 +1767,12 @@
       "revision": "2026.12.26.01",
       "slug": "ilakkanaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book52.jpg"
+      "cover": "assets/covers/cover_book52.jpg",
+      "short_en": "Five-Fold Grammar & Logic",
+      "short_hi": "पंच-व्याकरण एवं प्रमाण शास्त्र",
+      "short_te": "పంచ-వ్యాకరణ ప్రమాణ శాస్త్రం",
+      "title_hi": "पंच-व्याकरण एवं प्रमाण शास्त्र",
+      "title_te": "పంచ-వ్యాకరణ ప్రమాణ శాస్త్రం"
     },
     {
       "key": "53",
@@ -1505,7 +1780,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (தலபுராணவியல்)",
       "title_ta": "தலபுராணவியல்",
-      "title_en": "Thalapuranaviyal — Sacred Temple Chronicles: Madurai 64 Lilas, Pancha Ishwarams, Kanchi, Thanigai & Thala Varalaru",
+      "title_en": "Sacred Temple Legends — Sacred Temple Chronicles: Madurai 64 Lilas, Pancha Ishwarams, Kanchi, Thanigai & Thala Varalaru",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1524,7 +1799,12 @@
       "revision": "2026.12.26.01",
       "slug": "thalapuranaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book53.jpg"
+      "cover": "assets/covers/cover_book53.jpg",
+      "short_en": "Sacred Temple Legends",
+      "short_hi": "स्थलपुराण विज्ञान",
+      "short_te": "స్థలపురాణ శాస్త్రం",
+      "title_hi": "स्थलपुराण विज्ञान",
+      "title_te": "స్థలపురాణ శాస్త్రం"
     },
     {
       "key": "54",
@@ -1532,7 +1812,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (மூர்த்தியியல்)",
       "title_ta": "மூர்த்தியியல்",
-      "title_en": "Moorthiyiyal — Agamic Deity Iconography, 64 Shiva Forms, Dhyana-Rupa-Yantra-Mantra & Kasyapa Shilpa",
+      "title_en": "Sacred Iconography — Agamic Deity Iconography, 64 Shiva Forms, Dhyana-Rupa-Yantra-Mantra & Kasyapa Shilpa",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1551,7 +1831,12 @@
       "revision": "2026.12.26.01",
       "slug": "moorthiyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book54.jpg"
+      "cover": "assets/covers/cover_book54.jpg",
+      "short_en": "Sacred Iconography",
+      "short_hi": "मूर्ति विज्ञान",
+      "short_te": "మూర్తి విజ్ఞానం",
+      "title_hi": "मूर्ति विज्ञान",
+      "title_te": "మూర్తి విజ్ఞానం"
     },
     {
       "key": "55",
@@ -1559,7 +1844,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சன்மார்க்கவியல்)",
       "title_ta": "சன்மார்க்கவியல்",
-      "title_en": "Sanmargaviyal — Vallalar's Suddha Sanmarga, Complete Thiruvarutpa, Jeevakarunya & Arutperunjothi",
+      "title_en": "Path of Pure Compassion — Vallalar's Suddha Sanmarga, Complete Thiruvarutpa, Jeevakarunya & Arutperunjothi",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1578,7 +1863,12 @@
       "revision": "2026.12.26.01",
       "slug": "sanmargaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book55.jpg"
+      "cover": "assets/covers/cover_book55.jpg",
+      "short_en": "Path of Pure Compassion",
+      "short_hi": "शुद्ध सन्मार्ग दर्शन",
+      "short_te": "శుద్ధ సన్మార్గ దర్శనం",
+      "title_hi": "शुद्ध सन्मार्ग दर्शन",
+      "title_te": "శుద్ధ సన్మార్గ దర్శనం"
     },
     {
       "key": "56",
@@ -1586,7 +1876,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பூர்வீகவியல் — கல்வெட்டியல்)",
       "title_ta": "பூர்வீகவியல்",
-      "title_en": "Poorvikaviyal — Ancient Tamil Civilization & Heritage Sourced from Kalvettiyal (Temple Epigraphy & Inscriptions)",
+      "title_en": "Ancient Heritage & Epigraphy — Ancient Tamil Civilization & Heritage Sourced from Kalvettiyal (Temple Epigraphy & Inscriptions)",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1605,7 +1895,12 @@
       "revision": "2026.12.26.01",
       "slug": "poorvikaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book56.jpg"
+      "cover": "assets/covers/cover_book56.jpg",
+      "short_en": "Ancient Heritage & Epigraphy",
+      "short_hi": "प्राचीन विरासत एवं शिलालेख",
+      "short_te": "ప్రాచీన వారసత్వ శాసన శాస్త్రం",
+      "title_hi": "प्राचीन विरासत एवं शिलालेख",
+      "title_te": "ప్రాచీన వారసత్వ శాసన శాస్త్రం"
     },
     {
       "key": "57",
@@ -1613,7 +1908,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சித்தாந்தவியல்)",
       "title_ta": "சித்தாந்தவியல்",
-      "title_en": "Siddhanthaviyal — Saiva Siddhanta & Sivadvaita: 14 Meykanda Shastras, Nilakantha Bhashya & 36 Tattvas",
+      "title_en": "Saiva Siddhanta Philosophy — Saiva Siddhanta & Sivadvaita: 14 Meykanda Shastras, Nilakantha Bhashya & 36 Tattvas",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1632,7 +1927,12 @@
       "revision": "2026.12.26.01",
       "slug": "siddhanthaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book57.jpg"
+      "cover": "assets/covers/cover_book57.jpg",
+      "short_en": "Saiva Siddhanta Philosophy",
+      "short_hi": "शैव सिद्धान्त दर्शन",
+      "short_te": "శైవ సిద్ధాంత దర్శనం",
+      "title_hi": "शैव सिद्धान्त दर्शन",
+      "title_te": "శైవ సిద్ధాంత దర్శనం"
     },
     {
       "key": "58",
@@ -1640,7 +1940,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (செங்குந்தவியல்)",
       "title_ta": "செங்குந்தவியல்",
-      "title_en": "Sengunthaviyal — Classical Sengunthar Heritage, Prabandha Thirattu, Ottakoothar, Inscriptions & Temple Patronage",
+      "title_en": "Sengunthar Cultural Heritage — Classical Sengunthar Heritage, Prabandha Thirattu, Ottakoothar, Inscriptions & Temple Patronage",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1659,7 +1959,12 @@
       "revision": "2026.12.26.01",
       "slug": "sengunthaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book58.jpg"
+      "cover": "assets/covers/cover_book58.jpg",
+      "short_en": "Sengunthar Cultural Heritage",
+      "short_hi": "सेंगुन्दर साहित्य एवं संस्कृति",
+      "short_te": "సెంగుందర్ సాంస్కృతిక వారసత్వం",
+      "title_hi": "सेंगुन्दर साहित्य एवं संस्कृति",
+      "title_te": "సెంగుందర్ సాంస్కృతిక వారసత్వం"
     },
     {
       "key": "59",
@@ -1667,7 +1972,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கீர்த்தனவியல்)",
       "title_ta": "கீர்த்தனவியல்",
-      "title_en": "Keerthanaviyal — Tamil Devotional Keerthanai, Padam, Chindu, Thiruppugazh Chandam & Sacred Songbooks",
+      "title_en": "Devotional Hymnology — Tamil Devotional Keerthanai, Padam, Chindu, Thiruppugazh Chandam & Sacred Songbooks",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1686,7 +1991,12 @@
       "revision": "2026.12.26.01",
       "slug": "keerthanaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book59.jpg"
+      "cover": "assets/covers/cover_book59.jpg",
+      "short_en": "Devotional Hymnology",
+      "short_hi": "कीर्तन एवं भक्ति संगीत",
+      "short_te": "కీర్తన భక్తి సంగీతం",
+      "title_hi": "कीर्तन एवं भक्ति संगीत",
+      "title_te": "కీర్తన భక్తి సంగీతం"
     },
     {
       "key": "60",
@@ -1694,7 +2004,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஆதினவியல்)",
       "title_ta": "ஆதினவியல்",
-      "title_en": "Adheenaviyal — Historic Tamil Saiva Adheenams, Guru Parampara, Manuscript Preservation & Temple Stewardship",
+      "title_en": "Sacred Abbeys & Lineages — Historic Tamil Saiva Adheenams, Guru Parampara, Manuscript Preservation & Temple Stewardship",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1713,7 +2023,12 @@
       "revision": "2026.12.26.01",
       "slug": "adheenaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book60.jpg"
+      "cover": "assets/covers/cover_book60.jpg",
+      "short_en": "Sacred Abbeys & Lineages",
+      "short_hi": "आधीनम् एवं मठ इतिहास",
+      "short_te": "పీఠాధిపతి మఠ సంప్రదాయం",
+      "title_hi": "आधीनम् एवं मठ इतिहास",
+      "title_te": "పీఠాధిపతి మఠ సంప్రదాయం"
     },
     {
       "key": "61",
@@ -1721,7 +2036,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஒலியியல் — புதுச்சேரி மெய்ஞ்ஞானியர்)",
       "title_ta": "ஒலியியல்",
-      "title_en": "Oliyiyal (Sound) — Science of Sacred Sound, Nada, Vak & Mantric Vibration by Pondicherry Enlightened Beings",
+      "title_en": "Science of Sacred Sound — Science of Sacred Sound, Nada, Vak & Mantric Vibration by Pondicherry Enlightened Beings",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1740,7 +2055,12 @@
       "revision": "2026.12.26.01",
       "slug": "oliyiyal-nada",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book61.jpg"
+      "cover": "assets/covers/cover_book61.jpg",
+      "short_en": "Science of Sacred Sound",
+      "short_hi": "नाद एवं ध्वनि विज्ञान",
+      "short_te": "నాద ధ్వని శాస్త్రం",
+      "title_hi": "नाद एवं ध्वनि विज्ञान",
+      "title_te": "నాద ధ్వని శాస్త్రం"
     },
     {
       "key": "62",
@@ -1748,7 +2068,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஒளியியல் — புதுச்சேரி மெய்ஞ்ஞானியர்)",
       "title_ta": "ஒளியியல்",
-      "title_en": "Oliyiyal (Light) — Science of Supreme Light, Agni-Jyoti & Supramental Transformation by Pondicherry Enlightened Beings",
+      "title_en": "Science of Supreme Light — Science of Supreme Light, Agni-Jyoti & Supramental Transformation by Pondicherry Enlightened Beings",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1767,7 +2087,12 @@
       "revision": "2026.12.26.01",
       "slug": "oliyiyal-jyoti",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book62.jpg"
+      "cover": "assets/covers/cover_book62.jpg",
+      "short_en": "Science of Supreme Light",
+      "short_hi": "परम ज्योति विज्ञान",
+      "short_te": "పరమ జ్యోతి శాస్త్రం",
+      "title_hi": "परम ज्योति विज्ञान",
+      "title_te": "పరమ జ్యోతి శాస్త్రం"
     },
     {
       "key": "63",
@@ -1775,7 +2100,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சைவவியல்)",
       "title_ta": "சைவவியல்",
-      "title_en": "Saivaviyal — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram & Agamic Worship",
+      "title_en": "Shaivism — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram & Agamic Worship",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1794,7 +2119,12 @@
       "revision": "2026.12.26.02",
       "slug": "saivaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book63.jpg"
+      "cover": "assets/covers/cover_book63.jpg",
+      "short_en": "Shaivism",
+      "short_hi": "शैव दर्शन",
+      "short_te": "శైవ దర్శనం",
+      "title_hi": "शैव दर्शन",
+      "title_te": "శైవ దర్శనం"
     },
     {
       "key": "64",
@@ -1802,7 +2132,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (வைணவவியல்)",
       "title_ta": "வைணவவியல்",
-      "title_en": "Vaishnavaviyal — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra & Prapatti",
+      "title_en": "Vaishnavism — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra & Prapatti",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1821,7 +2151,12 @@
       "revision": "2026.12.26.02",
       "slug": "vaishnavaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book64.jpg"
+      "cover": "assets/covers/cover_book64.jpg",
+      "short_en": "Vaishnavism",
+      "short_hi": "वैष्णव दर्शन",
+      "short_te": "వైష్ణవ దర్శనం",
+      "title_hi": "वैष्णव दर्शन",
+      "title_te": "వైష్ణవ దర్శనం"
     },
     {
       "key": "65",
@@ -1829,7 +2164,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கௌமாரவியல்)",
       "title_ta": "கௌமாரவியல்",
-      "title_en": "Kaumaraviyal — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh & Vel Gnana",
+      "title_en": "Murugan & Kaumara Tradition — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh & Vel Gnana",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1848,7 +2183,12 @@
       "revision": "2026.12.26.02",
       "slug": "kaumaraviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book65.jpg"
+      "cover": "assets/covers/cover_book65.jpg",
+      "short_en": "Murugan & Kaumara Tradition",
+      "short_hi": "कौमार दर्शन",
+      "short_te": "కౌమార దర్శనం",
+      "title_hi": "कौमार दर्शन",
+      "title_te": "కౌమార దర్శనం"
     },
     {
       "key": "66",
@@ -1856,7 +2196,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கணாபத்தியியல்)",
       "title_ta": "கணாபத்தியியல்",
-      "title_en": "Ganapathiyaviyal — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms & Muladhara Yoga",
+      "title_en": "Ganapati Tradition — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms & Muladhara Yoga",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1875,7 +2215,12 @@
       "revision": "2026.12.26.02",
       "slug": "ganapathiyaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book66.jpg"
+      "cover": "assets/covers/cover_book66.jpg",
+      "short_en": "Ganapati Tradition",
+      "short_hi": "गाणपत्य दर्शन",
+      "short_te": "గాణపత్య దర్శనం",
+      "title_hi": "गाणपत्य दर्शन",
+      "title_te": "గాణపత్య దర్శనం"
     },
     {
       "key": "67",
@@ -1883,7 +2228,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சௌரவியல்)",
       "title_ta": "சௌரவியல்",
-      "title_en": "Sauraviyal — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara & Solar Temples",
+      "title_en": "Solar Wisdom & Worship — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara & Solar Temples",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1902,7 +2247,12 @@
       "revision": "2026.12.26.02",
       "slug": "sauraviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book67.jpg"
+      "cover": "assets/covers/cover_book67.jpg",
+      "short_en": "Solar Wisdom & Worship",
+      "short_hi": "सौर दर्शन",
+      "short_te": "సౌర దర్శనం",
+      "title_hi": "सौर दर्शन",
+      "title_te": "సౌర దర్శనం"
     },
     {
       "key": "68",
@@ -1910,7 +2260,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (குருஞானவியல்)",
       "title_ta": "குருஞானவியல்",
-      "title_en": "Gurugnanaviyal — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana & Yogaswami",
+      "title_en": "Wisdom of Great Masters — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana & Yogaswami",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1929,7 +2279,12 @@
       "revision": "2026.12.26.02",
       "slug": "gurugnanaviyal",
       "primary_level": 7,
-      "cover": "assets/covers/cover_book68.jpg"
+      "cover": "assets/covers/cover_book68.jpg",
+      "short_en": "Wisdom of Great Masters",
+      "short_hi": "गुरुज्ञान परम्परा",
+      "short_te": "గురుజ్ఞాన సంప్రదాయం",
+      "title_hi": "गुरुज्ञान परम्परा",
+      "title_te": "గురుజ్ఞాన సంప్రదాయం"
     },
     {
       "key": "69",
@@ -1937,7 +2292,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (யாகவியல்)",
       "title_ta": "யாகவியல்",
-      "title_en": "Yagaviyal — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology & Inner Antaryaga",
+      "title_en": "Science of Sacred Rituals — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology & Inner Antaryaga",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1956,7 +2311,12 @@
       "revision": "2026.12.26.02",
       "slug": "yagaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book69.jpg"
+      "cover": "assets/covers/cover_book69.jpg",
+      "short_en": "Science of Sacred Rituals",
+      "short_hi": "यज्ञ विज्ञान",
+      "short_te": "యజ్ఞ శాస్త్రం",
+      "title_hi": "यज्ञ विज्ञान",
+      "title_te": "యజ్ఞ శాస్త్రం"
     },
     {
       "key": "70",
@@ -1964,7 +2324,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சாதகவியல்)",
       "title_ta": "சாதகவியல்",
-      "title_en": "Sathakaviyal — Classical Tamil & Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi & Panchangam",
+      "title_en": "Vedic Astrology — Classical Tamil & Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi & Panchangam",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -1983,7 +2343,12 @@
       "revision": "2026.12.26.02",
       "slug": "sathakaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book70.jpg"
+      "cover": "assets/covers/cover_book70.jpg",
+      "short_en": "Vedic Astrology",
+      "short_hi": "ज्योतिष एवं जातक शास्त्र",
+      "short_te": "జ్యోతిష జాతక శాస్త్రం",
+      "title_hi": "ज्योतिष एवं जातक शास्त्र",
+      "title_te": "జ్యోతిష జాతక శాస్త్రం"
     },
     {
       "key": "71",
@@ -1991,7 +2356,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (விண்ணியல்)",
       "title_ta": "விண்ணியல்",
-      "title_en": "Vinniyal — Vedic & Tamil Astronomy & Cosmology: Surya Siddhanta, Aryabhata, Kerala School & Cosmic Time Cycles",
+      "title_en": "Sacred Astronomy — Vedic & Tamil Astronomy & Cosmology: Surya Siddhanta, Aryabhata, Kerala School & Cosmic Time Cycles",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2010,7 +2375,12 @@
       "revision": "2026.12.26.02",
       "slug": "vinniyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book71.jpg"
+      "cover": "assets/covers/cover_book71.jpg",
+      "short_en": "Sacred Astronomy",
+      "short_hi": "खगोल विज्ञान",
+      "short_te": "ఖగోళ శాస్త్రం",
+      "title_hi": "खगोल विज्ञान",
+      "title_te": "ఖగోళ శాస్త్రం"
     },
     {
       "key": "72",
@@ -2018,7 +2388,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கணிதவியல்)",
       "title_ta": "கணிதவியல்",
-      "title_en": "Kanithaviyal — Indian & Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus & Tamil Fractions",
+      "title_en": "Sacred Mathematics — Indian & Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus & Tamil Fractions",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2037,7 +2407,12 @@
       "revision": "2026.12.26.02",
       "slug": "kanithaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book72.jpg"
+      "cover": "assets/covers/cover_book72.jpg",
+      "short_en": "Sacred Mathematics",
+      "short_hi": "गणित शास्त्र",
+      "short_te": "గణిత శాస్త్రం",
+      "title_hi": "गणित शास्त्र",
+      "title_te": "గణిత శాస్త్రం"
     },
     {
       "key": "73",
@@ -2045,7 +2420,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (அகத்தியல்)",
       "title_ta": "அகத்தியல்",
-      "title_en": "Agathiyiyal — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam & Cultural Bridge",
+      "title_en": "Sage Agastya Tradition — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam & Cultural Bridge",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2064,7 +2439,12 @@
       "revision": "2026.12.26.02",
       "slug": "agathiyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book73.jpg"
+      "cover": "assets/covers/cover_book73.jpg",
+      "short_en": "Sage Agastya Tradition",
+      "short_hi": "महर्षि अगस्त्य परम्परा",
+      "short_te": "మహర్షి అగస్త్య సంప్రదాయం",
+      "title_hi": "महर्षि अगस्त्य परम्परा",
+      "title_te": "మహర్షి అగస్త్య సంప్రదాయం"
     },
     {
       "key": "74",
@@ -2072,7 +2452,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (மனையியல்)",
       "title_ta": "மனையியல்",
-      "title_en": "Manaiyiyal — Classical Tamil Domestic Architecture & Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology & Sacred Homes",
+      "title_en": "Domestic Architecture & Vastu — Classical Tamil Domestic Architecture & Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology & Sacred Homes",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2091,7 +2471,12 @@
       "revision": "2026.12.26.02",
       "slug": "manaiyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book74.jpg"
+      "cover": "assets/covers/cover_book74.jpg",
+      "short_en": "Domestic Architecture & Vastu",
+      "short_hi": "गृह वास्तुशास्त्र",
+      "short_te": "గృహ వాస్తుశాస్త్రం",
+      "title_hi": "गृह वास्तुशास्त्र",
+      "title_te": "గృహ వాస్తుశాస్త్రం"
     },
     {
       "key": "75",
@@ -2099,7 +2484,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (தீர்த்தமியல்)",
       "title_ta": "தீர்த்தமியல்",
-      "title_en": "Theerthamiyal — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas & Pilgrimage Geography",
+      "title_en": "Sacred Waters & Pilgrimage — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas & Pilgrimage Geography",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2118,7 +2503,12 @@
       "revision": "2026.12.26.02",
       "slug": "theerthamiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book75.jpg"
+      "cover": "assets/covers/cover_book75.jpg",
+      "short_en": "Sacred Waters & Pilgrimage",
+      "short_hi": "तीर्थ विज्ञान",
+      "short_te": "తీర్థ క్షేత్ర శాస్త్రం",
+      "title_hi": "तीर्थ विज्ञान",
+      "title_te": "తీర్థ క్షేత్ర శాస్త్రం"
     },
     {
       "key": "76",
@@ -2126,7 +2516,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (விரதமியல்)",
       "title_ta": "விரதமியல்",
-      "title_en": "Virathamiyal — Science of Sacred Vows, Fasting & Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti & Navaratri",
+      "title_en": "Sacred Vows & Festivals — Science of Sacred Vows, Fasting & Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti & Navaratri",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2145,7 +2535,12 @@
       "revision": "2026.12.26.02",
       "slug": "virathamiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book76.jpg"
+      "cover": "assets/covers/cover_book76.jpg",
+      "short_en": "Sacred Vows & Festivals",
+      "short_hi": "व्रत एवं उत्सव शास्त्र",
+      "short_te": "వ్రత ఉత్సవ శాస్త్రం",
+      "title_hi": "व्रत एवं उत्सव शास्त्र",
+      "title_te": "వ్రత ఉత్సవ శాస్త్రం"
     },
     {
       "key": "77",
@@ -2153,7 +2548,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பண்பாட்டியல்)",
       "title_ta": "பண்பாட்டியல்",
-      "title_en": "Panpattiyal — Tamil & Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family & Living Heritage",
+      "title_en": "Cultural Civilization — Tamil & Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family & Living Heritage",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2172,7 +2567,12 @@
       "revision": "2026.12.26.02",
       "slug": "panpattiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book77.jpg"
+      "cover": "assets/covers/cover_book77.jpg",
+      "short_en": "Cultural Civilization",
+      "short_hi": "संस्कृति एवं सभ्यता शास्त्र",
+      "short_te": "సంస్కృతి నాగరికత శాస్త్రం",
+      "title_hi": "संस्कृति एवं सभ्यता शास्त्र",
+      "title_te": "సంస్కృతి నాగరికత శాస్త్రం"
     },
     {
       "key": "78",
@@ -2180,7 +2580,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பூதவியல்)",
       "title_ta": "பூதவியல்",
-      "title_en": "Boothaviyal — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples & Sacred Ecology",
+      "title_en": "Science of the Five Elements — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples & Sacred Ecology",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2199,7 +2599,12 @@
       "revision": "2026.12.26.02",
       "slug": "boothaviyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book78.jpg"
+      "cover": "assets/covers/cover_book78.jpg",
+      "short_en": "Science of the Five Elements",
+      "short_hi": "पंचमहाभूत विज्ञान",
+      "short_te": "పంచమహాభూత శాస్త్రం",
+      "title_hi": "पंचमहाभूत विज्ञान",
+      "title_te": "పంచమహాభూత శాస్త్రం"
     },
     {
       "key": "79",
@@ -2207,7 +2612,7 @@
       "tier": "Research",
       "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஆட்சியியல்)",
       "title_ta": "ஆட்சியியல்",
-      "title_en": "Atchiyiyal — Vedic & Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti & Chola Democracy",
+      "title_en": "Statecraft & Governance — Vedic & Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti & Chola Democracy",
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
@@ -2226,7 +2631,12 @@
       "revision": "2026.12.26.02",
       "slug": "atchiyiyal",
       "primary_level": 6,
-      "cover": "assets/covers/cover_book79.jpg"
+      "cover": "assets/covers/cover_book79.jpg",
+      "short_en": "Statecraft & Governance",
+      "short_hi": "राजनीति एवं शासन शास्त्र",
+      "short_te": "రాజనీతి పాలనా శాస్త్రం",
+      "title_hi": "राजनीति एवं शासन शास्त्र",
+      "title_te": "రాజనీతి పాలనా శాస్త్రం"
     }
   ]
 }

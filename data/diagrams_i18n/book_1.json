@@ -3,16 +3,16 @@
   "slug": "panbiyal",
   "artwork_web": "assets/chapters/dharma_03_bird_water_pot_summer.jpg",
   "title": {
-    "en": "Panbiyal — Virtues & Foundations of a Golden Heart",
+    "en": "Character & Virtue — Virtues & Foundations of a Golden Heart",
     "ta": "பண்பியல் — பொன்னான உள்ளத்தின் நற்பண்புகளும் அடித்தளமும்",
-    "hi": "पण्बियल — स्वर्णिम हृदय के सद्गुण व आधार",
-    "te": "పణ్బియల్ — బంగారు హృదయపు సద్గుణాలు & పునాదులు"
+    "hi": "सद्गुण शास्त्र — स्वर्णिम हृदय के सद्गुण व आधार",
+    "te": "సద్గుణ శాస్త్రం — బంగారు హృదయపు సద్గుణాలు & పునాదులు"
   },
   "subtitle_footer": {
-    "en": "PANBIYAL · GRADE 1 SACRED TEXTBOOK",
+    "en": "CHARACTER & VIRTUE · GRADE 1 SACRED TEXTBOOK",
     "ta": "பண்பியல் · வகுப்பு 1 புனிதப் பாடநூல்",
-    "hi": "पण्बियल · कक्षा 1 पवित्र पाठ्यपुस्तक",
-    "te": "పణ్బియల్ · 1వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "सद्गुण शास्त्र · कक्षा 1 पवित्र पाठ्यपुस्तक",
+    "te": "సద్గుణ శాస్త్రం · 1వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Aathichoodi · Kondrai Vendhan · Periyazhwar · Thirukkural · Thirumantiram · Thiruvarutpa · Bala Puranam",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 1 PANBIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 1 CHARACTER & VIRTUE",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 1 பண்பியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 1 पण्बियल",
-      "te": "జీవన సమన్వయం · 1వ తరగతి పణ్బియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 1 सद्गुण शास्त्र",
+      "te": "జీవన సమన్వయం · 1వ తరగతి సద్గుణ శాస్త్రం"
     },
     "title": {
       "en": "From Gentle Roots to a Compassionate Heart",

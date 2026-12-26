@@ -3,16 +3,16 @@
   "slug": "andaviyal",
   "artwork_web": "assets/chapters/grade3_pancha_bhuta_temples.jpg",
   "title": {
-    "en": "Andaviyal — Vedic Universe & Cosmic Harmony",
+    "en": "Cosmology — Vedic Universe & Cosmic Harmony",
     "ta": "அண்டவியல் — வேதப் பிரபஞ்சமும் பிரபஞ்ச நல்லிணக்கமும்",
-    "hi": "अण्डवियल — वैदिक ब्रह्माण्ड व सृष्टि सामञ्जस्य",
-    "te": "అండవియల్ — వైదిక విశ్వం & విశ్వ సామరస్యం"
+    "hi": "ब्रह्माण्ड विज्ञान — वैदिक ब्रह्माण्ड व सृष्टि सामञ्जस्य",
+    "te": "విశ్వశాస్త్రం — వైదిక విశ్వం & విశ్వ సామరస్యం"
   },
   "subtitle_footer": {
-    "en": "ANDAVIYAL · GRADE 5 SACRED TEXTBOOK",
+    "en": "COSMOLOGY · GRADE 5 SACRED TEXTBOOK",
     "ta": "அண்டவியல் · வகுப்பு 5 புனிதப் பாடநூல்",
-    "hi": "अण्डवियल · कक्षा 5 पवित्र पाठ्यपुस्तक",
-    "te": "అండవియల్ · 5వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "ब्रह्माण्ड विज्ञान · कक्षा 5 पवित्र पाठ्यपुस्तक",
+    "te": "విశ్వశాస్త్రం · 5వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Thirumantiram · Panniru Thirumurai · Divya Prabandham · Taittiriya Upanishad · Agamas · Jyotisha",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 5 ANDAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 5 COSMOLOGY",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 5 அண்டவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 5 अण्डवियल",
-      "te": "జీవన సమన్వయం · 5వ తరగతి అండవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 5 ब्रह्माण्ड विज्ञान",
+      "te": "జీవన సమన్వయం · 5వ తరగతి విశ్వశాస్త్రం"
     },
     "title": {
       "en": "Andam in Pindam: Science, Art & Kinship",

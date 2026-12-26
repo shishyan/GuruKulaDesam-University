@@ -48,14 +48,13 @@
       const afterTa = next.nextElementSibling;
       if (afterTa && afterTa.classList && afterTa.classList.contains("t-hi")) return;
       const key = enEl.innerHTML;
-      const entry = RUNTIME_I18N[key] || RUNTIME_I18N[enEl.textContent.trim()];
-      if (!entry) return;
+      const entry = (RUNTIME_I18N && (RUNTIME_I18N[key] || RUNTIME_I18N[enEl.textContent.trim()])) || null;
       const hiSpan = document.createElement("span");
       hiSpan.className = "t-hi";
-      hiSpan.innerHTML = entry.hi || key;
+      hiSpan.innerHTML = (entry && entry.hi) || key;
       const teSpan = document.createElement("span");
       teSpan.className = "t-te";
-      teSpan.innerHTML = entry.te || key;
+      teSpan.innerHTML = (entry && entry.te) || key;
       next.after(hiSpan, teSpan);
     });
   }
@@ -93,7 +92,9 @@
     return RUNTIME_I18N_PROMISE;
   }
 
-  /* 0. Instant Global 4-Language Switcher (EN | தமிழ் | हिन्दी | తెలుగు) */
+  /* 0. Instant Global 4-Language Dropdown Switcher (English Default | தமிழ் | हिन्दी | తెలుగు) */
+  const LANG_SHORT = { en: "EN", ta: "தமிழ்", hi: "हिन्दी", te: "తెలుగు" };
+
   function initLangSwitch() {
     const setLang = (lang) => {
       const clean = VALID_LANGS.indexOf(lang) >= 0 ? lang : "en";
@@ -103,6 +104,13 @@
       document.querySelectorAll("[data-placeholder-en]").forEach((el) => {
         const key = "placeholder" + clean.charAt(0).toUpperCase() + clean.slice(1);
         el.placeholder = el.dataset[key] || el.dataset.placeholderEn;
+      });
+      const curLbl = document.getElementById("vwaLangCurrent");
+      if (curLbl) curLbl.textContent = LANG_SHORT[clean] || "EN";
+      document.querySelectorAll("[data-set-lang]").forEach((opt) => {
+        const isCur = opt.dataset.setLang === clean;
+        opt.classList.toggle("active", isCur);
+        opt.setAttribute("aria-selected", String(isCur));
       });
       if (!document.documentElement.dataset.baseTitle) {
         document.documentElement.dataset.baseTitle = document.title;
@@ -124,14 +132,48 @@
       window.dispatchEvent(new CustomEvent("vwa:lang-changed", { detail: { lang: clean } }));
     };
 
+    window.VWA_SET_LANG = setLang;
+
     const params = new URLSearchParams(window.location.search);
     const initial = params.get("lang") || localStorage.getItem(LANG_KEY) || "en";
     setLang(initial);
 
+    const drop = document.getElementById("vwaLangDrop");
+    const dropBtn = document.getElementById("vwaLangDropBtn");
+    if (drop && dropBtn && !dropBtn.dataset.boundLangDrop) {
+      dropBtn.dataset.boundLangDrop = "1";
+      dropBtn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        const willOpen = !drop.classList.contains("open");
+        drop.classList.toggle("open", willOpen);
+        dropBtn.setAttribute("aria-expanded", String(willOpen));
+      });
+    }
+    if (!window.__VWA_LANG_DOC_BOUND__) {
+      window.__VWA_LANG_DOC_BOUND__ = true;
+      document.addEventListener("click", (ev) => {
+        const d = document.getElementById("vwaLangDrop");
+        if (d && !ev.target.closest("#vwaLangDrop")) {
+          d.classList.remove("open");
+          document.getElementById("vwaLangDropBtn")?.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") {
+          document.getElementById("vwaLangDrop")?.classList.remove("open");
+        }
+      });
+    }
+
     document.querySelectorAll("[data-set-lang]").forEach((btn) => {
       if (btn.dataset.boundLang) return;
       btn.dataset.boundLang = "1";
-      btn.addEventListener("click", () => setLang(btn.dataset.setLang));
+      btn.addEventListener("click", () => {
+        setLang(btn.dataset.setLang);
+        document.getElementById("vwaLangDrop")?.classList.remove("open");
+        document.getElementById("vwaLangDropBtn")?.setAttribute("aria-expanded", "false");
+      });
     });
   }
 

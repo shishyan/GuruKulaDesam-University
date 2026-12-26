@@ -712,7 +712,23 @@
 
         <!-- 3. Reading & Language Personalization -->
         <section class="gkd-set-card">
-          <h4>ॐ ${bi("Typography, Reading & Study Goal", "எழுத்துரு, வாசிப்பு & இலக்கு")}</h4>
+          <h4>ॐ ${bi("Language, Typography & Study Goal", "மொழி, எழுத்துரு & இலக்கு")}</h4>
+          <div class="gkd-set-row">
+            <label>${bi("Site Language (4 Languages)", "தள மொழி (4 மொழிகள்)")}</label>
+            <div class="gkd-seg-group">
+              ${[
+                ["en", "English"],
+                ["ta", "தமிழ்"],
+                ["hi", "हिन्दी"],
+                ["te", "తెలుగు"],
+              ]
+                .map(
+                  ([code, lbl]) =>
+                    `<button type="button" class="gkd-seg-btn ${(document.documentElement.dataset.lang || "en") === code ? "active" : ""}" data-settings-lang="${code}">${lbl}</button>`
+                )
+                .join("")}
+            </div>
+          </div>
           <div class="gkd-set-row">
             <label>${bi("Text Size", "எழுத்து அளவு")}</label>
             <div class="gkd-seg-group">
@@ -756,6 +772,20 @@
         </section>
       </div>
     `;
+
+    container.querySelectorAll("[data-settings-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const code = btn.dataset.settingsLang;
+        if (window.VWA_SET_LANG) window.VWA_SET_LANG(code);
+        else {
+          document.documentElement.dataset.lang = code;
+          document.documentElement.lang = code;
+          try { localStorage.setItem("vwa_lang_v5", code); } catch {}
+        }
+        renderSettingsContent(container, isFullPage);
+        toast("Language updated", "மொழி மாற்றப்பட்டது");
+      });
+    });
 
     container.querySelectorAll("[data-pref-key]").forEach((btn) => {
       btn.addEventListener("click", () => {

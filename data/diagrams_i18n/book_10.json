@@ -3,16 +3,16 @@
   "slug": "meiyiyal",
   "artwork_web": "assets/chapters/dharma_09_guru_dakshina_reverence.jpg",
   "title": {
-    "en": "Meiyiyal — Truth Inquiry & Unshakeable Mind",
+    "en": "Philosophy of Truth — Truth Inquiry & Unshakeable Mind",
     "ta": "மெய்யியல் — மெய்யுணர்தல் & அசையா மனம்",
-    "hi": "मैय्यियल — सत्य अन्वेषण व अचल मन",
-    "te": "మెయ్యియల్ — సత్య అన్వేషణ & అచంచల మనసు"
+    "hi": "तत्त्वदर्शन — सत्य अन्वेषण व अचल मन",
+    "te": "తత్త్వశాస్త్రం — సత్య అన్వేషణ & అచంచల మనసు"
   },
   "subtitle_footer": {
-    "en": "MEIYIYAL · GRADE 10 SACRED TEXTBOOK",
+    "en": "PHILOSOPHY OF TRUTH · GRADE 10 SACRED TEXTBOOK",
     "ta": "மெய்யியல் · வகுப்பு 10 புனிதப் பாடநூல்",
-    "hi": "मैय्यियल · कक्षा 10 पवित्र पाठ्यपुस्तक",
-    "te": "మెయ్యియల్ · 10వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "तत्त्वदर्शन · कक्षा 10 पवित्र पाठ्यपुस्तक",
+    "te": "తత్త్వశాస్త్రం · 10వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Principal Upanishads · Thirukkural Meiyunarthal · Thirumantiram · Gita · Siddhar Wisdom",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 10 MEIYIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 10 PHILOSOPHY OF TRUTH",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 10 மெய்யியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 10 मैय्यियल",
-      "te": "జీవన సమన్వయం · 10వ తరగతి మెయ్యియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 10 तत्त्वदर्शन",
+      "te": "జీవన సమన్వయం · 10వ తరగతి తత్త్వశాస్త్రం"
     },
     "title": {
       "en": "Truth-Discernment Anchoring an Unshakeable Mind",

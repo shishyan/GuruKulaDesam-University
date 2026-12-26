@@ -3,16 +3,16 @@
   "slug": "sutraviyal",
   "artwork_web": "assets/chapters/grade9_shaddarshanas_dialogue.jpg",
   "title": {
-    "en": "Sutraviyal — Indian Logic & Six Darshana Sutras",
+    "en": "Aphorisms & Logic — Indian Logic & Six Darshana Sutras",
     "ta": "சூத்திரவியல் — இந்தியத் தர்க்கவியலும் ஆறு தரிசன சூத்திரங்களும்",
-    "hi": "सूत्रवियल — भारतीय तर्कशास्त्र व षड्दर्शन सूत्र",
-    "te": "సూత్రవియల్ — భారతీయ తర్కశాస్త్రం & షడ్దర్శన సూత్రాలు"
+    "hi": "सूत्र एवं न्याय शास्त्र — भारतीय तर्कशास्त्र व षड्दर्शन सूत्र",
+    "te": "సూత్ర న్యాయ శాస్త్రం — భారతీయ తర్కశాస్త్రం & షడ్దర్శన సూత్రాలు"
   },
   "subtitle_footer": {
-    "en": "SUTRAVIYAL · UG-1 SEMESTER 1 TEXTBOOK",
+    "en": "APHORISMS & LOGIC · UG-1 SEMESTER 1 TEXTBOOK",
     "ta": "சூத்திரவியல் · இளங்கலை-1 பருவம் 1 பாடநூல்",
-    "hi": "सूत्रवियल · स्नातक-1 सत्र 1 पाठ्यपुस्तक",
-    "te": "సూత్రవియల్ · డిగ్రీ-1 సెమిస్టర్ 1 పాఠ్యపుస్తకం"
+    "hi": "सूत्र एवं न्याय शास्त्र · स्नातक-1 सत्र 1 पाठ्यपुस्तक",
+    "te": "సూత్ర న్యాయ శాస్త్రం · డిగ్రీ-1 సెమిస్టర్ 1 పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Tarkasangraha · Nyaya & Vaisheshika Sutras · Samkhyakarika · Arthasangraha · Vedantasara",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-1 SUTRAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-1 APHORISMS & LOGIC",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-1 சூத்திரவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-1 सूत्रवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-1 సూత్రవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-1 सूत्र एवं न्याय शास्त्र",
+      "te": "జీవన సమన్వయం · డిగ్రీ-1 సూత్ర న్యాయ శాస్త్రం"
     },
     "title": {
       "en": "From Analytical Realism to Vedanta Inquiry",

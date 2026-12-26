@@ -3,16 +3,16 @@
   "slug": "inbaviyal",
   "artwork_web": "assets/chapters/thavam_tapas_meditation.jpg",
   "title": {
-    "en": "Inbaviyal — Sacred Joy, Rasa & Emotional Mastery",
+    "en": "Aesthetics & Sacred Joy — Sacred Joy, Rasa & Emotional Mastery",
     "ta": "இன்பவியல் — பேரின்பம், நவரசம் & உணர்வு மேலாண்மை",
-    "hi": "इन्बवियल — पावन आनन्द, रस व भावनात्मक संयम",
-    "te": "ఇన్బవియల్ — పవిత్ర ఆనందం, నవరసాలు & భావోద్వేగ నియంత్రణ"
+    "hi": "रस एवं आनन्द शास्त्र — पावन आनन्द, रस व भावनात्मक संयम",
+    "te": "ఆనంద రస శాస్త్రం — పవిత్ర ఆనందం, నవరసాలు & భావోద్వేగ నియంత్రణ"
   },
   "subtitle_footer": {
-    "en": "INBAVIYAL · GRADE 9 SACRED TEXTBOOK",
+    "en": "AESTHETICS & SACRED JOY · GRADE 9 SACRED TEXTBOOK",
     "ta": "இன்பவியல் · வகுப்பு 9 புனிதப் பாடநூல்",
-    "hi": "इन्बवियल · कक्षा 9 पवित्र पाठ्यपुस्तक",
-    "te": "ఇన్బవియల్ · 9వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "रस एवं आनन्द शास्त्र · कक्षा 9 पवित्र पाठ्यपुस्तक",
+    "te": "ఆనంద రస శాస్త్రం · 9వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Sangam Akam · Thirukkural · Natya Shastra · Thirumurai Music · Taittiriya Anandavalli · Gita",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 9 INBAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 9 AESTHETICS & SACRED JOY",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 9 இன்பவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 9 इन्बवियल",
-      "te": "జీవన సమన్వయం · 9వ తరగతి ఇన్బవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 9 रस एवं आनन्द शास्त्र",
+      "te": "జీవన సమన్వయం · 9వ తరగతి ఆనంద రస శాస్త్రం"
     },
     "title": {
       "en": "Sacred Joy Refined Through Art & Equanimity",

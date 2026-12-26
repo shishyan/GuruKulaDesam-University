@@ -3,16 +3,16 @@
   "slug": "vazhviyal",
   "artwork_web": "assets/chapters/mindfulness_vigilance.jpg",
   "title": {
-    "en": "Vazhviyal — Art of Daily Living & Civic Wisdom",
+    "en": "Art of Living — Art of Daily Living & Civic Wisdom",
     "ta": "வாழ்வியல் — அன்றாட வாழ்வியல் கலையும் குடிமை ஞானமும்",
-    "hi": "वाऴ्वियल — दैनिक जीवन कला व नागरिक प्रज्ञा",
-    "te": "వాళ్వియల్ — నిత్య జీవన కళ & పౌర వివేకం"
+    "hi": "जीवन शास्त्र — दैनिक जीवन कला व नागरिक प्रज्ञा",
+    "te": "జీవన శాస్త్రం — నిత్య జీవన కళ & పౌర వివేకం"
   },
   "subtitle_footer": {
-    "en": "VAZHVIYAL · GRADE 7 SACRED TEXTBOOK",
+    "en": "ART OF LIVING · GRADE 7 SACRED TEXTBOOK",
     "ta": "வாழ்வியல் · வகுப்பு 7 புனிதப் பாடநூல்",
-    "hi": "वाऴ्वियल · कक्षा 7 पवित्र पाठ्यपुस्तक",
-    "te": "వాళ్వియల్ · 7వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "जीवन शास्त्र · कक्षा 7 पवित्र पाठ्यपुस्तक",
+    "te": "జీవన శాస్త్రం · 7వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Thirukkural · Naladiyar · Avvaiyar Moodhurai · Bhagavad Gita · Thirumantiram",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 7 VAZHVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 7 ART OF LIVING",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 7 வாழ்வியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 7 वाऴ्वियल",
-      "te": "జీవన సమన్వయం · 7వ తరగతి వాళ్వియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 7 जीवन शास्त्र",
+      "te": "జీవన సమన్వయం · 7వ తరగతి జీవన శాస్త్రం"
     },
     "title": {
       "en": "Practical Self-Governance in a Distracted World",

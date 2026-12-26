@@ -3,16 +3,16 @@
   "slug": "yogaviyal",
   "artwork_web": "assets/chapters/gentle_justice_governance.jpg",
   "title": {
-    "en": "Yogaviyal — Iyamam, Niyamam & Union with Source",
+    "en": "Science of Yoga — Iyamam, Niyamam & Union with Source",
     "ta": "யோகவியல் — இயமம், நியமம் & மூலத்தோடு ஐக்கியம்",
-    "hi": "योगवियल — यम, नियम व मूल स्रोत से योग",
-    "te": "యోగవియల్ — యమం, నియమం & మూలంతో ఐక్యం"
+    "hi": "योग विज्ञान — यम, नियम व मूल स्रोत से योग",
+    "te": "యోగ శాస్త్రం — యమం, నియమం & మూలంతో ఐక్యం"
   },
   "subtitle_footer": {
-    "en": "YOGAVIYAL · GRADE 12 SACRED TEXTBOOK",
+    "en": "SCIENCE OF YOGA · GRADE 12 SACRED TEXTBOOK",
     "ta": "யோகவியல் · வகுப்பு 12 புனிதப் பாடநூல்",
-    "hi": "योगवियल · कक्षा 12 पवित्र पाठ्यपुस्तक",
-    "te": "యోగవియల్ · 12వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "योग विज्ञान · कक्षा 12 पवित्र पाठ्यपुस्तक",
+    "te": "యోగ శాస్త్రం · 12వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Patanjali Yoga Sutras (196) · Vyasa Bhashya · Thirumantiram · Gita · Shandilya Upanishad",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 12 YOGAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 12 SCIENCE OF YOGA",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 12 யோகவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 12 योगवियल",
-      "te": "జీవన సమన్వయం · 12వ తరగతి యోగవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 12 योग विज्ञान",
+      "te": "జీవన సమన్వయం · 12వ తరగతి యోగ శాస్త్రం"
     },
     "title": {
       "en": "Completing Earthly Duty & Rising to the Source",

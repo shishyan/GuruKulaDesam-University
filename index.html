@@ -194,9 +194,18 @@
       <div class="vwa-header-actions">
         <button type="button" class="vwa-hdr-icon-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">⌕</button>
         <button type="button" class="vwa-hdr-icon-btn" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">⚙</button>
-        <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
-          <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
-          <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+        <div class="vwa-lang-drop" id="vwaLangDrop">
+          <button type="button" class="vwa-lang-drop-btn" id="vwaLangDropBtn" aria-haspopup="listbox" aria-expanded="false" title="Switch Language (English, Tamil, Hindi, Telugu)">
+            <span class="vwa-lang-globe" aria-hidden="true">🌐</span>
+            <span class="vwa-lang-current" id="vwaLangCurrent">EN</span>
+            <span class="vwa-mega-caret">▾</span>
+          </button>
+          <div class="vwa-lang-drop-menu" role="listbox" aria-label="Choose Language">
+            <button type="button" class="vwa-lang-opt active" data-set-lang="en" role="option" aria-selected="true"><strong>English</strong><small>Default · EN</small></button>
+            <button type="button" class="vwa-lang-opt" data-set-lang="ta" role="option" aria-selected="false"><strong>தமிழ்</strong><small>Tamil · TA</small></button>
+            <button type="button" class="vwa-lang-opt" data-set-lang="hi" role="option" aria-selected="false"><strong>हिन्दी</strong><small>Hindi · HI</small></button>
+            <button type="button" class="vwa-lang-opt" data-set-lang="te" role="option" aria-selected="false"><strong>తెలుగు</strong><small>Telugu · TE</small></button>
+          </div>
         </div>
         <div id="gkdAuthHeaderSlot"></div>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="./enroll/"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">నమోదు</span></a>

@@ -1,8 +1,8 @@
 {
   "book_key": "14",
   "slug": "vedangaviyal",
-  "title": "Vedangaviyal — The Six Vedangas & Sacred Sciences",
-  "subtitle_footer": "VEDANGAVIYAL · UG-2 SEMESTER 2 TEXTBOOK",
+  "title": "Vedic Limbs & Sciences — The Six Vedangas & Sacred Sciences",
+  "subtitle_footer": "VEDIC LIMBS & SCIENCES · UG-2 SEMESTER 2 TEXTBOOK",
   "sources": "Paniniya Shiksha · Pingala Chandas · Ashtadhyayi · Nirukta · Surya Siddhanta · Shulba Sutras",
   "root": {
     "badge": "LEVEL 1 · UG-2 CORE FRAMEWORK",
@@ -228,7 +228,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · UG-2 VEDANGAVIYAL",
+    "badge": "LIVING SYNTHESIS · UG-2 VEDIC LIMBS & SCIENCES",
     "title": "Sound, Syntax, Time & Geometry Guarding Truth",
     "lines": [
       "Shows how all six Vedangas operate as one unified knowledge body",

@@ -3,16 +3,16 @@
   "slug": "bharataviyal",
   "artwork_web": "assets/chapters/royal_administration_dharma.jpg",
   "title": {
-    "en": "Bharataviyal — Vyasa Mahabharata & Villibharatam",
+    "en": "Mahabharata Studies — Vyasa Mahabharata & Villibharatam",
     "ta": "பாரதவியல் — வியாச மகாபாரதம் & வில்லிபாரதம்",
-    "hi": "भारतवियल — व्यास महाभारत व विल्लिभारतम्",
-    "te": "భారతవియల్ — వ్యాస మహాభారతం & విల్లిభారతం"
+    "hi": "महाभारत विमर्श — व्यास महाभारत व विल्लिभारतम्",
+    "te": "మహాభారత శాస్త్రం — వ్యాస మహాభారతం & విల్లిభారతం"
   },
   "subtitle_footer": {
-    "en": "BHARATAVIYAL · UG-4 SEMESTER 4 TEXTBOOK",
+    "en": "MAHABHARATA STUDIES · UG-4 SEMESTER 4 TEXTBOOK",
     "ta": "பாரதவியல் · இளங்கலை-4 பருவம் 4 பாடநூல்",
-    "hi": "भारतवियल · स्नातक-4 सत्र 4 पाठ्यपुस्तक",
-    "te": "భారతవియల్ · డిగ్రీ-4 సెమిస్టర్ 4 పాఠ్యపుస్తకం"
+    "hi": "महाभारत विमर्श · स्नातक-4 सत्र 4 पाठ्यपुस्तक",
+    "te": "మహాభారత శాస్త్రం · డిగ్రీ-4 సెమిస్టర్ 4 పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Vyasa Mahabharata (18 Parvas) · Villiputhurar Bharatam · Vidura Niti · Sanatsujatiya · Shanti",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-4 BHARATAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-4 MAHABHARATA STUDIES",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-4 பாரதவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-4 भारतवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-4 భారతవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-4 महाभारत विमर्श",
+      "te": "జీవన సమన్వయం · డిగ్రీ-4 మహాభారత శాస్త్రం"
     },
     "title": {
       "en": "Yato Dharmah Tato Jayah Across 18 Parvas",

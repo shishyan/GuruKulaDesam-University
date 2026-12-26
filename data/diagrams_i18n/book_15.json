@@ -3,16 +3,16 @@
   "slug": "ramayanaviyal",
   "artwork_web": "assets/chapters/gurukulam_sacred_refuge.jpg",
   "title": {
-    "en": "Ramayanaviyal — Valmiki & Kamba Ramayanam",
+    "en": "Ramayana Studies — Valmiki & Kamba Ramayanam",
     "ta": "இராமாயணவியல் — வால்மீகி & கம்ப இராமாயணம்",
-    "hi": "रामायणवियल — वाल्मीकि व कम्ब रामायणम्",
-    "te": "రామాయణవియల్ — వాల్మీకి & కంబ రామాయణం"
+    "hi": "रामायण विमर्श — वाल्मीकि व कम्ब रामायणम्",
+    "te": "రామాయణ శాస్త్రం — వాల్మీకి & కంబ రామాయణం"
   },
   "subtitle_footer": {
-    "en": "RAMAYANAVIYAL · UG-3 SEMESTER 3 TEXTBOOK",
+    "en": "RAMAYANA STUDIES · UG-3 SEMESTER 3 TEXTBOOK",
     "ta": "இராமாயணவியல் · இளங்கலை-3 பருவம் 3 பாடநூல்",
-    "hi": "रामायणवियल · स्नातक-3 सत्र 3 पाठ्यपुस्तक",
-    "te": "రామాయణవియల్ · డిగ్రీ-3 సెమిస్టర్ 3 పాఠ్యపుస్తకం"
+    "hi": "रामायण विमर्श · स्नातक-3 सत्र 3 पाठ्यपुस्तक",
+    "te": "రామాయణ శాస్త్రం · డిగ్రీ-3 సెమిస్టర్ 3 పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Valmiki Ramayana (7 Kandas · 24,000 Slokas) · Kamba Ramayanam (6 Kandas · 10,569 Viruttams)",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-3 RAMAYANAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-3 RAMAYANA STUDIES",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-3 இராமாயணவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-3 रामायणवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-3 రామాయణవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-3 रामायण विमर्श",
+      "te": "జీవన సమన్వయం · డిగ్రీ-3 రామాయణ శాస్త్రం"
     },
     "title": {
       "en": "Dharma Incarnate Across Valmiki & Kamban",

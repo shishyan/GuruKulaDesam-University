@@ -1,15 +1,15 @@
 {
   "title": {
-    "en": "Sutraviyal — Master Sutra Corpus & Tamil Noorpa",
+    "en": "Master Sutra Corpus — Master Sutra Corpus & Tamil Noorpa",
     "ta": "சூத்திரவியல் — பெருஞ்சூத்திரத் தொகுப்பும் தமிழ் நூற்பாவும்",
-    "hi": "सूत्रविज्ञान — प्रमुख सूत्र-संहिता एवं तमिल नूर्पा",
-    "te": "సూత్రశాస్త్రం — ప్రధాన సూత్ర కోశం & తమిళ నూర్పా"
+    "hi": "बृहत् सूत्र संहिता — प्रमुख सूत्र-संहिता एवं तमिल नूर्पा",
+    "te": "మహా సూత్ర సంహిత — ప్రధాన సూత్ర కోశం & తమిళ నూర్పా"
   },
   "subtitle_footer": {
-    "en": "SUTRAVIYAL · MASTER SUTRA CORPUS EDITION",
+    "en": "MASTER SUTRA CORPUS · MASTER SUTRA CORPUS EDITION",
     "ta": "சூத்திரவியல் · பெருஞ்சூத்திரத் தொகுப்புப் பதிப்பு",
-    "hi": "सूत्रविज्ञान · प्रमुख सूत्र-संहिता संस्करण",
-    "te": "సూత్రశాస్త్రం · మహా సూత్ర కోశ ప్రచురణ"
+    "hi": "बृहत् सूत्र संहिता · प्रमुख सूत्र-संहिता संस्करण",
+    "te": "మహా సూత్ర సంహిత · మహా సూత్ర కోశ ప్రచురణ"
   },
   "sources": {
     "en": "Brahma (555) · Yoga (195) · Panini · Nyaya-Vaisheshika · Bhakti · Shiva Sutras",

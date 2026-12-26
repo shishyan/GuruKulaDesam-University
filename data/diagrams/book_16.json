@@ -1,8 +1,8 @@
 {
   "book_key": "16",
   "slug": "bharataviyal",
-  "title": "Bharataviyal — Vyasa Mahabharata & Villibharatam",
-  "subtitle_footer": "BHARATAVIYAL · UG-4 SEMESTER 4 TEXTBOOK",
+  "title": "Mahabharata Studies — Vyasa Mahabharata & Villibharatam",
+  "subtitle_footer": "MAHABHARATA STUDIES · UG-4 SEMESTER 4 TEXTBOOK",
   "sources": "Vyasa Mahabharata (18 Parvas) · Villiputhurar Bharatam · Vidura Niti · Sanatsujatiya · Shanti",
   "root": {
     "badge": "LEVEL 1 · UG-4 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · UG-4 BHARATAVIYAL",
+    "badge": "LIVING SYNTHESIS · UG-4 MAHABHARATA STUDIES",
     "title": "Yato Dharmah Tato Jayah Across 18 Parvas",
     "lines": [
       "Distills Vyasa's epic & Villiputhurar's Bharatam into clear ethics",

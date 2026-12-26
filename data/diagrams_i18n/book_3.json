@@ -3,16 +3,16 @@
   "slug": "kanmaviyal",
   "artwork_web": "assets/chapters/agrarian_abundance.jpg",
   "title": {
-    "en": "Kanmaviyal — Karma, Responsibility & Manu Neethi",
+    "en": "Science of Karma — Karma, Responsibility & Manu Neethi",
     "ta": "கன்மவியல் — கர்மா, பொறுப்புணர்வு & மனு நீதி",
-    "hi": "कन्मवियल — कर्म, उत्तरदायित्व व मनु नीति",
-    "te": "కన్మవియల్ — కర్మ, బాధ్యత & మను నీతి"
+    "hi": "कर्म विज्ञान — कर्म, उत्तरदायित्व व मनु नीति",
+    "te": "కర్మ శాస్త్రం — కర్మ, బాధ్యత & మను నీతి"
   },
   "subtitle_footer": {
-    "en": "KANMAVIYAL · GRADE 3 SACRED TEXTBOOK",
+    "en": "SCIENCE OF KARMA · GRADE 3 SACRED TEXTBOOK",
     "ta": "கன்மவியல் · வகுப்பு 3 புனிதப் பாடநூல்",
-    "hi": "कन्मवियल · कक्षा 3 पवित्र पाठ्यपुस्तक",
-    "te": "కన్మవియల్ · 3వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "कर्म विज्ञान · कक्षा 3 पवित्र पाठ्यपुस्तक",
+    "te": "కర్మ శాస్త్రం · 3వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Manu Neethi Sashtra · Garuda Purana · Mahabharata · Thirukkural",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 3 KANMAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 3 SCIENCE OF KARMA",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 3 கன்மவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 3 कन्मवियल",
-      "te": "జీవన సమన్వయం · 3వ తరగతి కన్మవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 3 कर्म विज्ञान",
+      "te": "జీవన సమన్వయం · 3వ తరగతి కర్మ శాస్త్రం"
     },
     "title": {
       "en": "Responsible Agency Purified Into Selfless Grace",

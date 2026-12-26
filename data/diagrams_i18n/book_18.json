@@ -3,16 +3,16 @@
   "slug": "shastraviyal",
   "artwork_web": "assets/chapters/grade8_meykanda_sastras.jpg",
   "title": {
-    "en": "Shastraviyal — Meykanda Shastras & Ubhaya Vedanta",
+    "en": "Sacred Treatises — Meykanda Shastras & Ubhaya Vedanta",
     "ta": "சாத்திரவியல் — மெய்கண்ட சாத்திரங்களும் உபய வேதாந்தமும்",
-    "hi": "शास्त्रवियल — मय्कण्ड शास्त्र व उभय वेदान्त",
-    "te": "శాస్త్రవియల్ — మెయ్కండ శాస్త్రాలు & ఉభయ వేదాంతం"
+    "hi": "शास्त्र विज्ञान — मय्कण्ड शास्त्र व उभय वेदान्त",
+    "te": "శాస్త్ర విజ్ఞానం — మెయ్కండ శాస్త్రాలు & ఉభయ వేదాంతం"
   },
   "subtitle_footer": {
-    "en": "SHASTRAVIYAL · UG-6 SEMESTER 6 CAPSTONE",
+    "en": "SACRED TREATISES · UG-6 SEMESTER 6 CAPSTONE",
     "ta": "சாத்திரவியல் · இளங்கலை-6 பருவம் 6 நிறைவு நூல்",
-    "hi": "शास्त्रवियल · स्नातक-6 सत्र 6 समापन ग्रन्थ",
-    "te": "శాస్త్రవియల్ · డిగ్రీ-6 సెమిస్టర్ 6 ముగింపు గ్రంథం"
+    "hi": "शास्त्र विज्ञान · स्नातक-6 सत्र 6 समापन ग्रन्थ",
+    "te": "శాస్త్ర విజ్ఞానం · డిగ్రీ-6 సెమిస్టర్ 6 ముగింపు గ్రంథం"
   },
   "sources": {
     "en": "14 Meykanda Shastras · Sivagnana Mapadiyam · Tattva Traya · Rahasya Traya Sara · Smritis",
@@ -773,10 +773,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · UG-6 SHASTRAVIYAL",
+      "en": "LIVING SYNTHESIS · UG-6 SACRED TREATISES",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · இளங்கலை-6 சாத்திரவியல்",
-      "hi": "जीवन्त समन्वय · स्नातक-6 शास्त्रवियल",
-      "te": "జీవన సమన్వయం · డిగ్రీ-6 శాస్త్రవియల్"
+      "hi": "जीवन्त समन्वय · स्नातक-6 शास्त्र विज्ञान",
+      "te": "జీవన సమన్వయం · డిగ్రీ-6 శాస్త్ర విజ్ఞానం"
     },
     "title": {
       "en": "Grace, Prapatti & Smriti Crown the UG Path",

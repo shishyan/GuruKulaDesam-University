@@ -100,6 +100,13 @@
     return "'Inter','Noto Sans Tamil','Noto Sans Devanagari','Noto Sans Telugu',sans-serif";
   }
 
+  function displayFontForLang(lang) {
+    if (lang === "ta") return "'Noto Serif Tamil','Noto Sans Tamil','Inter',serif";
+    if (lang === "hi") return "'Noto Serif Devanagari','Noto Sans Devanagari','Inter',serif";
+    if (lang === "te") return "'Noto Serif Telugu','Noto Sans Telugu','Inter',serif";
+    return "'Cinzel','Inter',serif";
+  }
+
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;")
@@ -139,8 +146,8 @@
     const p = (async () => {
       // Try 4-language i18n spec first, fallback to base English spec
       const urls = [
-        `${root}/data/diagrams_i18n/${encodeURIComponent(specId)}.json?v=12.0`,
-        `${root}/data/diagrams/${encodeURIComponent(specId)}.json?v=12.0`,
+        `${root}/data/diagrams_i18n/${encodeURIComponent(specId)}.json?v=12.1`,
+        `${root}/data/diagrams/${encodeURIComponent(specId)}.json?v=12.1`,
       ];
       for (const u of urls) {
         try {
@@ -224,7 +231,72 @@
     return g + "</g>";
   }
 
-  function renderScrollShell(uid, W, H, compassY) {
+  function indianTempleTopBarSvg(uid, x0, y0, w, h) {
+    const yBot = y0 + h;
+    let out = `<g id="${uid}_temple_topbar">`;
+    out += `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="6" fill="url(#${uid}_templeWash)"/>`;
+
+    // Dravidian Gopuram / Vimana stepped tiers + Kalasham spires
+    out += '<g opacity="0.16" fill="none" stroke="#1e3a8a" stroke-linejoin="round">';
+    const gopurams = [[x0 + w * 0.14, 1.05], [x0 + w * 0.50, 1.24], [x0 + w * 0.86, 0.96]];
+    const tierSpecs = [[118, 18], [94, 17], [72, 16], [50, 15]];
+    gopurams.forEach(([gx, gs]) => {
+      let cy = yBot - 14;
+      tierSpecs.forEach(([tw, th]) => {
+        const tws = tw * gs, ths = th * gs;
+        out += `<rect x="${(gx - tws / 2).toFixed(1)}" y="${(cy - ths).toFixed(1)}" width="${tws.toFixed(1)}" height="${ths.toFixed(1)}" stroke-width="1.2"/>`;
+        const nk = Math.max(3, Math.floor(tw / 22));
+        const sk = tws / nk;
+        for (let k = 0; k < nk; k++) {
+          const kx = gx - tws / 2 + (k + 0.5) * sk;
+          out += `<path d="M ${(kx - 5 * gs).toFixed(1)} ${(cy - ths).toFixed(1)} Q ${kx.toFixed(1)} ${(cy - ths - 6 * gs).toFixed(1)} ${(kx + 5 * gs).toFixed(1)} ${(cy - ths).toFixed(1)}" stroke-width="0.9"/>`;
+        }
+        cy -= ths;
+      });
+      const cw = 38 * gs, ch = 16 * gs;
+      out += `<path d="M ${(gx - cw / 2).toFixed(1)} ${cy.toFixed(1)} Q ${(gx - cw * 0.42).toFixed(1)} ${(cy - ch).toFixed(1)} ${gx.toFixed(1)} ${(cy - ch * 1.1).toFixed(1)} Q ${(gx + cw * 0.42).toFixed(1)} ${(cy - ch).toFixed(1)} ${(gx + cw / 2).toFixed(1)} ${cy.toFixed(1)} Z" stroke-width="1.3" fill="#dbeafe" fill-opacity="0.35"/>`;
+      [-11 * gs, 0, 11 * gs].forEach((dxk) => {
+        const ky = cy - ch * 1.05;
+        out += `<path d="M ${(gx + dxk).toFixed(1)} ${ky.toFixed(1)} L ${(gx + dxk).toFixed(1)} ${(ky - 11 * gs).toFixed(1)}" stroke="#d97706" stroke-width="1.5"/>`;
+        out += `<circle cx="${(gx + dxk).toFixed(1)}" cy="${(ky - 5 * gs).toFixed(1)}" r="${(2.4 * gs).toFixed(1)}" fill="#d97706"/>`;
+      });
+    });
+    out += "</g>";
+
+    // Pillared Mandapam arcade + Pushpa-Potika lotus bracket corbels
+    out += '<g opacity="0.18" fill="none">';
+    const pitch = 160;
+    for (let px = x0 + 36; px < x0 + w - 420; px += pitch) {
+      out += `<line x1="${px.toFixed(1)}" y1="${y0 + 18}" x2="${px.toFixed(1)}" y2="${yBot - 16}" stroke="#4f46e5" stroke-width="1.1"/>`;
+      out += `<line x1="${(px + 6).toFixed(1)}" y1="${y0 + 18}" x2="${(px + 6).toFixed(1)}" y2="${yBot - 16}" stroke="#4f46e5" stroke-width="0.7"/>`;
+      out += `<path d="M ${(px - 18).toFixed(1)} ${y0 + 20} Q ${(px - 10).toFixed(1)} ${y0 + 32} ${px.toFixed(1)} ${y0 + 30} L ${(px + 6).toFixed(1)} ${y0 + 30} Q ${(px + 16).toFixed(1)} ${y0 + 32} ${(px + 24).toFixed(1)} ${y0 + 20}" stroke="#d97706" stroke-width="1.2"/>`;
+      out += `<path d="M ${(px + 14).toFixed(1)} ${y0 + 22} Q ${(px + pitch * 0.28).toFixed(1)} ${y0 + 44} ${(px + pitch * 0.5).toFixed(1)} ${y0 + 16} Q ${(px + pitch * 0.72).toFixed(1)} ${y0 + 44} ${(px + pitch - 12).toFixed(1)} ${y0 + 22}" stroke="#0d9488" stroke-width="1.0" stroke-dasharray="4 3"/>`;
+    }
+    out += "</g>";
+
+    // Top Kudu (horseshoe temple niche) cornice frieze
+    out += '<g opacity="0.30" fill="none">';
+    out += `<line x1="${x0}" y1="${y0 + 6}" x2="${x0 + w}" y2="${y0 + 6}" stroke="#d97706" stroke-width="1.4"/>`;
+    out += `<line x1="${x0}" y1="${y0 + 14}" x2="${x0 + w}" y2="${y0 + 14}" stroke="#1d4ed8" stroke-width="0.9"/>`;
+    for (let kx = x0 + 26; kx < x0 + w - 20; kx += 48) {
+      out += `<path d="M ${kx - 10} ${y0 + 14} C ${kx - 10} ${y0 + 2}, ${kx + 10} ${y0 + 2}, ${kx + 10} ${y0 + 14}" stroke="#d97706" stroke-width="1.1"/>`;
+      out += `<circle cx="${kx}" cy="${y0 + 10}" r="1.8" fill="#1d4ed8"/>`;
+    }
+    out += "</g>";
+
+    // Bottom Padma-Pitha (inverted lotus-petal plinth) molding
+    out += '<g opacity="0.58" fill="none">';
+    out += `<line x1="${x0}" y1="${yBot - 10}" x2="${x0 + w}" y2="${yBot - 10}" stroke="#d97706" stroke-width="1.6"/>`;
+    out += `<line x1="${x0}" y1="${yBot}" x2="${x0 + w}" y2="${yBot}" stroke="#1d4ed8" stroke-width="1.4"/>`;
+    for (let lx = x0 + 14; lx < x0 + w - 16; lx += 24) {
+      out += `<path d="M ${lx} ${yBot - 10} Q ${lx + 10} ${yBot - 1} ${lx + 20} ${yBot - 10}" stroke="#d97706" stroke-width="1.15" fill="#fef3c7" fill-opacity="0.45"/>`;
+      out += `<circle cx="${lx + 10}" cy="${yBot - 3.5}" r="1.4" fill="#1d4ed8"/>`;
+    }
+    out += "</g></g>";
+    return out;
+  }
+
+  function renderScrollShell(uid, W, H, compassY, artX, artY, artW, artH) {
     const sx0 = 58, sx1 = W - 58, sy0 = 28, sy1 = H - 28;
     const segs = 24, dx = (sx1 - sx0) / segs;
     const pts = [`M ${sx0} ${sy0}`];
@@ -255,7 +327,12 @@
         <linearGradient id="${uid}_tr" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b89262" stop-opacity="0.24"/><stop offset="100%" stop-color="#b89262" stop-opacity="0"/></linearGradient>
         <linearGradient id="${uid}_br" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b89262" stop-opacity="0"/><stop offset="100%" stop-color="#b89262" stop-opacity="0.24"/></linearGradient>
         <filter id="${uid}_sh" x="-4%" y="-6%" width="108%" height="116%"><feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.10"/></filter>
-        <clipPath id="${uid}_artclip"><rect x="${W - 70 - 32 - 232}" y="52" width="228" height="114" rx="10"/></clipPath>
+        <linearGradient id="${uid}_templeWash" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fffdf5" stop-opacity="0.96"/><stop offset="50%" stop-color="#f5f8ff" stop-opacity="0.94"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/></linearGradient>
+        <radialGradient id="${uid}_titleHalo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/><stop offset="68%" stop-color="#ffffff" stop-opacity="0.65"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="${uid}_fadeX" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="black" stop-opacity="0"/><stop offset="30%" stop-color="white" stop-opacity="0.72"/><stop offset="68%" stop-color="white" stop-opacity="0.95"/><stop offset="100%" stop-color="white" stop-opacity="0.92"/></linearGradient>
+        <linearGradient id="${uid}_fadeY" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="white" stop-opacity="1"/><stop offset="54%" stop-color="white" stop-opacity="0.88"/><stop offset="84%" stop-color="white" stop-opacity="0.28"/><stop offset="100%" stop-color="black" stop-opacity="0"/></linearGradient>
+        <mask id="${uid}_artMaskX"><rect x="${artX}" y="${artY}" width="${artW}" height="${artH}" fill="url(#${uid}_fadeX)"/></mask>
+        <mask id="${uid}_artMaskY"><rect x="${artX}" y="${artY}" width="${artW}" height="${artH}" fill="url(#${uid}_fadeY)"/></mask>
       </defs>`;
 
     let rolls = "";
@@ -329,7 +406,6 @@
       ${ripples}
       ${celestialMandala(W / 2, H * 0.46, 0.96, 0.12)}
       ${wowCompass(360, compassY, 40, 0.28)}
-      ${wowCompass(W - 360, compassY, 40, 0.28)}
     `;
   }
 
@@ -428,32 +504,61 @@
     const footerY = legendY + legendH + 14;
     const H = footerY + 70;
 
-    let body = renderScrollShell(uid, W, H, rootY + rootH / 2);
+    // 200%-zoomed borderless top-right artwork placed strictly behind the diagram
+    const artW = 560, artH = 320;
+    const artX = W - OX - 24 - artW;
+    const artY = 48;
 
-    // 1. Top Header: Prominent Title ONLY on Top-Left + Top-Right Framed Artwork strictly above dashed rule
-    const titleStr = pick(spec, "title", lang) || "Guru Kula Desam Scroll Atlas";
-    const titleFs = titleStr.length <= 46 ? 30 : (titleStr.length <= 64 ? 25 : 21);
-    body += `
-      <foreignObject x="${CONTENT_X}" y="66" width="${INNER_W - 260}" height="96">
-        <div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;display:flex;align-items:center;font-family:${font};font-size:${titleFs}px;font-weight:800;color:#0f172a;letter-spacing:-0.02em;line-height:1.18;">
-          ${esc(titleStr)}
-        </div>
-      </foreignObject>`;
+    let body = renderScrollShell(uid, W, H, rootY + rootH / 2, artX, artY, artW, artH);
+
+    // 1. Indian Temple Architectural Top-Bar + 200% Borderless Feathered Artwork Behind Diagram + Strong Centered Title & Subtitle
+    body += indianTempleTopBarSvg(uid, CONTENT_X - 8, 50, INNER_W + 16, 134);
 
     const artUrl = resolveArtworkUrl(spec, root);
     const rtAccKey = (spec.root && spec.root.accent) || "indigo";
-    const rtAcc = ACCENTS[rtAccKey] || ACCENTS.indigo;
     if (artUrl) {
-      const ax = CONTENT_X + INNER_W - 232;
       body += `
-        <g filter="url(#${uid}_sh)">
-          <rect x="${ax}" y="52" width="228" height="114" rx="10" fill="#ffffff" stroke="${rtAcc.stroke}" stroke-width="1.8"/>
-          <image href="${esc(artUrl)}" x="${ax}" y="52" width="228" height="114" preserveAspectRatio="xMidYMid slice" clip-path="url(#${uid}_artclip)"/>
-          <rect x="${ax}" y="52" width="228" height="114" rx="10" fill="none" stroke="${rtAcc.stroke}" stroke-width="1.8"/>
+        <g id="${uid}_bg_artwork" mask="url(#${uid}_artMaskY)" opacity="0.82" pointer-events="none">
+          <g mask="url(#${uid}_artMaskX)">
+            <image href="${esc(artUrl)}" x="${artX}" y="${artY}" width="${artW}" height="${artH}" preserveAspectRatio="xMidYMid slice"/>
+          </g>
         </g>`;
     }
 
-    body += `<line x1="${CONTENT_X}" y1="${headerBottom}" x2="${CONTENT_X + INNER_W}" y2="${headerBottom}" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="6 4"/>`;
+    body += `<ellipse cx="${(W / 2).toFixed(0)}" cy="116" rx="560" ry="52" fill="url(#${uid}_titleHalo)" pointer-events="none"/>`;
+
+    const rawTitle = pick(spec, "title", lang) || "Guru Kula Desam Scroll Atlas";
+    let mainTitle = rawTitle;
+    let subTitle = "";
+    for (const sep of [" — ", " – ", " - ", ": "]) {
+      const idx = rawTitle.indexOf(sep);
+      if (idx > 0) {
+        mainTitle = rawTitle.slice(0, idx).trim();
+        subTitle = rawTitle.slice(idx + sep.length).trim();
+        break;
+      }
+    }
+    if (!subTitle && spec.root) {
+      subTitle = pick(spec.root, "title", lang) || "";
+    }
+    const isEn = lang === "en";
+    const dispFont = displayFontForLang(lang);
+    const mainFs = isEn
+      ? (mainTitle.length <= 22 ? 44 : (mainTitle.length <= 32 ? 36 : 30))
+      : (mainTitle.length <= 22 ? 40 : (mainTitle.length <= 32 ? 34 : 28));
+    const subFs = isEn
+      ? (subTitle.length <= 64 ? 18 : 15.5)
+      : (subTitle.length <= 58 ? 17 : 14.5);
+
+    body += `
+      <foreignObject x="${CONTENT_X}" y="60" width="${INNER_W}" height="114">
+        <div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 180px;box-sizing:border-box;">
+          <div style="font-family:${dispFont};font-size:${mainFs}px;font-weight:900;color:#0f172a;letter-spacing:${isEn ? "0.06em" : "0.01em"};line-height:1.12;text-shadow:0 1px 0 rgba(255,255,255,0.95),0 3px 14px rgba(255,255,255,0.95);text-transform:${isEn ? "uppercase" : "none"};">
+            ${esc(mainTitle)}
+          </div>
+          ${subTitle ? `<div style="margin-top:6px;display:inline-flex;align-items:center;gap:10px;font-family:${font};font-size:${subFs}px;font-weight:700;color:#1e3a8a;letter-spacing:${isEn ? "0.03em" : "0.01em"};line-height:1.24;text-shadow:0 1px 0 rgba(255,255,255,0.98);"><span style="color:#d97706;font-size:14px;">✦</span><span>${esc(subTitle)}</span><span style="color:#d97706;font-size:14px;">✦</span></div>` : ""}
+        </div>
+      </foreignObject>`;
 
     // 2. Level 1 Root Card (4.0px)
     const rootW = 760;

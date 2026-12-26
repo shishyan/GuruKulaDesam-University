@@ -1,8 +1,8 @@
 {
   "book_key": "6",
   "slug": "bhakthiyiyal",
-  "title": "Bhakthiyiyal — Bhakti Path, Saranagathi & Mantras",
-  "subtitle_footer": "BHAKTHIYIYAL · GRADE 6 SACRED TEXTBOOK",
+  "title": "Science of Devotion — Bhakti Path, Saranagathi & Mantras",
+  "subtitle_footer": "SCIENCE OF DEVOTION · GRADE 6 SACRED TEXTBOOK",
   "sources": "Guru Gita · Kanninun Siruthambu · Bhagavad Gita 18.66 · Thirumurai · Divya Prabandham · Vedas",
   "root": {
     "badge": "LEVEL 1 · GRADE 6 CORE FRAMEWORK",
@@ -228,7 +228,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · GRADE 6 BHAKTHIYIYAL",
+    "badge": "LIVING SYNTHESIS · GRADE 6 SCIENCE OF DEVOTION",
     "title": "Saranagathi Uniting Guru, Mantra, Hymn & Life",
     "lines": [
       "Unites Shruti mantras, Guru bhakti, Thirumurai & Prabandham",

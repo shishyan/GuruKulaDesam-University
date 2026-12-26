@@ -1,8 +1,8 @@
 {
   "book_key": "2",
   "slug": "gunaviyal",
-  "title": "Gunaviyal — Innate Nature, Trigunas & Character",
-  "subtitle_footer": "GUNAVIYAL · GRADE 2 SACRED TEXTBOOK",
+  "title": "Nature & Temperament — Innate Nature, Trigunas & Character",
+  "subtitle_footer": "NATURE & TEMPERAMENT · GRADE 2 SACRED TEXTBOOK",
   "sources": "Bhagavad Gita (Ch 14) · Thirukkural · Naladiyar · Moodhurai · Thiruppavai · Panchatantra",
   "root": {
     "badge": "LEVEL 1 · GRADE 2 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · GRADE 2 GUNAVIYAL",
+    "badge": "LIVING SYNTHESIS · GRADE 2 NATURE & TEMPERAMENT",
     "title": "Mastering One's Nature Through Triguna Wisdom",
     "lines": [
       "Guides natural instincts with Sattvic wisdom rather than force",

@@ -3,16 +3,16 @@
   "slug": "gunaviyal",
   "artwork_web": "assets/chapters/wildlife_stream_harmony.jpg",
   "title": {
-    "en": "Gunaviyal — Innate Nature, Trigunas & Character",
+    "en": "Nature & Temperament — Innate Nature, Trigunas & Character",
     "ta": "குணவியல் — இயற்கைக் குணம், முக்குணங்கள் & பண்புநலம்",
-    "hi": "गुणवियल — सहज स्वभाव, त्रिगुण व चरित्र",
-    "te": "గుణవియల్ — సహజ స్వభావం, త్రిగుణాలు & శీలం"
+    "hi": "गुण विज्ञान — सहज स्वभाव, त्रिगुण व चरित्र",
+    "te": "గుణ శాస్త్రం — సహజ స్వభావం, త్రిగుణాలు & శీలం"
   },
   "subtitle_footer": {
-    "en": "GUNAVIYAL · GRADE 2 SACRED TEXTBOOK",
+    "en": "NATURE & TEMPERAMENT · GRADE 2 SACRED TEXTBOOK",
     "ta": "குணவியல் · வகுப்பு 2 புனிதப் பாடநூல்",
-    "hi": "गुणवियल · कक्षा 2 पवित्र पाठ्यपुस्तक",
-    "te": "గుణవియల్ · 2వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
+    "hi": "गुण विज्ञान · कक्षा 2 पवित्र पाठ्यपुस्तक",
+    "te": "గుణ శాస్త్రం · 2వ తరగతి పవిత్ర పాఠ్యపుస్తకం"
   },
   "sources": {
     "en": "Bhagavad Gita (Ch 14) · Thirukkural · Naladiyar · Moodhurai · Thiruppavai · Panchatantra",
@@ -635,10 +635,10 @@
   ],
   "synthesis": {
     "badge": {
-      "en": "LIVING SYNTHESIS · GRADE 2 GUNAVIYAL",
+      "en": "LIVING SYNTHESIS · GRADE 2 NATURE & TEMPERAMENT",
       "ta": "வாழ்வியல் ஒருங்கிணைப்பு · வகுப்பு 2 குணவியல்",
-      "hi": "जीवन्त समन्वय · कक्षा 2 गुणवियल",
-      "te": "జీవన సమన్వయం · 2వ తరగతి గుణవియల్"
+      "hi": "जीवन्त समन्वय · कक्षा 2 गुण विज्ञान",
+      "te": "జీవన సమన్వయం · 2వ తరగతి గుణ శాస్త్రం"
     },
     "title": {
       "en": "Mastering One's Nature Through Triguna Wisdom",

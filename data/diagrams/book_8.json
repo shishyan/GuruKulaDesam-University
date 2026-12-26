@@ -1,8 +1,8 @@
 {
   "book_key": "8",
   "slug": "poruliyal",
-  "title": "Poruliyal — Dharmic Wealth, Leadership & Governance",
-  "subtitle_footer": "PORULIYAL · GRADE 8 SACRED TEXTBOOK",
+  "title": "Economics & Prosperity — Dharmic Wealth, Leadership & Governance",
+  "subtitle_footer": "ECONOMICS & PROSPERITY · GRADE 8 SACRED TEXTBOOK",
   "sources": "Thirukkural Porutpal · Arthashastra · Vidura Niti · Chanakya Niti · Bhagavad Gita",
   "root": {
     "badge": "LEVEL 1 · GRADE 8 CORE FRAMEWORK",
@@ -187,7 +187,7 @@
     }
   ],
   "synthesis": {
-    "badge": "LIVING SYNTHESIS · GRADE 8 PORULIYAL",
+    "badge": "LIVING SYNTHESIS · GRADE 8 ECONOMICS & PROSPERITY",
     "title": "Prosperity Governed by Ethics & Trusteeship",
     "lines": [
       "Harmonizes Kural Porutpal, Arthashastra & Vidura Niti ethics",
