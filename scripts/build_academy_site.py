@@ -1681,7 +1681,7 @@ def main():
                 </section>
                 ''',
                 academy,
-                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=9.4"></script>',
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=9.5"></script>',
             ),
         )
         generated.append(cm_path)

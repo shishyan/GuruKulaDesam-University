@@ -290,8 +290,221 @@
   }
 
   /* =====================================================================
-     AI GURU COUNSELOR ENGINE (Open-Weight 15-Skill Engine + Contextual Fallback)
+     AI GURU COUNSELOR ENGINE (Open-Weight 15-Skill Engine + Multi-Turn Stateful Grounded Counselor)
      ===================================================================== */
+  let counselHistory = [];
+  let counselGuideStage = 0;
+  let counselUsedKeys = new Set();
+
+  function resetCounselState() {
+    counselHistory = [];
+    counselGuideStage = 0;
+    counselUsedKeys = new Set();
+  }
+
+  function buildGroundedCounselorReply(question, book, ses, ta) {
+    const q = String(question || "").trim();
+    const qLow = q.toLowerCase();
+    const sessions = (book && book.sessions) || [];
+    const sNum = ses ? ses.session_num : 1;
+    const sTitle = ses ? (ta ? ses.title_ta : ses.title_en) : (ta ? book.book_title_ta : book.book_title_en);
+    const paras = ses ? ((ta ? ses.counseling_paragraphs_ta : ses.counseling_paragraphs_en) || []) : [];
+    const steps = ses ? ((ta ? ses.practice_protocol_ta : ses.practice_protocol_en) || []) : [];
+    const prompts = ses ? ((ta ? ses.reflection_prompts_ta : ses.reflection_prompts_en) || []) : [];
+    const anchor = ses && ses.sacred_anchor ? (ta ? ses.sacred_anchor.meaning_ta : ses.sacred_anchor.meaning_en) : "";
+    const anchorSrc = ses && ses.sacred_anchor ? (ta ? ses.sacred_anchor.source_ta : ses.sacred_anchor.source_en) : "";
+    const grace = ses ? (ta ? ses.grace_reset_ta : ses.grace_reset_en) : "";
+    const opening = ses ? (ta ? ses.opening_dialogue_ta : ses.opening_dialogue_en) : "";
+
+    // 1. Immediate Crisis / Safety Triage (Level 4 Human Counselor)
+    if (/(suicid|kill myself|end my life|self[- ]?harm|hurt myself|abuse|assault|overdose|withdrawal|தற்கொலை|உயிரை மாய்க்க)/i.test(qLow)) {
+      return {
+        text: ta
+          ? `நீங்கள் இப்போது மிகுந்த வேதனையில் இருக்கிறீர்கள் — தயவுசெய்து தனியாக இருக்க வேண்டாம். உடனடியாக மனித ஆலோசகரிடம் பேசுங்கள்:\n\n• **Tele-MANAS (24/7 இலவசம்):** 14416 / 1-800-891-4416\n• **KIRAN உதவி எண்:** 1800-599-0019\n• **அவசர உதவி:** 112 (இந்தியா) / 988 (அமெரிக்கா)\n\nஉங்கள் அருகிலுள்ள நம்பிக்கையான பெரியவர் அல்லது மருத்துவரை இப்போதே அணுகுங்கள்.`
+          : `You do not have to carry this alone — please reach out to a live human counselor right now:\n\n• **Tele-MANAS (24/7 Free):** 14416 / 1-800-891-4416\n• **KIRAN Mental Health Helpline:** 1800-599-0019\n• **Emergency / Crisis Line:** 112 (India) · 988 (US/Canada)\n\nPlease speak with a trusted family member, doctor, or helpline counselor immediately.`,
+        visual: "",
+      };
+    }
+
+    // 2. Capabilities / Greeting ("what can you help with", "hi", "hello", "help")
+    if (/^(hi|hello|hey|namaste|namaskaram|vanakkam|வணக்கம்)\b/i.test(qLow) ||
+        /(what can you (do|help)|how can you help|who are you|help me understand|என்ன உதவ|எப்படி உதவ)/i.test(qLow)) {
+      counselUsedKeys.add("intro_help");
+      return {
+        text: ta
+          ? `வணக்கம்! **"${book.book_title_ta}"** பயணத்தில் உங்களுக்கு 5 வழிகளில் உதவ முடியும்:\n\n1. **6 அமர்வுகளின் வழிகாட்டல்** — தற்போது அமர்வு ${sNum}: *${sTitle}*\n2. **உடனடி அமைதிப் பயிற்சி (60-விநாடி Grace Reset)** — கோபம், பதற்றம் அல்லது உந்துதல் அதிகரிக்கும்போது\n3. **இன்றைய நடைமுறைப் படிகள்** — அன்றாட வாழ்வில் உடனே செய்யக்கூடிய எளிய பயிற்சிகள்\n4. **சுய சிந்தனை & மறைமொழித் தெளிவு** — குறிப்பிட்ட சூழலைப் பகிர்ந்தால் வேதத் தெளிவுடன் வழிகாட்டுவேன்\n5. **சறுக்கலிலிருந்து மீளல்** — குற்ற உணர்வின்றி மீண்டும் நேர்வழியில் நிற்க\n\nஎதில் தொடங்கலாம்? *"இன்றைய பயிற்சி"*, *"எனக்கு நடந்த சூழல்..."*, அல்லது *"அடுத்து"* என எழுதுங்கள்.`
+          : `I am here as your 1-on-1 guide through **"${book.book_title_en}"** (currently on Session ${sNum}: *${sTitle}*). Here is what I can help you with right now:\n\n1. **Walk you step-by-step** through this session's core teaching and all 6 sessions\n2. **Calm a heated moment or strong urge** with a 60-second Grace Reset\n3. **Give you today's exact Practice Protocol** (practical daily actions)\n4. **Work through a real situation** — tell me what happened and we'll apply this session's wisdom\n5. **Reset after a slip without shame** using your No-Shortcut Vow\n\nWould you like to **start Session ${sNum}'s key insight**, see **today's steps**, or share what you're facing right now?`,
+        visual: "",
+      };
+    }
+
+    // 3. Overwhelm / Strong Urge / Heated Emotion
+    if (/(intolerable|overwhelm|urge|trigger|angry|furious|mad|anxious|panic|hard right now|give up|தாங்க|உந்துதல்|கோபம்|பதற்றம்)/i.test(qLow)) {
+      return {
+        text: ta
+          ? `இப்போது உணர்ச்சி அலை அதிகமாக இருந்தால், 10 விநாடி நிறுத்தி மூச்சை ஆழமாக இழுத்து விடுங்கள்.\n\n**60-விநாடி அமைதிப் பயிற்சி (அமர்வு ${sNum}):**\n${grace || steps[0] || ""}\n\n*மறைமொழி (${anchorSrc}):* ${anchor}\n\nஇப்போது இதயத் துடிப்பு சற்று அமைதியானதும், *"இன்றைய பயிற்சி"* அல்லது *"அடுத்து"* என எழுதுங்கள்.`
+          : `Pause right here — do not react while the wave is peaking. Take one slow breath and follow this **60-Second Grace Reset** from Session ${sNum}:\n\n${grace || steps[0] || ""}\n\n**Sacred Anchor (${anchorSrc}):** ${anchor}\n\nOnce you've taken that breath, tell me what triggered this moment — or type **"next"** for your practical action step.`,
+        visual: buildHighwayVisualSvg(book, ses),
+      };
+    }
+
+    // 4. Slip / Reset without shame
+    if (/(shortcut|slip|relapse|messed up|failed|mistake|guilt|shame|சறுக்|தவறு)/i.test(qLow)) {
+      return {
+        text: ta
+          ? `சறுக்கல் மனித இயல்பு; அதை மறைத்து வருந்துவதே நம்மைத் தடுக்கும். குற்ற உணர்வின்றி நேர்மையாக ஒப்புக்கொண்டு, அடுத்த 10 நிமிடத்தில் மீண்டும் பாதையில் நிற்பதே உண்மையான வெற்றி.\n\n**உங்கள் உறுதிமொழி:** ${book.no_shortcut_vow_ta}\n\nஇப்போது முதல் சிறு படியாக எதைச் செய்யலாம்? *"இன்றைய பயிற்சி"* எனக் கேளுங்கள்.`
+          : `Slipping is human — hiding in shame is what keeps the old loop alive. Name what happened honestly, forgive the stumble, and reclaim the very next 10 minutes.\n\n**Your No-Shortcut Vow:** ${book.no_shortcut_vow_en}\n\nReady for one small reset action? Type **"today's steps"** or tell me what made you slip.`,
+        visual: "",
+      };
+    }
+
+    // 5. Today's Practice Steps
+    if (/(practice|protocol|step[- ]by[- ]step|today'?s\s+(step|practice|plan)|what should i do|how do i start|daily action|பயிற்சி|இன்றைய\s+பயிற்சி|என்ன செய்ய)/i.test(qLow)) {
+      counselUsedKeys.add(`steps_${sNum}`);
+      const listTxt = steps.length
+        ? steps.map((x, i) => `${i + 1}. ${x}`).join("\n")
+        : (grace || anchor);
+      return {
+        text: ta
+          ? `**அமர்வு ${sNum} — இன்றைய நடைமுறைப் பயிற்சி:**\n\n${listTxt}\n\nஇதில் **படி 1**-ஐ இன்று எப்போது நடைமுறைப்படுத்தலாம்? (*"அடுத்து"* என எழுதினால் சுய சிந்தனைக் கேள்வியைப் பார்க்கலாம்.)`
+          : `**Session ${sNum} — Today's Step-by-Step Practice:**\n\n${listTxt}\n\nPick **just Step 1** to try today. When you're ready, type **"next"** for a personal reflection question or tell me which step feels hardest.`,
+        visual: "",
+      };
+    }
+
+    // 6. All Sessions / Overview / Specific Session number
+    const sesMatch = qLow.match(/session\s*(\d)|அமர்வு\s*(\d)/i);
+    if (sesMatch) {
+      const wantNum = parseInt(sesMatch[1] || sesMatch[2], 10);
+      const tgt = sessions.find((x) => x.session_num === wantNum);
+      if (tgt) {
+        const tTitle = ta ? tgt.title_ta : tgt.title_en;
+        const tPhase = ta ? tgt.phase_ta : tgt.phase_en;
+        const tOpen = ta ? tgt.opening_dialogue_ta : tgt.opening_dialogue_en;
+        return {
+          text: ta
+            ? `**அமர்வு ${tgt.session_num}: ${tTitle}**\n*நிலை:* ${tPhase}\n\n${tOpen}\n\nஇதன் பயிற்சிப் படிகளை அறிய *"இன்றைய பயிற்சி"* அல்லது *"அடுத்து"* எனக் கேளுங்கள்.`
+            : `**Session ${tgt.session_num}: ${tTitle}**\n*Phase:* ${tPhase}\n\n${tOpen}\n\nWould you like the **practice steps** or **reflection prompts** for this session?`,
+          visual: "",
+        };
+      }
+    }
+    if (/(all sessions|overview|roadmap|sessions|outline|முழு திட்டம்|அனைத்து அமர்வு)/i.test(qLow)) {
+      const list = sessions.map((x) => `${x.session_num}. **${ta ? x.title_ta : x.title_en}** — *${ta ? x.phase_ta : x.phase_en}*`).join("\n");
+      return {
+        text: ta
+          ? `**"${book.book_title_ta}" — 6 அமர்வுகளின் முழுப் பயண வரைபடம்:**\n\n${list}\n\nஎந்த அமர்வை ஆழமாகப் பார்க்கலாம்? (எ.கா: *"அமர்வு 1"* அல்லது *"அடுத்து"*)`
+          : `**"${book.book_title_en}" — Complete 6-Session Roadmap:**\n\n${list}\n\nAsk about any session (e.g. **"Session 1"**) or type **"next"** to continue Session ${sNum}.`,
+        visual: buildHighwayVisualSvg(book, ses),
+      };
+    }
+
+    // 7. Reflection / Thank you / Short acknowledgment or Continuation ("then", "next", "more", "ok", "continue", "and")
+    const isContinue = /^(then|next|more|continue|go on|and\??|ok|okay|yes|sure|proceed|keep going|what next\??|tell me more|அடுத்து|மேலும்|சரி|தொடர்)$/i.test(qLow)
+      || qLow.length <= 5;
+
+    if (!isContinue) {
+      // Semantic match against all paragraphs, steps, anchors, and reflection prompts across the entire book (excluding already shown!)
+      const stop = new Set(["the", "and", "for", "with", "that", "this", "what", "when", "how", "why", "can", "you", "your", "from", "have", "about", "into", "will", "just", "they", "them", "their"]);
+      const words = qLow.replace(/[^a-z0-9\u0B80-\u0BFF\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !stop.has(w));
+      if (words.length) {
+        const candidates = [];
+        sessions.forEach((s) => {
+          const sp = (ta ? s.counseling_paragraphs_ta : s.counseling_paragraphs_en) || [];
+          sp.forEach((p, idx) => {
+            const key = `s${s.session_num}_p${idx}`;
+            if (counselUsedKeys.has(key)) return;
+            const pLow = String(p).toLowerCase();
+            let score = (s.session_num === sNum ? 1.5 : 0);
+            words.forEach((w) => { if (pLow.includes(w)) score += 3; });
+            if (score >= 3) candidates.push({ score, key, text: p, ses: s });
+          });
+        });
+        candidates.sort((a, b) => b.score - a.score);
+        if (candidates.length) {
+          const best = candidates[0];
+          counselUsedKeys.add(best.key);
+          const bSteps = (ta ? best.ses.practice_protocol_ta : best.ses.practice_protocol_en) || [];
+          const followQ = ((ta ? best.ses.reflection_prompts_ta : best.ses.reflection_prompts_en) || [])[0] || "";
+          return {
+            text: ta
+              ? `**அமர்வு ${best.ses.session_num} (${best.ses.title_ta}) வழிகாட்டல்:**\n\n${best.text}${bSteps[0] ? `\n\n**உடனடி நடைமுறை:** ${bSteps[0]}` : ""}${followQ ? `\n\n*சிந்தனைக்கு:* ${followQ}` : ""}`
+              : `**From Session ${best.ses.session_num} (${best.ses.title_en}):**\n\n${best.text}${bSteps[0] ? `\n\n**Practical step:** ${bSteps[0]}` : ""}${followQ ? `\n\n*Reflect on this:* ${followQ}` : ""}`,
+            visual: "",
+          };
+        }
+      }
+    }
+
+    // 8. Stateful Progressive Walkthrough (guarantees every "then" / "next" / follow-up delivers fresh, structured guidance!)
+    const stages = [];
+    if (opening) {
+      stages.push({
+        key: `s${sNum}_opening`,
+        text: ta
+          ? `**படி 1 — அமர்வு ${sNum} மையப் பார்வை (${sTitle}):**\n\n${opening}\n\nதொடர *"அடுத்து"* என எழுதுங்கள், அல்லது உங்கள் சூழலைப் பகிருங்கள்.`
+          : `**Step 1 — Core Perspective (Session ${sNum}: ${sTitle}):**\n\n${opening}\n\nType **"next"** to go deeper into the guidance, or share how this shows up in your life.`,
+      });
+    }
+    paras.forEach((p, idx) => {
+      stages.push({
+        key: `s${sNum}_p${idx}`,
+        text: ta
+          ? `**ஆழமான வழிகாட்டல் (${idx + 1}/${paras.length}):**\n\n${p}\n\nஅடுத்த பகுதியைப் பார்க்க *"அடுத்து"* என எழுதுங்கள்.`
+          : `**Deep Guidance (${idx + 1}/${paras.length}):**\n\n${p}\n\nType **"next"** for the next step, or ask a question about what you just read.`,
+      });
+    });
+    if (steps.length) {
+      stages.push({
+        key: `s${sNum}_steps`,
+        text: ta
+          ? `**நடைமுறைப் பயிற்சி (அமர்வு ${sNum}):**\n\n${steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nஅடுத்து 60-விநாடி அமைதிப் பயிற்சியைப் பார்க்க *"அடுத்து"* என எழுதுங்கள்.`
+          : `**Your Practical Protocol (Session ${sNum}):**\n\n${steps.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nType **"next"** for your 60-second Grace Reset when pressure rises.`,
+      });
+    }
+    if (grace) {
+      stages.push({
+        key: `s${sNum}_grace`,
+        text: ta
+          ? `**60-விநாடி அமைதிப் பயிற்சி (Grace Reset):**\n\n${grace}${anchor ? `\n\n**மறைமொழி (${anchorSrc}):** ${anchor}` : ""}\n\nசுய சிந்தனைக் கேள்விக்கு *"அடுத்து"* என எழுதுங்கள்.`
+          : `**60-Second Grace Reset:**\n\n${grace}${anchor ? `\n\n**Sacred Anchor (${anchorSrc}):** ${anchor}` : ""}\n\nType **"next"** for a guided self-reflection question.`,
+      });
+    }
+    if (prompts.length) {
+      stages.push({
+        key: `s${sNum}_reflect`,
+        text: ta
+          ? `**சுய சிந்தனைக் கேள்விகள் (அமர்வு ${sNum}):**\n\n${prompts.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nஇவற்றில் ஒன்றிற்கு உங்கள் பதிலை இங்கே எழுதுங்கள் — சேர்ந்து ஆராய்வோம்.`
+          : `**Guided Self-Reflection (Session ${sNum}):**\n\n${prompts.map((x, i) => `${i + 1}. ${x}`).join("\n")}\n\nReply with your honest answer to #1 above, and let's reflect on it together.`,
+      });
+    }
+    const nextSes = sessions[activeSessionIdx + 1];
+    if (nextSes) {
+      stages.push({
+        key: `s${sNum}_next_preview`,
+        text: ta
+          ? `அமர்வு ${sNum}-இன் முக்கியப் பகுதிகளைப் பார்த்துவிட்டோம்! அடுத்து **அமர்வு ${nextSes.session_num}: ${nextSes.title_ta}** (*${nextSes.phase_ta}*) காத்திருக்கிறது.\n\nஇடதுபுறம் உள்ள அமர்வு ${nextSes.session_num} பொத்தானை அழுத்தித் தொடரலாம், அல்லது இப்போது மனதில் உள்ள எந்தக் கேள்வியையும் கேளுங்கள்.`
+          : `We've walked through all key pillars of Session ${sNum}! Next on your roadmap is **Session ${nextSes.session_num}: ${nextSes.title_en}** (*${nextSes.phase_en}*).\n\nSelect **Session ${nextSes.session_num}** on the left whenever you're ready, or ask me about any specific situation you want to practice right now.`,
+      });
+    }
+
+    // Pick the first unshown stage (never repeating!)
+    let chosen = stages.find((st) => !counselUsedKeys.has(st.key));
+    if (!chosen) {
+      // Completed full cycle — offer fresh personalized prompt instead of repeating verbatim
+      counselUsedKeys.clear();
+      chosen = {
+        key: `s${sNum}_wrap_${counselGuideStage}`,
+        text: ta
+          ? `அமர்வு ${sNum} ("${sTitle}") வழிகாட்டலின் அனைத்துப் பகுதிகளையும் பார்த்துவிட்டோம். இப்போது உங்களுக்கு நடக்கும் **ஒரு குறிப்பிட்ட சூழலை** எழுதுங்கள், அல்லது *"அனைத்து அமர்வுகள்"* எனக் கேட்டு அடுத்த கட்டத்தைத் தேர்ந்தெடுங்கள்.`
+          : `We've covered every pillar of Session ${sNum} (*${sTitle}*). Share **one real situation** from your day so we can apply it directly, or type **"all sessions"** to jump to another session.`,
+      };
+    }
+    counselUsedKeys.add(chosen.key);
+    counselGuideStage += 1;
+    return { text: chosen.text, visual: "" };
+  }
+
   async function generateCounselorReply(question) {
     const book = activeBook;
     const ses = (book && book.sessions && book.sessions[activeSessionIdx]) || null;
@@ -304,6 +517,7 @@
     const extraContext = [
       `Recovery Mini-Book: ${book.book_title_en} (${book.duration_label_en || ""})`,
       `Active Session ${ses ? ses.session_num : 1}: ${ses ? ses.title_en : ""}`,
+      ses && ses.phase_en ? `Phase: ${ses.phase_en}` : "",
       ses && ses.sacred_anchor ? `Sacred Anchor: ${ses.sacred_anchor.source_en} — ${ses.sacred_anchor.meaning_en}` : "",
       ses && ses.grace_reset_en ? `Grace Reset: ${ses.grace_reset_en}` : "",
       book.no_shortcut_vow_en ? `No-Shortcut Vow: ${book.no_shortcut_vow_en}` : "",
@@ -318,9 +532,13 @@
           agentId,
           engine: openModel === "zero" ? "zero" : `cloud:${openModel}`,
           extraContext,
+          history: counselHistory.slice(-8),
           maxTokens: 520,
         });
-        if (res && res.text) return { text: res.text, visual: visualSvg };
+        if (res && res.text) {
+          counselHistory.push({ role: "user", content: question }, { role: "assistant", content: res.text });
+          return { text: res.text, visual: visualSvg };
+        }
       } else {
         const resp = await fetch("https://ai.gurukuladesam.org/api/chat", {
           method: "POST",
@@ -329,39 +547,25 @@
             model: openModel === "zero" ? "gemma-sea-lion" : openModel,
             max_tokens: 460,
             messages: [
-              { role: "system", content: `You are a compassionate Vedic Guru Counselor at Vedic Wisdom Institute. Answer warmly in ${ta ? "natural Tamil" : "clear English"} (max 150 words). For crisis/self-harm/severe withdrawal/abuse, immediately provide Level 4 Human Counselor + Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.\n${extraContext}` },
+              { role: "system", content: `You are a compassionate Vedic Guru Counselor at Vedic Wisdom Institute. Answer warmly in ${ta ? "natural Tamil" : "clear English"} (max 150 words). Never repeat earlier answers verbatim; always build on the conversation. For crisis/self-harm/severe withdrawal/abuse, immediately provide Level 4 Human Counselor + Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.\n${extraContext}` },
+              ...counselHistory.slice(-8),
               { role: "user", content: question }
             ],
           }),
         });
         if (resp.ok) {
           const data = await resp.json();
-          if (data && data.content) return { text: data.content, visual: visualSvg };
+          if (data && data.content) {
+            counselHistory.push({ role: "user", content: question }, { role: "assistant", content: data.content });
+            return { text: data.content, visual: visualSvg };
+          }
         }
       }
     } catch {}
 
-    let text = "";
-    let visual = visualSvg;
-    if (qLow.includes("intolerable") || qLow.includes("hard") || qLow.includes("give up") || qLow.includes("overwhelm") || qLow.includes("தாங்க")) {
-      text = ta
-        ? `இப்போது இது கடினமாக உணரப்பட்டால் தனியாகச் சுமக்க வேண்டாம். இறையருளும் குரு வழிகாட்டலும் உங்களுடன் உள்ளன.\n\n60-விநாடி அமைதிப் பயிற்சி:\n${ses ? ses.grace_reset_ta : ""}`
-        : `Pause right here — you do not have to carry this weight alone. Take one slow breath and do this 60-second Grace Reset right now:\n\n${ses ? ses.grace_reset_en : ""}`;
-      visual = buildHighwayVisualSvg(book, ses);
-    } else if (qLow.includes("shortcut") || qLow.includes("slip") || qLow.includes("fail") || qLow.includes("சறுக்")) {
-      text = ta
-        ? `சறுக்கல் மனித இயல்பு; அதை மறைக்காமல் உண்மையாக ஒப்புக்கொண்டு அடுத்த 10 நிமிடத்தில் மீண்டும் பாதைக்குத் திரும்புவதே வெற்றி.\n\nஉறுதிமொழி: ${book.no_shortcut_vow_ta}`
-        : `Slipping is human — hiding it is what traps us. Acknowledge the slip honestly without shame, take one calm breath, and return to the highway for the very next 10 minutes.\n\nYour vow: ${book.no_shortcut_vow_en}`;
-    } else if (qLow.includes("practice") || qLow.includes("step") || qLow.includes("today") || qLow.includes("பயிற்சி")) {
-      const steps = ses ? (ta ? ses.practice_protocol_ta : ses.practice_protocol_en) : [];
-      text = steps.map((x, i) => `${i + 1}. ${x}`).join("\n");
-    } else {
-      const anchor = ses && ses.sacred_anchor ? (ta ? ses.sacred_anchor.meaning_ta : ses.sacred_anchor.meaning_en) : "";
-      text = ta
-        ? `அன்புள்ள பயணியே, "${ses ? ses.title_ta : book.book_title_ta}" அமர்வில் நாம் மெருகேற்றும் ஆன்மக் கூர்மை: ${book.karmic_test_summary_ta}\n\nமறைமொழி வழிகாட்டல்: ${anchor}`
-        : `Dear traveler, in Session ${ses ? ses.session_num : 1} ("${ses ? ses.title_en : book.book_title_en}"), remember what you are healing: ${book.karmic_test_summary_en}\n\nSacred Anchor: ${anchor}`;
-    }
-    return { text, visual };
+    const grounded = buildGroundedCounselorReply(question, book, ses, ta);
+    counselHistory.push({ role: "user", content: question }, { role: "assistant", content: grounded.text });
+    return { text: grounded.text, visual: grounded.visual || visualSvg };
   }
 
   /* =====================================================================
