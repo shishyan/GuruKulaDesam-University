@@ -1,14 +1,14 @@
 {
   "book_key": "A",
   "slug": "anbiyal",
-  "title": "Science of Love — Humantics A–Z & Tamil Uyir Virtues",
+  "title": "Science of Love — A–Z Virtues & Tamil Uyir Ethics",
   "subtitle_footer": "SCIENCE OF LOVE · PRE-SCHOOL BALAR A (PRE-KG) TEXTBOOK",
-  "sources": "26 Humantics Virtues (A–Z) · 13 Avvaiyar Aathichoodi Uyir & Aytham · Teacher Stories",
+  "sources": "26 Virtues (A–Z) · 13 Avvaiyar Aathichoodi Uyir & Aytham · Teacher Stories",
   "root": {
     "badge": "LEVEL 1 · BALAR A CORE FRAMEWORK",
     "title": "Seeds of Love: Letters & Living Virtues",
     "lines": [
-      "26 Humantics (A–Z) paired with 13 Tamil Uyir & Aytham pearls",
+      "26 Virtues (A–Z) paired with 13 Tamil Uyir & Aytham pearls",
       "Gentle stories nurturing empathy, truthfulness & joyful reverence"
     ],
     "accent": "indigo"
@@ -31,7 +31,7 @@
       "nodes": [
         {
           "title": "Ch 1: Seeds of Love (Virtues A to G)",
-          "badge": "HUMANTICS A–G",
+          "badge": "VIRTUES A–G",
           "lines": [
             "Atma, Bravery, Compassion, Dignity & Empathy",
             "Fortitude & Gratitude expressed in caring daily deeds"
@@ -43,7 +43,7 @@
         },
         {
           "title": "Ch 2: Honesty & Nobility (Virtues H to N)",
-          "badge": "HUMANTICS H–N",
+          "badge": "VIRTUES H–N",
           "lines": [
             "Honesty, Integrity, Justice, Kindness & Loyalty",
             "Modesty & Nobility modeled through truthful merchant tales"
@@ -84,7 +84,7 @@
       "nodes": [
         {
           "title": "Ch 3: Obedience & Unity (Virtues O to U)",
-          "badge": "HUMANTICS O–U",
+          "badge": "VIRTUES O–U",
           "lines": [
             "Obedience, Prudence, Quietness, Respect & Serenity",
             "Temperance & Unity learned through Guru-respect stories"
@@ -96,7 +96,7 @@
         },
         {
           "title": "Ch 4: Virtue, Yoga & Jiva (Virtues V to Z)",
-          "badge": "HUMANTICS V–Z",
+          "badge": "VIRTUES V–Z",
           "lines": [
             "Virtuous habits, Wisdom, Exercise, Yoga & Ziva (Jiva)",
             "Caring for tiny ants & birds via rice-flour kolam"

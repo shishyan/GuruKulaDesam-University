@@ -6,7 +6,7 @@ The University division provides 31 higher-studies textbooks covering advanced I
 ## Textbook Directory (UG, PG & PhD)
 | Book ID | Title | Stage / Track | Chapters | Lessons | URL |
 |---|---|---|---|---|---|
-| `` | Anbiyal — Humantics A–Z & Tamil Uyir Virtues Picture Book | University | 6 | 39 | `/books//` |
+| `` | Anbiyal — A–Z Virtues & Tamil Uyir Picture Book | University | 6 | 39 | `/books//` |
 | `` | Ezhuthiyal — Tamil Mei & Aathichoodi Uyirmei Virtues | University | 6 | 36 | `/books//` |
 | `` | Enniyal — Kondrai Vendhan & Sacred Numbers 1–10 | University | 5 | 34 | `/books//` |
 | `` | Panbiyal — Virtues & Foundations of a Golden Heart | University | 7 | 49 | `/books//` |

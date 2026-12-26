@@ -3,7 +3,7 @@
   "slug": "anbiyal",
   "artwork_web": "assets/chapters/universal_anjali_prayer.jpg",
   "title": {
-    "en": "Science of Love — Humantics A–Z & Tamil Uyir Virtues",
+    "en": "Science of Love — A–Z Virtues & Tamil Uyir Ethics",
     "ta": "அன்பியல் — A–Z மனிதநேயப் பண்புகளும் தமிழ் உயிர் அறமும்",
     "hi": "प्रेम विज्ञान — A–Z मानवीय सद्गुण एवं तमिल स्वर नीति",
     "te": "ప్రేమ శాస్త్రం — A–Z మానవీయ గుణాలు & తమిళ అచ్చుల నీతి"
@@ -15,7 +15,7 @@
     "te": "ప్రేమ శాస్త్రం · పూర్వ-ప్రాథమిక బాలర్ A (PRE-KG) పాఠ్యపుస్తకం"
   },
   "sources": {
-    "en": "26 Humantics Virtues (A–Z) · 13 Avvaiyar Aathichoodi Uyir & Aytham · Teacher Stories",
+    "en": "26 Virtues (A–Z) · 13 Avvaiyar Aathichoodi Uyir & Aytham · Teacher Stories",
     "ta": "26 மனிதநேயப் பண்புகள் (A–Z) · 13 ஔவையார் ஆத்திசூடி உயிர்-ஆய்தம் · ஆசிரியர் கதைகள்",
     "hi": "26 मानवीय सद्गुण (A–Z) · 13 अव्वैयार आत्तिचूडी स्वर-आयुध · शिक्षक कथाएँ",
     "te": "26 మానవీయ గుణాలు (A–Z) · 13 అవ్వైయార్ ఆత్తిచూడి అచ్చులు · ఉపాధ్యాయ కథలు"
@@ -35,7 +35,7 @@
     },
     "lines": {
       "en": [
-        "26 Humantics (A–Z) paired with 13 Tamil Uyir & Aytham pearls",
+        "26 Virtues (A–Z) paired with 13 Tamil Uyir & Aytham pearls",
         "Gentle stories nurturing empathy, truthfulness & joyful reverence"
       ],
       "ta": [
@@ -110,7 +110,7 @@
       "nodes": [
         {
           "badge": {
-            "en": "HUMANTICS A–G",
+            "en": "VIRTUES A–G",
             "ta": "மனிதநேயம் A–G",
             "hi": "मानवीय गुण A–G",
             "te": "మానవీయత A–G"
@@ -151,7 +151,7 @@
         },
         {
           "badge": {
-            "en": "HUMANTICS H–N",
+            "en": "VIRTUES H–N",
             "ta": "மனிதநேயம் H–N",
             "hi": "मानवीय गुण H–N",
             "te": "మానవీయత H–N"
@@ -289,7 +289,7 @@
       "nodes": [
         {
           "badge": {
-            "en": "HUMANTICS O–U",
+            "en": "VIRTUES O–U",
             "ta": "மனிதநேயம் O–U",
             "hi": "मानवीय गुण O–U",
             "te": "మానవీయత O–U"
@@ -330,7 +330,7 @@
         },
         {
           "badge": {
-            "en": "HUMANTICS V–Z",
+            "en": "VIRTUES V–Z",
             "ta": "மனிதநேயம் V–Z",
             "hi": "मानवीय गुण V–Z",
             "te": "మానవీయత V–Z"
