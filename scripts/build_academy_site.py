@@ -228,7 +228,7 @@ def render_shell(
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <li><a href="{r}/books/">{bi("82-Book Open Library", "82 நூல் திறந்த நூலகம்")}</a></li>
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
-            <li><a href="{r}/videos/">{bi("Media — Series & Playlists", "ஊடகம் — தொடர்கள் & தொகுப்புகள்")}</a></li>
+            <li><a href="{r}/videos/">{bi("Videos — Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a></li>
             <li><a href="{r}/audio/">{bi("Music — Devotional Albums & Audio", "இசை — பக்திப் பாடல்கள் & ஆடியோ")}</a></li>
             <li><a href="{r}/reader/">{bi("Gurukulam Web Book Reader", "குருகுல வலை வாசிப்பகம்")}</a></li>
             <li><a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் PDF வாசிப்பகம்")}</a></li>
@@ -403,7 +403,7 @@ def render_shell(
         <!-- 5. MEDIA HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="{r}/videos/" class="vwa-mega-trigger{" active" if active_nav == "videos" else ""}">
-            {bi("Media", "ஊடகம்")} <span class="vwa-mega-caret">▾</span>
+            {bi("Videos", "காணொளிகள்")} <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
@@ -417,7 +417,7 @@ def render_shell(
                 <span class="vwa-mega-feature-badge">✦ {bi("Google Drive + Fast Stream", "Google Drive காப்பகம்")}</span>
                 <h6>{bi("Full Episode Series & Playlists", "முழு அத்தியாயத் தொடர்கள்")}</h6>
                 <p>{bi("Watch complete devotional series and playlists inside a clean theater with episode rails.", "விளம்பர இரைச்சலின்றி முழுத் தொடர்களையும் வரிசையாகக் காணலாம்.")}</p>
-                <a class="vwa-mega-cta" href="{r}/videos/">{bi("Open Media Theater →", "ஊடக அரங்கம் →")}</a>
+                <a class="vwa-mega-cta" href="{r}/videos/">{bi("Open Video Theater →", "காணொளி அரங்கம் →")}</a>
               </div>
             </div>
           </div>
@@ -473,7 +473,7 @@ def render_shell(
       <a href="{r}/boards/">{bi("School — All Indian Boards (Classes 1–12)", "பள்ளி — இந்திய கல்வி வாரியங்கள்")}</a>
       <a href="{r}/courses/">{bi("Counseling — 40 Life & Recovery Mini-Books", "ஆலோசனை — 40 வாழ்வியல் & மீட்பு நூல்கள்")}</a>
       <a href="{r}/books/">{bi("Books — 82-Book Open Library", "நூல்கள் — 82 நூல் திறந்த நூலகம்")}</a>
-      <a href="{r}/videos/">{bi("Media — Episode Series & Playlists", "ஊடகம் — தொடர்கள் & தொகுப்புகள்")}</a>
+      <a href="{r}/videos/">{bi("Videos — Episode Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a>
       <a href="{r}/audio/">{bi("Music — Devotional Albums & Audio", "இசை — பக்திப் பாடல்கள் & ஆடியோ")}</a>
       <div id="gkdMobileAuthSlot"></div>
       <a class="vwa-btn vwa-btn-primary" href="{r}/enroll/" style="width:100%;">{bi("Enroll", "சேர்க்கை")}</a>
@@ -1735,17 +1735,17 @@ def main():
         vid_path,
         render_shell(
             vid_path,
-            "Media — Tamil Series, Devotional Films & Playlists | Guru Kula Desam — Duty. Dignity. Discipline.",
+            "Videos — Tamil Series, Devotional Films & Playlists | Guru Kula Desam — Duty. Dignity. Discipline.",
             "Watch all official Tamil devotional series, temple histories, Thirukkural, Karmic Genie, and Influenzian playlists hosted via Google Drive & fast stream.",
             "videos",
             f'''
             <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
               <div class="vwa-container">
-                <nav class="vwa-breadcrumb"><a href="{vid_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Media", "ஊடகம்")}</span></nav>
+                <nav class="vwa-breadcrumb"><a href="{vid_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Videos", "காணொளிகள்")}</span></nav>
                 <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
                   <div style="max-width:780px;">
                     <div class="vwa-eyebrow">{bi("Guru Kula Desam · Karmic Genie · Influenzian · Google Drive Vault", "குரு குல தேசம் · கார்மிக் ஜீனி · இன்ஃப்ளூயன்சியன் · Google Drive காப்பகம்")}</div>
-                    <h1 class="vwa-h1">{bi("Media — Episode Series & Full Playlists", "ஊடகம் — தமிழ் தொடர்கள் & முழுத் தொகுப்புகள்")}</h1>
+                    <h1 class="vwa-h1">{bi("Videos — Episode Series & Full Playlists", "காணொளிகள் — தமிழ் தொடர்கள் & முழுத் தொகுப்புகள்")}</h1>
                     <p class="vwa-lead">{bi("Browse every official episode series, temple history (Thala Varalaru), Purana story, Thirukkural chapter, and devotional film across all three channels—with complete episode lists and Google Drive + fast-stream playback.", "கோயில் தல வரலாறு, தேவி பாகவதம், 63 நாயன்மார்கள், சுத்த பக்தித் தமிழ் கதைகள், திருக்குறள், பக்திப் பாடல்கள் மற்றும் வாழ்வியல் தொடர்கள் அனைத்தையும் முழு அத்தியாயப் பட்டியலுடன் இங்கேயே காணலாம்.")}</p>
                   </div>
                   <a class="vwa-btn vwa-btn-crimson" href="{vid_r}/audio/">{bi("Switch to Music →", "இசைப் பகுதிக்குச் செல்க →")}</a>
@@ -1784,7 +1784,7 @@ def main():
                     <h1 class="vwa-h1">{bi("Music — Sacred Tamil Albums & Continuous Audio", "இசை — பக்திப் பாடல் ஆல்பங்கள் & தொடர் ஒலி")}</h1>
                     <p class="vwa-lead">{bi("Official Guru Kula Desam — Topic square album-art releases and Google Drive master audio tracks. Start any song and keep browsing Books, Counseling, or School while your music plays uninterrupted.", "அதிகாரப்பூர்வ குரு குல தேசம் ஆல்பம் வெளியீடுகள் & Google Drive ஆடியோ மாஸ்டர் பாடல்கள். எந்தப் பாடலையும் தொடங்கிவிட்டு தளத்தின் பிற பக்கங்களைப் பார்வையிட்டாலும் இசை தடையின்றித் தொடரும்.")}</p>
                   </div>
-                  <a class="vwa-btn vwa-btn-crimson" href="{aud_r}/videos/">{bi("Switch to Media →", "ஊடகப் பகுதிக்குச் செல்க →")}</a>
+                  <a class="vwa-btn vwa-btn-crimson" href="{aud_r}/videos/">{bi("Switch to Videos →", "காணொளிப் பகுதிக்குச் செல்க →")}</a>
                 </div>
                 <div id="vwaAudioHeroStats" class="vwa-hero-meta" style="margin-top:28px;"></div>
               </div>

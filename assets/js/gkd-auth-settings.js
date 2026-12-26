@@ -923,7 +923,7 @@
       { kind: "Page", title: "School — All Indian Boards (CBSE, Samacheer, ICSE)", ta: "பள்ளி — அனைத்து இந்திய வாரியங்கள்", url: `${r}/boards/` },
       { kind: "Page", title: "Counseling — 40 Life & Recovery Mini-Books", ta: "ஆலோசனை — 40 வாழ்வியல் சிறுநூல்கள்", url: `${r}/courses/` },
       { kind: "Page", title: "Books — 82-Book Sacred Library", ta: "நூல்கள் — 82 வேத பாடநூல்கள்", url: `${r}/books/` },
-      { kind: "Page", title: "Media — Episode Series & Playlists", ta: "ஊடகம் — தொடர்கள் & தொகுப்புகள்", url: `${r}/videos/` },
+      { kind: "Page", title: "Videos — Episode Series & Playlists", ta: "காணொளிகள் — தொடர்கள் & தொகுப்புகள்", url: `${r}/videos/` },
       { kind: "Page", title: "Music — Sacred Tamil Albums & Continuous Audio", ta: "இசை — பக்திப் பாடல் ஆல்பங்கள்", url: `${r}/audio/` },
       { kind: "Page", title: "Child & Learner Assessment", ta: "மாணவர் திறன் மதிப்பீடு", url: `${r}/assessment/` },
       { kind: "Page", title: "Classes & Live Q&A", ta: "வகுப்புகள் & நேரலை Q&A", url: `${r}/classroom/` },
