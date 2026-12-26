@@ -700,7 +700,7 @@
         </div>
       </foreignObject>`;
 
-    return `<svg class="gkd-atlas-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(titleStr)}" style="width:100%;height:auto;display:block;user-select:none;">${body}</svg>`;
+    return `<svg class="gkd-atlas-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(rawTitle)}" style="width:100%;height:auto;display:block;user-select:none;">${body}</svg>`;
   }
 
   /* =====================================================================

@@ -233,7 +233,7 @@
         lvl: 2, slug: "level-2-disciple",
         title_en: "Recommended: Level 2 — Vedic Wisdom Disciple (Blue · 1 Year · 2 hrs/wk)",
         title_ta: "பரிந்துரை: நிலை 2 — வேத ஞான மாணவர் (நீலம் · 1 ஆண்டு · வாரம் 2 மணி)",
-        desc_en: "Ideal for pre-teens ready for Karma accountability, understanding natural impulses (Gunaviyal), and electives like Andaviyal.",
+        desc_en: "Ideal for pre-teens ready for Karma accountability, understanding natural temperament, and electives like Cosmology.",
         desc_ta: "இயல்பான குணங்கள் (குணவியல்), கன்மப் பொறுப்புணர்வு (கன்மவியல்) மற்றும் விருப்பப் பாடங்களைப் பயில ஏற்ற நிலை.",
       },
       "13-17": {
@@ -1004,7 +1004,7 @@
     // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.1`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.3`;
       s.defer = true;
       document.body.appendChild(s);
     }

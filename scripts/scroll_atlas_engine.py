@@ -158,7 +158,83 @@ def _wow_compass(cx: float, cy: float, r: float, opacity: float = 0.28) -> str:
     return "".join(g)
 
 
-def build_scroll_backdrop_svg(w: int, h: int, compass_y: int) -> str:
+def _indian_temple_topbar_svg(x0: float, y0: float, w: float, h: float) -> str:
+    """Distinct South Indian Temple architectural frieze & Gopuram/Mandapam top-bar background."""
+    y_bot = y0 + h
+    parts: list[str] = ['<g id="temple_topbar">']
+    parts.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="6" fill="url(#templeWash)"/>')
+
+    # Stepped Dravidian Gopuram silhouettes + 3 golden Kalashams
+    parts.append('<g opacity="0.16" fill="none" stroke="#1e3a8a" stroke-linejoin="round">')
+    for gx, gscale in [(x0 + w * 0.14, 1.05), (x0 + w * 0.50, 1.24), (x0 + w * 0.86, 0.96)]:
+        cy = y_bot - 14
+        for tw, th in [(118, 18), (94, 17), (72, 16), (50, 15)]:
+            tw_s, th_s = tw * gscale, th * gscale
+            parts.append(f'<rect x="{gx - tw_s/2:.1f}" y="{cy - th_s:.1f}" width="{tw_s:.1f}" height="{th_s:.1f}" stroke-width="1.2"/>')
+            n_kuta = max(3, int(tw // 22))
+            step_k = tw_s / n_kuta
+            for k in range(n_kuta):
+                kx = gx - tw_s / 2 + (k + 0.5) * step_k
+                parts.append(f'<path d="M {kx - 5*gscale:.1f} {cy - th_s:.1f} Q {kx:.1f} {cy - th_s - 6*gscale:.1f} {kx + 5*gscale:.1f} {cy - th_s:.1f}" stroke-width="0.9"/>')
+            cy -= th_s
+        cw, ch = 38 * gscale, 16 * gscale
+        parts.append(
+            f'<path d="M {gx - cw/2:.1f} {cy:.1f} Q {gx - cw*0.42:.1f} {cy - ch:.1f} {gx:.1f} {cy - ch*1.1:.1f} '
+            f'Q {gx + cw*0.42:.1f} {cy - ch:.1f} {gx + cw/2:.1f} {cy:.1f} Z" stroke-width="1.3" fill="#dbeafe" fill-opacity="0.35"/>'
+        )
+        for dx_k in (-11 * gscale, 0, 11 * gscale):
+            ky = cy - ch * 1.05
+            parts.append(
+                f'<path d="M {gx + dx_k:.1f} {ky:.1f} L {gx + dx_k:.1f} {ky - 11*gscale:.1f}" stroke="#d97706" stroke-width="1.5"/>'
+                f'<circle cx="{gx + dx_k:.1f}" cy="{ky - 5*gscale:.1f}" r="{2.4*gscale:.1f}" fill="#d97706"/>'
+            )
+    parts.append("</g>")
+
+    # Pillared Mandapam arcade + Pushpa-Potika lotus bracket corbels
+    parts.append('<g opacity="0.18" fill="none">')
+    col_pitch = 160
+    px = x0 + 36
+    while px < x0 + w - 420:
+        parts.append(
+            f'<line x1="{px:.1f}" y1="{y0 + 18}" x2="{px:.1f}" y2="{y_bot - 16}" stroke="#4f46e5" stroke-width="1.1"/>'
+            f'<line x1="{px + 6:.1f}" y1="{y0 + 18}" x2="{px + 6:.1f}" y2="{y_bot - 16}" stroke="#4f46e5" stroke-width="0.7"/>'
+            f'<path d="M {px - 18:.1f} {y0 + 20} Q {px - 10:.1f} {y0 + 32} {px:.1f} {y0 + 30} '
+            f'L {px + 6:.1f} {y0 + 30} Q {px + 16:.1f} {y0 + 32} {px + 24:.1f} {y0 + 20}" stroke="#d97706" stroke-width="1.2"/>'
+            f'<path d="M {px + 14:.1f} {y0 + 22} Q {px + col_pitch*0.28:.1f} {y0 + 44} {px + col_pitch*0.5:.1f} {y0 + 16} '
+            f'Q {px + col_pitch*0.72:.1f} {y0 + 44} {px + col_pitch - 12:.1f} {y0 + 22}" stroke="#0d9488" stroke-width="1.0" stroke-dasharray="4 3"/>'
+        )
+        px += col_pitch
+    parts.append("</g>")
+
+    # Top Kudu cornice frieze
+    parts.append('<g opacity="0.30" fill="none">')
+    parts.append(f'<line x1="{x0}" y1="{y0 + 6}" x2="{x0 + w}" y2="{y0 + 6}" stroke="#d97706" stroke-width="1.4"/>')
+    parts.append(f'<line x1="{x0}" y1="{y0 + 14}" x2="{x0 + w}" y2="{y0 + 14}" stroke="#1d4ed8" stroke-width="0.9"/>')
+    kx = x0 + 26
+    while kx < x0 + w - 20:
+        parts.append(
+            f'<path d="M {kx - 10} {y0 + 14} C {kx - 10} {y0 + 2}, {kx + 10} {y0 + 2}, {kx + 10} {y0 + 14}" stroke="#d97706" stroke-width="1.1"/>'
+            f'<circle cx="{kx}" cy="{y0 + 10}" r="1.8" fill="#1d4ed8"/>'
+        )
+        kx += 48
+    parts.append("</g>")
+
+    # Bottom Padma-Pitha (inverted lotus-petal plinth) molding
+    parts.append('<g opacity="0.58" fill="none">')
+    parts.append(f'<line x1="{x0}" y1="{y_bot - 10}" x2="{x0 + w}" y2="{y_bot - 10}" stroke="#d97706" stroke-width="1.6"/>')
+    parts.append(f'<line x1="{x0}" y1="{y_bot}" x2="{x0 + w}" y2="{y_bot}" stroke="#1d4ed8" stroke-width="1.4"/>')
+    lx = x0 + 14
+    while lx < x0 + w - 16:
+        parts.append(
+            f'<path d="M {lx} {y_bot - 10} Q {lx + 10} {y_bot - 1} {lx + 20} {y_bot - 10}" stroke="#d97706" stroke-width="1.15" fill="#fef3c7" fill-opacity="0.45"/>'
+            f'<circle cx="{lx + 10}" cy="{y_bot - 3.5}" r="1.4" fill="#1d4ed8"/>'
+        )
+        lx += 24
+    parts.append("</g></g>")
+    return "".join(parts)
+
+
+def build_scroll_backdrop_svg(w: int, h: int, compass_y: int, art_png_b64: str | None = None) -> str:
     sx0, sx1 = 58, w - 58
     sy0, sy1 = 28, h - 28
     segs = 24
@@ -189,6 +265,8 @@ def build_scroll_backdrop_svg(w: int, h: int, compass_y: int) -> str:
         '  <linearGradient id="shadowRight" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8b653c" stop-opacity="0"/><stop offset="65%" stop-color="#8b653c" stop-opacity="0.06"/><stop offset="100%" stop-color="#5c3d1e" stop-opacity="0.22"/></linearGradient>',
         '  <linearGradient id="topEdgeRim" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b89262" stop-opacity="0.24"/><stop offset="100%" stop-color="#b89262" stop-opacity="0"/></linearGradient>',
         '  <linearGradient id="botEdgeRim" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#b89262" stop-opacity="0"/><stop offset="100%" stop-color="#b89262" stop-opacity="0.24"/></linearGradient>',
+        '  <linearGradient id="templeWash" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fffdf5" stop-opacity="0.96"/><stop offset="50%" stop-color="#f5f8ff" stop-opacity="0.94"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/></linearGradient>',
+        '  <radialGradient id="titleHalo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/><stop offset="68%" stop-color="#ffffff" stop-opacity="0.65"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></radialGradient>',
         "</defs>",
         f'<rect width="{w}" height="{h}" fill="url(#outerTable)"/>',
         f'<path d="{sheet_path}" transform="translate(0,9)" fill="#3b2614" opacity="0.10"/>',
@@ -252,36 +330,87 @@ def build_scroll_backdrop_svg(w: int, h: int, compass_y: int) -> str:
         parts.append(f'<path d="M {wx} {wy} q 9 -5 18 0 t 18 0 t 18 0" stroke-width="1.2" stroke-linecap="round"/>')
     parts.append("</g>")
 
-    # Central Sacred Bhu-Mandala Astrolabe + Twin Royal Compass Roses flanking the root node
+    # Central Sacred Bhu-Mandala Astrolabe + Left Royal Compass Rose
     parts.append(_celestial_mandala(w / 2, h * 0.46, 0.96, 0.12))
     parts.append(_wow_compass(360, compass_y, 40, 0.28))
-    parts.append(_wow_compass(w - 360, compass_y, 40, 0.28))
+
+    # Distinct Indian Temple Architecture Top-Bar Background
+    ox = 70
+    inner_w = w - 2 * ox - 64
+    content_x = ox + 32
+    parts.append(_indian_temple_topbar_svg(content_x - 8, 50, inner_w + 16, 134))
+
+    # 200%-zoomed borderless top-right feathered artwork strictly BEHIND the diagram layer
+    if art_png_b64:
+        art_w, art_h = 560, 320
+        art_x = w - ox - 24 - art_w
+        art_y = 48
+        parts.append(
+            f'<image href="data:image/png;base64,{art_png_b64}" x="{art_x}" y="{art_y}" '
+            f'width="{art_w}" height="{art_h}" preserveAspectRatio="xMidYMid slice"/>'
+        )
+
+    # Soft center title halo for razor-sharp readability
+    parts.append(f'<ellipse cx="{w // 2}" cy="116" rx="560" ry="52" fill="url(#titleHalo)"/>')
     parts.append("</svg>")
     return "data:image/svg+xml," + base64.b64encode("".join(parts).encode("utf-8")).decode("ascii")
 
 
-def encode_artwork_uri(img_path: Path | None, target_w: int = 440, target_h: int = 220) -> str | None:
+def encode_feathered_artwork_png_b64(img_path: Path | None, target_w: int = 560, target_h: int = 320) -> str | None:
+    """Create a 200%-scale borderless feathered RGBA PNG (left & bottom fade, 82% peak alpha)
+    embedded strictly in the backdrop SVG layer behind all diagram nodes & text."""
     if not img_path or not img_path.exists():
         return None
     im = Image.open(img_path).convert("RGB")
     iw, ih = im.size
-    # Smart center-weighted crop to 2:1 landscape vignette without distorting portraits/covers
     target_ratio = target_w / target_h
     cur_ratio = iw / ih
     if cur_ratio > target_ratio:
-        # Wider than 2:1: center crop width
         nw = int(ih * target_ratio)
         left = (iw - nw) // 2
         im = im.crop((left, 0, left + nw, ih))
     else:
-        # Taller than 2:1 (e.g. book cover or 4:3 art): take upper-middle golden-section band (shows deity/hero, avoids bottom cover text!)
         nh = int(iw / target_ratio)
-        top = max(0, int((ih - nh) * 0.32))
+        top = max(0, int((ih - nh) * 0.28))
         im = im.crop((0, top, iw, min(ih, top + nh)))
-    im = im.resize((target_w, target_h), Image.Resampling.LANCZOS)
+    im = im.resize((target_w, target_h), Image.Resampling.LANCZOS).convert("RGBA")
+
+    # Smooth 2D alpha feather matching smp_fadeX + smp_fadeY + 0.82 opacity
+    ax = []
+    for x in range(target_w):
+        u = x / max(1, target_w - 1)
+        if u < 0.30:
+            fx = (u / 0.30) * 0.72
+        elif u < 0.68:
+            fx = 0.72 + ((u - 0.30) / 0.38) * 0.23
+        else:
+            fx = 0.95 - ((u - 0.68) / 0.32) * 0.03
+        ax.append(fx)
+    ay = []
+    for y in range(target_h):
+        v = y / max(1, target_h - 1)
+        if v < 0.54:
+            fy = 1.0 - (v / 0.54) * 0.12
+        elif v < 0.84:
+            fy = 0.88 - ((v - 0.54) / 0.30) * 0.60
+        else:
+            fy = 0.28 * (1.0 - (v - 0.84) / 0.16)
+        ay.append(fy)
+
+    alpha = Image.new("L", (target_w, target_h))
+    alpha_bytes = bytearray(target_w * target_h)
+    idx = 0
+    for y in range(target_h):
+        fy = ay[y] * 0.82
+        for x in range(target_w):
+            alpha_bytes[idx] = max(0, min(255, int(round(ax[x] * fy * 255))))
+            idx += 1
+    alpha.frombytes(bytes(alpha_bytes))
+    im.putalpha(alpha)
+
     buf = io.BytesIO()
-    im.save(buf, format="JPEG", quality=88, optimize=True)
-    return "data:image/jpeg," + base64.b64encode(buf.getvalue()).decode("ascii")
+    im.save(buf, format="PNG", optimize=True)
+    return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
 def resolve_book_artwork(book_key: str, spec_art: str | None) -> Path | None:
@@ -350,9 +479,11 @@ def generate_scroll_atlas(spec: dict, out_drawio: Path) -> Path:
     root_el = ET.SubElement(model, "root")
     ET.SubElement(root_el, "mxCell", id="0")
 
-    # Locked Illuminated Scroll Background Layer
+    # Locked Illuminated Scroll Background Layer (includes Indian Temple Top-Bar + 200% Borderless Feathered Artwork)
     ET.SubElement(root_el, "mxCell", id="layer_backdrop", value="Illuminated Scroll Atlas Backdrop", style="locked=1;", parent="0")
-    bg_uri = build_scroll_backdrop_svg(W, H, compass_y=root_y + root_h // 2)
+    art_path = resolve_book_artwork(str(spec.get("book_key", "")), spec.get("artwork"))
+    art_png_b64 = encode_feathered_artwork_png_b64(art_path, target_w=560, target_h=320)
+    bg_uri = build_scroll_backdrop_svg(W, H, compass_y=root_y + root_h // 2, art_png_b64=art_png_b64)
     bg_cell = ET.SubElement(
         root_el, "mxCell", id="backdrop_svg", value="",
         style=f"shape=image;imageAspect=0;aspect=fixed;pointerEvents=0;locked=1;image={bg_uri};",
@@ -422,28 +553,32 @@ def generate_scroll_atlas(spec: dict, out_drawio: Path) -> Path:
             for wx, wy in waypoints:
                 ET.SubElement(arr, "mxPoint", x=str(wx), y=str(wy))
 
-    # 1. TOP HEADER: Prominent Title ONLY on Top-Left + Visual Emblem strictly on Top-Right
-    title_str = spec.get("title", "Guru Kula Desam Visual Atlas")
-    title_fs = 30 if len(title_str) <= 58 else 25
+    # 1. TOP HEADER: Strong Centered Display Title + Subtitle directly below (inside Indian Temple Top-Bar)
+    raw_title = spec.get("title", "Guru Kula Desam Visual Atlas")
+    main_title, sub_title = raw_title, ""
+    for sep in (" — ", " – ", " - ", ": "):
+        if sep in raw_title:
+            main_title, sub_title = [s.strip() for s in raw_title.split(sep, 1)]
+            break
+    if not sub_title:
+        sub_title = spec.get("root", {}).get("title", "")
+
+    main_fs = 42 if len(main_title) <= 22 else (34 if len(main_title) <= 32 else 28)
+    sub_fs = 17.5 if len(sub_title) <= 64 else 15.0
+    sub_html = (
+        f'<div style="margin-top:5px;font-family:Inter,sans-serif;font-size:{sub_fs}px;font-weight:700;color:#1e3a8a;letter-spacing:0.03em;line-height:1.24;">'
+        f'<span style="color:#d97706;font-size:13px;">✦</span> &nbsp;{html.escape(sub_title)}&nbsp; <span style="color:#d97706;font-size:13px;">✦</span>'
+        f'</div>'
+        if sub_title else ""
+    )
     add_text(
         "masthead_title",
-        f'<div style="font-family:Inter,sans-serif;font-size:{title_fs}px;font-weight:800;color:#0f172a;letter-spacing:-0.025em;line-height:1.15;">{html.escape(title_str)}</div>',
-        x=CONTENT_X, y=82, w=INNER_W - 280, h=66, align="left",
+        f'<div style="text-align:center;padding:0 140px;">'
+        f'<div style="font-family:Georgia,Cinzel,serif;font-size:{main_fs}px;font-weight:900;color:#0f172a;letter-spacing:0.06em;line-height:1.12;text-transform:uppercase;">{html.escape(main_title)}</div>'
+        f'{sub_html}'
+        f'</div>',
+        x=CONTENT_X, y=62, w=INNER_W, h=110, align="center",
     )
-
-    art_path = resolve_book_artwork(str(spec.get("book_key", "")), spec.get("artwork"))
-    art_uri = encode_artwork_uri(art_path, target_w=440, target_h=220)
-    if art_uri:
-        root_acc = ACCENTS.get(spec.get("root", {}).get("accent", "indigo"), ACCENTS["indigo"])
-        art_cell = ET.SubElement(
-            root_el, "mxCell", id="header_artwork", value="",
-            style=f"shape=image;imageAspect=1;aspect=fixed;rounded=1;arcSize=12;strokeColor={root_acc['stroke']};strokeWidth=1.6;fillColor=#ffffff;shadow=1;image={art_uri};",
-            vertex="1", parent="1",
-        )
-        ET.SubElement(art_cell, "mxGeometry", x=str(CONTENT_X + INNER_W - 232), y="54", width="228", height="114", **{"as": "geometry"})
-
-    rule = ET.SubElement(root_el, "mxCell", id="masthead_rule", value="", style="line;strokeWidth=1.4;dashed=1;dashPattern=6 4;fillColor=none;strokeColor=#93c5fd;html=1;pointerEvents=0;", vertex="1", parent="1")
-    ET.SubElement(rule, "mxGeometry", x=str(CONTENT_X), y=str(header_bottom), width=str(INNER_W), height="4", **{"as": "geometry"})
 
     # 2. LEVEL 1 ROOT NODE (4.0px boldest border)
     rt = spec["root"]

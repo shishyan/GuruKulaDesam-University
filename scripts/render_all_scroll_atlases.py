@@ -21,29 +21,9 @@ ATLAS_DIR = REPO / "assets" / "diagrams" / "scroll_atlas"
 SPEC_DIR = REPO / "data" / "diagrams"
 DRAWIO_BIN = "/home/shishyan/.local/bin/drawio"
 
-# Featured bonus atlases linked to relevant books
+# Featured bonus atlases linked ONLY where genuinely warranted (Book 47: Sacred Chronicles & Puranas)
 BONUS_ATLASES = {
-    "5": [
-        {
-            "id": "satya_yuga_earth_kingdom_hierarchy",
-            "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
-            "title_ta": "சத்ய யுகம் — பிரம்மாவின் புதல்வர்களிலிருந்து பூமியின் அரசு மரபு",
-            "jpg": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.jpg",
-            "pdf": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.pdf",
-            "drawio": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.drawio",
-        }
-    ],
     "47": [
-        {
-            "id": "satya_yuga_earth_kingdom_hierarchy",
-            "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
-            "title_ta": "சத்ய யுகம் — பிரம்மாவின் புதல்வர்களிலிருந்து பூமியின் அரசு மரபு",
-            "jpg": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.jpg",
-            "pdf": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.pdf",
-            "drawio": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.drawio",
-        }
-    ],
-    "56": [
         {
             "id": "satya_yuga_earth_kingdom_hierarchy",
             "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
@@ -56,47 +36,62 @@ BONUS_ATLASES = {
 }
 
 
-def render_one(drawio_path: Path, force: bool = False) -> tuple[str, bool, str]:
+def render_one(drawio_path: Path, force: bool = False, newer_only: bool = False) -> tuple[str, bool, str]:
     jpg_path = drawio_path.with_suffix(".jpg")
     pdf_path = drawio_path.with_suffix(".pdf")
-    if not force and jpg_path.exists() and pdf_path.exists() and jpg_path.stat().st_size > 40_000 and pdf_path.stat().st_size > 20_000:
+    if newer_only and jpg_path.exists() and pdf_path.exists() and jpg_path.stat().st_size > 40_000 and pdf_path.stat().st_size > 20_000:
+        dm = drawio_path.stat().st_mtime
+        if jpg_path.stat().st_mtime >= dm and pdf_path.stat().st_mtime >= dm:
+            return (drawio_path.name, True, "up-to-date")
+    if not force and not newer_only and jpg_path.exists() and pdf_path.exists() and jpg_path.stat().st_size > 40_000 and pdf_path.stat().st_size > 20_000:
         return (drawio_path.name, True, "cached")
 
-    with tempfile.TemporaryDirectory() as td:
-        tmp_png = Path(td) / "out.png"
-        env = os.environ.copy()
-        env["HOME"] = td  # isolated Electron profile per worker for safe concurrency
+    last_err = ""
+    for attempt in range(2):
+        with tempfile.TemporaryDirectory() as td:
+            tmp_png = Path(td) / "out.png"
+            env = os.environ.copy()
+            env["HOME"] = td  # isolated Electron profile per worker for safe concurrency
 
-        # 1. Export crisp 2200px PNG -> optimize to high-quality 2000px web JPG
-        cmd_png = [
-            "xvfb-run", "-a", DRAWIO_BIN, "-x", "-f", "png", "--width", "2200",
-            "-o", str(tmp_png), str(drawio_path), "--disable-gpu", "--no-sandbox",
-        ]
-        r1 = subprocess.run(cmd_png, env=env, capture_output=True, text=True, timeout=60)
-        if r1.returncode != 0 or not tmp_png.exists():
-            return (drawio_path.name, False, f"png failed: {r1.stderr[-200:]}")
+            try:
+                # 1. Export crisp 2200px PNG -> optimize to high-quality 2000px web JPG
+                cmd_png = [
+                    "xvfb-run", "-a", DRAWIO_BIN, "-x", "-f", "png", "--width", "2200",
+                    "-o", str(tmp_png), str(drawio_path), "--disable-gpu", "--no-sandbox",
+                ]
+                r1 = subprocess.run(cmd_png, env=env, capture_output=True, text=True, timeout=90)
+                if r1.returncode != 0 or not tmp_png.exists():
+                    last_err = f"png failed: {r1.stderr[-200:]}"
+                    continue
 
-        im = Image.open(tmp_png).convert("RGB")
-        if im.width > 2000:
-            nh = int(im.height * (2000 / im.width))
-            im = im.resize((2000, nh), Image.Resampling.LANCZOS)
-        im.save(jpg_path, format="JPEG", quality=91, optimize=True, progressive=True)
+                im = Image.open(tmp_png).convert("RGB")
+                if im.width > 2000:
+                    nh = int(im.height * (2000 / im.width))
+                    im = im.resize((2000, nh), Image.Resampling.LANCZOS)
+                im.save(jpg_path, format="JPEG", quality=91, optimize=True, progressive=True)
 
-        # 2. Export crisp vector PDF (for downloads & textbook PDF injection)
-        cmd_pdf = [
-            "xvfb-run", "-a", DRAWIO_BIN, "-x", "-f", "pdf",
-            "-o", str(pdf_path), str(drawio_path), "--disable-gpu", "--no-sandbox",
-        ]
-        r2 = subprocess.run(cmd_pdf, env=env, capture_output=True, text=True, timeout=60)
-        if r2.returncode != 0 or not pdf_path.exists():
-            return (drawio_path.name, False, f"pdf failed: {r2.stderr[-200:]}")
+                # 2. Export crisp vector PDF (for downloads & textbook PDF injection)
+                cmd_pdf = [
+                    "xvfb-run", "-a", DRAWIO_BIN, "-x", "-f", "pdf",
+                    "-o", str(pdf_path), str(drawio_path), "--disable-gpu", "--no-sandbox",
+                ]
+                r2 = subprocess.run(cmd_pdf, env=env, capture_output=True, text=True, timeout=90)
+                if r2.returncode != 0 or not pdf_path.exists():
+                    last_err = f"pdf failed: {r2.stderr[-200:]}"
+                    continue
 
-    return (drawio_path.name, True, f"jpg={jpg_path.stat().st_size//1024}KB pdf={pdf_path.stat().st_size//1024}KB")
+                return (drawio_path.name, True, f"jpg={jpg_path.stat().st_size//1024}KB pdf={pdf_path.stat().st_size//1024}KB")
+            except subprocess.TimeoutExpired as exc:
+                last_err = f"timeout on attempt {attempt+1}: {exc}"
+                continue
+
+    return (drawio_path.name, False, last_err)
 
 
 def main() -> None:
     force = "--force" in sys.argv
-    workers = 4
+    newer_only = "--newer-only" in sys.argv
+    workers = 3
 
     # Convert Satya Yuga featured PNG -> optimized web JPG (remove oversized .png/.svg from git repo)
     sy_png = ATLAS_DIR / "satya_yuga_earth_kingdom_hierarchy.png"
@@ -115,7 +110,7 @@ def main() -> None:
     ok_count = 0
     failed = []
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        futs = {ex.submit(render_one, p, force): p for p in drawios}
+        futs = {ex.submit(render_one, p, force, newer_only): p for p in drawios}
         for i, fut in enumerate(as_completed(futs), 1):
             name, ok, msg = fut.result()
             if ok:

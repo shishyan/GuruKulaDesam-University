@@ -278,7 +278,7 @@ def render_shell(
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
   <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=11.1">
 </head>
@@ -388,9 +388,9 @@ def render_shell(
               </div>
               <div class="vwa-mega-col">
                 <h5>✦ {bi("Featured Classics", "சிறப்பு மூல நூல்கள்")}</h5>
-                <a href="{r}/books/panbiyal/">{bi("Book 1 · Panbiyal", "நூல் 1 · பண்பியல்")}<small>{bi("Virtues & Foundations of a Golden Heart", "நற்பண்புகளின் பொற்களஞ்சியம்")}</small></a>
-                <a href="{r}/books/bhakthiyiyal/">{bi("Book 6 · Bhakthiyiyal", "நூல் 6 · பக்தியியல்")}<small>{bi("Devotion, Sacred Hymns & Grace", "பக்தி நெறி & அருள்மறை")}</small></a>
-                <a href="{r}/books/yogaviyal/">{bi("Book 12 · Yogaviyal", "நூல் 12 · யோகவியல்")}<small>{bi("Patanjali Yoga & Inner Stillness", "பதஞ்சலி யோகம் & அக அமைதி")}</small></a>
+                <a href="{r}/books/panbiyal/">{bi("Book 1 · Character & Virtue", "நூல் 1 · பண்பியல்", "पुस्तक 1 · सद्गुण शास्त्र", "పుస్తకం 1 · సద్గుణ శాస్త్రం")}<small>{bi("Virtues & Foundations of a Golden Heart", "நற்பண்புகளின் பொற்களஞ்சியம்")}</small></a>
+                <a href="{r}/books/bhakthiyiyal/">{bi("Book 6 · Science of Devotion", "நூல் 6 · பக்தியியல்", "पुस्तक 6 · भक्ति शास्त्र", "పుస్తకం 6 · భక్తి శాస్త్రం")}<small>{bi("Devotion, Sacred Hymns & Grace", "பக்தி நெறி & அருள்மறை")}</small></a>
+                <a href="{r}/books/yogaviyal/">{bi("Book 12 · Science of Yoga", "நூல் 12 · யோகவியல்", "पुस्तक 12 · योग विज्ञान", "పుస్తకం 12 · యోగ శాస్త్రం")}<small>{bi("Patanjali Yoga & Inner Stillness", "பதஞ்சலி யோகம் & அக அமைதி")}</small></a>
               </div>
             </div>
           </div>
@@ -483,7 +483,7 @@ def render_shell(
 
   <script>window.VWA_ROOT = "{r}";</script>
   <script src="{r}/assets/js/editorial.js?v=11.1"></script>
-  <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.0" defer></script>
+  <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   {extra_scripts}
 </body>
 </html>
@@ -700,7 +700,7 @@ def main():
                     <span class="vwa-badge-chip" style="background:#F0FDF4;color:#15803D;border-color:#15803D;">{bi("Business & Leaders", "தொழில் & தலைமை")}</span>
                   </div>
                   <h3 class="vwa-h3">{bi("Business Stress, Debt & Source Purpose", "தொழில் அழுத்தம், கடன் & மூல அறிவு")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Poruliyal & Gita coaching for founders, executives, workaholics & adults seeking higher purpose.", "தொழிலதிபர் மன அழுத்தம், கடன் பயம் & வெறுமை நீக்கி மூல அறிவு பெறும் வழிகாட்டி.")}</p>
+                  <p style="margin:6px 0 0;font-size:0.86rem;color:var(--ink-2);">{bi("Economics, Dharma & Gita coaching for founders, executives, workaholics & adults seeking higher purpose.", "தொழிலதிபர் மன அழுத்தம், கடன் பயம் & வெறுமை நீக்கி மூல அறிவு பெறும் வழிகாட்டி.")}</p>
                 </div>
               </a>
             </div>
@@ -1188,10 +1188,19 @@ def main():
         atlas_entry = scroll_atlases.get(key)
         atlas_cards = []
         if atlas_entry:
+            i18n_spec_p = DATA / "diagrams_i18n" / f"book_{key}.json"
+            i18n_titles = {}
+            if i18n_spec_p.exists():
+                try:
+                    i18n_titles = json.loads(i18n_spec_p.read_text(encoding="utf-8")).get("title", {}) or {}
+                except Exception:
+                    i18n_titles = {}
             atlas_cards.append({
                 "spec_id": f"book_{key}",
-                "title_en": atlas_entry.get("title_en") or f"{short_en} — Illuminated Scroll Atlas",
-                "title_ta": atlas_entry.get("title_ta") or b.get("title_ta", ""),
+                "title_en": i18n_titles.get("en") or atlas_entry.get("title_en") or f"{short_en} — Illuminated Scroll Atlas",
+                "title_ta": i18n_titles.get("ta") or atlas_entry.get("title_ta") or b.get("title_ta", ""),
+                "title_hi": i18n_titles.get("hi") or b.get("title_hi") or short_en,
+                "title_te": i18n_titles.get("te") or b.get("title_te") or short_en,
                 "jpg": atlas_entry["jpg"],
                 "pdf": atlas_entry["pdf"],
                 "drawio": atlas_entry.get("drawio", ""),
@@ -1199,10 +1208,20 @@ def main():
                 "kicker_ta": "காட்சி ஓலைச்சுவடி வரைபடம் · நூல் அமைப்பு",
             })
             for bonus in atlas_entry.get("bonus", []):
+                b_spec_id = "satya_yuga" if "satya_yuga" in bonus["id"] else bonus["id"]
+                b_i18n_p = DATA / "diagrams_i18n" / f"{b_spec_id}.json"
+                b_i18n_t = {}
+                if b_i18n_p.exists():
+                    try:
+                        b_i18n_t = json.loads(b_i18n_p.read_text(encoding="utf-8")).get("title", {}) or {}
+                    except Exception:
+                        b_i18n_t = {}
                 atlas_cards.append({
-                    "spec_id": "satya_yuga" if "satya_yuga" in bonus["id"] else bonus["id"],
-                    "title_en": bonus["title_en"],
-                    "title_ta": bonus.get("title_ta", bonus["title_en"]),
+                    "spec_id": b_spec_id,
+                    "title_en": b_i18n_t.get("en") or bonus["title_en"],
+                    "title_ta": b_i18n_t.get("ta") or bonus.get("title_ta", bonus["title_en"]),
+                    "title_hi": b_i18n_t.get("hi") or bonus["title_en"],
+                    "title_te": b_i18n_t.get("te") or bonus["title_en"],
                     "jpg": bonus["jpg"],
                     "pdf": bonus["pdf"],
                     "drawio": bonus.get("drawio", ""),
@@ -1219,7 +1238,7 @@ def main():
                   <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
                     <div>
                       <div class="vwa-eyebrow" style="margin-bottom:3px;color:#1e40af;">{bi(e(ac["kicker_en"]), e(ac["kicker_ta"]))}</div>
-                      <figcaption style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0;">{bi(e(ac["title_en"]), e(ac["title_ta"]))}</figcaption>
+                      <figcaption style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0;">{bi(e(ac["title_en"]), e(ac["title_ta"]), e(ac.get("title_hi", ac["title_en"])), e(ac.get("title_te", ac["title_en"])))}</figcaption>
                     </div>
                     <div style="display:flex;gap:8px;flex-wrap:wrap;">
                       <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" data-open-atlas-modal="{e(ac["spec_id"])}">{bi("Zoom & Explore (70%)", "பெரிதாக்கிப் பார் (70%)")}</button>
@@ -1228,7 +1247,7 @@ def main():
                     </div>
                   </div>
                   <div class="gkd-scroll-atlas-mount" data-atlas-spec="{e(ac["spec_id"])}">
-                    <img src="{r}/{e(ac["jpg"])}?v=2026.1" alt="{e(ac["title_en"])}" loading="lazy" style="width:100%;height:auto;display:block;">
+                    <img src="{r}/{e(ac["jpg"])}?v=2026.2" alt="{e(ac["title_en"])}" loading="lazy" style="width:100%;height:auto;display:block;">
                   </div>
                 </figure>''')
             atlas_html = f'''
@@ -1263,8 +1282,8 @@ def main():
                   <span class="vwa-dot" style="background:{pal["ribbon"]};border:1px solid {pal["dot_border"]};"></span>
                   {bi(f"Level {lvl_num}: {e(lvl['rank_en'])} · {e(lvl['color_name'])}", f"நிலை {lvl_num}: {e(lvl['rank_ta'].split('(')[0].strip())}")}
                 </a>
-                <h1 class="vwa-h1" style="margin-bottom:8px;">{bi(e(short_en), e(b["title_ta"]))}</h1>
-                <p style="font-size:1.12rem;color:var(--ink-2);margin:0 0 20px;">{bi(e(b["title_ta"] + " — " + b.get("title_en","")), e(b.get("title_en","")))}</p>
+                <h1 class="vwa-h1" style="margin-bottom:8px;">{bi(e(short_en), e(b["title_ta"]), e(b.get("short_hi", short_en)), e(b.get("short_te", short_en)))}</h1>
+                <p style="font-size:1.12rem;color:var(--ink-2);margin:0 0 20px;">{bi(e(b.get("title_en","")), e(b["title_ta"] + " — " + (b.get("title_en","").split("—",1)[1].strip() if "—" in b.get("title_en","") else b.get("title_en",""))), e(b.get("title_hi", b.get("title_en",""))), e(b.get("title_te", b.get("title_en",""))))}</p>
 
                 <div class="vwa-card" style="padding:20px 22px;margin-bottom:18px;background:var(--bg-soft);">
                   <div class="vwa-eyebrow" style="margin-bottom:6px;">{bi("Overview & Readiness", "பாட நோக்கம் & தகுதி")}</div>
@@ -1328,7 +1347,7 @@ def main():
           <div class="vwa-video-frame"><button type="button" class="vwa-video-poster" data-vwa-embed="{e(sample.get('drive_embed_url',''))}"><img src="{cl_r}/assets/img/sample-classroom-v4-poster.jpg" alt="Sample Class"><span class="vwa-video-badge">{bi("Teacher Lotus · Levels 1–4", "ஆசிரியை தாமரை · நிலைகள் 1–4")}</span><span class="vwa-play-pill">{bi("▶ Watch Sample Class (6:35)", "▶ மாதிரி வகுப்பு (6:35)")}</span></button></div>
           <div>
             <div class="vwa-eyebrow vwa-eyebrow-dark">{bi("Featured Sample · Level 3", "மாதிரி வகுப்பு · நிலை 3")}</div>
-            <h2 class="vwa-h2" style="color:#FFF;">{bi("Bhakthiyiyal 2.1 — Glory of the Guru", "பக்தியியல் 2.1 — குருவின் மேன்மை")}</h2>
+            <h2 class="vwa-h2" style="color:#FFF;">{bi("Science of Devotion 2.1 — Glory of the Guru", "பக்தியியல் 2.1 — குருவின் மேன்மை", "भक्ति शास्त्र 2.1 — गुरु महिमा", "భక్తి శాస్త్రం 2.1 — గురు మహిమ")}</h2>
             <p style="color:#CBD5E1;margin:0 0 24px;">{bi("Guided by Teacher Lotus (Levels 1–4) and Guru (Levels 5–7). Clean, calm pacing designed for international families.", "ஆசிரியை தாமரை (நிலைகள் 1–4) மற்றும் குரு (நிலைகள் 5–7) வழங்கும் அமைதியான, ஆழமான கற்றல் அனுபவம்.")}</p>
             <div style="display:flex;gap:12px;flex-wrap:wrap;"><a class="vwa-btn vwa-btn-light" href="{cl_r}/books/bhakthiyiyal/">{bi("Open Matching Book", "நூலைத் திற")}</a><a class="vwa-btn vwa-btn-ghost-dark" href="{cl_r}/assessment/">{bi("Take Child Assessment", "மாணவர் மதிப்பீடு")}</a></div>
           </div>

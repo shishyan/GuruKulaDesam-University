@@ -502,7 +502,7 @@
               </div>
               <div class="vwa-field">
                 <label for="vtTitle">${bi("Assignment / Chapter / Badge Goal", "பணி / இயல் / பதக்க இலக்கு")}</label>
-                <input id="vtTitle" type="text" required placeholder="e.g., Read Panbiyal Ch. 3 + Complete Deep Focus Mission 1">
+                <input id="vtTitle" type="text" required placeholder="e.g., Read Character & Virtue Ch. 3 + Complete Deep Focus Mission 1">
               </div>
               <div class="vwa-field">
                 <label for="vtDue">${bi("Target Date / Rhythm", "இலக்கு நாள்")}</label>

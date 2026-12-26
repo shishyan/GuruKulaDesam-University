@@ -25,6 +25,7 @@
   const TTS_API = `${AI_API_BASE}/api/tts`;
   const STT_API = `${AI_API_BASE}/api/stt`;
   const WEBLLM_CDN = "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm";
+  const TRANSFORMERS_CDN = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0";
   const AI_CFG_KEY = "vwa_ai_config_v1";
   const AI_LOG_KEY = "vwa_ai_history_v1";
   const LMS_KEY = "gkd_univ_lms_v2";
@@ -54,6 +55,9 @@
   let webllmMod = null;
   let webllmEngine = null;
   let loadedWebLLMId = null;
+  let tfMod = null;
+  let tfPipe = null;
+  let loadedTfModelId = null;
   let hasWebGPU = false;
   let hasF16 = true;
   let localOllamaUrl = "http://127.0.0.1:11434";
@@ -965,6 +969,71 @@ ${parts.join("\n\n")}`;
     return webllmEngine;
   }
 
+  async function ensureTransformersSLM(modelId, onStatus) {
+    if (tfPipe && loadedTfModelId === modelId) return tfPipe;
+    if (onStatus) onStatus(t(`Loading Universal In-Browser Local SLM (${modelId.split("/").pop()})… first run caches locally in your browser.`, `உள்ளூர் உலாவி AI மாதிரி (${modelId.split("/").pop()}) ஏற்றப்படுகிறது… முதல் முறை மட்டும் பதிவிறக்கப்படும்.`));
+    if (!tfMod) {
+      tfMod = await import(TRANSFORMERS_CDN);
+      if (tfMod.env) {
+        tfMod.env.allowLocalModels = false;
+        tfMod.env.useBrowserCache = true;
+      }
+    }
+    tfPipe = await tfMod.pipeline("text-generation", modelId, {
+      dtype: "q4",
+      device: hasWebGPU ? "webgpu" : "wasm",
+      progress_callback: (info) => {
+        if (!onStatus || !info) return;
+        if (info.status === "progress" && typeof info.progress === "number") {
+          const fileShort = String(info.file || "").split("/").pop();
+          onStatus(`Caching local browser SLM (${Math.round(info.progress)}% · ${fileShort})…`);
+        } else if (info.status === "ready") {
+          onStatus(t("Local browser SLM ready — reasoning now…", "உள்ளூர் AI மாதிரி தயார் — சிந்திக்கிறேன்…"));
+        }
+      },
+    });
+    loadedTfModelId = modelId;
+    return tfPipe;
+  }
+
+  async function runTransformersSLM(modelId, messages, opts = {}) {
+    const gen = await ensureTransformersSLM(modelId, opts.onStatus);
+    let streamed = "";
+    const streamer = tfMod && tfMod.TextStreamer
+      ? new tfMod.TextStreamer(gen.tokenizer, {
+          skip_prompt: true,
+          skip_special_tokens: true,
+          callback_function: (tok) => {
+            streamed += tok;
+            if (opts.onDelta) opts.onDelta(streamed.trim());
+          },
+        })
+      : undefined;
+
+    const out = await gen(messages, {
+      max_new_tokens: Math.min(opts.maxTokens || 240, 320),
+      temperature: 0.45,
+      do_sample: true,
+      top_p: 0.9,
+      repetition_penalty: 1.12,
+      streamer,
+    });
+
+    let finalTxt = streamed.trim();
+    if (!finalTxt && Array.isArray(out) && out[0]?.generated_text) {
+      const gt = out[0].generated_text;
+      if (Array.isArray(gt)) {
+        const last = gt[gt.length - 1];
+        finalTxt = String((last && last.content) || "").trim();
+      } else {
+        finalTxt = String(gt).trim();
+      }
+    }
+    if (!finalTxt) throw new Error("Local ONNX SLM returned empty response");
+    const shortName = modelId.split("/").pop();
+    return { text: finalTxt, engineLabel: `In-Browser Local SLM · ${shortName}` };
+  }
+
   async function runWebLLM(modelId, messages, opts = {}) {
     const eng = await ensureWebLLM(modelId, opts.onStatus);
     const stream = await eng.chat.completions.create({
@@ -1016,7 +1085,14 @@ ${parts.join("\n\n")}`;
       return { text, hits, engineLabel: `Local Ollama · ${mId}` };
     }
 
-    // 2. Explicit In-Browser WebGPU Thinking SLM selection
+    // 2. Explicit In-Browser Universal ONNX SLM (Works in 100% of browsers — CPU WASM or WebGPU!)
+    if (engineSpec.startsWith("onnx:")) {
+      const mId = engineSpec.slice(5) || "onnx-community/Qwen2.5-0.5B-Instruct";
+      const r = await runTransformersSLM(mId, localMessages, opts);
+      return { text: r.text, hits, engineLabel: r.engineLabel };
+    }
+
+    // 2B. Explicit In-Browser WebGPU Thinking SLM selection
     if (engineSpec.startsWith("webllm:")) {
       const mId = engineSpec.slice(7);
       const r = await runWebLLM(mId, localMessages, opts);
@@ -1029,7 +1105,7 @@ ${parts.join("\n\n")}`;
       return { text: r.text, hits, engineLabel: r.label };
     }
 
-    // 4. Smart Auto Reasoning Mode: Local Ollama (zero quota, instant) -> Cloud Edge 27B -> In-Browser WebGPU Qwen3 SLM
+    // 4. Smart Auto Reasoning Mode: Local Ollama -> Cloud Edge 27B -> WebGPU Qwen3 -> Universal In-Browser ONNX Qwen2.5 SLM
     if (engineSpec === "auto") {
       if (!localOllamaModels.length) await detectLocalOllama(cfg.ollamaUrl);
       if (localOllamaModels.length) {
@@ -1050,15 +1126,19 @@ ${parts.join("\n\n")}`;
         return { text: r.text, hits, engineLabel: r.label };
       } catch (cloudErr) {
         if (hasWebGPU) {
-          const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
-          const r = await runWebLLM(slmId, localMessages, opts);
-          return { text: r.text, hits, engineLabel: `${r.engineLabel} (Auto-Failover)` };
+          try {
+            const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
+            const r = await runWebLLM(slmId, localMessages, opts);
+            return { text: r.text, hits, engineLabel: `${r.engineLabel} (Auto-Failover)` };
+          } catch {}
         }
-        throw cloudErr;
+        // Universal In-Browser Local SLM (CPU WASM — runs in EVERY browser with zero quota limits!)
+        const r = await runTransformersSLM("onnx-community/Qwen2.5-0.5B-Instruct", localMessages, opts);
+        return { text: r.text, hits, engineLabel: `${r.engineLabel} (Local Failover)` };
       }
     }
 
-    // 5. Explicit Cloud Edge Open-Weight 27B selection (with resilient failover to Local Ollama / WebGPU SLM if CF daily quota hit!)
+    // 5. Explicit Cloud Edge Open-Weight 27B selection (auto-fails over to Local Ollama -> WebGPU -> Universal Browser SLM)
     const modelId = engineSpec.startsWith("cloud:") ? engineSpec.slice(6) : (engineSpec || "gemma-sea-lion");
     try {
       const r = await callOpenAICompatible(CHAT_API, "", modelId, messages, opts);
@@ -1071,11 +1151,14 @@ ${parts.join("\n\n")}`;
         return { text, hits, engineLabel: `Local Ollama · ${bestLocal} (Cloud Quota Failover)` };
       }
       if (hasWebGPU) {
-        const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
-        const r = await runWebLLM(slmId, localMessages, opts);
-        return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
+        try {
+          const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
+          const r = await runWebLLM(slmId, localMessages, opts);
+          return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
+        } catch {}
       }
-      throw cloudErr;
+      const r = await runTransformersSLM("onnx-community/Qwen2.5-0.5B-Instruct", localMessages, opts);
+      return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
     }
   }
 
@@ -1412,8 +1495,10 @@ ${parts.join("\n\n")}`;
         <div>
           <label for="gkdEngineSel">${bi("Reasoning LLM / Local SLM Engine", "சிந்தனை AI / உள்ளூர் LLM இயந்திரம்")}</label>
           <select id="gkdEngineSel">
-            <option value="auto" ${selectedEngine === "auto" ? "selected" : ""}>Smart Auto Reasoning (${localOllamaModels.length ? `Local Ollama: ${esc(localOllamaModels[0])}` : hasWebGPU ? "Cloud 27B → WebGPU Qwen3 SLM" : "Cloud 27B Open-Weight"})</option>
+            <option value="auto" ${selectedEngine === "auto" ? "selected" : ""}>Smart Auto Reasoning (${localOllamaModels.length ? `Local Ollama: ${esc(localOllamaModels[0])}` : "Cloud 27B → Local Browser SLM"})</option>
             ${ollamaOptionsHtml}
+            <option value="onnx:onnx-community/Qwen2.5-0.5B-Instruct" ${selectedEngine === "onnx:onnx-community/Qwen2.5-0.5B-Instruct" ? "selected" : ""}>In-Browser Local SLM (Universal CPU/GPU): Qwen2.5 0.5B (Zero Quota)</option>
+            <option value="onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Ultra-Fast CPU): SmolLM2 360M (Zero Quota)</option>
             ${webGpuOptionsHtml}
             <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Cloud Edge: Gemma SEA-LION 27B (EN &amp; Tamil)</option>
             <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Cloud Edge: Qwen 3.8 27B</option>
