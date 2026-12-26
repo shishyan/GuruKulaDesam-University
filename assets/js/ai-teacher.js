@@ -435,7 +435,7 @@
         const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
           ? cfg.endpoint
           : "https://ai.gurukuladesam.org/api/chat";
-        const sys = `You are Teacher Lotus / AI Acharya at Guru Kula Desam. Answer strictly using Summary + Bullet Points (never a wall of text) in ${lang === "ta" ? "pure natural Tamil" : "clear, student-friendly English"}. Answer strictly from the active textbook chapter below.\n${chapterContext}`;
+        const sys = `You are Maharishi Vasishtha, Kulaguru at Guru Kula Desam. Answer strictly using Summary + Bullet Points (never a wall of text) in ${lang === "ta" ? "pure natural Tamil" : "clear, student-friendly English"}. Answer strictly from the active textbook chapter below.\n${chapterContext}`;
         const resp = await fetch(apiUrl, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -464,51 +464,114 @@
   }
 
   /* =====================================================================
-     RENDER & WIRE THE DOCKED AI TEACHER PANEL
+     RENDER & WIRE THE DOCKED ACHARYA PANEL (Hidden by default -> Bottom-Right Guru Icon)
      ===================================================================== */
+  function pickReaderGuru() {
+    const p = new URLSearchParams(window.location.search);
+    const bk = String(p.get("book") || "1");
+    const n = Number(bk);
+    if (!Number.isNaN(n)) {
+      if (n <= 4) return { en: "Mata Arundhati", ta: "அருந்ததி அம்மையார்", hi: "माता अरुंधती", te: "మాత అరుంధతి", roleEn: "Gurukulam Acharya · Gentle Stories & Virtue", roleTa: "குருகுல ஆசாரியர் · இனிய கதை & நற்பண்பு", roleHi: "गुरुकुल आचार्या · कथा एवं सद्गुण", roleTe: "గురుకుల ఆచార్య · కథలు & సద్గుణాలు" };
+      if (n <= 10) return { en: "Mata Gargi", ta: "கார்கி அம்மையார்", hi: "माता गार्गी", te: "మాత గార్గి", roleEn: "Student Acharya · Focus & Inquiry", roleTa: "மாணவர் ஆசாரியர் · கவனம் & அறிவு", roleHi: "विद्यार्थी आचार्या · एकाग्रता एवं जिज्ञासा", roleTe: "విద్యార్థి ఆచార్య · ఏకాగ్రత & జిజ్ఞాస" };
+      if (n <= 18) return { en: "Maharishi Atri", ta: "மகரிஷி அத்ரி", hi: "महर्षि अत्रि", te: "మహర్షి అత్రి", roleEn: "Dharma Acharya · Daily Ethics & Duty", roleTa: "தர்ம ஆசாரியர் · அறம் & கடமை", roleHi: "धर्म आचार्य · नीति एवं कर्तव्य", roleTe: "ధర్మ ఆచార్యుడు · నీతి & కర్తవ్యం" };
+      if (n <= 25) return { en: "Maharishi Bharadwaja", ta: "மகரிஷி பரத்வாஜர்", hi: "महर्षि भारद्वाज", te: "మహర్షి భరద్వాజుడు", roleEn: "Gita & Yoga Acharya · Higher Study", roleTa: "கீதை & யோக ஆசாரியர் · உயர்கல்வி", roleHi: "गीता एवं योग आचार्य · उच्च अध्ययन", roleTe: "గీత & యోగా ఆచార్యుడు · ఉన్నత అధ్యయనం" };
+      return { en: "Mata Maitreyi", ta: "மைத்ரேயி அம்மையார்", hi: "माता मैत्रेयी", te: "మాత మైత్రేయి", roleEn: "Vedanta Acharya · Deep Wisdom", roleTa: "வேதாந்த ஆசாரியர் · ஆழ்ந்த ஞானம்", roleHi: "वेदांत आचार्या · गहन ज्ञान", roleTe: "వేదాంత ఆచార్య · లోతైన జ్ఞానం" };
+    }
+    return { en: "Maharishi Vasishtha", ta: "மகரிஷி வசிஷ்டர்", hi: "महर्षि वसिष्ठ", te: "మహర్షి వసిష్ఠుడు", roleEn: "Master Kulaguru · Chapter Guide", roleTa: "தலைமை குலகுரு · இயல் வழிகாட்டி", roleHi: "कुलगुरु · अध्याय मार्गदर्शक", roleTe: "కులగురువు · అధ్యాయ మార్గదర్శి" };
+  }
+
   function mountAiTeacher() {
     const host = document.getElementById("vwaAiTeacherPanel");
     if (!host) return;
 
     const base = window.VWA_ROOT || "..";
-    const lang = getLang();
+    const guru = pickReaderGuru();
+    const sh = document.getElementById("vwaStudioShell");
+    const topBtn = document.getElementById("vwaAiToggle");
 
+    // ALWAYS hide side chat window by default until student clicks bottom-right Guru icon!
+    if (sh) sh.classList.add("ai-collapsed");
+    if (topBtn) topBtn.classList.remove("active");
+
+    host.setAttribute("aria-label", `${guru.en} — Gurukulam Acharya`);
     host.innerHTML = `
       <div class="vwa-ai-head">
-        <div style="display:flex;align-items:center;gap:10px;">
+        <div style="display:flex;align-items:center;gap:10px;min-width:0;">
           <div class="vwa-ai-avatar" id="vwaAiVoiceWave">
-            <img src="${base}/assets/logo.png" alt="AI Acharya">
+            <img src="${base}/assets/logo.png" alt="${esc(guru.en)}">
           </div>
-          <div>
-            <div style="font-family:var(--font-display);font-weight:700;font-size:0.94rem;color:var(--ink);">
-              <span class="t-en">AI Teacher · Acharya Guide</span><span class="t-ta">AI ஆசிரியர் · வழிகாட்டி</span>
+          <div style="min-width:0;">
+            <div style="font-family:var(--font-display);font-weight:800;font-size:0.94rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+              <span class="t-en">${esc(guru.en)}</span><span class="t-ta">${esc(guru.ta)}</span><span class="t-hi">${esc(guru.hi)}</span><span class="t-te">${esc(guru.te)}</span>
             </div>
-            <div style="font-size:0.74rem;color:var(--emerald);font-weight:600;">
-              <span class="t-en">Online · Text &amp; Visual Guide</span><span class="t-ta">இணைப்பில் · உரை &amp; காட்சி வழிகாட்டி</span>
+            <div style="font-size:0.73rem;color:var(--emerald);font-weight:600;">
+              <span class="t-en">${esc(guru.roleEn)}</span><span class="t-ta">${esc(guru.roleTa)}</span><span class="t-hi">${esc(guru.roleHi)}</span><span class="t-te">${esc(guru.roleTe)}</span>
             </div>
           </div>
         </div>
+        <button type="button" id="vwaAiPanelClose" class="vwa-ai-close-btn" title="Hide Guru Panel" aria-label="Hide Guru Panel">×</button>
       </div>
 
       <div class="vwa-ai-chips">
-        <button type="button" class="vwa-ai-chip" data-ai-prompt="Explain this lesson simply in English"><span class="t-en">Explain in English</span><span class="t-ta">எளிய விளக்கம்</span></button>
-        <button type="button" class="vwa-ai-chip" data-ai-prompt="Show a visual diagram of this lesson"><span class="t-en">Visual Diagram</span><span class="t-ta">காட்சி வரைபடம்</span></button>
-        <button type="button" class="vwa-ai-chip" data-ai-prompt="Explain my 3D Duty Discipline Dignity"><span class="t-en">3D Dharma Map</span><span class="t-ta">3D அற வழிகாட்டி</span></button>
-        <button type="button" class="vwa-ai-chip" data-ai-prompt="Quiz me on this lesson"><span class="t-en">Quiz Me</span><span class="t-ta">வினா கேள்</span></button>
+        <button type="button" class="vwa-ai-chip" data-ai-prompt="Explain this lesson simply in English"><span class="t-en">Explain Simply</span><span class="t-ta">எளிய விளக்கம்</span><span class="t-hi">सरल व्याख्या</span><span class="t-te">సులభంగా వివరించండి</span></button>
+        <button type="button" class="vwa-ai-chip" data-ai-prompt="Show a visual diagram of this lesson"><span class="t-en">Visual Diagram</span><span class="t-ta">காட்சி வரைபடம்</span><span class="t-hi">चित्र आरेख</span><span class="t-te">దృశ్య చిత్రం</span></button>
+        <button type="button" class="vwa-ai-chip" data-ai-prompt="Explain my 3D Duty Discipline Dignity"><span class="t-en">3D Dharma Map</span><span class="t-ta">3D அற வழிகாட்டி</span><span class="t-hi">3D धर्म मार्ग</span><span class="t-te">3D ధర్మ మార్గం</span></button>
+        <button type="button" class="vwa-ai-chip" data-ai-prompt="Quiz me on this lesson"><span class="t-en">Quiz Me</span><span class="t-ta">வினா கேள்</span><span class="t-hi">प्रश्न पूछें</span><span class="t-te">ప్రశ్న అడగండి</span></button>
       </div>
 
       <div class="vwa-ai-messages" id="vwaAiMessages" aria-live="polite">
         <div class="vwa-ai-msg bot">
-          <div class="t-en">Namaskaram! I am your AI Teacher. While you read this chapter, type any question below—I can explain in simple English or Tamil, draw a visual diagram, or quiz you.</div>
-          <div class="t-ta">வணக்கம்! நான் உங்கள் AI ஆசிரியர். இந்த இயலைப் படிக்கும்போது எதை வேண்டுமானாலும் தட்டச்சு செய்து கேளுங்கள்—எளிய விளக்கம், காட்சி வரைபடம் அல்லது வினாக்களுடன் உதவுவேன்.</div>
+          <div class="t-en">Namaskaram! I am <strong>${esc(guru.en)}</strong>, your Gurukulam Acharya for this book. While you read this chapter, type any question below—I can explain simply, draw a visual diagram, or quiz you for extra stars!</div>
+          <div class="t-ta">வணக்கம்! நான் <strong>${esc(guru.ta)}</strong>, இந்நூலின் குருகுல ஆசாரியர். இந்த இயலைப் படிக்கும்போது எதை வேண்டுமானாலும் கேளுங்கள்—எளிய விளக்கம், காட்சி வரைபடம் அல்லது வினாக்களுடன் உதவுவேன்.</div>
+          <div class="t-hi">नमस्कारम्! मैं <strong>${esc(guru.hi)}</strong>, इस पुस्तक का आपका गुरुकुल आचार्य हूँ। अध्याय पढ़ते समय कोई भी प्रश्न नीचे पूछें।</div>
+          <div class="t-te">నమస్కారం! నేను <strong>${esc(guru.te)}</strong>, ఈ పుస్తకానికి మీ గురుకుల ఆచార్యుడిని. ఈ అధ్యాయం చదువుతున్నప్పుడు ఏదైనా ప్రశ్న క్రింద అడగండి.</div>
         </div>
       </div>
 
       <form class="vwa-ai-form" id="vwaAiForm">
-        <input id="vwaAiInput" type="text" placeholder="Ask AI Teacher anything..." data-placeholder-en="Ask AI Teacher anything..." data-placeholder-ta="AI ஆசிரியரிடம் கேளுங்கள்...">
-        <button type="submit" class="vwa-btn vwa-btn-crimson vwa-btn-sm"><span class="t-en">Ask</span><span class="t-ta">கேள்</span></button>
+        <input id="vwaAiInput" type="text" placeholder="Ask ${esc(guru.en)}..." data-placeholder-en="Ask ${esc(guru.en)}..." data-placeholder-ta="${esc(guru.ta)} அவர்களிடம் கேளுங்கள்...">
+        <button type="submit" class="vwa-btn vwa-btn-crimson vwa-btn-sm"><span class="t-en">Ask</span><span class="t-ta">கேள்</span><span class="t-hi">पूछें</span><span class="t-te">అడగండి</span></button>
       </form>
     `;
+
+    // Mount dedicated Bottom-Right Floating Guru Icon to open/expand the hidden side chat panel!
+    let fab = document.getElementById("vwaGuruFab");
+    if (!fab) {
+      fab = document.createElement("button");
+      fab.type = "button";
+      fab.id = "vwaGuruFab";
+      fab.className = "vwa-guru-fab no-print";
+      document.body.appendChild(fab);
+    }
+    fab.setAttribute("aria-label", `Open ${guru.en} Chat`);
+    fab.innerHTML = `
+      <span class="vwa-guru-fab-avatar"><img src="${base}/assets/logo.png" alt="${esc(guru.en)}"></span>
+      <span class="vwa-guru-fab-meta">
+        <span class="vwa-guru-fab-kicker"><span class="t-en">Ask Acharya</span><span class="t-ta">குருவிடம் கேள்</span><span class="t-hi">आचार्य से पूछें</span><span class="t-te">ఆచార్యుని అడగండి</span></span>
+        <span class="vwa-guru-fab-name"><span class="t-en">${esc(guru.en)}</span><span class="t-ta">${esc(guru.ta)}</span><span class="t-hi">${esc(guru.hi)}</span><span class="t-te">${esc(guru.te)}</span></span>
+      </span>
+      <span class="vwa-guru-fab-dot" aria-hidden="true"></span>
+    `;
+
+    const setPanelOpen = (open) => {
+      if (!sh) return;
+      sh.classList.toggle("ai-collapsed", !open);
+      if (topBtn) topBtn.classList.toggle("active", open);
+      fab.classList.toggle("is-open", open);
+      if (open) {
+        const inpEl = document.getElementById("vwaAiInput");
+        if (inpEl) setTimeout(() => { try { inpEl.focus({ preventScroll: true }); } catch {} }, 120);
+      }
+    };
+    window.VWA_TOGGLE_GURU_PANEL = (forceOpen) => {
+      if (!sh) return;
+      const isCurrentlyOpen = !sh.classList.contains("ai-collapsed");
+      const next = typeof forceOpen === "boolean" ? forceOpen : !isCurrentlyOpen;
+      setPanelOpen(next);
+    };
+    fab.onclick = () => window.VWA_TOGGLE_GURU_PANEL();
+    const closeBtn = document.getElementById("vwaAiPanelClose");
+    if (closeBtn) closeBtn.onclick = () => setPanelOpen(false);
 
     const msgs = document.getElementById("vwaAiMessages");
     const input = document.getElementById("vwaAiInput");
@@ -545,15 +608,16 @@
       handleAsk(q);
     });
 
-    // Expose global trigger so any "Explain in English (AI Teacher)" button inside a lesson opens & answers immediately!
+    // Expose global trigger so any "Ask Acharya" button inside a lesson opens & answers immediately!
     window.VWA_AI_TEACHER = {
       ask: (prompt, mode) => {
         if (mode && mode !== "voice") activeMode = mode;
         host.classList.remove("collapsed");
-        const sh = document.getElementById("vwaStudioShell");
-        if (sh) sh.classList.remove("ai-collapsed");
+        setPanelOpen(true);
         handleAsk(prompt);
       },
+      open: () => setPanelOpen(true),
+      close: () => setPanelOpen(false),
       stop: stopSpeaking,
     };
   }

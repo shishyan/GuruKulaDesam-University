@@ -187,14 +187,14 @@
           <img src="${base}/assets/recovery/recovery_calm_waters.jpg" alt="Calm sunrise recovery sanctuary">
           <div class="vwa-rg-banner-body">
             <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#FDE68A;margin-bottom:6px;">
-              ${bi("Private · Zero Judgment · Studio Audio + AI Guru Counselor", "தனிப்பட்டது · தீர்ப்பற்ற அன்பு · ஒலிப் பாடம் + AI குரு ஆலோசகர்")}
+              ${bi("Private · Zero Judgment · Studio Audio + Mata Anasuya & Maharishi Vishwamitra", "தனிப்பட்டது · தீர்ப்பற்ற அன்பு · ஒலிப் பாடம் + அனுசூயா & விஸ்வாமித்திரர் வழிகாட்டல்")}
             </div>
             <h2 style="margin:0 0 8px;font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:800;color:#FFFFFF;letter-spacing:-.02em;">
               ${bi("You are not broken — you are finding your way home.", "நீங்கள் தோற்றுப்போகவில்லை — அமைதியான பாதைக்குத் திரும்புகிறீர்கள்.")}
             </h2>
             <p style="margin:0;color:rgba(241,245,249,.9);font-size:.94rem;line-height:1.6;">
               ${bi(
-                "Choose the exact struggle weighing on your heart today. Each 6-session sanctuary pairs calm neural audio narration, timeless Vedic wisdom, honest daily steps, and a private 24/7 AI Guru Counselor.",
+                "Choose the exact struggle weighing on your heart today. Each 6-session sanctuary pairs calm neural audio narration, timeless Vedic wisdom, honest daily steps, and private 24/7 guidance from Mata Anasuya, Mata Gargi & Maharishi Vishwamitra.",
                 "இன்று உங்கள் மனதை அழுத்தும் சவாலைத் தேர்ந்தெடுங்கள். ஒவ்வொரு 6-அமர்வு பயணத்திலும் தெளிவான ஒலிப் பாடம், வேத ஞானம், எளிய அன்றாடப் பயிற்சிகள் மற்றும் 24/7 AI குரு ஆலோசகர் உள்ளனர்."
               )}
             </p>
@@ -295,12 +295,12 @@
       <div class="vwa-student-hero">
         <div>
           <div style="font-size:0.78rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#4338CA;margin-bottom:6px;">
-            ${bi("Student Learning Workspace · 100% Self-Study with AI Teacher", "மாணவர் கற்றல் மையம் · AI ஆசிரியருடன் சுய கற்றல்")}
+            ${bi("Student Learning Workspace · 100% Self-Study with Sapta Rishi Acharyas", "மாணவர் கற்றல் மையம் · சப்தரிஷி ஆசாரியர்களுடன் சுய கற்றல்")}
           </div>
           <h1 class="vwa-h2" style="margin:0 0 6px;">${bi(`Welcome back, ${esc(stu.name)}`, `வருக, ${esc(stu.name)}`)}</h1>
           <p style="margin:0;color:var(--ink-2);font-size:0.95rem;">${esc(stu.grade || "Level 1 — Vedic Wisdom Seeker")}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
-            <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + AI Teacher →", "பாடத்தைப் படி + AI ஆசிரியர் →")}</a>
+            <a class="vwa-btn vwa-btn-crimson" href="${base}/reader/?book=${esc(heroBook.key)}&ch=1">${bi("Continue Reading + Acharya Guide →", "பாடத்தைப் படி + குரு வழிகாட்டல் →")}</a>
             <a class="vwa-btn vwa-btn-primary" href="${base}/courses/">${bi(`40 Life & Recovery Badges`, `40 மீட்புப் பதக்கங்கள்`)}</a>
             <a class="vwa-btn vwa-btn-outline" href="${base}/pdf/?pdf=${esc(heroBook.key)}">${bi("Chapter PDFs", "இயல் PDF")}</a>
           </div>
@@ -359,7 +359,7 @@
             <h3 class="vwa-h3">${bi("3 Simple Steps (20 Mins)", "3 எளிய படிகள் (20 நிமிடங்கள்)")}</h3>
             <ol style="margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:0.9rem;line-height:1.8;">
               <li>${bi("Read 1 illustrated lesson & listen with Voice Mode.", "1 படக்கதைப் பாடத்தைப் படித்துக் குரல் முறையில் கேளுங்கள்.")}</li>
-              <li>${bi("Ask the AI Teacher 1 'Why?' question or view a Visual Diagram.", "AI ஆசிரியரிடம் 1 கேள்வி கேட்டு காட்சி வரைபடம் பாருங்கள்.")}</li>
+              <li>${bi("Ask Mata Gargi or Maharishi Vasishtha 1 'Why?' question or view a Visual Diagram.", "கார்கி அம்மையார் அல்லது மகரிஷி வசிஷ்டரிடம் 1 கேள்வி கேட்டு வரைபடம் பாருங்கள்.")}</li>
               <li>${bi("Check off 1 honest counseling step in your 40 Recovery & Life Mini-Books.", "40 மீட்பு & ஆலோசனைச் சிறுநூல்களில் 1 நேர்மையான பயிற்சியை நிறைவு செய்யுங்கள்.")}</li>
             </ol>
             ${assignments.length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid #FDE68A;"><strong>${bi("Assigned by Teacher:", "ஆசிரியர் வழங்கிய பணி:")}</strong><ul style="margin:6px 0 0;padding-left:18px;font-size:0.86rem;">${assignments.map((a) => `<li>${esc(a.title)} (${esc(a.due || "This week")})</li>`).join("")}</ul></div>` : ""}
@@ -433,13 +433,13 @@
         <div class="vwa-two-col">
           <div class="vwa-card">
             <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Child Curiosity Transparency", "குழந்தையின் கேள்விகள்")}</div>
-            <h2 class="vwa-h3" style="margin-bottom:12px;">${bi("Recent AI Teacher Q&A Activity Log", "AI ஆசிரியருடன் குழந்தை கேட்ட கேள்விகள்")}</h2>
+            <h2 class="vwa-h3" style="margin-bottom:12px;">${bi("Recent Acharya Q&A Activity Log", "குருவிடம் குழந்தை கேட்ட கேள்விகள்")}</h2>
             ${aiLogs.length ? `<div style="display:grid;gap:10px;">${aiLogs.slice(0, 8).map((l) => `
               <div style="padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--bg-soft);font-size:0.86rem;">
                 <div style="font-size:0.74rem;color:var(--ink-muted);margin-bottom:4px;"><strong>${esc(l.student)}</strong> · ${esc(l.book)} · ${esc(l.mode.toUpperCase())}</div>
                 <div style="font-weight:700;color:var(--ink);">Q: ${esc(l.question)}</div>
-                <div style="color:var(--ink-2);margin-top:4px;">AI: ${esc(l.answer)}</div>
-              </div>`).join("")}</div>` : `<p style="color:var(--ink-muted);font-size:0.9rem;">${bi("No AI Teacher questions logged yet. When your child asks questions inside the Web Reader, they appear here so you can spark dinner-table conversations.", "இன்னும் கேள்விகள் பதிவாகவில்லை. வாசிப்பகத்தில் AI ஆசிரியரிடம் கேட்கும் கேள்விகள் இங்கே தோன்றும்.")}</p>`}
+                <div style="color:var(--ink-2);margin-top:4px;">Acharya: ${esc(l.answer)}</div>
+              </div>`).join("")}</div>` : `<p style="color:var(--ink-muted);font-size:0.9rem;">${bi("No Acharya questions logged yet. When your child asks Maharishi Vasishtha or Mata Gargi inside the Web Reader, they appear here so you can spark dinner-table conversations.", "இன்னும் கேள்விகள் பதிவாகவில்லை. வாசிப்பகத்தில் குருவிடம் கேட்கும் கேள்விகள் இங்கே தோன்றும்.")}</p>`}
           </div>
 
           <div style="display:flex;flex-direction:column;gap:20px;">
@@ -584,22 +584,22 @@
 
     root.innerHTML = `
       <div class="vwa-card" style="background:#EEF2FF;border-color:#C7D2FE;margin-bottom:24px;">
-        <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & Open-Weight AI Engine", "நிர்வாகப் பிரிவு · அமைப்பு & AI கட்டுப்பாடு")}</div>
-        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, Native AI Teacher & Data Governance", "தள அமைப்புகள், AI ஆசிரியர் & தரவு மேலாண்மை")}</h1>
-        <p style="margin:0;color:var(--ink-2);">${bi("Manage the open-weight 15-skill AI Teacher (Qwen / Gemma / Local Zero-Model), voice cadence, split Chapter PDFs, and LMS backups — zero frontier models or API keys required.", "திறந்த 15-திறன் AI ஆசிரியர் (Qwen / Gemma / உள்ளூர் திறன்கள்), குரல் வேகம், PDF நிலை மற்றும் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
+        <div class="vwa-eyebrow" style="color:#3730A3;margin-bottom:4px;">${bi("Admin Mode · Academy Operations & Acharya Council", "நிர்வாகப் பிரிவு · அமைப்பு & குரு மன்றக் கட்டுப்பாடு")}</div>
+        <h1 class="vwa-h2" style="margin:0 0 6px;">${bi("Platform Configuration, Sapta Rishi Council & Data Governance", "தள அமைப்புகள், சப்தரிஷி குரு மன்றம் & தரவு மேலாண்மை")}</h1>
+        <p style="margin:0;color:var(--ink-2);">${bi("Manage the 15-skill Sapta Rishi & Matha Acharya Council, voice cadence, split Chapter PDFs, and LMS backups.", "15-திறன் சப்தரிஷி & மாதா குரு மன்றம், குரல் வேகம், PDF நிலை மற்றும் தரவுப் பாதுகாப்பு நகல்களை நிர்வகிக்கலாம்.")}</p>
       </div>
 
       <div class="vwa-school-kpi-row" style="margin-bottom:24px;">
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Core Textbooks</span><strong>${catalog.books.length} Books (1,488+ Lessons)</strong></div>
         <div class="vwa-kpi-pill" style="background:#FFFFFF;"><span class="vwa-kpi-lbl">Counseling Mini-Books</span><strong>40 Recovery Badges</strong></div>
         <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Chapter-Split PDFs Indexed</span><strong>${totalChPdfs} Fast PDFs</strong></div>
-        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Native AI Teacher</span><strong>15 Skills · Open-Weight Active</strong></div>
+        <div class="vwa-kpi-pill" style="background:#ECFDF5;border-color:#A7F3D0;"><span class="vwa-kpi-lbl">Sapta Rishi &amp; Matha Council</span><strong>8 Acharyas · 15 Skills Active</strong></div>
       </div>
 
       <div class="vwa-two-col">
         <div class="vwa-card">
-          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Native AI Teacher Settings", "AI ஆசிரியர் அமைப்புகள்")}</div>
-          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Open-Weight Model & Voice Configuration", "திறந்த AI & குரல் அமைப்பு")}</h2>
+          <div class="vwa-eyebrow" style="margin-bottom:6px;">${bi("Acharya Council Settings", "குரு மன்ற அமைப்புகள்")}</div>
+          <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Guidance Engine & Voice Configuration", "வழிகாட்டு இயந்திரம் & குரல் அமைப்பு")}</h2>
           <form id="vwaAdminAiForm">
             <div class="vwa-field">
               <label for="vaModel">Default Open-Weight Model (Sovereign Edge AI)</label>
@@ -619,9 +619,9 @@
               <input id="vaRate" type="number" step="0.02" min="0.75" max="1.20" value="${esc(cfg.voiceRate)}">
             </div>
             <label style="display:flex;gap:8px;align-items:center;font-size:0.88rem;margin-bottom:16px;">
-              <input id="vaAutoSpeak" type="checkbox" ${cfg.autoSpeak ? "checked" : ""}> Auto-read every AI Teacher answer aloud (Voice Mode)
+              <input id="vaAutoSpeak" type="checkbox" ${cfg.autoSpeak ? "checked" : ""}> Auto-read every Acharya answer aloud (Voice Mode)
             </label>
-            <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Save AI Teacher Configuration</button>
+            <button type="submit" class="vwa-btn vwa-btn-primary" style="width:100%;">Save Acharya Council Configuration</button>
           </form>
           <div id="vwaAdminAiToast" aria-live="polite"></div>
         </div>
@@ -653,7 +653,7 @@
         autoSpeak: document.getElementById("vaAutoSpeak").checked,
       };
       saveJson(AI_CFG_KEY, next);
-      document.getElementById("vwaAdminAiToast").innerHTML = `<div class="vwa-toast">Open-Weight AI Teacher settings saved! Reload any page or open Ask Teacher to test Text &amp; Voice modes.</div>`;
+      document.getElementById("vwaAdminAiToast").innerHTML = `<div class="vwa-toast">Acharya Council settings saved! Reload any page or open Ask Guru to begin.</div>`;
     });
 
     document.getElementById("vwaExportLmsBtn").addEventListener("click", () => {

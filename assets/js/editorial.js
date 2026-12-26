@@ -677,6 +677,10 @@
       if (lay) lay.classList.toggle("toc-collapsed");
     });
     bind("vwaAiToggle", () => {
+      if (window.VWA_TOGGLE_GURU_PANEL) {
+        window.VWA_TOGGLE_GURU_PANEL();
+        return;
+      }
       const sh = document.getElementById("vwaStudioShell");
       const btn = document.getElementById("vwaAiToggle");
       if (sh) {
@@ -684,6 +688,281 @@
         if (btn) btn.classList.toggle("active", !collapsed);
       }
     });
+  }
+
+  /* =====================================================================
+     8B. DIGNIFIED GURUKULAM CELEBRATION ENGINE (Stars, Ranks & Temple-Bell Chimes)
+     ===================================================================== */
+  (function initCelebrateEngine() {
+    if (window.GKD_CELEBRATE) return;
+    const SOUND_KEY = "gkd_sound_muted_v1";
+    const LMS_KEY = "gkd_univ_lms_v2";
+    const COUNSEL_KEY = "vwa_counseling_v1";
+    let audioCtx = null;
+
+    const RANKS = [
+      { min: 0,   icon: "🌱", en: "Arumbu Seeker",   ta: "அரும்பு ஆர்வலர்",   hi: "अंकुर साधक",     te: "అంకుర సాధకుడు" },
+      { min: 6,   icon: "🪔", en: "Deepa Spark",     ta: "தீப சுடர்",        hi: "दीप ज्योति",      te: "దీప జ్యోతి" },
+      { min: 20,  icon: "⭐", en: "Vidya Star",      ta: "வித்யா நட்சத்திரம்", hi: "विद्या नक्षत्र",  te: "విద్యా నక్షత్రం" },
+      { min: 50,  icon: "🏅", en: "Dharma Ratna",    ta: "தர்ம ரத்னம்",       hi: "धर्म रत्न",       te: "ధర్మ రత్నం" },
+      { min: 100, icon: "☀️", en: "Surya Scholar",   ta: "சூர்ய அறிஞர்",     hi: "सूर्य विद्वान",   te: "సూర్య విద్వాంసుడు" },
+      { min: 250, icon: "👑", en: "Gurukulam Crown", ta: "குருகுல மகுடம்",    hi: "गुरुकुल मुकुट",   te: "గురుకుల కిరీటం" },
+    ];
+
+    function isMuted() {
+      try { return localStorage.getItem(SOUND_KEY) === "1"; } catch { return false; }
+    }
+    function setMuted(m) {
+      try { localStorage.setItem(SOUND_KEY, m ? "1" : "0"); } catch {}
+      window.dispatchEvent(new CustomEvent("gkd:sound-changed", { detail: { muted: Boolean(m) } }));
+    }
+    function toggleMute() {
+      const next = !isMuted();
+      setMuted(next);
+      if (!next) playNotes([523.25, 659.25], 0.14, 0.08);
+      return next;
+    }
+
+    function getCtx() {
+      if (audioCtx) {
+        if (audioCtx.state === "suspended") { try { audioCtx.resume(); } catch {} }
+        return audioCtx;
+      }
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      try { audioCtx = new AC(); } catch { return null; }
+      return audioCtx;
+    }
+
+    function playNotes(freqs, stepSec, gainPeak) {
+      if (isMuted()) return;
+      const ctx = getCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + 0.01;
+      freqs.forEach((f, idx) => {
+        try {
+          const osc = ctx.createOscillator();
+          const over = ctx.createOscillator();
+          const gain = ctx.createGain();
+          const t0 = now + idx * (stepSec || 0.11);
+          const dur = 0.55;
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(f, t0);
+          over.type = "triangle";
+          over.frequency.setValueAtTime(f * 2, t0);
+          const overGain = ctx.createGain();
+          overGain.gain.setValueAtTime(0.18, t0);
+
+          gain.gain.setValueAtTime(0.0001, t0);
+          gain.gain.exponentialRampToValueAtTime(gainPeak || 0.11, t0 + 0.025);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+
+          osc.connect(gain);
+          over.connect(overGain);
+          overGain.connect(gain);
+          gain.connect(ctx.destination);
+
+          osc.start(t0);
+          over.start(t0);
+          osc.stop(t0 + dur + 0.05);
+          over.stop(t0 + dur + 0.05);
+        } catch {}
+      });
+    }
+
+    function computeTotalStars(stuOpt) {
+      let stu = stuOpt;
+      if (!stu) {
+        try {
+          const lms = JSON.parse(localStorage.getItem(LMS_KEY) || "null");
+          if (lms && Array.isArray(lms.students)) {
+            stu = lms.students.find((s) => s.id === lms.activeStudentId) || lms.students[0];
+          }
+        } catch {}
+      }
+      if (!stu) return 0;
+      const lessonKeys = Object.keys(stu.completed || {});
+      let stars = lessonKeys.length * 3; // Generous: +3 stars per completed lesson
+      // Curiosity bonus stars (+1 per lesson Q&A explored)
+      stars += Object.keys(stu.curiosityStars || {}).length;
+      // Chapter Crown bonus: group completed lessons by book+chapter (if >= 7 in a chapter, +10 bonus)
+      const chCounts = {};
+      lessonKeys.forEach((k) => {
+        const m = String(k).match(/^(b[^:]+):(\d+)\./);
+        if (m) {
+          const ck = `${m[1]}:c${m[2]}`;
+          chCounts[ck] = (chCounts[ck] || 0) + 1;
+        }
+      });
+      Object.values(chCounts).forEach((cnt) => { if (cnt >= 7) stars += 10; });
+      // Quiz stars (+5 to +15 per assessed chapter)
+      const bestQuiz = {};
+      (stu.assessments || []).forEach((a) => {
+        const ck = `b${a.bookKey}:c${a.chapterIndex}`;
+        if (!bestQuiz[ck] || a.percentage > bestQuiz[ck]) bestQuiz[ck] = a.percentage || 0;
+      });
+      Object.values(bestQuiz).forEach((pct) => {
+        stars += pct >= 90 ? 15 : pct >= 75 ? 10 : 5;
+      });
+      // Counseling mini-book stars (+5 per session, +5 vow, +1 per checked step, +15 full course)
+      try {
+        const cAll = JSON.parse(localStorage.getItem(COUNSEL_KEY) || "{}");
+        const myC = cAll[stu.id] || {};
+        Object.values(myC).forEach((rec) => {
+          if (!rec) return;
+          const sCnt = (rec.completedSessions || []).length;
+          stars += sCnt * 5;
+          if (rec.vowSigned) stars += 5;
+          if (sCnt >= 6) stars += 15;
+          Object.values(rec.checkedSteps || {}).forEach((arr) => {
+            if (Array.isArray(arr)) stars += arr.length;
+          });
+        });
+      } catch {}
+      return stars;
+    }
+
+    function getRank(stars) {
+      let cur = RANKS[0];
+      let next = RANKS[1] || null;
+      for (let i = 0; i < RANKS.length; i++) {
+        if (stars >= RANKS[i].min) {
+          cur = RANKS[i];
+          next = RANKS[i + 1] || null;
+        }
+      }
+      return { cur, next, toNext: next ? Math.max(0, next.min - stars) : 0 };
+    }
+
+    let toastTimer = null;
+    function showAwardToast(opts) {
+      const o = opts || {};
+      let host = document.getElementById("gkdAwardToast");
+      if (!host) {
+        host = document.createElement("div");
+        host.id = "gkdAwardToast";
+        host.className = "gkd-award-toast no-print";
+        host.setAttribute("role", "status");
+        host.setAttribute("aria-live", "polite");
+        document.body.appendChild(host);
+      }
+      host.innerHTML = `
+        <div class="gkd-award-toast-icon">${o.icon || "★"}</div>
+        <div class="gkd-award-toast-body">
+          <div class="gkd-award-toast-kicker">${o.kicker || "Gurukulam Vidya Award"}</div>
+          <div class="gkd-award-toast-title">${o.title || "Well Done!"}</div>
+          ${o.subtitle ? `<div class="gkd-award-toast-sub">${o.subtitle}</div>` : ""}
+        </div>
+        ${o.starsText ? `<div class="gkd-award-toast-pill">${o.starsText}</div>` : ""}
+      `;
+      host.classList.remove("show");
+      void host.offsetWidth;
+      host.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => host.classList.remove("show"), o.duration || 4200);
+    }
+
+    window.GKD_CELEBRATE = {
+      RANKS,
+      isMuted,
+      setMuted,
+      toggleMute,
+      chimeStep: () => playNotes([587.33, 739.99], 0.09, 0.075),
+      chimeLesson: () => playNotes([523.25, 659.25, 783.99, 1046.5], 0.095, 0.105),
+      chimeChapter: () => playNotes([523.25, 659.25, 783.99, 987.77, 1046.5, 1318.5], 0.09, 0.12),
+      computeTotalStars,
+      getRank,
+      showAwardToast,
+    };
+  })();
+
+  /* =====================================================================
+     8C. BOOK SYLLABUS WARM RED BAR + LIVE CHAPTER STAR TRACKER (/books/<slug>/)
+     ===================================================================== */
+  function initBookSyllabusChrome() {
+    const planBtn = document.getElementById("vwaBookPlanBtn");
+    const syllabus = document.querySelector(".vwa-syllabus");
+    if (!planBtn || !syllabus) return;
+    const bookKey = String(planBtn.dataset.planBook || "");
+    if (!bookKey) return;
+
+    const main = document.querySelector("main");
+    const root = (window.VWA_ROOT || "../..").replace(/\/$/, "");
+    const h1 = document.querySelector(".vwa-h1");
+    const bookTitleHtml = h1 ? h1.innerHTML : `Book ${bookKey}`;
+
+    let completedMap = {};
+    let totalStars = 0;
+    let rankInfo = null;
+    try {
+      const lms = JSON.parse(localStorage.getItem("gkd_univ_lms_v2") || "null");
+      const stu = lms && Array.isArray(lms.students)
+        ? (lms.students.find((s) => s.id === lms.activeStudentId) || lms.students[0])
+        : null;
+      completedMap = (stu && stu.completed) || {};
+      if (window.GKD_CELEBRATE) {
+        totalStars = window.GKD_CELEBRATE.computeTotalStars(stu);
+        rankInfo = window.GKD_CELEBRATE.getRank(totalStars);
+      }
+    } catch {}
+
+    // Enhance every chapter accordion on /books/<slug>/ with live golden star tracking!
+    const accs = Array.from(syllabus.querySelectorAll("details.vwa-ch-acc"));
+    let bookDone = 0;
+    let bookTotal = 0;
+    accs.forEach((acc) => {
+      const links = Array.from(acc.querySelectorAll(".vwa-lesson-link"));
+      let chDone = 0;
+      links.forEach((lnk) => {
+        const codeEl = lnk.querySelector(".vwa-lesson-code");
+        const code = codeEl ? codeEl.textContent.trim() : "";
+        const isDone = Boolean(code && completedMap[`b${bookKey}:${code}`]);
+        if (isDone) {
+          chDone++;
+          lnk.classList.add("is-completed");
+          if (!lnk.querySelector(".gkd-les-star-tag")) {
+            const st = document.createElement("span");
+            st.className = "gkd-les-star-tag";
+            st.textContent = "★★★";
+            lnk.appendChild(st);
+          }
+        }
+      });
+      bookDone += chDone;
+      bookTotal += links.length;
+      const sum = acc.querySelector("summary");
+      if (sum && !sum.querySelector(".gkd-syl-ch-stars")) {
+        const badge = document.createElement("span");
+        const isCrown = links.length > 0 && chDone === links.length;
+        badge.className = `gkd-syl-ch-stars ${isCrown ? "crown" : (chDone > 0 ? "active" : "")}`;
+        badge.innerHTML = isCrown
+          ? `👑 ${chDone}/${links.length} · ★ ${chDone * 3 + 10}`
+          : `★ ${chDone}/${links.length}`;
+        sum.insertBefore(badge, sum.lastElementChild);
+      }
+    });
+
+    // Inject cohesive Warm Red Top Bar on Book View (/books/<slug>/)
+    if (main && !document.getElementById("vwaBookTopBar")) {
+      const bar = document.createElement("div");
+      bar.id = "vwaBookTopBar";
+      bar.className = "vwa-slim-bar vwa-book-top-bar no-print";
+      const pct = bookTotal > 0 ? Math.round((bookDone / bookTotal) * 100) : 0;
+      const rIcon = rankInfo ? rankInfo.cur.icon : "⭐";
+      bar.innerHTML = `
+        <div class="vwa-slim-group">
+          <a class="vwa-slim-btn" href="${root}/books/">← ${bi("Library", "நூலகம்")}</a>
+          <span class="vwa-slim-title">${bookTitleHtml}</span>
+        </div>
+        <div class="vwa-slim-group">
+          <span class="vwa-slim-star-pill">${rIcon} ★ ${totalStars} · ${bookDone}/${bookTotal} (${pct}%)</span>
+          <a class="vwa-slim-btn vwa-slim-btn-gold" href="${root}/reader/?book=${encodeURIComponent(bookKey)}&ch=1">${bi("Start Reading →", "படிக்கத் தொடங்கு →")}</a>
+          <a class="vwa-slim-btn" href="${root}/pdf/?pdf=${encodeURIComponent(bookKey)}&edition=color">${bi("PDF", "PDF")}</a>
+          <a class="vwa-slim-btn" href="${root}/my-learning/?quiz=${encodeURIComponent(bookKey)}&ch=1">${bi("Quiz", "தேர்வு")}</a>
+        </div>
+      `;
+      main.prepend(bar);
+    }
   }
 
   /* 9. Executive Child & Learner Diagnostic Assessment (/assessment/) */
@@ -969,6 +1248,7 @@
     initVideoPosters();
     initBooksCatalog();
     initBookPageControls();
+    initBookSyllabusChrome();
     initStudyPlanner();
     initEnrollmentForm();
     initMentorRequestForm();
@@ -983,11 +1263,11 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
-    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v9.1)
+    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v13.0)
     if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
       window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;
       const au = document.createElement("script");
-      au.src = `${root}/assets/js/gkd-auth-settings.js?v=9.1`;
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=13.0`;
       au.defer = true;
       document.body.appendChild(au);
     }
@@ -1001,10 +1281,10 @@
       document.body.appendChild(pm);
     }
 
-    // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
+    // Auto-mount universal 15-Skill Sapta Rishi & Matha Acharya Council on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.6`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=13.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

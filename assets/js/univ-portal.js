@@ -723,11 +723,11 @@
             ${subTitle ? `<div style="font-size:0.84rem;color:#64748B;">${esc(subTitle)}</div>` : ""}
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-            <button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain lesson ${esc(les.code)} (${esc(les.title_en || les.title_ta)}) simply in ${en ? "English" : "Tamil"}" data-ai-lesson-mode="text">${t("AI Explain", "AI விளக்கம்")}</button>
+            <button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain lesson ${esc(les.code)} (${esc(les.title_en || les.title_ta)}) simply in ${en ? "English" : "Tamil"}" data-ai-lesson-mode="text">${t("Ask Acharya", "குரு விளக்கம்")}</button>
             <button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain lesson ${esc(les.code)} (${esc(les.title_en || les.title_ta)}) aloud in ${en ? "English" : "Tamil"}" data-ai-lesson-mode="voice">${t("Listen", "கேள்")}</button>
             <button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Show visual diagram for ${esc(les.title_en || les.title_ta)}" data-ai-lesson-mode="visual">${t("Visual Map", "வரைபடம்")}</button>
-            <button class="gkd-btn gkd-btn-sm ${isDone ? "gkd-btn-gold" : "gkd-btn-primary"}" data-toggle-done="${esc(lesId)}">
-              ${isDone ? t("Completed ✓", "நிறைவு ✓") : t("Mark Complete", "நிறைவு எனக் குறி")}
+            <button class="gkd-btn gkd-btn-sm gkd-star-claim-btn ${isDone ? "is-earned" : ""}" data-toggle-done="${esc(lesId)}">
+              ${isDone ? t("★★★ Completed (+3 ★)", "★★★ நிறைவு (+3 ★)") : t("★ Complete (+3 ★)", "★ நிறைவு (+3 ★)")}
             </button>
           </div>
         </div>
@@ -741,9 +741,9 @@
 
         ${les.meaning ? `
           <div class="gkd-card-block" style="background:#F8FAFC !important;">
-            <h4>${t("Sacred Meaning (Original Tamil + AI English Guide)", "திருவாக்கின் பொருள்")}</h4>
+            <h4>${t("Sacred Meaning (Original Tamil + English Guide)", "திருவாக்கின் பொருள்")}</h4>
             <div>${esc(les.meaning)}</div>
-            ${en ? `<div style="margin-top:8px;"><button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain the exact English meaning of lesson ${esc(les.code)}: ${esc(les.title_en || les.title_ta)}" data-ai-lesson-mode="text">Explain Meaning in English with AI Teacher →</button></div>` : ""}
+            ${en ? `<div style="margin-top:8px;"><button type="button" class="vwa-slim-btn" data-ai-lesson-ask="Explain the exact English meaning of lesson ${esc(les.code)}: ${esc(les.title_en || les.title_ta)}" data-ai-lesson-mode="text">Explain Meaning in English with Acharya →</button></div>` : ""}
           </div>` : ""}
 
         ${(les.padavurai || wordList.length) ? `
@@ -813,6 +813,19 @@
             ${les.key_takeaway ? `<div style="margin-bottom:6px;color:#92400E;font-weight:700;">★ ${t("Key Takeaway:", "மையக் கருத்து:")} ${esc(les.key_takeaway)}</div>` : ""}
             ${les.parent_note ? `<div class="gkd-parent-dialogue"><strong>${t("Guru & Parent Reflection:", "ஆசிரியர் / பெற்றோர் உரையாடல்:")}</strong> ${esc(les.parent_note)}</div>` : ""}
           </div>` : ""}
+
+        <div class="gkd-lesson-reward-foot ${isDone ? "is-earned" : ""}">
+          <div class="gkd-lrf-copy">
+            <span class="gkd-lrf-stars">${isDone ? "★★★" : "☆☆☆"}</span>
+            <div>
+              <div class="gkd-lrf-title">${isDone ? t(`Lesson ${les.code} Mastered · +3 Vidya Stars Earned!`, `பாடம் ${les.code} நிறைவு · +3 வித்யா நட்சத்திரங்கள்!`) : t(`Finished studying Lesson ${les.code}?`, `பாடம் ${les.code} படித்து முடித்தீர்களா?`)}</div>
+              <div class="gkd-lrf-sub">${isDone ? t("Shabash! Keep going to unlock the +10 ★ Chapter Crown.", "சபாஷ்! இயல் முழுதும் முடித்து +10 ★ மகுடம் வெல்லுங்கள்.") : t("Claim +3 Vidya Stars & a celebratory temple-bell chime for your progress!", "உங்கள் முன்னேற்றத்திற்கு +3 வித்யா நட்சத்திரங்களைப் பெறுங்கள்!")}</div>
+            </div>
+          </div>
+          <button type="button" class="gkd-star-claim-btn gkd-star-claim-lg ${isDone ? "is-earned" : ""}" data-toggle-done="${esc(lesId)}">
+            ${isDone ? t("★★★ Earned (+3 ★)", "★★★ பெற்றீர்கள் (+3 ★)") : t("★ Complete Lesson (+3 ★)", "★ நிறைவு & +3 ★ பெறுக")}
+          </button>
+        </div>
       </article>`;
   }
 
@@ -833,31 +846,48 @@
     const totalChapters = chapters.length;
 
     const chDoneCount = lessons.filter((l) => stu.completed && stu.completed[`b${curBookKey}:${l.code}`]).length;
+    const chPct = lessons.length > 0 ? Math.round((chDoneCount / lessons.length) * 100) : 0;
+    const isChCrown = lessons.length > 0 && chDoneCount === lessons.length;
+    const chStarsEarned = chDoneCount * 3 + (isChCrown ? 10 : 0);
+    const chStarsMax = lessons.length * 3 + 10;
+    const cel = window.GKD_CELEBRATE;
+    const totalStars = cel ? cel.computeTotalStars(stu) : Object.keys(stu.completed || {}).length * 3;
+    const rankInfo = cel ? cel.getRank(totalStars) : { cur: { icon: "🌱", en: "Arumbu Seeker", ta: "அரும்பு ஆர்வலர்" }, next: null, toNext: 0 };
+    const isMuted = cel ? cel.isMuted() : false;
+
+    // Sync live star counter into top warm-red slim bar if present
+    const slimStarEl = document.getElementById("vwaSlimStarPill");
+    if (slimStarEl) {
+      slimStarEl.textContent = `${rankInfo.cur.icon} ★ ${totalStars} · ${t(`Ch ${curChIdx + 1}: ${chDoneCount}/${lessons.length}`, `இயல் ${curChIdx + 1}: ${chDoneCount}/${lessons.length}`)}`;
+    }
+
     const isPrevCh = curChIdx > 0;
     const isNextCh = curChIdx < totalChapters - 1;
     const isPrevLes = curLesIdx > 0 || curChIdx > 0;
     const isNextLes = curLesIdx < lessons.length - 1 || curChIdx < totalChapters - 1;
 
-    // Collapsible Left Chapter TOC HTML (100% Bilingual EN | தமிழ்)
+    // Collapsible Left Chapter TOC HTML (Prominent Golden Stars & Mini Progress Bar!)
     const en = isEnMode();
     const bookShortEn = (catMeta.title_en || curBookData.title_en || "").split("—")[0].trim() || curBookData.title_ta;
     const tocItemsHtml = chapters.map((c, ci) => {
       const cLes = c.lessons || [];
       const doneN = cLes.filter((l) => stu.completed && stu.completed[`b${curBookKey}:${l.code}`]).length;
       const isAllDone = cLes.length > 0 && doneN === cLes.length;
+      const cPct = cLes.length > 0 ? Math.round((doneN / cLes.length) * 100) : 0;
       const bestQ = bestAssess[String(ci)];
       const isActiveCh = ci === curChIdx;
       const chHeading = en ? (c.title_en || c.title_ta) : c.title_ta;
       return `
         <div>
-          <button class="gkd-wb-toc-item ${isActiveCh ? "active" : ""}" data-toc-ch="${ci}">
+          <button class="gkd-wb-toc-item ${isActiveCh ? "active" : ""} ${isAllDone ? "is-crowned" : ""}" data-toc-ch="${ci}">
             <div class="gkd-wb-toc-ch-num">
               <span>${t(`Chapter ${ci + 1}`, `இயல் ${ci + 1}`)}</span>
-              <span>${isAllDone ? t("✓ Done", "✅ நிறைவு") : `${doneN}/${cLes.length}`}</span>
+              <span class="gkd-toc-star-badge ${isAllDone ? "crown" : (doneN > 0 ? "active" : "")}">${isAllDone ? `👑 ${doneN}/${cLes.length}` : `★ ${doneN}/${cLes.length}`}</span>
             </div>
             <div class="gkd-wb-toc-ch-title">${esc(chHeading)}</div>
+            <div class="gkd-toc-mini-bar"><span style="width:${cPct}%;"></span></div>
             <div class="gkd-wb-toc-ch-meta">
-              <span>${cLes.length} ${t("lessons", "பாடங்கள்")}</span>
+              <span>${cLes.length} ${t("lessons", "பாடங்கள்")} · ★ ${doneN * 3 + (isAllDone ? 10 : 0)}</span>
               ${bestQ ? `<span style="color:#4338CA;">${bestQ.percentage}% (${esc(bestQ.grade)})</span>` : ""}
             </div>
           </button>
@@ -867,9 +897,9 @@
                 const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
                 const subT = en ? (l.title_en || l.title_ta) : l.title_ta;
                 return `
-                  <button class="gkd-wb-toc-subbtn ${curReaderMode === "lesson" && li === curLesIdx ? "active" : ""}" data-toc-les="${li}">
-                    <span>${esc(l.code)} ${esc(truncate(subT, 28))}</span>
-                    <span>${lDone ? "✓" : ""}</span>
+                  <button class="gkd-wb-toc-subbtn ${curReaderMode === "lesson" && li === curLesIdx ? "active" : ""} ${lDone ? "is-done" : ""}" data-toc-les="${li}">
+                    <span>${esc(l.code)} ${esc(truncate(subT, 26))}</span>
+                    <span class="gkd-toc-sub-star">${lDone ? "★" : "☆"}</span>
                   </button>`;
               }).join("")}
             </div>` : ""}
@@ -989,6 +1019,38 @@
 
         <div class="gkd-wb-main">
           ${topNavHtml}
+
+          <!-- PROMINENT CHAPTER STUDENT PROGRESS, VIDYA STARS & AWARD BANNER -->
+          <section class="gkd-ch-tracker-banner ${isChCrown ? "is-crowned" : ""}" aria-label="${t("Chapter Progress & Vidya Stars", "இயல் முன்னேற்றம் & வித்யா நட்சத்திரங்கள்")}">
+            <div class="gkd-ch-tr-top">
+              <div class="gkd-ch-tr-id">
+                <span class="gkd-ch-tr-rank">${rankInfo.cur.icon} ${esc(en ? rankInfo.cur.en : rankInfo.cur.ta)}</span>
+                <span class="gkd-ch-tr-stars">★ ${totalStars} ${t("Vidya Stars", "வித்யா நட்சத்திரங்கள்")}</span>
+                ${rankInfo.next ? `<span class="gkd-ch-tr-next">${t(`${rankInfo.toNext} ★ to ${rankInfo.next.icon} ${rankInfo.next.en}`, `அடுத்த நிலை (${rankInfo.next.icon} ${rankInfo.next.ta}): ${rankInfo.toNext} ★`)}</span>` : `<span class="gkd-ch-tr-next">👑 ${t("Highest Gurukulam Honor!", "உயர்ந்த குருகுலப் பட்டம்!")}</span>`}
+              </div>
+              <div class="gkd-ch-tr-actions">
+                <span class="gkd-ch-tr-pct">${isChCrown ? "👑 " : ""}${t(`Ch ${curChIdx + 1}: ${chDoneCount}/${lessons.length} Lessons`, `இயல் ${curChIdx + 1}: ${chDoneCount}/${lessons.length} பாடங்கள்`)} (${chPct}%) · ★ ${chStarsEarned}/${chStarsMax}</span>
+                <button type="button" id="btnChSoundToggle" class="gkd-ch-sound-btn" title="${t("Toggle Dignified Celebration Chimes", "கொண்டாட்ட மணி ஒலி")}">${isMuted ? "🔇" : "🔊"} ${isMuted ? t("Muted", "ஒலி இல்லை") : t("Chime On", "ஒலி உண்டு")}</button>
+              </div>
+            </div>
+            <div class="gkd-ch-tr-bar-wrap" role="progressbar" aria-valuenow="${chPct}" aria-valuemin="0" aria-valuemax="100">
+              <div class="gkd-ch-tr-bar-fill" style="width:${Math.max(4, chPct)}%;"></div>
+            </div>
+            <div class="gkd-ch-tr-constellation">
+              ${lessons.map((l, li) => {
+                const lDone = Boolean(stu.completed && stu.completed[`b${curBookKey}:${l.code}`]);
+                const pillTitle = isEnMode() ? (l.title_en || l.title_ta) : l.title_ta;
+                return `<button type="button" class="gkd-star-node ${lDone ? "earned" : ""}" data-jump-les="${li}" title="${esc(l.code)} · ${esc(pillTitle)}">
+                  <span class="gkd-star-glyph">${lDone ? "★" : "☆"}</span>
+                  <span class="gkd-star-lbl">${esc(l.code)}</span>
+                </button>`;
+              }).join("")}
+              <div class="gkd-star-crown-goal ${isChCrown ? "earned" : ""}" title="${t("Complete all lessons in this chapter to earn +10 ★ Crown Bonus", "இவ்வியலின் அனைத்துப் பாடங்களையும் முடித்து +10 ★ மகுடம் பெறுக")}">
+                <span>${isChCrown ? "👑" : "🏆"}</span>
+                <span>${isChCrown ? t("Crown +10 ★", "மகுடம் +10 ★") : t("Goal +10 ★", "இலக்கு +10 ★")}</span>
+              </div>
+            </div>
+          </section>
 
           ${curChIdx === 0 ? `
           <section class="gkd-wb-frontpage" aria-label="${t("Book Front Page", "நூல் முகப்புப் பக்கம்")}">
@@ -1174,14 +1236,96 @@
     box.querySelectorAll("[data-toggle-done]").forEach((btn) => {
       btn.onclick = () => {
         const lid = btn.dataset.toggleDone;
-        mutateActiveStudent((s) => {
+        const beforeStars = window.GKD_CELEBRATE ? window.GKD_CELEBRATE.computeTotalStars(getActiveStudent()) : 0;
+        const beforeRank = window.GKD_CELEBRATE ? window.GKD_CELEBRATE.getRank(beforeStars).cur.en : "";
+        let newlyCompleted = false;
+        const updatedStu = mutateActiveStudent((s) => {
           if (!s.completed) s.completed = {};
-          if (s.completed[lid]) delete s.completed[lid];
-          else s.completed[lid] = todayIso();
+          if (s.completed[lid]) {
+            delete s.completed[lid];
+          } else {
+            s.completed[lid] = todayIso();
+            newlyCompleted = true;
+          }
         });
+        if (newlyCompleted && window.GKD_CELEBRATE) {
+          const nowDone = lessons.filter((l) => updatedStu.completed && updatedStu.completed[`b${curBookKey}:${l.code}`]).length;
+          const justCrowned = lessons.length > 0 && nowDone === lessons.length;
+          const afterStars = window.GKD_CELEBRATE.computeTotalStars(updatedStu);
+          const afterRankObj = window.GKD_CELEBRATE.getRank(afterStars);
+          const rankedUp = afterRankObj.cur.en !== beforeRank;
+
+          if (justCrowned) {
+            window.GKD_CELEBRATE.chimeChapter();
+            window.GKD_CELEBRATE.showAwardToast({
+              icon: "👑",
+              kicker: t("Chapter Crown Unlocked!", "இயல் மகுடம் வென்றீர்கள்!"),
+              title: t(`Chapter ${curChIdx + 1} Mastered!`, `இயல் ${curChIdx + 1} முழுதும் நிறைவு!`),
+              subtitle: rankedUp
+                ? t(`New Rank Earned: ${afterRankObj.cur.icon} ${afterRankObj.cur.en}!`, `புதிய பட்டம்: ${afterRankObj.cur.icon} ${afterRankObj.cur.ta}!`)
+                : t(`All ${lessons.length} lessons completed — Shabash!`, `அனைத்து ${lessons.length} பாடங்களும் நிறைவு — சபாஷ்!`),
+              starsText: "+13 ★",
+              duration: 5000,
+            });
+          } else if (rankedUp) {
+            window.GKD_CELEBRATE.chimeChapter();
+            window.GKD_CELEBRATE.showAwardToast({
+              icon: afterRankObj.cur.icon,
+              kicker: t("New Gurukulam Award Rank!", "புதிய குருகுலப் பட்டம்!"),
+              title: t(`Promoted to ${afterRankObj.cur.en}!`, `${afterRankObj.cur.ta} நிலைக்கு உயர்வு!`),
+              subtitle: t(`You now hold ★ ${afterStars} Vidya Stars!`, `மொத்தம் ★ ${afterStars} வித்யா நட்சத்திரங்கள்!`),
+              starsText: "+3 ★",
+              duration: 4800,
+            });
+          } else {
+            window.GKD_CELEBRATE.chimeLesson();
+            window.GKD_CELEBRATE.showAwardToast({
+              icon: "★★★",
+              kicker: t("Gurukulam Vidya Star", "குருகுல வித்யா நட்சத்திரம்"),
+              title: t("Shabash! Lesson Completed!", "சபாஷ்! பாடம் நிறைவு!"),
+              subtitle: t(`${nowDone} of ${lessons.length} lessons in Chapter ${curChIdx + 1} · Total ★ ${afterStars}`, `இயல் ${curChIdx + 1}: ${nowDone}/${lessons.length} நிறைவு · மொத்தம் ★ ${afterStars}`),
+              starsText: "+3 ★",
+            });
+          }
+        }
         renderLesson();
         renderShelf();
       };
+    });
+
+    const soundBtn = document.getElementById("btnChSoundToggle");
+    if (soundBtn && window.GKD_CELEBRATE) {
+      soundBtn.onclick = () => {
+        window.GKD_CELEBRATE.toggleMute();
+        renderLesson();
+      };
+    }
+
+    // Generous +1 Curiosity Star when student explores Self-Inquiry Q&A on a lesson
+    box.querySelectorAll("details.gkd-qa-accordion").forEach((det) => {
+      det.addEventListener("toggle", () => {
+        if (!det.open) return;
+        const art = det.closest("article.gkd-wb-lesson-article");
+        const cKey = art ? `${curBookKey}:${art.id}` : `ch${curChIdx}`;
+        let awarded = false;
+        mutateActiveStudent((s) => {
+          if (!s.curiosityStars) s.curiosityStars = {};
+          if (!s.curiosityStars[cKey]) {
+            s.curiosityStars[cKey] = todayIso();
+            awarded = true;
+          }
+        });
+        if (awarded && window.GKD_CELEBRATE) {
+          window.GKD_CELEBRATE.chimeStep();
+          window.GKD_CELEBRATE.showAwardToast({
+            icon: "✦",
+            kicker: t("Curiosity Star Earned", "அறிவுத் தேடல் நட்சத்திரம்"),
+            title: t("Great Self-Inquiry!", "அருமையான சுய விசாரணை!"),
+            starsText: "+1 ★",
+            duration: 2600,
+          });
+        }
+      });
     });
 
     box.querySelectorAll("[data-toggle-all-qa]").forEach((btn) => {

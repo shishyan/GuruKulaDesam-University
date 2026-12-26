@@ -30,15 +30,161 @@
   const CRISIS_RE = /\b(suicid\w*|kill myself|end my life|self[- ]?harm\w*|overdos\w*|delirium tremens|seizures?|hallucinat\w*|domestic violence|child abuse|hang myself)\b/i;
 
   const AGENTS = [
-    { id: "auto", en: "All-Knowing Vedic Teacher (Site + 14 Book Skills)", ta: "முழு வேத ஆசிரியர் (தளம் + 14 நூல் திறன்கள்)", slugs: null },
-    { id: "site", en: "Institute Guide (98 Pages, 31 Books & 40 Mini-Books)", ta: "கழக வழிகாட்டி (98 பக்கங்கள், 31 நூல்கள், 40 சிறுநூல்கள்)", slugs: ["gkd-skill-vedic-wisdom-institute-site"] },
-    { id: "l1", en: "Student Life Coach (Focus, Study & Daily Dharma)", ta: "மாணவர் வாழ்வியல் வழிகாட்டி (கவனம் & அன்றாட அறம்)", slugs: ["gkd-counselor-l1-student-life-coach", "gkd-skill-thirukkural", "gkd-skill-chanakya-vidura-niti", "gkd-skill-vedic-wisdom-institute-site"] },
-    { id: "l2", en: "Vedic Life & Family Counselor (Emotions & Harmony)", ta: "வாழ்வியல் & குடும்ப ஆலோசகர்", slugs: ["gkd-counselor-l2-life-counseling", "gkd-skill-thirukkural", "gkd-skill-yoga-vasishtha", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-vedic-wisdom-institute-site"] },
-    { id: "l3", en: "Addiction Recovery Counselor (Vedic + Clinical)", ta: "அடிமைத்தன மீட்பு ஆலோசகர்", slugs: ["gkd-counselor-l3-addiction-recovery", "gkd-skill-ayurveda-sattvavajaya-dinacharya", "gkd-skill-yoga-vasishtha", "gkd-skill-vedic-wisdom-institute-site"] },
-    { id: "v1", en: "Sanatana Dharma & Karma Yoga Acharya", ta: "சனாதன தர்ம & கர்ம யோக ஆசாரியர்", slugs: ["gkd-vedic-l1-sanatana-foundations", "gkd-skill-thirukkural", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-ayurveda-sattvavajaya-dinacharya"] },
-    { id: "v2", en: "Bhagavad Gita, Yoga Sutras & Upanishads Acharya", ta: "கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்", slugs: ["gkd-vedic-l2-gita-yoga-upanishads", "gkd-skill-chanakya-vidura-niti", "gkd-skill-yoga-vasishtha"] },
-    { id: "v3", en: "Advaita, Adi Shankaracharya & Brahma Sutras Acharya", ta: "அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்", slugs: ["gkd-vedic-l3-vedanta-brahma-sutras", "gkd-skill-adi-shankaracharya", "gkd-skill-brahma-sutras", "gkd-skill-ashtavakra-avadhuta-gita"] },
+    {
+      id: "auto",
+      nameEn: "Maharishi Vasishtha",
+      nameTa: "மகரிஷி வசிஷ்டர்",
+      nameHi: "महर्षि वसिष्ठ",
+      nameTe: "మహర్షి వసిష్ఠుడు",
+      roleEn: "Master Kulaguru · Complete Vedic & Campus Guide",
+      roleTa: "தலைமை குலகுரு · முழு வேத & கழக வழிகாட்டி",
+      roleHi: "कुलगुरु · संपूर्ण वैदिक एवं संस्थान मार्गदर्शक",
+      roleTe: "కులగురువు · సంపూర్ణ వైదిక & సంస్థ మార్గదర్శి",
+      en: "Maharishi Vasishtha — Master Kulaguru (Complete Vedic & Campus Guide)",
+      ta: "மகரிஷி வசிஷ்டர் — தலைமை குலகுரு (முழு வேத & கழக வழிகாட்டி)",
+      hi: "महर्षि वसिष्ठ — कुलगुरु (संपूर्ण वैदिक एवं संस्थान मार्गदर्शक)",
+      te: "మహర్షి వసిష్ఠుడు — కులగురువు (సంపూర్ణ వైదిక & సంస్థ మార్గదర్శి)",
+      slugs: null
+    },
+    {
+      id: "site",
+      nameEn: "Mata Arundhati",
+      nameTa: "அருந்ததி அம்மையார்",
+      nameHi: "माता अरुंधती",
+      nameTe: "మాత అరుంధతి",
+      roleEn: "Gurukulam Guide · 82 Books, School & Family Path",
+      roleTa: "குருகுல வழிகாட்டி · 82 நூல்கள் & குடும்பப் பாதை",
+      roleHi: "गुरुकुल मार्गदर्शिका · 82 पुस्तकें एवं परिवार पथ",
+      roleTe: "గురుకుల మార్గదర్శి · 82 పుస్తకాలు & కుటుంబ మార్గం",
+      en: "Mata Arundhati — Gurukulam Guide (82 Books, School & Family Path)",
+      ta: "அருந்ததி அம்மையார் — குருகுல வழிகாட்டி (82 நூல்கள் & குடும்பப் பாதை)",
+      hi: "माता अरुंधती — गुरुकुल मार्गदर्शिका (82 पुस्तकें एवं परिवार पथ)",
+      te: "మాత అరుంధతి — గురుకుల మార్గదర్శి (82 పుస్తకాలు & కుటుంబ మార్గం)",
+      slugs: ["gkd-skill-vedic-wisdom-institute-site"]
+    },
+    {
+      id: "l1",
+      nameEn: "Mata Gargi",
+      nameTa: "கார்கி அம்மையார்",
+      nameHi: "माता गार्गी",
+      nameTe: "మాత గార్గి",
+      roleEn: "Student Mentor · Focus, Study & Daily Dharma",
+      roleTa: "மாணவர் வழிகாட்டி · கவனம், கல்வி & அன்றாட அறம்",
+      roleHi: "विद्यार्थी मार्गदर्शिका · एकाग्रता, अध्ययन एवं दैनिक धर्म",
+      roleTe: "విద్యార్థి మార్గదర్శి · ఏకాగ్రత, అధ్యయనం & దైనందిన ధర్మం",
+      en: "Mata Gargi — Student Mentor (Focus, Study & Daily Dharma)",
+      ta: "கார்கி அம்மையார் — மாணவர் வழிகாட்டி (கவனம் & அன்றாட அறம்)",
+      hi: "माता गार्गी — विद्यार्थी मार्गदर्शिका (एकाग्रता एवं दैनिक धर्म)",
+      te: "మాత గార్గి — విద్యార్థి మార్గదర్శి (ఏకాగ్రత & దైనందిన ధర్మం)",
+      slugs: ["gkd-counselor-l1-student-life-coach", "gkd-skill-thirukkural", "gkd-skill-chanakya-vidura-niti", "gkd-skill-vedic-wisdom-institute-site"]
+    },
+    {
+      id: "l2",
+      nameEn: "Mata Anasuya",
+      nameTa: "அனுசூயா அம்மையார்",
+      nameHi: "माता अनसूया",
+      nameTe: "మాత అనసూయ",
+      roleEn: "Family & Life Counselor · Emotions & Harmony",
+      roleTa: "வாழ்வியல் & குடும்ப ஆலோசகர் · மன அமைதி",
+      roleHi: "परिवार एवं जीवन परामर्शिका · भावनात्मक शांति",
+      roleTe: "కుటుంబ & జీవన సలహాదారు · భావోద్వేగ ప్రశాంతత",
+      en: "Mata Anasuya — Family & Life Counselor (Emotions & Harmony)",
+      ta: "அனுசூயா அம்மையார் — வாழ்வியல் & குடும்ப ஆலோசகர்",
+      hi: "माता अनसूया — परिवार एवं जीवन परामर्शिका",
+      te: "మాత అనసూయ — కుటుంబ & జీవన సలహాదారు",
+      slugs: ["gkd-counselor-l2-life-counseling", "gkd-skill-thirukkural", "gkd-skill-yoga-vasishtha", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-vedic-wisdom-institute-site"]
+    },
+    {
+      id: "l3",
+      nameEn: "Maharishi Vishwamitra",
+      nameTa: "மகரிஷி விஸ்வாமித்திரர்",
+      nameHi: "महर्षि विश्वामित्र",
+      nameTe: "మహర్షి విశ్వామిత్రుడు",
+      roleEn: "Discipline & Recovery Mentor · Willpower & Clarity",
+      roleTa: "மனவலிமை & மீட்பு வழிகாட்டி · சுயகட்டுப்பாடு",
+      roleHi: "संयम एवं पुनरुद्धार गुरु · आत्मबल व स्पष्टता",
+      roleTe: "క్రమశిక్షణ & పునరుద్ధరణ గురువు · ఆత్మస్థైర్యం",
+      en: "Maharishi Vishwamitra — Discipline & Recovery Mentor (Willpower & Clarity)",
+      ta: "மகரிஷி விஸ்வாமித்திரர் — மனவலிமை & மீட்பு வழிகாட்டி",
+      hi: "महर्षि विश्वामित्र — संयम एवं पुनरुद्धार गुरु",
+      te: "మహర్షి విశ్వామిత్రుడు — క్రమశిక్షణ & పునరుద్ధరణ గురువు",
+      slugs: ["gkd-counselor-l3-addiction-recovery", "gkd-skill-ayurveda-sattvavajaya-dinacharya", "gkd-skill-yoga-vasishtha", "gkd-skill-vedic-wisdom-institute-site"]
+    },
+    {
+      id: "v1",
+      nameEn: "Maharishi Atri",
+      nameTa: "மகரிஷி அத்ரி",
+      nameHi: "महर्षि अत्रि",
+      nameTe: "మహర్షి అత్రి",
+      roleEn: "Sanatana Dharma & Karma Yoga Acharya",
+      roleTa: "சனாதன தர்ம & கர்ம யோக ஆசாரியர்",
+      roleHi: "सनातन धर्म एवं कर्मयोग आचार्य",
+      roleTe: "సనాతన ధర్మ & కర్మయోగ ఆచార్యుడు",
+      en: "Maharishi Atri — Sanatana Dharma & Karma Yoga Acharya",
+      ta: "மகரிஷி அத்ரி — சனாதன தர்ம & கர்ம யோக ஆசாரியர்",
+      hi: "महर्षि अत्रि — सनातन धर्म एवं कर्मयोग आचार्य",
+      te: "మహర్షి అత్రి — సనాతన ధర్మ & కర్మయోగ ఆచార్యుడు",
+      slugs: ["gkd-vedic-l1-sanatana-foundations", "gkd-skill-thirukkural", "gkd-skill-itihasa-dharma-ramayana-mahabharata", "gkd-skill-ayurveda-sattvavajaya-dinacharya"]
+    },
+    {
+      id: "v2",
+      nameEn: "Maharishi Bharadwaja",
+      nameTa: "மகரிஷி பரத்வாஜர்",
+      nameHi: "महर्षि भारद्वाज",
+      nameTe: "మహర్షి భరద్వాజుడు",
+      roleEn: "Bhagavad Gita, Yoga Sutras & Upanishads Acharya",
+      roleTa: "பகவத் கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்",
+      roleHi: "भगवद्गीता, योगसूत्र एवं उपनिषद आचार्य",
+      roleTe: "భగవద్గీత, యోగసూత్రాలు & ఉపనిషత్తుల ఆచార్యుడు",
+      en: "Maharishi Bharadwaja — Bhagavad Gita, Yoga Sutras & Upanishads Acharya",
+      ta: "மகரிஷி பரத்வாஜர் — கீதை, யோக சூத்திரம் & உபநிடத ஆசாரியர்",
+      hi: "महर्षि भारद्वाज — भगवद्गीता, योगसूत्र एवं उपनिषद आचार्य",
+      te: "మహర్షి భరద్వాజుడు — భగవద్గీత, యోగసూత్రాలు & ఉపనిషత్తుల ఆచార్యుడు",
+      slugs: ["gkd-vedic-l2-gita-yoga-upanishads", "gkd-skill-chanakya-vidura-niti", "gkd-skill-yoga-vasishtha"]
+    },
+    {
+      id: "v3",
+      nameEn: "Mata Maitreyi",
+      nameTa: "மைத்ரேயி அம்மையார்",
+      nameHi: "माता मैत्रेयी",
+      nameTe: "మాత మైత్రేయి",
+      roleEn: "Advaita Vedanta, Adi Shankaracharya & Brahma Sutras",
+      roleTa: "அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்",
+      roleHi: "अद्वैत वेदांत, शंकराचार्य एवं ब्रह्मसूत्र आचार्या",
+      roleTe: "అద్వైత వేదాంతం, శంకరాచార్య & బ్రహ్మసూత్రాల ఆచార్య",
+      en: "Mata Maitreyi — Advaita, Adi Shankaracharya & Brahma Sutras Acharya",
+      ta: "மைத்ரேயி அம்மையார் — அத்வைதம், ஆதி சங்கரர் & பிரம்ம சூத்திர ஆசாரியர்",
+      hi: "माता मैत्रेयी — अद्वैत, आदि शंकराचार्य एवं ब्रह्मसूत्र आचार्या",
+      te: "మాత మైత్రేయి — అద్వైత, ఆది శంకరాచార్య & బ్రహ్మసూత్రాల ఆచార్య",
+      slugs: ["gkd-vedic-l3-vedanta-brahma-sutras", "gkd-skill-adi-shankaracharya", "gkd-skill-brahma-sutras", "gkd-skill-ashtavakra-avadhuta-gita"]
+    },
   ];
+
+  function getLangCode() {
+    const l = document.documentElement.dataset.lang;
+    return (l === "ta" || l === "hi" || l === "te") ? l : "en";
+  }
+  function agentName(ag) {
+    const l = getLangCode();
+    if (l === "ta") return ag.nameTa || ag.nameEn;
+    if (l === "hi") return ag.nameHi || ag.nameEn;
+    if (l === "te") return ag.nameTe || ag.nameEn;
+    return ag.nameEn;
+  }
+  function agentRole(ag) {
+    const l = getLangCode();
+    if (l === "ta") return ag.roleTa || ag.roleEn;
+    if (l === "hi") return ag.roleHi || ag.roleEn;
+    if (l === "te") return ag.roleTe || ag.roleEn;
+    return ag.roleEn;
+  }
+  function agentFull(ag) {
+    const l = getLangCode();
+    return ag[l] || ag.en;
+  }
+  function quad(en, ta, hi, te) {
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span><span class="t-hi">${hi || en}</span><span class="t-te">${te || en}</span>`;
+  }
 
   // SVG Icons (crisp, zero emoji clutter)
   const ICO_MIC = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>`;
@@ -1047,20 +1193,32 @@ ${parts.join("\n\n")}`;
       }
       .gkd-chip:hover{border-color:#9F1239;color:#9F1239;background:#FFF1F2;}
 
-      /* Floating Teacher + Quick-Mic Bar (bottom-right) */
+      /* Floating Guru Emblem Button (bottom-right) */
       .gkd-fab-dock{
         position:fixed;right:20px;bottom:20px;z-index:99980;
-        display:inline-flex;align-items:center;background:#0F172A;color:#FFFFFF;
-        border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:4px;
-        box-shadow:0 12px 32px rgba(11,13,18,.24);
+        display:inline-flex;align-items:center;
+        background:linear-gradient(135deg,#9E2414 0%,#B8321A 60%,#7F1B0E 100%);
+        color:#FFFFFF;
+        border:2px solid rgba(245,204,92,.82);border-radius:999px;padding:5px 14px 5px 6px;
+        box-shadow:0 12px 32px rgba(127,27,14,.36), 0 0 0 3px rgba(245,204,92,.16);
+        transition:transform .18s ease, box-shadow .18s ease;
       }
+      .gkd-fab-dock:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(127,27,14,.46), 0 0 0 4px rgba(245,204,92,.28);}
       .gkd-fab-main{
-        display:inline-flex;align-items:center;gap:8px;border:none;background:transparent;color:#FFFFFF;
-        padding:8px 13px 8px 14px;border-radius:999px;
-        font:600 13px/1 var(--font-display,"Plus Jakarta Sans",sans-serif);cursor:pointer;transition:background .15s;
+        display:inline-flex;align-items:center;gap:9px;border:none;background:transparent;color:#FFFFFF;
+        padding:2px 2px;border-radius:999px;
+        font:700 13px/1.15 var(--font-display,"Plus Jakarta Sans",sans-serif);cursor:pointer;
       }
-      .gkd-fab-main:hover{background:rgba(255,255,255,.1);}
-      .gkd-fab-main .dot{width:8px;height:8px;border-radius:50%;background:#10B981;flex-shrink:0;}
+      .gkd-fab-avatar{
+        width:36px;height:36px;border-radius:50%;overflow:hidden;flex-shrink:0;
+        border:2px solid #F7D98B;background:#091228;padding:1px;
+        display:inline-flex;align-items:center;justify-content:center;
+      }
+      .gkd-fab-avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;}
+      .gkd-fab-meta{display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.15;}
+      .gkd-fab-kicker{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#FDE68A;}
+      .gkd-fab-name{font-size:13px;font-weight:800;color:#FFFFFF;}
+      .gkd-fab-main .dot{width:8px;height:8px;border-radius:50%;background:#34D399;flex-shrink:0;box-shadow:0 0 0 3px rgba(52,211,153,.28);}
       .gkd-fab-mic{
         display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;
         border-radius:50%;border:none;background:#9F1239;color:#FFFFFF;cursor:pointer;
@@ -1241,20 +1399,22 @@ ${parts.join("\n\n")}`;
     const logoUrl = `${rootBase()}/assets/logo.png`;
     const hasDockedPanel = Boolean(document.getElementById("vwaAiTeacherPanel") || document.getElementById("vwaAiCounselorPanel"));
 
-    /* 1. Build Slide-Over Teacher Panel + Backdrop + In-Page Source Modal */
+    const initAg = AGENTS.find((a) => a.id === defaultAgent) || AGENTS[0];
+
+    /* 1. Build Slide-Over Guru Council Panel + Backdrop + In-Page Source Modal */
     const backdrop = document.createElement("div");
     backdrop.className = "gkd-backdrop no-print";
 
     const drawer = document.createElement("aside");
     drawer.className = "gkd-drawer no-print";
-    drawer.setAttribute("aria-label", "Vedic Wisdom Teacher");
+    drawer.setAttribute("aria-label", "Sapta Rishi & Matha Guru Council");
     drawer.innerHTML = `
       <div class="gkd-d-head">
         <div class="gkd-d-id">
-          <div class="gkd-d-crest gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="Vedic Teacher"></div>
+          <div class="gkd-d-crest gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></div>
           <div>
-            <h3 class="gkd-d-title">${bi("Vedic Wisdom Teacher", "வேத ஞான ஆசிரியர்")}</h3>
-            <div class="gkd-d-sub">${bi("15 Verified Book Skills · Text Chat", "15 வேத நூல் திறன்கள் · உரை உரையாடல்")}</div>
+            <h3 class="gkd-d-title" id="gkdDrawerGuruName">${quad(esc(initAg.nameEn), esc(initAg.nameTa), esc(initAg.nameHi), esc(initAg.nameTe))}</h3>
+            <div class="gkd-d-sub" id="gkdDrawerGuruRole">${quad(esc(initAg.roleEn), esc(initAg.roleTa), esc(initAg.roleHi), esc(initAg.roleTe))}</div>
           </div>
         </div>
         <div class="gkd-d-actions">
@@ -1263,26 +1423,26 @@ ${parts.join("\n\n")}`;
       </div>
 
       <div class="gkd-d-meta-bar">
-        <span id="gkdActiveRoleSummary">${bi("Auto-guided for this page · Open-Weight Acharya", "இப்பக்கத்திற்கு ஏற்ப வழிகாட்டும் வேத ஆசிரியர்")}</span>
-        <button type="button" id="gkdSettingsBtn" class="gkd-settings-toggle">${ICO_SLIDERS}<span>${bi("Teacher & Model", "ஆசிரியர்")}</span></button>
+        <span id="gkdActiveRoleSummary">${quad(esc(initAg.nameEn), esc(initAg.nameTa), esc(initAg.nameHi), esc(initAg.nameTe))}</span>
+        <button type="button" id="gkdSettingsBtn" class="gkd-settings-toggle">${ICO_SLIDERS}<span>${quad("Choose Guru", "குருவைத் தேர்", "गुरु चुनें", "గురువును ఎంచుకోండి")}</span></button>
       </div>
 
       <div class="gkd-d-settings" id="gkdSettingsPanel">
         <div>
-          <label for="gkdAgentSel">${bi("Specialist Acharya / Counselor", "சிறப்பு ஆசிரியர் / ஆலோசகர்")}</label>
+          <label for="gkdAgentSel">${quad("Sapta Rishi & Matha Acharya Council", "சப்தரிஷி & மாதா குரு மன்றம்", "सप्तऋषि एवं माता गुरु परिषद", "సప్తర్షి & మాత గురు పరిషత్")}</label>
           <select id="gkdAgentSel">
-            ${AGENTS.map((a) => `<option value="${a.id}" ${a.id === defaultAgent ? "selected" : ""}>${esc(a.en)}</option>`).join("")}
+            ${AGENTS.map((a) => `<option value="${a.id}" ${a.id === defaultAgent ? "selected" : ""}>${esc(agentFull(a))}</option>`).join("")}
           </select>
         </div>
         <div>
-          <label for="gkdEngineSel">${bi("Server AI Model (Runs on Cloud Server — Light on Student PCs)", "சேவையக AI மாதிரி (மாணவர் கணினியில் சுமையின்றி இயங்கும்)")}</label>
+          <label for="gkdEngineSel">${quad("Knowledge Reasoning Engine", "அறிவு வழிகாட்டு இயந்திரம்", "ज्ञान मार्गदर्शन इंजन", "జ్ఞాన మార్గదర్శక ఇంజిన్")}</label>
           <select id="gkdEngineSel">
-            <option value="cloud:auto" ${selectedEngine === "cloud:auto" ? "selected" : ""}>Server AI · Auto-Balanced (Recommended · Fast &amp; Efficient)</option>
-            <option value="cloud:llama3.2-3b" ${selectedEngine === "cloud:llama3.2-3b" ? "selected" : ""}>Server AI · Llama 3.2 3B (Ultra-Fast / Low-Cost)</option>
-            <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Server AI · Gemma SEA-LION 27B (EN &amp; Tamil)</option>
-            <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Server AI · Qwen 3.8 27B</option>
-            <option value="cloud:gemma4-26b" ${selectedEngine === "cloud:gemma4-26b" ? "selected" : ""}>Server AI · Gemma 4 26B (Deep Reasoning)</option>
-            <option value="zero" ${selectedEngine === "zero" ? "selected" : ""}>Grounded Curriculum Lookup (Zero Server Load)</option>
+            <option value="cloud:auto" ${selectedEngine === "cloud:auto" ? "selected" : ""}>Auto-Balanced Scholarly Engine (Recommended)</option>
+            <option value="cloud:llama3.2-3b" ${selectedEngine === "cloud:llama3.2-3b" ? "selected" : ""}>Swift Study Guide (Ultra-Fast)</option>
+            <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Indic &amp; Tamil Classical Scholar (27B)</option>
+            <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Deep Commentary Engine (27B)</option>
+            <option value="cloud:gemma4-26b" ${selectedEngine === "cloud:gemma4-26b" ? "selected" : ""}>Deep Scriptural Reasoning (26B)</option>
+            <option value="zero" ${selectedEngine === "zero" ? "selected" : ""}>Direct Curriculum &amp; Scripture Lookup</option>
           </select>
         </div>
       </div>
@@ -1295,12 +1455,14 @@ ${parts.join("\n\n")}`;
       <div class="gkd-d-msgs" id="gkdMsgs" aria-live="polite">
         <div class="gkd-msg a">
           <div class="gkd-msg-head">
-            <span class="gkd-msg-tag">${bi("Vedic Teacher · Ready", "வேத ஆசிரியர் · தயார்")}</span>
+            <span class="gkd-msg-tag" id="gkdWelcomeTag">${quad(`${esc(initAg.nameEn)} · Ready`, `${esc(initAg.nameTa)} · தயார்`, `${esc(initAg.nameHi)} · तत्पर`, `${esc(initAg.nameTe)} · సిద్ధం`)}</span>
           </div>
           <div class="gkd-msg-body">
-            <p class="gkd-md-p">${bi(
-              "Namaskaram! I am your native Vedic Teacher right here inside <strong>gurukuladesam.org</strong>. Type any question below about this page, our 82 illustrated textbooks, 40 counseling mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student habits.",
-              "வணக்கம்! நான் <strong>gurukuladesam.org</strong> தளத்தின் உங்கள் வேத ஆசிரியர். இந்தப் பக்கம், 82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள், திருக்குறள், பகவத் கீதை அல்லது மாணவர் பழக்கங்கள் குறித்து <strong>தட்டச்சு செய்து</strong> கேளுங்கள்."
+            <p class="gkd-md-p">${quad(
+              `Namaskaram! I am <strong>${esc(initAg.nameEn)}</strong>, guiding you here inside <strong>gurukuladesam.org</strong> alongside our Sapta Rishi &amp; Mata Council. Ask any question about our 82 illustrated books, 40 life mini-books, Thirukkural, Bhagavad Gita, Yoga, or daily student discipline.`,
+              `வணக்கம்! நான் <strong>${esc(initAg.nameTa)}</strong>. <strong>gurukuladesam.org</strong> தளத்தின் 82 பாடநூல்கள், 40 வாழ்வியல் சிறுநூல்கள், திருக்குறள், பகவத் கீதை மற்றும் மாணவர் ஒழுக்கம் குறித்து எதை வேண்டுமானாலும் கேளுங்கள்.`,
+              `नमस्कारम्! मैं <strong>${esc(initAg.nameHi)}</strong> हूँ। <strong>gurukuladesam.org</strong> की 82 पुस्तकों, 40 जीवन लघु-पुस्तकों, तिरुक्कुरल, भगवद्गीता, योग या विद्यार्थी अनुशासन के विषय में कोई भी प्रश्न पूछें।`,
+              `నమస్కారం! నేను <strong>${esc(initAg.nameTe)}</strong>. <strong>gurukuladesam.org</strong> లోని 82 పుస్తకాలు, 40 జీవన మినీ-పుస్తకాలు, తిరుక్కురళ్, భగవద్గీత, యోగా లేదా విద్యార్థి క్రమశిక్షణ గురించి ఏదైనా అడగండి.`
             )}</p>
           </div>
         </div>
@@ -1311,8 +1473,8 @@ ${parts.join("\n\n")}`;
       </div>
 
       <form class="gkd-d-foot" id="gkdDrawerForm">
-        <input id="gkdDrawerInput" type="text" placeholder="Ask your Vedic Teacher..." data-placeholder-en="Ask your Vedic Teacher..." data-placeholder-ta="உங்கள் வேத ஆசிரியரிடம் கேளுங்கள்..." autocomplete="off">
-        <button type="submit" id="gkdDrawerSend" class="gkd-ask-submit">${ICO_SEND}<span>${bi("Ask", "கேள்")}</span></button>
+        <input id="gkdDrawerInput" type="text" placeholder="Ask ${esc(initAg.nameEn)}..." data-placeholder-en="Ask ${esc(initAg.nameEn)}..." data-placeholder-ta="${esc(initAg.nameTa)} அவர்களிடம் கேளுங்கள்..." autocomplete="off">
+        <button type="submit" id="gkdDrawerSend" class="gkd-ask-submit">${ICO_SEND}<span>${quad("Ask", "கேள்", "पूछें", "అడగండి")}</span></button>
       </form>
     `;
 
@@ -1373,15 +1535,25 @@ ${parts.join("\n\n")}`;
     document.getElementById("gkdSrcCloseBtn").onclick = () => srcModal.classList.remove("open");
     srcModal.addEventListener("click", (e) => { if (e.target === srcModal) srcModal.classList.remove("open"); });
 
-    /* 2. Inject Native "Ask Teacher" Button into Header Navbar (ALL 98 Pages) */
+    /* 2. Inject Native "Ask Guru" Button into Header Navbar (ALL Pages) */
+    const openPreferredGuru = () => {
+      if (hasDockedPanel) {
+        if (window.VWA_TOGGLE_GURU_PANEL) { window.VWA_TOGGLE_GURU_PANEL(true); return; }
+        const sh = document.getElementById("vwaStudioShell");
+        if (sh) { sh.classList.remove("ai-collapsed"); return; }
+        const cs = document.querySelector(".vwa-counsel-studio");
+        if (cs) { cs.classList.remove("ai-collapsed"); return; }
+      }
+      openDrawer();
+    };
     const headerActions = document.querySelector(".vwa-header-actions");
     if (headerActions && !document.getElementById("gkdNavTeacherBtn")) {
       const navBtn = document.createElement("button");
       navBtn.type = "button";
       navBtn.id = "gkdNavTeacherBtn";
       navBtn.className = "gkd-nav-teacher-btn no-print";
-      navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${bi("Ask Teacher", "ஆசிரியர்")}</span>`;
-      navBtn.onclick = openDrawer;
+      navBtn.innerHTML = `<span class="gkd-live-dot"></span><span>${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>`;
+      navBtn.onclick = openPreferredGuru;
       const langSwitch = headerActions.querySelector(".vwa-lang-drop, .vwa-lang-switch");
       if (langSwitch) headerActions.insertBefore(navBtn, langSwitch);
       else headerActions.prepend(navBtn);
@@ -1394,15 +1566,15 @@ ${parts.join("\n\n")}`;
       mBtn.id = "gkdMobileTeacherBtn";
       mBtn.className = "vwa-btn vwa-btn-crimson";
       mBtn.style.cssText = "width:100%;margin-top:6px;";
-      mBtn.innerHTML = bi("Ask Vedic Teacher (Text Chat)", "வேத ஆசிரியரிடம் கேளுங்கள்");
+      mBtn.innerHTML = quad("Ask Maharishi Vasishtha & Gurus", "மகரிஷி வசிஷ்டர் & குரு மன்றம்", "महर्षि वसिष्ठ एवं गुरु परिषद", "మహర్షి వసిష్ఠుడు & గురు పరిషత్");
       mBtn.onclick = () => {
         mobileDrawer.classList.remove("open");
-        openDrawer();
+        openPreferredGuru();
       };
       mobileDrawer.prepend(mBtn);
     }
 
-    /* 3. Inject Contextual Inline "Ask Your Vedic Teacher" Section in Key Places */
+    /* 3. Inject Contextual Inline "Ask Your Gurukulam Acharya" Section in Key Places */
     const shouldShowInline = !hasDockedPanel && !document.body.classList.contains("vwa-workspace");
     if (shouldShowInline && !document.getElementById("gkdInlineTeacherSec")) {
       const anchor = document.querySelector("main > .vwa-hero-split, main > section:first-of-type");
@@ -1410,22 +1582,22 @@ ${parts.join("\n\n")}`;
         const sec = document.createElement("section");
         sec.id = "gkdInlineTeacherSec";
         sec.className = "gkd-inline-teacher-sec no-print";
-        sec.setAttribute("aria-label", "Ask Your Vedic Teacher");
+        sec.setAttribute("aria-label", "Ask Maharishi Vasishtha and the Sapta Rishi Council");
         sec.innerHTML = `
           <div class="vwa-container">
             <div class="gkd-inline-teacher-card">
               <div class="gkd-it-brand">
-                <div class="gkd-it-avatar gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="Vedic Teacher"></div>
+                <div class="gkd-it-avatar gkd-speak-indicator"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></div>
                 <div>
-                  <div class="gkd-it-kicker">${bi("Native AI Teacher · Text Chat", "நேரடி வேத ஆசிரியர் · உரை வழிகாட்டல்")}</div>
-                  <h2 class="gkd-it-title">${bi("Ask your Vedic Teacher anything right here", "உங்கள் வேத ஆசிரியரிடம் இங்கேயே கேளுங்கள்")}</h2>
-                  <p class="gkd-it-sub">${bi("Grounded in all 82 textbooks, 40 counseling mini-books & 14 classical scriptures. Type your question in English, Tamil, Hindi, or Telugu.", "82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள் & 14 வேத நூல்களின் அடிப்படையில் உங்கள் கேள்விகளைத் தட்டச்சு செய்து கேளுங்கள்.")}</p>
+                  <div class="gkd-it-kicker">${quad("Sapta Rishi & Matha Council · Direct Guidance", "சப்தரிஷி & மாதா குரு மன்றம் · நேரடி வழிகாட்டல்", "सप्तऋषि एवं माता गुरु परिषद · प्रत्यक्ष मार्गदर्शन", "సప్తర్షి & మాత గురు పరిషత్ · ప్రత్యక్ష మార్గదర్శనం")}</div>
+                  <h2 class="gkd-it-title">${quad(`Ask ${esc(initAg.nameEn)} &amp; our Acharyas right here`, `${esc(initAg.nameTa)} &amp; குரு மன்றத்திடம் இங்கேயே கேளுங்கள்`, `${esc(initAg.nameHi)} एवं हमारे आचार्यों से यहीं पूछें`, `${esc(initAg.nameTe)} &amp; మా ఆచార్యులను ఇక్కడే అడగండి`)}</h2>
+                  <p class="gkd-it-sub">${quad("Guided by Maharishi Vasishtha, Mata Arundhati, Mata Gargi, Mata Anasuya, Maharishi Vishwamitra, Maharishi Atri, Maharishi Bharadwaja &amp; Mata Maitreyi across all 82 books &amp; 40 life guides.", "மகரிஷி வசிஷ்டர், அருந்ததி, கார்கி, அனுசூயா, விஸ்வாமித்திரர், அத்ரி, பரத்வாஜர் &amp; மைத்ரேயி வழிகாட்டலில் 82 பாடநூல்கள் &amp; 40 வாழ்வியல் நூல்கள்.", "महर्षि वसिष्ठ, माता अरुंधती, माता गार्गी, माता अनसूया, महर्षि विश्वामित्र, महर्षि अत्रि, महर्षि भारद्वाज एवं माता मैत्रेयी के मार्गदर्शन में 82 पुस्तकें।", "మహర్షి వసిష్ఠుడు, మాత అరుంధతి, మాత గార్గి, మాత అనసూయ, మహర్షి విశ్వామిత్రుడు, మహర్షి అత్రి, మహర్షి భరద్వాజుడు &amp; మాత మైత్రేయి మార్గదర్శకత్వంలో 82 పుస్తకాలు.")}</p>
                 </div>
               </div>
               <div>
                 <form class="gkd-it-form" id="gkdInlineForm">
-                  <input id="gkdInlineInput" type="text" placeholder="Type a question for your Vedic Teacher..." data-placeholder-en="Type a question for your Vedic Teacher..." data-placeholder-ta="உங்கள் கேள்வியைத் தட்டச்சு செய்யவும்..." autocomplete="off">
-                  <button type="submit" class="gkd-ask-submit">${ICO_SEND}<span>${bi("Ask", "கேள்")}</span></button>
+                  <input id="gkdInlineInput" type="text" placeholder="Ask ${esc(initAg.nameEn)} a question..." data-placeholder-en="Ask ${esc(initAg.nameEn)} a question..." data-placeholder-ta="${esc(initAg.nameTa)} அவர்களிடம் கேளுங்கள்..." autocomplete="off">
+                  <button type="submit" class="gkd-ask-submit">${ICO_SEND}<span>${quad("Ask", "கேள்", "पूछें", "అడగండి")}</span></button>
                 </form>
                 <div class="gkd-it-chips">
                   ${prompts.map((p) => `<button type="button" class="gkd-chip" data-inline-q="${esc(p.q)}">${bi(esc(p.en), esc(p.ta))}</button>`).join("")}
@@ -1456,14 +1628,18 @@ ${parts.join("\n\n")}`;
       }
     }
 
-    /* 4. Mount Clean Bottom-Right Floating Teacher Bar (Text Chat Only) */
+    /* 4. Mount Dignified Bottom-Right Floating Guru Icon (on non-docked pages) */
     if (!hasDockedPanel) {
       const fabDock = document.createElement("div");
       fabDock.className = "gkd-fab-dock no-print";
       fabDock.innerHTML = `
-        <button type="button" id="gkdFabOpen" class="gkd-fab-main" aria-label="Ask Vedic Teacher">
+        <button type="button" id="gkdFabOpen" class="gkd-fab-main" aria-label="Ask ${esc(initAg.nameEn)}">
+          <span class="gkd-fab-avatar"><img src="${esc(logoUrl)}" alt="${esc(initAg.nameEn)}"></span>
+          <span class="gkd-fab-meta">
+            <span class="gkd-fab-kicker">${quad("Ask Guru", "குருவிடம் கேள்", "गुरु से पूछें", "గురువును అడగండి")}</span>
+            <span class="gkd-fab-name" id="gkdFabGuruName">${quad(esc(initAg.nameEn), esc(initAg.nameTa), esc(initAg.nameHi), esc(initAg.nameTe))}</span>
+          </span>
           <span class="dot"></span>
-          <span>${bi("Ask Teacher", "ஆசிரியரிடம் கேள்")}</span>
         </button>
       `;
       document.body.appendChild(fabDock);
@@ -1529,7 +1705,9 @@ ${parts.join("\n\n")}`;
       const ctx = getPageContext();
       const readerCtx = buildReaderContextSummary(q);
       const hits = readerCtx ? [] : retrieveTopChapters(q, agentSel.value, ctx);
-      const placeholder = addMsg("a", t("Vedic Teacher · Thinking…", "வேத ஆசிரியர் · சிந்திக்கிறேன்…"), t("Consulting verified texts and curriculum…", "வேத நூல்களையும் பாடத்திட்டத்தையும் பார்க்கிறேன்…"), hits);
+      const activeAg = AGENTS.find((a) => a.id === agentSel.value) || AGENTS[0];
+      const agDisp = agentName(activeAg);
+      const placeholder = addMsg("a", `${agDisp} · ${t("Contemplating…", "சிந்திக்கிறேன்…")}`, t("Consulting verified texts and curriculum…", "வேத நூல்களையும் பாடத்திட்டத்தையும் பார்க்கிறேன்…"), hits);
 
       let finalAnswer = "";
       try {
@@ -1543,7 +1721,7 @@ ${parts.join("\n\n")}`;
           onDelta: (partial) => placeholder.setText(partial),
         });
         finalAnswer = formatStudentReply(res.text);
-        placeholder.setTag(`${t("Vedic Teacher", "வேத ஆசிரியர்")} · ${res.engineLabel}`);
+        placeholder.setTag(`${agDisp} · ${t("Gurukulam Guide", "குருகுல வழிகாட்டி")}`);
         placeholder.setText(finalAnswer);
         chatHistory.push({ role: "user", content: q }, { role: "assistant", content: finalAnswer });
       } catch (err) {
@@ -1557,7 +1735,7 @@ ${parts.join("\n\n")}`;
           grounded = await runZeroModelAnswer(q, hits, ctx);
         }
         finalAnswer = formatStudentReply(grounded);
-        placeholder.setTag(t("Vedic Teacher · Grounded Curriculum", "வேத ஆசிரியர் · பாடத்திட்ட ஆதாரம்"));
+        placeholder.setTag(`${agDisp} · ${t("Scriptural Curriculum", "வேத பாடத்திட்டம்")}`);
         placeholder.setText(finalAnswer);
       } finally {
         sendBtn.disabled = false;
@@ -1603,14 +1781,23 @@ ${parts.join("\n\n")}`;
       if (!ok) inputEl.focus();
     }
 
-    /* Wire Drawer Events — INCLUDING Immediate Agent & Engine Selection Responsiveness! */
+    /* Wire Drawer Events — INCLUDING Immediate Guru & Engine Selection Responsiveness! */
     const roleSummaryEl = drawer.querySelector("#gkdActiveRoleSummary");
+    const drawerGuruNameEl = drawer.querySelector("#gkdDrawerGuruName");
+    const drawerGuruRoleEl = drawer.querySelector("#gkdDrawerGuruRole");
     const syncSummaryBar = () => {
       const ag = AGENTS.find((a) => a.id === agentSel.value) || AGENTS[0];
-      const engOpt = engineSel.options[engineSel.selectedIndex];
-      const engName = (engOpt ? engOpt.textContent : engineSel.value).split("(")[0].trim();
+      if (drawerGuruNameEl) drawerGuruNameEl.innerHTML = quad(esc(ag.nameEn), esc(ag.nameTa), esc(ag.nameHi), esc(ag.nameTe));
+      if (drawerGuruRoleEl) drawerGuruRoleEl.innerHTML = quad(esc(ag.roleEn), esc(ag.roleTa), esc(ag.roleHi), esc(ag.roleTe));
       if (roleSummaryEl) {
-        roleSummaryEl.textContent = `${isTa() ? ag.ta.split("(")[0].trim() : ag.en.split("(")[0].trim()} · ${engName}`;
+        roleSummaryEl.textContent = `${agentName(ag)} · ${agentRole(ag).split("·")[0].trim()}`;
+      }
+      const fabName = document.getElementById("gkdFabGuruName");
+      if (fabName) fabName.innerHTML = quad(esc(ag.nameEn), esc(ag.nameTa), esc(ag.nameHi), esc(ag.nameTe));
+      if (inputEl) {
+        inputEl.dataset.placeholderEn = `Ask ${ag.nameEn}...`;
+        inputEl.dataset.placeholderTa = `${ag.nameTa} அவர்களிடம் கேளுங்கள்...`;
+        inputEl.placeholder = isTa() ? inputEl.dataset.placeholderTa : inputEl.dataset.placeholderEn;
       }
     };
     syncSummaryBar();
@@ -1622,10 +1809,10 @@ ${parts.join("\n\n")}`;
       syncSummaryBar();
       addMsg(
         "a",
-        t("Acharya Switched", "ஆசிரியர் மாற்றப்பட்டார்"),
+        `${agentName(ag)} · ${t("Joined", "இணைந்தார்")}`,
         t(
-          `Now guiding you as **${ag.en}**. Ask your question below and I will reason deeply from this perspective.`,
-          `இப்போது **${ag.ta}** ஆக உங்களுக்கு வழிகாட்டுகிறேன். உங்கள் கேள்வியைக் கேளுங்கள்.`
+          `Namaskaram! I am **${ag.nameEn}** (*${ag.roleEn}*). Ask your question below and I will guide you with clarity and care.`,
+          `வணக்கம்! நான் **${ag.nameTa}** (*${ag.roleTa}*). உங்கள் கேள்வியை இங்கே கேளுங்கள்.`
         )
       );
     });
@@ -1637,10 +1824,10 @@ ${parts.join("\n\n")}`;
       const engLabel = engineSel.options[engineSel.selectedIndex]?.textContent || val;
       addMsg(
         "a",
-        t("AI Engine Updated", "AI இயந்திரம் மாற்றப்பட்டது"),
+        t("Guidance Mode Updated", "வழிகாட்டு முறை மாற்றப்பட்டது"),
         t(
-          `Active reasoning engine set to **${engLabel}**. Your next question will run directly on this engine.`,
-          `செயலில் உள்ள AI இயந்திரம்: **${engLabel}**. உங்கள் அடுத்த கேள்வி இதில் நேரடியாக இயங்கும்.`
+          `Active guidance engine set to **${engLabel}**.`,
+          `செயலில் உள்ள வழிகாட்டு முறை: **${engLabel}**.`
         )
       );
     });
@@ -1675,8 +1862,9 @@ ${parts.join("\n\n")}`;
     syncPlaceholders();
     window.addEventListener("vwa:lang-changed", syncPlaceholders);
 
-    // Expose public native Teacher API for all pages & docked classroom panels
+    // Expose public native Guru Council API for all pages & docked classroom panels
     window.GKD_TEACHER = {
+      AGENTS,
       open: openDrawer,
       close: closeDrawer,
       ask: (q, opts) => { openDrawer(); return ask(q, opts); },

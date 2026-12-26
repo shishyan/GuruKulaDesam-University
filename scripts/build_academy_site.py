@@ -230,7 +230,7 @@ def render_shell(
             <li><a href="{r}/boards/">{bi("Indian Boards School (Classes 1–12)", "இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)")}</a></li>
             <li><a href="{r}/videos/">{bi("Media — Series & Playlists", "ஊடகம் — தொடர்கள் & தொகுப்புகள்")}</a></li>
             <li><a href="{r}/audio/">{bi("Music — Devotional Albums & Audio", "இசை — பக்திப் பாடல்கள் & ஆடியோ")}</a></li>
-            <li><a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a></li>
+            <li><a href="{r}/reader/">{bi("Gurukulam Web Book Reader", "குருகுல வலை வாசிப்பகம்")}</a></li>
             <li><a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் PDF வாசிப்பகம்")}</a></li>
           </ul>
         </div>
@@ -284,7 +284,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Serif+Devanagari:wght@700;800;900&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=11.1">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=13.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -387,7 +387,7 @@ def render_shell(
               <div class="vwa-mega-col">
                 <h5>☸ {bi("82-Book Sacred Library", "82 வேத-தமிழ் பாடநூல்கள்")}</h5>
                 <a href="{r}/books/">{bi("Complete 82-Book Catalog", "82 நூல் முழு அட்டவணை")}<small>{bi("Dedicated English & Tamil engraved editions", "தனி ஆங்கிலம் & தமிழ் மரபுப் பதிப்புகள்")}</small></a>
-                <a href="{r}/reader/?book=1&ch=1">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}<small>{bi("Read chapters with live AI Acharya", "நேரடி AI ஆசிரியருடன் இயல் வாசிப்பு")}</small></a>
+                <a href="{r}/reader/?book=1&ch=1">{bi("Gurukulam Web Book Reader", "குருகுல வலை வாசிப்பகம்")}<small>{bi("Study with Maharishi Vasishtha &amp; Acharyas", "மகரிஷி வசிஷ்டர் &amp; ஆசாரியர்களுடன் வாசிப்பு")}</small></a>
                 <a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் வாரியான PDF வாசிப்பகம்")}<small>{bi("Full color & clean print B&W editions", "வண்ணம் & கருப்பு-வெள்ளை அச்சுப் பதிப்பு")}</small></a>
               </div>
               <div class="vwa-mega-col">
@@ -486,7 +486,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=11.1"></script>
+  <script src="{r}/assets/js/editorial.js?v=13.0"></script>
   <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.1" defer></script>
   <script src="{r}/assets/js/chapter-infographic-engine.js?v=1.1" defer></script>
   {extra_scripts}
@@ -634,7 +634,7 @@ def main():
                 <div>
                   <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#BE123C;margin-bottom:6px;">{bi("02 · Parent Mode", "02 · பெற்றோர் பிரிவு")}</div>
                   <h3 class="vwa-h3">{bi("Guide & Track Family", "குடும்ப முன்னேற்றம்")}</h3>
-                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Multi-child switcher, Child Diagnostic Assessment, AI Teacher Q&A transparency log & printable reports.", "பல குழந்தைகள் கண்காணிப்பு, திறன் மதிப்பீடு, AI கேள்விப் பதிவு & அச்சு அறிக்கை.")}</p>
+                  <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-2);">{bi("Multi-child switcher, Child Diagnostic Assessment, Acharya Q&A transparency log & printable reports.", "பல குழந்தைகள் கண்காணிப்பு, திறன் மதிப்பீடு, AI கேள்விப் பதிவு & அச்சு அறிக்கை.")}</p>
                 </div>
                 <span style="font-weight:700;font-size:0.84rem;color:#BE123C;">{bi("Open Parent Console →", "பெற்றோர் பகுதி →")}</span>
               </a>
@@ -1488,9 +1488,10 @@ def main():
         <select id="selLesson" aria-label="Select Lesson" style="display:none;"></select>
       </div>
       <div class="vwa-slim-group">
+        <span id="vwaSlimStarPill" class="vwa-slim-star-pill"></span>
         <button type="button" id="vwaFontDec" class="vwa-slim-btn" title="Smaller text">A−</button>
         <button type="button" id="vwaFontInc" class="vwa-slim-btn" title="Larger text">A+</button>
-        <button type="button" id="vwaAiToggle" class="vwa-slim-btn active">{bi("AI Teacher", "AI ஆசிரியர்")}</button>
+        <button type="button" id="vwaAiToggle" class="vwa-slim-btn vwa-slim-btn-gold">{bi("Ask Acharya", "குருவிடம் கேள்")}</button>
         <button type="button" id="vwaZenToggle" class="vwa-slim-btn">{bi("Focus", "கவனம்")}</button>
         <a id="vwaSlimPdfLink" class="vwa-slim-btn" href="{rd_r}/pdf/">{bi("Chapter PDF", "PDF")}</a>
         <a id="vwaSlimQuizLink" class="vwa-slim-btn" href="{rd_r}/my-learning/">{bi("Quiz", "தேர்வு")}</a>
@@ -1498,7 +1499,7 @@ def main():
       </div>
     </div>
 
-    <div id="vwaStudioShell" class="vwa-studio-shell">
+    <div id="vwaStudioShell" class="vwa-studio-shell ai-collapsed">
       <div class="gkd-u-wrap">
         <div id="activeStudentStrip" style="display:none;"></div>
         <section class="gkd-u-pane" id="paneShelf" style="display:none;"><div id="booksShelfGrid"></div><div id="booksShelfPager"></div></section>
@@ -1509,7 +1510,7 @@ def main():
         <section class="gkd-u-pane" id="paneAssess" style="display:none;"><div id="assessContent"></div></section>
         <section class="gkd-u-pane" id="paneProgress" style="display:none;"><div id="progressPaneBody"></div></section>
       </div>
-      <aside id="vwaAiTeacherPanel" class="vwa-ai-panel no-print" aria-label="Interactive AI Teacher"></aside>
+      <aside id="vwaAiTeacherPanel" class="vwa-ai-panel no-print" aria-label="Gurukulam Acharya Panel"></aside>
     </div>
     '''
     rd_scripts = f'''
@@ -1518,8 +1519,8 @@ def main():
       window.GKD_PORTAL_BASE = "{rd_r}";
       window.GKD_DATA_BASE = "{rd_r}/data";
     </script>
-    <script src="{rd_r}/assets/js/univ-portal.js?v=9.5"></script>
-    <script src="{rd_r}/assets/js/ai-teacher.js?v=9.6"></script>
+    <script src="{rd_r}/assets/js/univ-portal.js?v=13.0"></script>
+    <script src="{rd_r}/assets/js/ai-teacher.js?v=13.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function () {{
         var api = window.GKD_PORTAL_API;
@@ -1549,7 +1550,7 @@ def main():
       }});
     </script>
     '''
-    write_page(rd_path, render_shell(rd_path, "AI-Guided Web Book Reader | Guru Kula Desam — Duty. Dignity. Discipline.", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
+    write_page(rd_path, render_shell(rd_path, "Gurukulam Web Book Reader | Guru Kula Desam — Duty. Dignity. Discipline.", "3-Pane Interactive Study Studio with Illustrated Books and Text/Voice/Visual AI Teacher.", "books", rd_body, academy, extra_head=f'<link rel="stylesheet" href="{rd_r}/assets/css/univ.css?v=6.0">', extra_scripts=rd_scripts, body_class="vwa-site vwa-workspace vwa-reader-page", hide_footer=True))
     generated.append(rd_path)
 
     # 8B. /pdf/ — Full-Viewport Chapter-Split In-Page PDF Study Room
@@ -1567,7 +1568,7 @@ def main():
     '''
     pf_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{pf_r}";window.GKD_DATA_BASE="{pf_r}/data";</script>
-    <script src="{pf_r}/assets/js/univ-portal.js?v=6.0"></script>
+    <script src="{pf_r}/assets/js/univ-portal.js?v=13.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1593,7 +1594,7 @@ def main():
       <div class="vwa-slim-group">
         <a class="vwa-slim-btn" href="{ml_r}/student/">{bi("Student Hub", "மாணவர் மையம்")}</a>
         <a class="vwa-slim-btn" href="{ml_r}/courses/">{bi("20 Courses", "20 பாடங்கள்")}</a>
-        <a class="vwa-slim-btn" href="{ml_r}/reader/">{bi("AI Reader", "AI வாசிப்பகம்")}</a>
+        <a class="vwa-slim-btn" href="{ml_r}/reader/">{bi("Book Reader", "நூல் வாசிப்பகம்")}</a>
         <a class="vwa-slim-btn" href="{ml_r}/pdf/">{bi("Chapter PDF", "PDF நூல்")}</a>
       </div>
     </div>
@@ -1615,7 +1616,7 @@ def main():
     '''
     ml_scripts = f'''
     <script>window.GKD_PORTAL_MODE="all";window.GKD_PORTAL_BASE="{ml_r}";window.GKD_DATA_BASE="{ml_r}/data";</script>
-    <script src="{ml_r}/assets/js/univ-portal.js?v=6.0"></script>
+    <script src="{ml_r}/assets/js/univ-portal.js?v=13.0"></script>
     <script>
       window.addEventListener("gkd:portal-ready", function(){{
         var api = window.GKD_PORTAL_API;
@@ -1646,7 +1647,7 @@ def main():
       </div>
     </section>
     <section class="vwa-section-sm"><div class="vwa-container"><div class="gkd-ch-infographic-mount" data-ig-pack="site_hubs" data-ig-index="1" style="margin-bottom:22px;"></div><div id="vwaCoursesApp"><div class="vwa-card">{bi("Loading 40 Counseling Mini-Books…", "40 ஆலோசனைச் சிறுநூல்கள் ஏற்றப்படுகின்றன…")}</div></div></div></section>
-    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=7.0"></script>'))
+    ''', academy, extra_scripts=f'<script src="{co_r}/assets/js/school-os.js?v=13.0"></script>'))
     generated.append(co_path)
 
     # 40 Dedicated Counseling Mini-Book Pages (/courses/<id>/index.html)
@@ -1671,24 +1672,24 @@ def main():
                       <span>{bi(e(c_item["title_en"]), e(c_item["title_ta"]))}</span>
                     </nav>
                     <div class="gkd-ch-infographic-mount" data-ig-pack="course_{e(cid)}" data-ig-index="0" style="margin-bottom:20px;"></div>
-                    <div class="vwa-counsel-studio">
+                    <div class="vwa-counsel-studio ai-collapsed">
                       <div id="vwaCounselingBook" data-course-id="{e(cid)}">
                         <div class="vwa-card">{bi("Loading Counseling Mini-Book…", "ஆலோசனைச் சிறுநூல் ஏற்றப்படுகிறது…")}</div>
                       </div>
-                      <aside id="vwaAiCounselorPanel" class="vwa-ai-panel no-print" aria-label="AI Guru Counselor"></aside>
+                      <aside id="vwaAiCounselorPanel" class="vwa-ai-panel no-print" aria-label="Gurukulam Counselor"></aside>
                     </div>
                   </div>
                 </section>
                 ''',
                 academy,
-                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=9.5"></script>',
+                extra_scripts=f'<script src="{cm_r}/assets/js/counseling-reader.js?v=13.0"></script>',
             ),
         )
         generated.append(cm_path)
 
     for role_slug, role_nav, role_title, role_desc, mount_id in [
         ("student/index.html", "student", "Student Mode — Self-Study Hub | Guru Kula Desam — Duty. Dignity. Discipline.", "Student-first dashboard with XP, focus streaks, active books, merit badges, and AI Teacher launch.", "vwaStudentDashboard"),
-        ("parent/index.html", "parent", "Parent Mode — Family Console | Guru Kula Desam — Duty. Dignity. Discipline.", "Monitor siblings, review AI Teacher Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
+        ("parent/index.html", "parent", "Parent Mode — Family Console | Guru Kula Desam — Duty. Dignity. Discipline.", "Monitor siblings, review Acharya Q&A logs, run Child Assessments, and print family progress reports.", "vwaParentDashboard"),
         ("teacher/index.html", "teacher", "Teacher Mode — Cohort & Assignment Studio | Guru Kula Desam — Duty. Dignity. Discipline.", "Manage student cohorts, assign weekly chapters and character badges, and monitor mastery.", "vwaTeacherDashboard"),
         ("admin/index.html", "admin", "Admin Mode — AI & Academy Control | Guru Kula Desam — Duty. Dignity. Discipline.", "Configure live Gemini AI Teacher and voice settings, inspect 82-book/Chapter-PDF health, and backup LMS data.", "vwaAdminDashboard"),
     ]:
@@ -1699,7 +1700,7 @@ def main():
             <div id="{mount_id}"><div class="vwa-card">{bi("Loading workspace…", "பகுதி ஏற்றப்படுகிறது…")}</div></div>
           </div>
         </section>
-        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=7.0"></script>'))
+        ''', academy, extra_scripts=f'<script src="{rr}/assets/js/school-os.js?v=13.0"></script>'))
         generated.append(role_slug)
 
     # =====================================================================

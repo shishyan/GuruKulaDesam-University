@@ -569,28 +569,67 @@
   }
 
   /* =====================================================================
-     MOUNT AI GURU COUNSELOR SIDEBAR (Text · Neural Voice · Whisper Mic · Visual)
+     MOUNT SAPTA RISHI / MATHA COUNSELOR SIDEBAR (Hidden by default -> Bottom-Right Guru Icon)
      ===================================================================== */
+  function pickCourseGuru(book) {
+    const sig = String((book && (book.id || book.book_title_en)) || "").toLowerCase();
+    if (/addiction|alcohol|smoking|vaping|gambling|pornography|gaming|social-media|binge|doomscroll|hustle|ai-dependency/.test(sig)) {
+      return {
+        en: "Maharishi Vishwamitra",
+        ta: "மகரிஷி விஸ்வாமித்திரர்",
+        hi: "महर्षि विश्वामित्र",
+        te: "మహర్షి విశ్వామిత్రుడు",
+        roleEn: "Discipline & Recovery Mentor · Private 1-on-1",
+        roleTa: "மனவலிமை & மீட்பு வழிகாட்டி · தனிப்பட்ட ஆலோசனை",
+      };
+    }
+    if (/exam|study|focus|peer|student|college|school|scattered|lateness/.test(sig)) {
+      return {
+        en: "Mata Gargi",
+        ta: "கார்கி அம்மையார்",
+        hi: "माता गार्गी",
+        te: "మాత గార్గి",
+        roleEn: "Student Focus & Study Mentor · Private 1-on-1",
+        roleTa: "மாணவர் கவனம் & கல்வி வழிகாட்டி · தனிப்பட்ட ஆலோசனை",
+      };
+    }
+    return {
+      en: "Mata Anasuya",
+      ta: "அனுசூயா அம்மையார்",
+      hi: "माता अनसूया",
+      te: "మాత అనసూయ",
+      roleEn: "Family & Emotional Peace Counselor · Private 1-on-1",
+      roleTa: "குடும்ப & மன அமைதி ஆலோசகர் · தனிப்பட்ட ஆலோசனை",
+    };
+  }
+
   function mountCounselorPanel() {
     const host = document.getElementById("vwaAiCounselorPanel");
     if (!host || !activeBook) return;
     const base = window.VWA_ROOT || "../..";
+    const guru = pickCourseGuru(activeBook);
+    const studio = host.closest(".vwa-counsel-studio");
+
+    // Hide chat side window by default until student clicks bottom-right Guru icon!
+    if (studio) studio.classList.add("ai-collapsed");
+    host.setAttribute("aria-label", `${guru.en} — Gurukulam Counselor`);
 
     host.innerHTML = `
       <div class="vwa-ai-head">
-        <div style="display:flex;align-items:center;gap:10px;">
+        <div style="display:flex;align-items:center;gap:10px;min-width:0;">
           <div class="vwa-ai-avatar" id="vwaCounselVoiceWave">
-            <img src="${base}/assets/logo.png" alt="AI Guru Counselor">
+            <img src="${base}/assets/logo.png" alt="${esc(guru.en)}">
           </div>
-          <div>
-            <div style="font-family:var(--font-display);font-weight:700;font-size:0.94rem;color:var(--ink);">
-              ${t("AI Guru Counselor", "AI குரு ஆலோசகர்")}
+          <div style="min-width:0;">
+            <div style="font-family:var(--font-display);font-weight:800;font-size:0.94rem;color:var(--ink);">
+              ${t(guru.en, guru.ta)}
             </div>
             <div style="font-size:0.73rem;color:var(--emerald);font-weight:600;">
-              ${t("Private 1-on-1 · Text Guidance", "தனிப்பட்ட ஆலோசனை · உரை வழிகாட்டல்")}
+              ${t(guru.roleEn, guru.roleTa)}
             </div>
           </div>
         </div>
+        <button type="button" id="vwaCounselCloseBtn" class="vwa-ai-close-btn" title="Hide Counselor Panel" aria-label="Hide Counselor Panel">×</button>
       </div>
 
       <div class="vwa-ai-chips">
@@ -603,17 +642,57 @@
       <div class="vwa-ai-messages" id="vwaCMessages" aria-live="polite">
         <div class="vwa-ai-msg bot">
           ${t(
-            `Namaskaram. You are safe here. As you walk through "${activeBook.book_title_en}", type anytime an urge feels heavy — zero judgment, calm Vedic clarity, and practical next steps.`,
-            `வணக்கம். இங்கே நீங்கள் பாதுகாப்பாக உள்ளீர்கள். "${activeBook.book_title_ta}" பயணத்தில் மனம் சஞ்சலப்படும்போது எப்போது வேண்டுமானாலும் எழுதிக் கேட்கலாம்.`
+            `Namaskaram. I am <strong>${esc(guru.en)}</strong>. You are safe here. As you walk through "${activeBook.book_title_en}", type anytime a thought or urge feels heavy — zero judgment, calm Vedic clarity, and practical next steps.`,
+            `வணக்கம். நான் <strong>${esc(guru.ta)}</strong>. இங்கே நீங்கள் பாதுகாப்பாக உள்ளீர்கள். "${activeBook.book_title_ta}" பயணத்தில் மனம் சஞ்சலப்படும்போது எப்போது வேண்டுமானாலும் எழுதிக் கேட்கலாம்.`
           )}
         </div>
       </div>
 
       <form class="vwa-ai-form" id="vwaCForm">
-        <input id="vwaCInput" type="text" placeholder="${t("Type openly with your Counselor...", "ஆலோசகரிடம் வெளிப்படையாகக் கேளுங்கள்...")}">
+        <input id="vwaCInput" type="text" placeholder="${t(`Ask ${guru.en} openly...`, `${guru.ta} அவர்களிடம் வெளிப்படையாகக் கேளுங்கள்...`)}">
         <button type="submit" class="vwa-btn vwa-btn-crimson vwa-btn-sm">${t("Ask", "கேள்")}</button>
       </form>
     `;
+
+    // Mount dedicated Bottom-Right Floating Guru Icon to open/expand counselor side panel!
+    let fab = document.getElementById("vwaGuruFab");
+    if (!fab) {
+      fab = document.createElement("button");
+      fab.type = "button";
+      fab.id = "vwaGuruFab";
+      fab.className = "vwa-guru-fab no-print";
+      document.body.appendChild(fab);
+    }
+    fab.setAttribute("aria-label", `Open ${guru.en} Chat`);
+    fab.innerHTML = `
+      <span class="vwa-guru-fab-avatar"><img src="${base}/assets/logo.png" alt="${esc(guru.en)}"></span>
+      <span class="vwa-guru-fab-meta">
+        <span class="vwa-guru-fab-kicker">${t("Ask Counselor", "குருவிடம் கேள்")}</span>
+        <span class="vwa-guru-fab-name">${esc(t(guru.en, guru.ta))}</span>
+      </span>
+      <span class="vwa-guru-fab-dot" aria-hidden="true"></span>
+    `;
+
+    const setCounselOpen = (open) => {
+      if (!studio) return;
+      studio.classList.toggle("ai-collapsed", !open);
+      fab.classList.toggle("is-open", open);
+      const topGuruBtn = document.getElementById("vwaCourseGuruBtn");
+      if (topGuruBtn) topGuruBtn.classList.toggle("active", open);
+      if (open) {
+        const inpEl = document.getElementById("vwaCInput");
+        if (inpEl) setTimeout(() => { try { inpEl.focus({ preventScroll: true }); } catch {} }, 120);
+      }
+    };
+    window.VWA_TOGGLE_GURU_PANEL = (forceOpen) => {
+      if (!studio) return;
+      const isOpen = !studio.classList.contains("ai-collapsed");
+      const next = typeof forceOpen === "boolean" ? forceOpen : !isOpen;
+      setCounselOpen(next);
+    };
+    fab.onclick = () => window.VWA_TOGGLE_GURU_PANEL();
+    const cClose = document.getElementById("vwaCounselCloseBtn");
+    if (cClose) cClose.onclick = () => setCounselOpen(false);
 
     const msgs = document.getElementById("vwaCMessages");
     const inp = document.getElementById("vwaCInput");
@@ -676,20 +755,80 @@
     const journalVal = (rec.journals && rec.journals[String(ses.session_num)]) || "";
     const checkedSteps = new Set((rec.checkedSteps && rec.checkedSteps[String(ses.session_num)]) || []);
     const isSesDone = doneSet.has(ses.session_num);
+    const guru = pickCourseGuru(activeBook);
+    const cel = window.GKD_CELEBRATE;
+    const totalStars = cel ? cel.computeTotalStars() : doneSet.size * 5;
+    const rankInfo = cel ? cel.getRank(totalStars) : { cur: { icon: "⭐", en: "Vidya Star", ta: "வித்யா நட்சத்திரம்" }, next: null, toNext: 0 };
+    const muted = cel ? cel.isMuted() : false;
+    const courseStars = doneSet.size * 5 + (rec.vowSigned ? 5 : 0) + (doneSet.size >= activeBook.sessions.length ? 15 : 0);
+
+    // Mount cohesive Warm Red Top Bar at top of Course View (<main>)
+    const mainEl = document.querySelector("main");
+    if (mainEl) {
+      let cBar = document.getElementById("vwaCourseTopBar");
+      if (!cBar) {
+        cBar = document.createElement("div");
+        cBar.id = "vwaCourseTopBar";
+        cBar.className = "vwa-slim-bar vwa-course-top-bar no-print";
+        mainEl.prepend(cBar);
+      }
+      cBar.innerHTML = `
+        <div class="vwa-slim-group">
+          <a class="vwa-slim-btn" href="${base}/courses/">← ${t("40 Courses", "40 சிறுநூல்கள்")}</a>
+          <span class="vwa-slim-title">${esc(t(activeBook.book_title_en, activeBook.book_title_ta))}</span>
+        </div>
+        <div class="vwa-slim-group">
+          <span class="vwa-slim-star-pill">${rankInfo.cur.icon} ★ ${totalStars} · ${doneSet.size}/${activeBook.sessions.length} ${t("Sessions", "அமர்வுகள்")}</span>
+          <button type="button" id="vwaCourseSoundBtn" class="vwa-slim-btn" title="Toggle Celebration Sound">${muted ? "🔇" : "🔊"} ${muted ? t("Muted", "ஒலி இல்லை") : t("Sound On", "ஒலி")}</button>
+          <button type="button" id="vwaCourseGuruBtn" class="vwa-slim-btn vwa-slim-btn-gold">${esc(t(guru.en, guru.ta))}</button>
+        </div>
+      `;
+      const sBtn = document.getElementById("vwaCourseSoundBtn");
+      if (sBtn && cel) sBtn.onclick = () => { cel.toggleMute(); renderMiniBook(false); };
+      const gBtn = document.getElementById("vwaCourseGuruBtn");
+      if (gBtn) gBtn.onclick = () => { if (window.VWA_TOGGLE_GURU_PANEL) window.VWA_TOGGLE_GURU_PANEL(); };
+    }
 
     root.innerHTML = `
-      <!-- 1. HERO NARRATIVE VIDEO ANIMATION STAGE (Nano3 Storyboard + 2.5D Ken Burns + Deep Male/Female & Tamil Free TTS) -->
+      <!-- 0. PROMINENT CHAPTER / SESSION ACHIEVEMENT & STAR TRACKER BANNER -->
+      <section class="gkd-ch-tracker-banner" aria-label="Student Session Star Tracker">
+        <div class="gkd-ch-tr-top">
+          <div class="gkd-ch-tr-id">
+            <span class="gkd-ch-tr-rank">${rankInfo.cur.icon} ${esc(t(rankInfo.cur.en, rankInfo.cur.ta))}</span>
+            <span class="gkd-ch-tr-stars">★ ${totalStars} ${t("Vidya Stars", "வித்யா நட்சத்திரங்கள்")}</span>
+            <span class="gkd-ch-tr-course-pts">${t(`+${courseStars} ★ in this course`, `இப்பாடத்தில் +${courseStars} ★`)}</span>
+          </div>
+          <div class="gkd-ch-tr-actions">
+            <span class="gkd-ch-tr-pct">${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions", "அமர்வுகள்")} (${pct}%)</span>
+          </div>
+        </div>
+        <div class="gkd-ch-tr-bar-wrap">
+          <div class="gkd-ch-tr-bar-fill" style="width:${Math.max(4, pct)}%;"></div>
+        </div>
+        <div class="gkd-ch-tr-constellation">
+          ${activeBook.sessions.map((s, idx) => {
+            const d = doneSet.has(s.session_num);
+            const act = idx === activeSessionIdx;
+            return `<button type="button" class="gkd-star-node ${d ? "earned" : ""} ${act ? "current" : ""}" data-sidx="${idx}" title="${esc(t(s.title_en, s.title_ta))}">
+              <span class="gkd-star-glyph">${d ? "★" : "☆"}</span>
+              <span class="gkd-star-lbl">${t(`S${s.session_num}`, `அ${s.session_num}`)}</span>
+            </button>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <!-- 1. HERO NARRATIVE VIDEO ANIMATION STAGE -->
       <section style="margin-bottom:18px;">
         <div id="vwaHeroCinemaStage" style="margin-bottom:12px;"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:11px 16px;border-radius:12px;background:#0F172A;color:#F8FAFC;">
           <div style="flex:1;min-width:210px;">
             <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#CBD5E1;margin-bottom:5px;">
               <span>${t(`Your Recovery Journey · ${stu.name}`, `உங்கள் மீட்புப் பயணம் · ${stu.name}`)} · ${esc(t(activeBook.voice_label_en || "Deep Narrative Voice", activeBook.voice_label_ta || "தமிழ் குரல் வழிகாட்டல்"))}</span>
-              <span style="color:#FDE68A;">${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions Completed", "அமர்வுகள் நிறைவு")} (${pct}%)</span>
+              <span style="color:#FDE68A;">★ ${doneSet.size} / ${activeBook.sessions.length} ${t("Sessions Completed", "அமர்வுகள் நிறைவு")} (${pct}%)</span>
             </div>
             <div class="vwa-rec-prog-track"><div class="vwa-rec-prog-fill" style="width:${pct}%;background:linear-gradient(90deg,#F59E0B,#10B981);"></div></div>
           </div>
-          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/counseling/">← ${t("All 108 Counseling Programs", "அனைத்து 108 ஆலோசனைகள்")}</a>
+          <a class="vwa-audio-chip" style="text-decoration:none;" href="${base}/courses/">← ${t("All 40 Counseling Mini-Books", "அனைத்து 40 ஆலோசனைகள்")}</a>
         </div>
       </section>
 
@@ -699,7 +838,7 @@
           const isDone = doneSet.has(s.session_num);
           const active = idx === activeSessionIdx;
           return `<button type="button" class="vwa-step-btn ${active ? "active" : ""} ${isDone ? "done" : ""}" data-sidx="${idx}" style="${active ? `background:${c};border-color:${c};` : ""}">
-            <span class="num">${isDone ? "✓ " : ""}${t(`Step ${s.session_num}`, `படி ${s.session_num}`)}</span>
+            <span class="num">${isDone ? "★ " : ""}${t(`Step ${s.session_num}`, `படி ${s.session_num}`)}</span>
             <span class="lbl">${esc(t(s.timeline_en, s.timeline_ta))}</span>
           </button>`;
         }).join("")}
@@ -796,7 +935,7 @@
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
               <button type="button" id="vwaSaveJournalBtn" class="vwa-btn vwa-btn-outline vwa-btn-sm">${t("Save Reflection", "சேமி")}</button>
               <button type="button" id="vwaCompleteSessionBtn" class="vwa-btn ${isSesDone ? "vwa-btn-outline" : "vwa-btn-crimson"} vwa-btn-sm">
-                ${isSesDone ? t("Session Completed ✓", "அமர்வு நிறைவு ✓") : t(`Complete Session ${ses.session_num} →`, `அமர்வு ${ses.session_num} நிறைவு செய் →`)}
+                ${isSesDone ? t("★★★ Session Completed (+5 ★)", "★★★ அமர்வு நிறைவு (+5 ★)") : t(`★ Complete Session ${ses.session_num} (+5 ★) →`, `★ அமர்வு ${ses.session_num} நிறைவு (+5 ★) →`)}
               </button>
             </div>
           </div>
@@ -823,27 +962,48 @@
       </article>
     `;
 
-    // Bind interactive practice checkboxes
+    // Bind interactive practice checkboxes (award +1 Star + gentle chime!)
     root.querySelectorAll(".vwa-prac-cb").forEach((cb) => {
       cb.onchange = () => {
         const idx = Number(cb.dataset.pidx);
         const sKey = String(ses.session_num);
         rec.checkedSteps = rec.checkedSteps || {};
         const set = new Set(rec.checkedSteps[sKey] || []);
+        const added = cb.checked && !set.has(idx);
         if (cb.checked) set.add(idx); else set.delete(idx);
         rec.checkedSteps[sKey] = [...set];
         saveJson(COUNSEL_KEY, all);
         cb.closest("label").classList.toggle("checked", cb.checked);
+        if (added && window.GKD_CELEBRATE) {
+          window.GKD_CELEBRATE.chimeStep();
+          window.GKD_CELEBRATE.showAwardToast({
+            icon: "★",
+            kicker: t("Daily Dharma Step", "அன்றாட அறப் பயிற்சி"),
+            title: t("Practice Step Completed!", "பயிற்சிப் படி நிறைவு!"),
+            starsText: "+1 ★",
+            duration: 2400,
+          });
+        }
       };
     });
 
-    // Bind Honesty Vow
+    // Bind Honesty Vow (+5 Stars!)
     const vowCb = document.getElementById("vwaVowCheck");
     if (vowCb) {
       vowCb.onchange = () => {
+        const newlySigned = vowCb.checked && !rec.vowSigned;
         rec.vowSigned = vowCb.checked;
         saveJson(COUNSEL_KEY, all);
         syncBadgeCompletion(stu.id, activeBook.id, rec.completedSessions || []);
+        if (newlySigned && window.GKD_CELEBRATE) {
+          window.GKD_CELEBRATE.chimeLesson();
+          window.GKD_CELEBRATE.showAwardToast({
+            icon: "🪔",
+            kicker: t("Noble Vow Sealed", "நேர்மை உறுதிமொழி"),
+            title: t("Honesty Vow Signed!", "நேர்மை உறுதிமொழி ஏற்கப்பட்டது!"),
+            starsText: "+5 ★",
+          });
+        }
         renderMiniBook();
       };
     }
@@ -907,11 +1067,35 @@
         hasUserInteracted = true;
         saveJournal();
         const set = new Set(rec.completedSessions || []);
+        const newlyCompleted = !set.has(ses.session_num);
         if (set.has(ses.session_num)) set.delete(ses.session_num);
         else set.add(ses.session_num);
         rec.completedSessions = [...set].sort((a, b) => a - b);
         saveJson(COUNSEL_KEY, all);
         syncBadgeCompletion(stu.id, activeBook.id, rec.completedSessions);
+        if (newlyCompleted && window.GKD_CELEBRATE) {
+          const allDone = rec.completedSessions.length >= activeBook.sessions.length;
+          if (allDone) {
+            window.GKD_CELEBRATE.chimeChapter();
+            window.GKD_CELEBRATE.showAwardToast({
+              icon: "👑",
+              kicker: t("Lotus Course Crown Unlocked!", "முழுப் பாட மகுடம் வென்றீர்கள்!"),
+              title: t(`All 6 Sessions Completed!`, `அனைத்து 6 அமர்வுகளும் நிறைவு!`),
+              subtitle: t(activeBook.book_title_en, activeBook.book_title_ta),
+              starsText: "+20 ★",
+              duration: 5000,
+            });
+          } else {
+            window.GKD_CELEBRATE.chimeLesson();
+            window.GKD_CELEBRATE.showAwardToast({
+              icon: "★★★",
+              kicker: t("Gurukulam Progress Star", "குருகுல சாதனை நட்சத்திரம்"),
+              title: t(`Session ${ses.session_num} Completed!`, `அமர்வு ${ses.session_num} நிறைவு!`),
+              subtitle: t(`${rec.completedSessions.length} of ${activeBook.sessions.length} sessions complete — keep going!`, `${rec.completedSessions.length}/${activeBook.sessions.length} அமர்வுகள் நிறைவு — அருமை!`),
+              starsText: "+5 ★",
+            });
+          }
+        }
         renderMiniBook(false);
       };
     }

@@ -32,7 +32,7 @@
       ta: "மாணவர்",
       workspaceEn: "Student Learning Hub",
       workspaceTa: "மாணவர் கற்றல் மையம்",
-      descEn: "Daily study quests, 82 Vedic books, Indian School Boards, badges & AI Acharya.",
+      descEn: "Daily study quests, 82 Vedic books, Indian School Boards, stars & Sapta Rishi Gurus.",
       descTa: "தினசரி படிப்பு இலக்கு, 82 வேத நூல்கள், பள்ளிப் பாடங்கள் & AI ஆசிரியர்.",
       path: "/student/",
       ctaEn: "Enter Student Hub →",
@@ -927,7 +927,7 @@
       { kind: "Page", title: "Music — Sacred Tamil Albums & Continuous Audio", ta: "இசை — பக்திப் பாடல் ஆல்பங்கள்", url: `${r}/audio/` },
       { kind: "Page", title: "Child & Learner Assessment", ta: "மாணவர் திறன் மதிப்பீடு", url: `${r}/assessment/` },
       { kind: "Page", title: "Classes & Live Q&A", ta: "வகுப்புகள் & நேரலை Q&A", url: `${r}/classroom/` },
-      { kind: "Page", title: "AI-Guided Web Book Reader", ta: "AI ஆசிரியர் வலை வாசிப்பகம்", url: `${r}/reader/?book=1&ch=1` },
+      { kind: "Page", title: "Gurukulam Web Book Reader", ta: "குருகுல வலை வாசிப்பகம்", url: `${r}/reader/?book=1&ch=1` },
       { kind: "Page", title: "Settings & Personalization", ta: "அமைப்புகள் & தனிப்பயனாக்கம்", url: `${r}/settings/` },
     ];
     try {

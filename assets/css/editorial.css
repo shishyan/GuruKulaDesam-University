@@ -1681,16 +1681,24 @@ body.vwa-zen .vwa-studio-shell { grid-template-columns: minmax(0, 1fr) !importan
 /* 3-Pane Interactive Study Studio (/reader/ + Docked Right AI Teacher) */
 body.vwa-reader-page .vwa-studio-shell {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 370px;
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   width: 100%;
   min-height: calc(100vh - 114px);
 }
-body.vwa-reader-page .vwa-studio-shell.ai-collapsed {
-  grid-template-columns: minmax(0, 1fr);
+body.vwa-reader-page .vwa-studio-shell:not(.ai-collapsed) .vwa-ai-panel {
+  position: fixed !important;
+  top: 122px !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: auto !important;
+  width: min(390px, 100vw) !important;
+  z-index: 99985 !important;
+  border-left: 2px solid rgba(184, 49, 26, 0.25) !important;
+  box-shadow: -14px 0 42px rgba(15, 23, 42, 0.22) !important;
 }
 body.vwa-reader-page .vwa-studio-shell.ai-collapsed .vwa-ai-panel {
-  display: none;
+  display: none !important;
 }
 body.vwa-reader-page .gkd-wb-layout {
   grid-template-columns: 260px minmax(0, 1fr) !important;
@@ -1853,15 +1861,24 @@ body.vwa-reader-page .gkd-wb-main {
    ========================================================================== */
 .vwa-counsel-studio {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 365px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   align-items: start;
 }
 .vwa-counsel-studio .vwa-ai-panel {
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  top: 84px;
-  height: calc(100vh - 104px);
+  position: fixed !important;
+  top: 122px !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: auto !important;
+  width: min(390px, 100vw) !important;
+  z-index: 99985 !important;
+  border-radius: 0 !important;
+  border-left: 2px solid rgba(184, 49, 26, 0.25) !important;
+  box-shadow: -14px 0 42px rgba(15, 23, 42, 0.22) !important;
+}
+.vwa-counsel-studio.ai-collapsed .vwa-ai-panel {
+  display: none !important;
 }
 .vwa-counsel-hero {
   border: 1px solid var(--border);
@@ -6025,3 +6042,582 @@ html[data-theme="night"] .vwa-section-tint {
   border: 1px solid rgba(224, 174, 56, 0.45);
 }
 .vwa-lang-opt.active small { color: #F7D98B; }
+
+/* ==========================================================================
+   V13.0 PERMANENT 10% SITE ZOOM + WARM RED COURSE/BOOK/CHAPTER TOP BAR
+   + PROMINENT CHAPTER STAR TRACKER + FLOATING BOTTOM-RIGHT GURU ICON
+   ========================================================================== */
+
+/* 1. Permanent 10% Default Site Zoom (with crisp single-row header balance) */
+html {
+  zoom: 1.1;
+}
+@supports not (zoom: 1.1) {
+  html {
+    font-size: 110%;
+  }
+}
+@media (max-width: 760px) {
+  html {
+    zoom: 1.04;
+  }
+}
+
+/* Keep sticky header spacious & unclipped at 1280px–1440px under 10% zoom */
+.vwa-header-inner {
+  padding: 0 clamp(14px, 2.4vw, 40px) !important;
+  gap: 10px !important;
+}
+.vwa-nav {
+  gap: clamp(10px, 1.3vw, 20px) !important;
+}
+.vwa-header-actions {
+  gap: 7px !important;
+}
+.vwa-header .vwa-brand-name {
+  font-size: 1.04rem !important;
+}
+.vwa-header .vwa-brand-sub {
+  font-size: 0.67rem !important;
+}
+.vwa-header .vwa-btn-sm {
+  padding: 6px 11px !important;
+  font-size: 0.76rem !important;
+}
+.gkd-nav-teacher-btn {
+  padding: 6px 10px !important;
+  font-size: 0.76rem !important;
+}
+
+/* 2. Warm Sacred Red Top Bar for Course / Book / Chapter Views */
+.vwa-slim-bar {
+  position: sticky;
+  top: 74px;
+  z-index: 95;
+  background: linear-gradient(135deg, #9C2214 0%, #B8311A 52%, #8A1B0E 100%) !important;
+  color: #FFFFFF !important;
+  border-bottom: 2px solid rgba(244, 201, 93, 0.78) !important;
+  box-shadow: 0 8px 22px rgba(138, 27, 14, 0.24) !important;
+  padding: 9px clamp(14px, 2.6vw, 40px) !important;
+}
+.vwa-slim-bar strong,
+.vwa-slim-title {
+  color: #FFFFFF !important;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.vwa-slim-bar select {
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #1F120E !important;
+  border: 1px solid rgba(255, 232, 180, 0.65) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 6px rgba(68, 12, 6, 0.18);
+}
+.vwa-slim-bar .vwa-slim-btn {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 236, 198, 0.42) !important;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+.vwa-slim-bar .vwa-slim-btn:hover {
+  background: rgba(255, 255, 255, 0.26) !important;
+  border-color: #FDE68A !important;
+  color: #FFFFFF !important;
+}
+.vwa-slim-bar .vwa-slim-btn.active,
+.vwa-slim-bar .vwa-slim-btn.vwa-slim-btn-gold {
+  background: linear-gradient(135deg, #F5C852 0%, #E0A122 100%) !important;
+  color: #2B0D06 !important;
+  border-color: #FDE68A !important;
+  font-weight: 800 !important;
+}
+.vwa-slim-star-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(34, 8, 4, 0.34);
+  border: 1px solid rgba(253, 230, 138, 0.65);
+  color: #FDE68A;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.vwa-slim-star-pill:empty { display: none; }
+
+/* 3. Dignified Close Button & Bottom-Right Floating Guru Icon */
+.vwa-ai-close-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  color: var(--ink-2);
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.vwa-ai-close-btn:hover {
+  background: #FEE2E2;
+  border-color: #FCA5A5;
+  color: #991B1B;
+}
+
+.vwa-guru-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 99980;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 15px 6px 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #9C2214 0%, #B8311A 58%, #7F190D 100%);
+  color: #FFFFFF;
+  border: 2px solid rgba(245, 204, 92, 0.88);
+  box-shadow: 0 12px 32px rgba(127, 25, 13, 0.38), 0 0 0 3px rgba(245, 204, 92, 0.18);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.vwa-guru-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 38px rgba(127, 25, 13, 0.48), 0 0 0 4px rgba(245, 204, 92, 0.32);
+}
+.vwa-guru-fab.is-open {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px) scale(0.95);
+}
+/* Keep any back-to-top button comfortably above the floating Guru icon */
+#gkdBackToTop, .vwa-back-top, .gkd-back-top {
+  bottom: 84px !important;
+}
+@media (max-width: 1360px) {
+  .vwa-header-inner {
+    padding: 0 14px !important;
+    gap: 8px !important;
+  }
+  .vwa-nav {
+    gap: 10px !important;
+  }
+}
+.vwa-guru-fab-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #F7D98B;
+  background: #091228;
+  padding: 1px;
+  flex-shrink: 0;
+}
+.vwa-guru-fab-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.vwa-guru-fab-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.15;
+}
+.vwa-guru-fab-kicker {
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #FDE68A;
+}
+.vwa-guru-fab-name {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.vwa-guru-fab-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34D399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.28);
+  flex-shrink: 0;
+}
+
+/* 4. Prominent Chapter Student Tracking, Vidya Stars & Dignified Celebration Toast */
+.gkd-ch-tracker-banner {
+  background: linear-gradient(135deg, #FFFDF7 0%, #FFF7E2 52%, #FFF3EC 100%) !important;
+  border: 1.5px solid #E9C46A !important;
+  border-left: 5px solid #B8311A !important;
+  border-radius: 16px !important;
+  padding: 16px 20px !important;
+  margin: 0 0 22px !important;
+  box-shadow: 0 8px 26px rgba(161, 98, 7, 0.11) !important;
+}
+.gkd-ch-tracker-banner.is-crowned {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 55%, #ECFDF5 100%) !important;
+  border-color: #D97706 !important;
+  border-left-color: #059669 !important;
+}
+.gkd-ch-tr-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.gkd-ch-tr-id {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.gkd-ch-tr-rank {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #9C2214;
+  color: #FFFFFF !important;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.gkd-ch-tr-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  color: #FFFFFF !important;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(217, 119, 6, 0.28);
+}
+.gkd-ch-tr-next,
+.gkd-ch-tr-course-pts {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #92400E !important;
+}
+.gkd-ch-tr-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.gkd-ch-tr-pct {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #7C2D12 !important;
+}
+.gkd-ch-sound-btn {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid #E5B95C;
+  background: #FFFFFF;
+  color: #78350F !important;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.gkd-ch-sound-btn:hover {
+  background: #FEF3C7;
+}
+.gkd-ch-tr-bar-wrap {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(180, 83, 9, 0.14);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.gkd-ch-tr-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #B8311A 0%, #F59E0B 55%, #10B981 100%);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gkd-ch-tr-constellation {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.gkd-star-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #E2C68C;
+  background: #FFFFFF;
+  color: #64748B !important;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+.gkd-star-node:hover {
+  transform: translateY(-1px);
+  border-color: #D97706;
+}
+.gkd-star-node.earned {
+  background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+  border-color: #D97706;
+  color: #78350F !important;
+  box-shadow: 0 3px 10px rgba(217, 119, 6, 0.2);
+}
+.gkd-star-node.earned .gkd-star-glyph {
+  color: #D97706;
+  font-size: 0.94rem;
+}
+.gkd-star-node.current {
+  border-color: #B8311A;
+  box-shadow: 0 0 0 2px rgba(184, 49, 26, 0.18);
+}
+.gkd-star-crown-goal {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1.5px dashed #D97706;
+  background: rgba(255, 255, 255, 0.72);
+  color: #92400E !important;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+.gkd-star-crown-goal.earned {
+  border-style: solid;
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  border-color: #047857;
+  color: #FFFFFF !important;
+}
+
+/* Lesson Star Completion CTA & Bottom Reward Strip */
+body.vwa-workspace .gkd-star-claim-btn,
+.gkd-star-claim-btn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px !important;
+  border-radius: 999px !important;
+  border: 1.5px solid #B8311A !important;
+  background: linear-gradient(135deg, #B8311A 0%, #9C2214 100%) !important;
+  color: #FFFFFF !important;
+  font-family: var(--font-display) !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(184, 49, 26, 0.24) !important;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.gkd-star-claim-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 18px rgba(184, 49, 26, 0.34) !important;
+}
+body.vwa-workspace .gkd-star-claim-btn.is-earned,
+.gkd-star-claim-btn.is-earned {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+  border-color: #047857 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.26) !important;
+}
+.gkd-star-claim-lg {
+  padding: 10px 18px !important;
+  font-size: 0.86rem !important;
+}
+.gkd-lesson-reward-foot {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #FFFBEB 0%, #FFF5EB 100%);
+  border: 1.5px solid #F3D186;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gkd-lesson-reward-foot.is-earned {
+  background: linear-gradient(135deg, #ECFDF5 0%, #FFFBEB 100%);
+  border-color: #6EE7B7;
+}
+.gkd-lrf-copy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gkd-lrf-stars {
+  font-size: 1.25rem;
+  color: #D97706;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+.gkd-lrf-title {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #1F120E;
+}
+.gkd-lrf-sub {
+  font-size: 0.78rem;
+  color: #6B4F37;
+}
+
+/* Upgraded TOC Chapter Star Badges & Mini Progress Bar */
+.gkd-toc-star-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #F1F5F9;
+  color: #475569;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+.gkd-toc-star-badge.active {
+  background: #FEF3C7;
+  color: #B45309;
+}
+.gkd-toc-star-badge.crown {
+  background: #059669;
+  color: #FFFFFF;
+}
+.gkd-toc-mini-bar {
+  height: 5px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  overflow: hidden;
+  margin: 6px 0 5px;
+}
+.gkd-toc-mini-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #B8311A 0%, #F59E0B 60%, #10B981 100%);
+  transition: width 0.35s ease;
+}
+.gkd-wb-toc-subbtn.is-done .gkd-toc-sub-star {
+  color: #D97706;
+  font-weight: 800;
+}
+.gkd-toc-sub-star {
+  color: #CBD5E1;
+  font-size: 0.92rem;
+}
+
+/* Book Syllabus Chapter Star Badges (/books/<slug>/) */
+.gkd-syl-ch-stars {
+  margin-left: auto;
+  margin-right: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #FFF7ED;
+  border: 1px solid #FDBA74;
+  color: #9A3412;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.gkd-syl-ch-stars.active {
+  background: #FEF3C7;
+  border-color: #F59E0B;
+  color: #92400E;
+}
+.gkd-syl-ch-stars.crown {
+  background: #059669;
+  border-color: #059669;
+  color: #FFFFFF;
+}
+.gkd-les-star-tag {
+  color: #D97706;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+/* Dignified Golden Celebration Award Toast */
+.gkd-award-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 30px) scale(0.94);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #1E110B 0%, #3A140B 60%, #1F120E 100%);
+  color: #FFFFFF;
+  border: 2px solid #F5C852;
+  box-shadow: 0 20px 52px rgba(20, 8, 4, 0.45), 0 0 0 4px rgba(245, 200, 82, 0.22);
+  max-width: min(460px, 92vw);
+  transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gkd-award-toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+.gkd-award-toast-icon {
+  font-size: 1.55rem;
+  line-height: 1;
+  color: #FCD34D;
+  flex-shrink: 0;
+}
+.gkd-award-toast-kicker {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #FDE68A;
+}
+.gkd-award-toast-title {
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: #FFFFFF;
+}
+.gkd-award-toast-sub {
+  font-size: 0.78rem;
+  color: #E2E8F0;
+  margin-top: 2px;
+}
+.gkd-award-toast-pill {
+  margin-left: auto;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #F5C852 0%, #D97706 100%);
+  color: #2B0D06;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
