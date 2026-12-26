@@ -25,7 +25,7 @@
   const TTS_API = `${AI_API_BASE}/api/tts`;
   const STT_API = `${AI_API_BASE}/api/stt`;
   const WEBLLM_CDN = "https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm";
-  const TRANSFORMERS_CDN = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0";
+  const TRANSFORMERS_CDN = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0/+esm";
   const AI_CFG_KEY = "vwa_ai_config_v1";
   const AI_LOG_KEY = "vwa_ai_history_v1";
   const LMS_KEY = "gkd_univ_lms_v2";
@@ -1010,12 +1010,19 @@ ${parts.join("\n\n")}`;
         })
       : undefined;
 
-    const out = await gen(messages, {
-      max_new_tokens: Math.min(opts.maxTokens || 240, 320),
-      temperature: 0.45,
-      do_sample: true,
-      top_p: 0.9,
-      repetition_penalty: 1.12,
+    // Keep WASM prompt ultra-compact (~60 tokens) so CPU inference starts streaming in seconds!
+    const lastUser = [...messages].reverse().find((m) => m.role === "user")?.content || "";
+    const sysRaw = messages.find((m) => m.role === "system")?.content || "";
+    const compactSys = sysRaw.slice(0, 320);
+    const wasmMessages = [
+      { role: "system", content: compactSys },
+      { role: "user", content: lastUser.slice(0, 360) },
+    ];
+
+    const out = await gen(wasmMessages, {
+      max_new_tokens: Math.min(opts.maxTokens || 140, 160),
+      do_sample: false,
+      repetition_penalty: 1.15,
       streamer,
     });
 
@@ -1133,7 +1140,7 @@ ${parts.join("\n\n")}`;
           } catch {}
         }
         // Universal In-Browser Local SLM (CPU WASM — runs in EVERY browser with zero quota limits!)
-        const r = await runTransformersSLM("onnx-community/Qwen2.5-0.5B-Instruct", localMessages, opts);
+        const r = await runTransformersSLM("HuggingFaceTB/SmolLM2-135M-Instruct", localMessages, opts);
         return { text: r.text, hits, engineLabel: `${r.engineLabel} (Local Failover)` };
       }
     }
@@ -1157,7 +1164,7 @@ ${parts.join("\n\n")}`;
           return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
         } catch {}
       }
-      const r = await runTransformersSLM("onnx-community/Qwen2.5-0.5B-Instruct", localMessages, opts);
+      const r = await runTransformersSLM("HuggingFaceTB/SmolLM2-135M-Instruct", localMessages, opts);
       return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
     }
   }
@@ -1497,8 +1504,9 @@ ${parts.join("\n\n")}`;
           <select id="gkdEngineSel">
             <option value="auto" ${selectedEngine === "auto" ? "selected" : ""}>Smart Auto Reasoning (${localOllamaModels.length ? `Local Ollama: ${esc(localOllamaModels[0])}` : "Cloud 27B → Local Browser SLM"})</option>
             ${ollamaOptionsHtml}
-            <option value="onnx:onnx-community/Qwen2.5-0.5B-Instruct" ${selectedEngine === "onnx:onnx-community/Qwen2.5-0.5B-Instruct" ? "selected" : ""}>In-Browser Local SLM (Universal CPU/GPU): Qwen2.5 0.5B (Zero Quota)</option>
-            <option value="onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Ultra-Fast CPU): SmolLM2 360M (Zero Quota)</option>
+            <option value="onnx:HuggingFaceTB/SmolLM2-135M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-135M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Instant CPU): SmolLM2 135M (Zero Quota)</option>
+            <option value="onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ${selectedEngine === "onnx:HuggingFaceTB/SmolLM2-360M-Instruct" ? "selected" : ""}>In-Browser Local SLM (Balanced CPU): SmolLM2 360M (Zero Quota)</option>
+            <option value="onnx:onnx-community/Qwen2.5-0.5B-Instruct" ${selectedEngine === "onnx:onnx-community/Qwen2.5-0.5B-Instruct" ? "selected" : ""}>In-Browser Local SLM (Multilingual): Qwen2.5 0.5B (Zero Quota)</option>
             ${webGpuOptionsHtml}
             <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Cloud Edge: Gemma SEA-LION 27B (EN &amp; Tamil)</option>
             <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Cloud Edge: Qwen 3.8 27B</option>
