@@ -1,12 +1,12 @@
 {
-  "revision": "2026.12.26.01",
-  "updated_at": "2026-12-25T22:10:59Z",
+  "revision": "2026.12.26.02",
+  "updated_at": "2026-12-26T00:30:18Z",
   "generated": "2026-12-25",
   "source_of_truth": "Vedic_777_Books/data/",
   "backend_base_url": "https://shishyan.github.io/GuruKulaDesam-University/data",
-  "total_books": 65,
-  "total_chapters": 452,
-  "total_lessons": 3154,
+  "total_books": 82,
+  "total_chapters": 571,
+  "total_lessons": 3987,
   "folders": {
     "k12_color": "https://drive.google.com/open?id=1xVg7oHLCchhV4g0WacfVwhtwg0RfdXT1",
     "k12_bw": "https://drive.google.com/open?id=16UPUxVTiWYRhydNxYjYu-z08V2pgL9Ya",
@@ -430,7 +430,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade11.jpg",
+      "cover_thumb": "cover_book13.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1orARXFU_m-SGweWQc3v_q1pr4OYdyqbZ",
       "pdf_bw": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
@@ -443,7 +443,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=14FT0U7_9moCSqp6ktbyeeQGK_akuw7Nx",
       "revision": "2026.12.24.02",
       "slug": "sutraviyal",
-      "primary_level": 5
+      "primary_level": 5,
+      "cover": "assets/covers/cover_book13.jpg"
     },
     {
       "key": "14",
@@ -456,7 +457,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade5.jpg",
+      "cover_thumb": "cover_book14.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=14PexoyiOKbXQJQS2WObyr5eKmnwyy1Vf",
       "pdf_bw": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
@@ -469,7 +470,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1AGvGBK78dreGUX4-Rhm3IvLhJwZjj0gh",
       "revision": "2026.12.24.02",
       "slug": "vedangaviyal",
-      "primary_level": 5
+      "primary_level": 5,
+      "cover": "assets/covers/cover_book14.jpg"
     },
     {
       "key": "15",
@@ -482,7 +484,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade4.jpg",
+      "cover_thumb": "cover_book15.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1_ZVEvjn7eTmLTErWfe9mugMebvpJ5iYm",
       "pdf_bw": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
@@ -495,7 +497,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1xHHJA0MpKC_XMfua0Ky3oifIyLC6KZBK",
       "revision": "2026.12.24.02",
       "slug": "ramayanaviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book15.jpg"
     },
     {
       "key": "16",
@@ -508,7 +511,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade3.jpg",
+      "cover_thumb": "cover_book16.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1kHf6Cg-WeVjTmr7lNGE4COK-kmIKNqS3",
       "pdf_bw": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
@@ -521,7 +524,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1_n4ghHvbgnQ4QNKLr-zamYT277RE5ZZ3",
       "revision": "2026.12.24.02",
       "slug": "bharataviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book16.jpg"
     },
     {
       "key": "17",
@@ -534,7 +538,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade9_inbaviyal.jpg",
+      "cover_thumb": "cover_book17.jpg",
       "pages_color": 549,
       "pdf_color": "https://drive.google.com/open?id=1QP9o1-5r4Fcxo9PelKJtyLI9yXEvOPjR",
       "pdf_bw": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
@@ -547,7 +551,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=17RYY9rEfjHK_qhBbzQ4tRyht1gsmUN12",
       "revision": "2026.12.24.02",
       "slug": "ilakkanaviyal",
-      "primary_level": 5
+      "primary_level": 5,
+      "cover": "assets/covers/cover_book17.jpg"
     },
     {
       "key": "18",
@@ -560,7 +565,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade12.jpg",
+      "cover_thumb": "cover_book18.jpg",
       "pages_color": 550,
       "pdf_color": "https://drive.google.com/open?id=1n9DNHB25PL99TGPW2wFOUdQT_5wzVW6e",
       "pdf_bw": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
@@ -573,7 +578,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1zqdAmaJvUJLIyGfwdb0P_XaEl1ZnTDYG",
       "revision": "2026.12.24.02",
       "slug": "shastraviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book18.jpg"
     },
     {
       "key": "19",
@@ -586,7 +592,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade8.jpg",
+      "cover_thumb": "cover_book19.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1p8JBmoMFa0vd8gSaMq78A_797MzBndtF",
       "pdf_bw": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
@@ -599,7 +605,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1QtomRLhPgIBuRWHVZdOXWI1ICs6t7RPS",
       "revision": "2026.12.24.02",
       "slug": "veda-mantraviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book19.jpg"
     },
     {
       "key": "20",
@@ -612,7 +619,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade12.jpg",
+      "cover_thumb": "cover_book20.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=1xSN2Qi06Lg9niA4QLTyR_6Jh0WCIz1jb",
       "pdf_bw": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
@@ -625,7 +632,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1ne1zzPld4DZ7SVpAfVMNo9S_NAguAZ5W",
       "revision": "2026.12.24.02",
       "slug": "agamaviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book20.jpg"
     },
     {
       "key": "21",
@@ -638,7 +646,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade11.jpg",
+      "cover_thumb": "cover_book21.jpg",
       "pages_color": 546,
       "pdf_color": "https://drive.google.com/open?id=1erL15CGvPgCIx3S3JFKc04rM_SbeMr67",
       "pdf_bw": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
@@ -651,7 +659,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1BPt2TvLgqzswTxIHHl5TkHvX0kqld40o",
       "revision": "2026.12.24.02",
       "slug": "bhashyaviyal",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book21.jpg"
     },
     {
       "key": "22",
@@ -664,7 +673,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade8_poruliyal.jpg",
+      "cover_thumb": "cover_book22.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1IxjteIOfSw8W4qqb5T5wJDZrKo7wUMdU",
       "pdf_bw": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
@@ -677,7 +686,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1cFJjMx3HNAzHoe1X_e67sQ73Ra42_a2j",
       "revision": "2026.12.24.02",
       "slug": "upavedaviyal",
-      "primary_level": 4
+      "primary_level": 4,
+      "cover": "assets/covers/cover_book22.jpg"
     },
     {
       "key": "23",
@@ -690,7 +700,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade6.jpg",
+      "cover_thumb": "cover_book23.jpg",
       "pages_color": 539,
       "pdf_color": "https://drive.google.com/open?id=1jND021gZ-UIAwh7mZK-iOIKTBai4eS5M",
       "pdf_bw": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
@@ -703,7 +713,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1boi5W4G8oIF7Z_xfnFhAWrXlM_B8He24",
       "revision": "2026.12.24.02",
       "slug": "purana-vasishthaviyal",
-      "primary_level": 6
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book23.jpg"
     },
     {
       "key": "24",
@@ -716,7 +727,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade10.jpg",
+      "cover_thumb": "cover_book24.jpg",
       "pages_color": 545,
       "pdf_color": "https://drive.google.com/open?id=1i3ku8e_pe_Kh-0XLFQ1o_1z6y-A-T2yq",
       "pdf_bw": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
@@ -729,7 +740,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1v28Mvpt8JA9DfeOiXiIdygGabpoVsDtz",
       "revision": "2026.12.24.02",
       "slug": "madalaya-marabiyal",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book24.jpg"
     },
     {
       "key": "25",
@@ -742,7 +754,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade11.jpg",
+      "cover_thumb": "cover_book25.jpg",
       "pages_color": 560,
       "pdf_color": "https://drive.google.com/open?id=1vGaAHPbXQmW4BfYOdfv7A40QCjTyXmxM",
       "pdf_bw": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
@@ -755,7 +767,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1pPwWqccvrC7wYAn_nguL7zXlZUU_h5ot",
       "revision": "2026.12.24.02",
       "slug": "vada-shastra",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book25.jpg"
     },
     {
       "key": "26",
@@ -768,7 +781,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade8.jpg",
+      "cover_thumb": "cover_book26.jpg",
       "pages_color": 547,
       "pdf_color": "https://drive.google.com/open?id=1yhbOZrfqIYw5Z896Wh_31nFA3F8LQrL1",
       "pdf_bw": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
@@ -781,7 +794,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1GWUJNRAnJSJsf2I9v_tdIUgSsSl3gEEp",
       "revision": "2026.12.24.02",
       "slug": "olai-chuvadiyiyal",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book26.jpg"
     },
     {
       "key": "27",
@@ -794,7 +808,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade12.jpg",
+      "cover_thumb": "cover_book27.jpg",
       "pages_color": 543,
       "pdf_color": "https://drive.google.com/open?id=1o3QwzaaIdMz44GRRqpFRRdjLqD6Pr19g",
       "pdf_bw": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
@@ -807,7 +821,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1N9Sre6oL1j6pgIhDG2fk14165i8gDdQv",
       "revision": "2026.12.24.02",
       "slug": "samarasa-sampradaya",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book27.jpg"
     },
     {
       "key": "28",
@@ -820,7 +835,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "cover_grade5.jpg",
+      "cover_thumb": "cover_book28.jpg",
       "pages_color": 551,
       "pdf_color": "https://drive.google.com/open?id=1IRIjTae5qRGUodb_-rytLxqWxPoYpWBz",
       "pdf_bw": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
@@ -833,7 +848,8 @@
       "bw_pdf_url": "https://drive.google.com/open?id=1mQErsXAE7_3RHQWvj6onRzJpP7BgvUyP",
       "revision": "2026.12.24.02",
       "slug": "kovil-agama-dharma",
-      "primary_level": 7
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book28.jpg"
     },
     {
       "key": "29",
@@ -845,7 +861,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade9_saiva_agamas.jpg",
+      "cover_thumb": "cover_book29.jpg",
       "pages_color": 0,
       "pdf_color": "https://drive.google.com/open?id=1KAeVzvQE4qEl-7-pM2vb8qHSsaIwj5_J",
       "pdf_bw": "",
@@ -860,7 +876,7 @@
       "revision": "2026.12.25.03",
       "slug": "agamaviyal-28",
       "primary_level": 6,
-      "cover": "assets/chapters/grade9_saiva_agamas.jpg"
+      "cover": "assets/covers/cover_book29.jpg"
     },
     {
       "key": "30",
@@ -872,7 +888,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade8_meykanda_sastras.jpg",
+      "cover_thumb": "cover_book30.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -887,7 +903,7 @@
       "revision": "2026.12.25.03",
       "slug": "sastraviyal-encyclopedia",
       "primary_level": 6,
-      "cover": "assets/chapters/grade8_meykanda_sastras.jpg"
+      "cover": "assets/covers/cover_book30.jpg"
     },
     {
       "key": "31",
@@ -899,7 +915,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "scholar_palm_manuscript.jpg",
+      "cover_thumb": "cover_book31.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -914,7 +930,7 @@
       "revision": "2026.12.25.03",
       "slug": "sutraviyal-encyclopedia",
       "primary_level": 6,
-      "cover": "assets/chapters/scholar_palm_manuscript.jpg"
+      "cover": "assets/covers/cover_book31.jpg"
     },
     {
       "key": "32",
@@ -926,7 +942,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "panchakshara_mandala.jpg",
+      "cover_thumb": "cover_book32.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -941,7 +957,7 @@
       "revision": "2026.12.25.03",
       "slug": "mantraviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/panchakshara_mandala.jpg"
+      "cover": "assets/covers/cover_book32.jpg"
     },
     {
       "key": "33",
@@ -953,7 +969,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade6_thirumoolar_tapas.jpg",
+      "cover_thumb": "cover_book33.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -968,7 +984,7 @@
       "revision": "2026.12.25.03",
       "slug": "tantraviyal",
       "primary_level": 7,
-      "cover": "assets/chapters/grade6_thirumoolar_tapas.jpg"
+      "cover": "assets/covers/cover_book33.jpg"
     },
     {
       "key": "34",
@@ -980,7 +996,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "industrious_diligent_artisan.jpg",
+      "cover_thumb": "cover_book34.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -995,7 +1011,7 @@
       "revision": "2026.12.25.03",
       "slug": "kalaiyiyal",
       "primary_level": 5,
-      "cover": "assets/chapters/industrious_diligent_artisan.jpg"
+      "cover": "assets/covers/cover_book34.jpg"
     },
     {
       "key": "35",
@@ -1007,7 +1023,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade5_manikkavasagar_thiruvasagam.jpg",
+      "cover_thumb": "cover_book35.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1022,7 +1038,7 @@
       "revision": "2026.12.25.03",
       "slug": "kaviyaviyal",
       "primary_level": 5,
-      "cover": "assets/chapters/grade5_manikkavasagar_thiruvasagam.jpg"
+      "cover": "assets/covers/cover_book35.jpg"
     },
     {
       "key": "36",
@@ -1034,7 +1050,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade6_rajaraja_chola_temple_dedication.jpg",
+      "cover_thumb": "cover_book36.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1049,7 +1065,7 @@
       "revision": "2026.12.25.03",
       "slug": "oviyaviyal",
       "primary_level": 5,
-      "cover": "assets/chapters/grade6_rajaraja_chola_temple_dedication.jpg"
+      "cover": "assets/covers/cover_book36.jpg"
     },
     {
       "key": "37",
@@ -1061,7 +1077,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "temple_architecture.jpg",
+      "cover_thumb": "cover_book37.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1076,7 +1092,7 @@
       "revision": "2026.12.25.03",
       "slug": "sirpaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/temple_architecture.jpg"
+      "cover": "assets/covers/cover_book37.jpg"
     },
     {
       "key": "38",
@@ -1088,7 +1104,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "dharma_08_satvik_food_preparation.jpg",
+      "cover_thumb": "cover_book38.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1103,7 +1119,7 @@
       "revision": "2026.12.25.03",
       "slug": "unaviyal",
       "primary_level": 4,
-      "cover": "assets/chapters/dharma_08_satvik_food_preparation.jpg"
+      "cover": "assets/covers/cover_book38.jpg"
     },
     {
       "key": "39",
@@ -1115,7 +1131,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade11_pancha_koshas.jpg",
+      "cover_thumb": "cover_book39.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1130,7 +1146,7 @@
       "revision": "2026.12.25.03",
       "slug": "atmaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/grade11_pancha_koshas.jpg"
+      "cover": "assets/covers/cover_book39.jpg"
     },
     {
       "key": "40",
@@ -1142,7 +1158,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade12_vallalar_light_dissolution.jpg",
+      "cover_thumb": "cover_book40.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1157,7 +1173,7 @@
       "revision": "2026.12.25.03",
       "slug": "brahmaviyal",
       "primary_level": 7,
-      "cover": "assets/chapters/grade12_vallalar_light_dissolution.jpg"
+      "cover": "assets/covers/cover_book40.jpg"
     },
     {
       "key": "41",
@@ -1169,7 +1185,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "universal_anjali_prayer.jpg",
+      "cover_thumb": "cover_book41.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1184,7 +1200,7 @@
       "revision": "2026.12.25.03",
       "slug": "sakthiyiyal",
       "primary_level": 6,
-      "cover": "assets/chapters/universal_anjali_prayer.jpg"
+      "cover": "assets/covers/cover_book41.jpg"
     },
     {
       "key": "42",
@@ -1196,7 +1212,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade12_jivanmukti_36tattvas.jpg",
+      "cover_thumb": "cover_book42.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1211,7 +1227,7 @@
       "revision": "2026.12.25.03",
       "slug": "mukthiyiyal",
       "primary_level": 7,
-      "cover": "assets/chapters/grade12_jivanmukti_36tattvas.jpg"
+      "cover": "assets/covers/cover_book42.jpg"
     },
     {
       "key": "43",
@@ -1223,7 +1239,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "dharma_07_family_evening_thevaram.jpg",
+      "cover_thumb": "cover_book43.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1238,7 +1254,7 @@
       "revision": "2026.12.26.01",
       "slug": "isaiyiyal",
       "primary_level": 5,
-      "cover": "assets/chapters/dharma_07_family_evening_thevaram.jpg"
+      "cover": "assets/covers/cover_book43.jpg"
     },
     {
       "key": "44",
@@ -1250,7 +1266,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade10_temple_chariot_festival.jpg",
+      "cover_thumb": "cover_book44.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1265,7 +1281,7 @@
       "revision": "2026.12.25.03",
       "slug": "nadakaviyal",
       "primary_level": 5,
-      "cover": "assets/chapters/grade10_temple_chariot_festival.jpg"
+      "cover": "assets/covers/cover_book44.jpg"
     },
     {
       "key": "45",
@@ -1277,7 +1293,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "nataraja_cosmic_dance.jpg",
+      "cover_thumb": "cover_book45.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1292,7 +1308,7 @@
       "revision": "2026.12.26.01",
       "slug": "narthanaviyal",
       "primary_level": 5,
-      "cover": "assets/chapters/nataraja_cosmic_dance.jpg"
+      "cover": "assets/covers/cover_book45.jpg"
     },
     {
       "key": "46",
@@ -1304,7 +1320,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "royal_administration_dharma.jpg",
+      "cover_thumb": "cover_book46.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1319,7 +1335,7 @@
       "revision": "2026.12.25.03",
       "slug": "itihasaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/royal_administration_dharma.jpg"
+      "cover": "assets/covers/cover_book46.jpg"
     },
     {
       "key": "47",
@@ -1331,7 +1347,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade7_periyapuranam_sekkizhar.jpg",
+      "cover_thumb": "cover_book47.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1346,7 +1362,7 @@
       "revision": "2026.12.25.03",
       "slug": "puranaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/grade7_periyapuranam_sekkizhar.jpg"
+      "cover": "assets/covers/cover_book47.jpg"
     },
     {
       "key": "48",
@@ -1358,7 +1374,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "disciples_under_sacred_tree.jpg",
+      "cover_thumb": "cover_book48.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1373,7 +1389,7 @@
       "revision": "2026.12.26.01",
       "slug": "upadesaviyal",
       "primary_level": 7,
-      "cover": "assets/chapters/disciples_under_sacred_tree.jpg"
+      "cover": "assets/covers/cover_book48.jpg"
     },
     {
       "key": "49",
@@ -1385,7 +1401,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "siddha_herbal_wisdom.jpg",
+      "cover_thumb": "cover_book49.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1400,7 +1416,7 @@
       "revision": "2026.12.26.01",
       "slug": "maruthuvayiyal",
       "primary_level": 6,
-      "cover": "assets/chapters/siddha_herbal_wisdom.jpg"
+      "cover": "assets/covers/cover_book49.jpg"
     },
     {
       "key": "50",
@@ -1412,7 +1428,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "scholar_palm_manuscript.jpg",
+      "cover_thumb": "cover_book50.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1427,7 +1443,7 @@
       "revision": "2026.12.26.01",
       "slug": "chintamaniyiyal",
       "primary_level": 6,
-      "cover": "assets/chapters/scholar_palm_manuscript.jpg"
+      "cover": "assets/covers/cover_book50.jpg"
     },
     {
       "key": "51",
@@ -1439,7 +1455,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "dharma_17_learning_scriptures_olai_chuvadi.jpg",
+      "cover_thumb": "cover_book51.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1454,7 +1470,7 @@
       "revision": "2026.12.26.01",
       "slug": "ilakkiyaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/dharma_17_learning_scriptures_olai_chuvadi.jpg"
+      "cover": "assets/covers/cover_book51.jpg"
     },
     {
       "key": "52",
@@ -1466,7 +1482,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "sage_sacred_scripture.jpg",
+      "cover_thumb": "cover_book52.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1481,7 +1497,7 @@
       "revision": "2026.12.26.01",
       "slug": "ilakkanaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/sage_sacred_scripture.jpg"
+      "cover": "assets/covers/cover_book52.jpg"
     },
     {
       "key": "53",
@@ -1493,7 +1509,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "temple_architecture.jpg",
+      "cover_thumb": "cover_book53.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1508,7 +1524,7 @@
       "revision": "2026.12.26.01",
       "slug": "thalapuranaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/temple_architecture.jpg"
+      "cover": "assets/covers/cover_book53.jpg"
     },
     {
       "key": "54",
@@ -1520,7 +1536,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade3_pancha_bhuta_temples.jpg",
+      "cover_thumb": "cover_book54.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1535,7 +1551,7 @@
       "revision": "2026.12.26.01",
       "slug": "moorthiyiyal",
       "primary_level": 6,
-      "cover": "assets/chapters/grade3_pancha_bhuta_temples.jpg"
+      "cover": "assets/covers/cover_book54.jpg"
     },
     {
       "key": "55",
@@ -1547,7 +1563,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade12_vallalar_light_dissolution.jpg",
+      "cover_thumb": "cover_book55.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1562,7 +1578,7 @@
       "revision": "2026.12.26.01",
       "slug": "sanmargaviyal",
       "primary_level": 7,
-      "cover": "assets/chapters/grade12_vallalar_light_dissolution.jpg"
+      "cover": "assets/covers/cover_book55.jpg"
     },
     {
       "key": "56",
@@ -1574,7 +1590,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade6_rajaraja_chola_temple_dedication.jpg",
+      "cover_thumb": "cover_book56.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1589,7 +1605,7 @@
       "revision": "2026.12.26.01",
       "slug": "poorvikaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/grade6_rajaraja_chola_temple_dedication.jpg"
+      "cover": "assets/covers/cover_book56.jpg"
     },
     {
       "key": "57",
@@ -1601,7 +1617,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade10_pati_pasu_pasam.jpg",
+      "cover_thumb": "cover_book57.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1616,7 +1632,7 @@
       "revision": "2026.12.26.01",
       "slug": "siddhanthaviyal",
       "primary_level": 7,
-      "cover": "assets/chapters/grade10_pati_pasu_pasam.jpg"
+      "cover": "assets/covers/cover_book57.jpg"
     },
     {
       "key": "58",
@@ -1628,7 +1644,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "industrious_diligent_artisan.jpg",
+      "cover_thumb": "cover_book58.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1643,7 +1659,7 @@
       "revision": "2026.12.26.01",
       "slug": "sengunthaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/industrious_diligent_artisan.jpg"
+      "cover": "assets/covers/cover_book58.jpg"
     },
     {
       "key": "59",
@@ -1655,7 +1671,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "grade10_arunagirinathar_murugan_grace.jpg",
+      "cover_thumb": "cover_book59.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1670,7 +1686,7 @@
       "revision": "2026.12.26.01",
       "slug": "keerthanaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/grade10_arunagirinathar_murugan_grace.jpg"
+      "cover": "assets/covers/cover_book59.jpg"
     },
     {
       "key": "60",
@@ -1682,7 +1698,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "gurukulam_sacred_refuge.jpg",
+      "cover_thumb": "cover_book60.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1697,7 +1713,7 @@
       "revision": "2026.12.26.01",
       "slug": "adheenaviyal",
       "primary_level": 6,
-      "cover": "assets/chapters/gurukulam_sacred_refuge.jpg"
+      "cover": "assets/covers/cover_book60.jpg"
     },
     {
       "key": "61",
@@ -1709,7 +1725,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "temple_bell_morning.jpg",
+      "cover_thumb": "cover_book61.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1724,7 +1740,7 @@
       "revision": "2026.12.26.01",
       "slug": "oliyiyal-nada",
       "primary_level": 7,
-      "cover": "assets/chapters/temple_bell_morning.jpg"
+      "cover": "assets/covers/cover_book61.jpg"
     },
     {
       "key": "62",
@@ -1736,7 +1752,7 @@
       "chapters": 7,
       "lessons": 49,
       "has_json": true,
-      "cover_thumb": "thavam_tapas_meditation.jpg",
+      "cover_thumb": "cover_book62.jpg",
       "pages_color": 0,
       "pdf_color": "",
       "pdf_bw": "",
@@ -1751,7 +1767,466 @@
       "revision": "2026.12.26.01",
       "slug": "oliyiyal-jyoti",
       "primary_level": 7,
-      "cover": "assets/chapters/thavam_tapas_meditation.jpg"
+      "cover": "assets/covers/cover_book62.jpg"
+    },
+    {
+      "key": "63",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சைவவியல்)",
+      "title_ta": "சைவவியல்",
+      "title_en": "Saivaviyal — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram & Agamic Worship",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book63.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "தருமபுர ஆதீனம் பன்னிரு திருமுறை (17,030 பக்கம்) • திருவாவடுதுறை திருமந்திரம் பஞ்சாட்சர தீபம் (3,884 பக்கம்) • சேக்கிழார் பெரியபுராணம் • ஆறுமுக நாவலர் சைவ சமய நெறி • காசிவாசி செந்திநாதையர் தேவார வேதசாரம் • ஸ்ரீ ருத்ரம் & சிவமகாபுராணம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book63.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "saivaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book63.jpg"
+    },
+    {
+      "key": "64",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (வைணவவியல்)",
+      "title_ta": "வைணவவியல்",
+      "title_en": "Vaishnavaviyal — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra & Prapatti",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book64.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "நாலாயிர திவ்யப் பிரபந்தம் (திருவாய்மொழி, திருப்பாவை) • அடையாறு நூலகம் அஹிர்புத்ன்ய சம்ஹிதை & லட்சுமி தந்திரம் • தஞ்சை விமானார்ச்சன கல்பம் • இராமானுஜர் விசிஷ்டாத்வைதம் & மத்வர் துவைதம் • ஸ்ரீமத் பாகவதம் & விஷ்ணு சஹஸ்ரநாமம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book64.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "vaishnavaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book64.jpg"
+    },
+    {
+      "key": "65",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கௌமாரவியல்)",
+      "title_ta": "கௌமாரவியல்",
+      "title_en": "Kaumaraviyal — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh & Vel Gnana",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book65.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "நக்கீரர் திருமுருகாற்றுப்படை • கச்சியப்ப சிவாச்சாரியார் கந்த புராணம் (நாவலர் 1883 பதிப்பு, 938 பக்கம்) • தணிகைப் புராணம் (958 பக்கம்) • திருப்போரூர் புராணம் (1,294 பக்கம்) • அருணகிரிநாதர் திருப்புகழ், கந்தர் அனுபூதி & கந்தர் அலங்காரம் • கந்த சஷ்டி கவசம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book65.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "kaumaraviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book65.jpg"
+    },
+    {
+      "key": "66",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (காணாபத்தியவியல்)",
+      "title_ta": "காணாபத்தியவியல்",
+      "title_en": "Ganapathiyaviyal — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms & Muladhara Yoga",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book66.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "கணபதி அதர்வசீர்ஷம் (அதர்வ வேதம்) • ஒளவையார் விநாயகர் அகவல் • முத்கல புராணம் & கணேச புராணம் • ஸ்ரீ தத்துவநிதி 32 கணபதி வடிவங்கள் • பிள்ளையார்பட்டி & திருவலஞ்சுழி மரபு • பிள்ளையார் சுழி (௳) பிரணவ தத்துவம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book66.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "ganapathiyaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book66.jpg"
+    },
+    {
+      "key": "67",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சௌரவியல்)",
+      "title_ta": "சௌரவியல்",
+      "title_en": "Sauraviyal — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara & Solar Temples",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book67.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "ரிக் வேத சூரிய–சாவித்ரி சூக்தங்கள் & காயத்ரி மந்திரம் • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் (அகத்தியர் உபதேசம்) • சூர்யோபநிடதம் • சூர்ய சதகம் (மயூரர்) • சூரியனார் கோயில், கொனார்க் & மோதேரா மரபு • சூரிய நமஸ்கார யோக அறிவியல்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book67.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "sauraviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book67.jpg"
+    },
+    {
+      "key": "68",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (குருஞானவியல்)",
+      "title_ta": "குருஞானவியல்",
+      "title_en": "Gurugnanaviyal — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana & Yogaswami",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book68.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "ஆதி சங்கரர் விவேகசூடாமணி & பஜ கோவிந்தம் • காஞ்சி மகா பெரியவா தெய்வத்தின் குரல் • இராமானுஜர், மத்வர் & மெய்கண்டார் • பதினெண் சித்தர்கள் & தாயுமானவர் • வள்ளலார் • பகவான் ரமண மகரிஷி • யாழ்ப்பாணம் சிவ யோகசுவாமிகள் • சுவாமி விவேகானந்தர் & சுவாமி சிவானந்தர்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book68.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "gurugnanaviyal",
+      "primary_level": 7,
+      "cover": "assets/covers/cover_book68.jpg"
+    },
+    {
+      "key": "69",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (யாகவியல்)",
+      "title_ta": "யாகவியல்",
+      "title_en": "Yagaviyal — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology & Inner Antaryaga",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book69.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "யஜுர் வேதம் & சதபத பிராமணம் • ச்ரௌத–கிருஹ்ய–சுல்ப சூத்திரங்கள் • பகவத் கீதை (அத்தியாயம் 3 & 4 யஜ்ஞ சக்கரம்) • பஞ்ச மகா யஜ்ஞம் • சைவ–வைணவ ஆகம அக்னிகாரிய விதிகள் • வேத அக்னிஹோத்ர மரபு",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book69.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "yagaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book69.jpg"
+    },
+    {
+      "key": "70",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (சாதகவியல்)",
+      "title_ta": "சாதகவியல்",
+      "title_en": "Sathakaviyal — Classical Tamil & Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi & Panchangam",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book70.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "தஞ்சை சரசுவதி மகால் சாதக அலங்காரம் (649 பக்கம்) & சாதக சார தீபம் (820 பக்கம்) • ஈழத்து சாதக பாஸ்கரன் (1916, 294 பக்கம்) & செகராசசேகரமாலை (1902, 146 பக்கம்) • GOML சப்தரிஷி நாடி (3,945 பக்கம்) • பிருஹத் பராசர ஹோரா சாத்திரம் • தமிழ் பஞ்சாங்கம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book70.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "sathakaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book70.jpg"
+    },
+    {
+      "key": "71",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (விண்ணியல்)",
+      "title_ta": "விண்ணியல்",
+      "title_en": "Vinniyal — Vedic & Tamil Astronomy & Cosmology: Surya Siddhanta, Aryabhata, Kerala School & Cosmic Time Cycles",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book71.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "சூர்ய சித்தாந்தம் • ஆரியபட்டர் ஆரியபட்டியம் • வராகமிகிரர் பஞ்சசித்தாந்திகா • பாஸ்கராச்சாரியார் சித்தாந்த சிரோமணி • நீலகண்ட சோமயாஜி தந்திரசங்கிரகம் • சங்க இலக்கிய வானியல் குறிப்புகள் • பிரபஞ்ச உற்பத்தி (சென்னை 1905)",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book71.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "vinniyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book71.jpg"
+    },
+    {
+      "key": "72",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (கணிதவியல்)",
+      "title_ta": "கணிதவியல்",
+      "title_en": "Kanithaviyal — Indian & Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus & Tamil Fractions",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book72.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "போதாயன–ஆபஸ்தம்ப சுல்ப சூத்திரங்கள் • பிங்கலர் சந்தஸ் சாத்திரம் • ஆரியபட்டியம் & பிரம்மகுப்தர் பிரம்மஸ்புட சித்தாந்தம் • பாஸ்கரர் லீலாவதி & பீஜகணிதம் • மாதவர் கேரளக் கணிதப் பள்ளி • காரி நாயனார் கணக்கதிகாரம் & தமிழ் பின்ன அளவைகள் • இராமானுஜன் மரபு",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book72.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "kanithaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book72.jpg"
+    },
+    {
+      "key": "73",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (அகத்தியல்)",
+      "title_ta": "அகத்தியல்",
+      "title_en": "Agathiyiyal — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam & Cultural Bridge",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book73.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "ரிக் வேத அகத்திய–லோபாமுத்ரா சூக்தங்கள் • அகத்தியம் (தொல்காப்பிய முதனூல் மரபு) • வால்மீகி இராமாயணம் ஆதித்ய ஹிருதயம் • அகத்தியர் ஞானம், தத்துவம் & பாரம்பரிய நலவாழ்வு மரபு • கந்த புராணம் & காவிரிப் புராணம் • சாவக–கம்போடிய அகத்திய மரபு",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book73.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "agathiyiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book73.jpg"
+    },
+    {
+      "key": "74",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (மனையியல்)",
+      "title_ta": "மனையியல்",
+      "title_en": "Manaiyiyal — Classical Tamil Domestic Architecture & Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology & Sacred Homes",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book74.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "தஞ்சை சரசுவதி மகால் மனையடி சாத்திரம் (562 பக்கம்) • மயமதம் & மானசாரம் • ஸ்ரீ காசியப சில்ப சாஸ்திரம் • செட்டிநாடு & அக்ரஹாரத் தமிழ் முற்றம் கட்டிடக்கலை • வாஸ்து புருஷ மண்டலம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book74.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "manaiyiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book74.jpg"
+    },
+    {
+      "key": "75",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (தீர்த்தமியல்)",
+      "title_ta": "தீர்த்தமியல்",
+      "title_en": "Theerthamiyal — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas & Pilgrimage Geography",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book75.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "ரிக் வேத நதி சூக்தம் • ஸ்கந்த–பத்ம–காவிரி புராணங்கள் • பஞ்ச பூத தலங்கள் & 276 பாடல் பெற்ற தலங்கள் • 12 ஜோதிர்லிங்கங்கள் & 51 சக்தி பீடங்கள் • ராமேஸ்வரம் 22 தீர்த்தங்கள் • தட்சிண கைலாயம் & தமிழ் கோயில் திருக்குள நீரியல்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book75.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "theerthamiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book75.jpg"
+    },
+    {
+      "key": "76",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (விரதமியல்)",
+      "title_ta": "விரதமியல்",
+      "title_en": "Virathamiyal — Science of Sacred Vows, Fasting & Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti & Navaratri",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book76.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "ஸ்கந்த–பத்ம–சிவ புராண விரத காண்டங்கள் • ஆறுமுக நாவலர் சைவ சமய நெறி விரத விதிகள் • தமிழ் திருவிழா & பஞ்சாங்க மரபு • மிதாஹாரம் & உபவாச மன–உடல் ஒழுக்கம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book76.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "virathamiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book76.jpg"
+    },
+    {
+      "key": "77",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பண்பாட்டியல்)",
+      "title_ta": "பண்பாட்டியல்",
+      "title_en": "Panpattiyal — Tamil & Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family & Living Heritage",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book77.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "திருக்குறள் பண்புடைமை & விருந்தோம்பல் • சங்க இலக்கியப் பண்பாடு (புறநானூறு யாதும் ஊரே) • பதினாறு சம்ஸ்காரங்கள் (கிருஹ்ய சூத்திரம்) • யாழ்ப்பாணம் நவநீதகிருஷ்ண பாரதியார் உலகியல் விளக்கம் (1922, 512 பக்கம்) • கோலம், ஆடை, உணவு & திருவிழா மரபு",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book77.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "panpattiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book77.jpg"
+    },
+    {
+      "key": "78",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (பூதவியல்)",
+      "title_ta": "பூதவியல்",
+      "title_en": "Boothaviyal — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples & Sacred Ecology",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book78.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "தைத்திரீய உபநிடதம் (ஆகாசாத் வாயு:) • அதர்வ வேத பூமி சூக்தம் • தொல்காப்பியம் & புறநானூறு ஐம்பூதக் கோட்பாடு • பஞ்ச பூத சிவ தலங்கள் (காஞ்சி, திருவானைக்கா, திருவண்ணாமலை, காளஹஸ்தி, சிதம்பரம்) • சாங்கிய–வேதாந்த பஞ்சீகரணம் • திருமந்திரம் ஐம்பூத தியானம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book78.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "boothaviyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book78.jpg"
+    },
+    {
+      "key": "79",
+      "portal": "university",
+      "tier": "Research",
+      "tier_ta": "ஆராய்ச்சிப் பதிப்பு (ஆட்சியியல்)",
+      "title_ta": "ஆட்சியியல்",
+      "title_en": "Atchiyiyal — Vedic & Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti & Chola Democracy",
+      "chapters": 7,
+      "lessons": 49,
+      "has_json": true,
+      "cover_thumb": "cover_book79.jpg",
+      "pages_color": 0,
+      "pdf_color": "",
+      "pdf_bw": "",
+      "sources_line": "திருக்குறள் பொருட்பால் (செங்கோன்மை, அமைச்சு, ஒற்றாடல், வினைத்தூய்மை) • கௌடில்யர் அர்த்தசாத்திரம் (சப்தாங்கம் & ஷட்குண்யம்) • மகாபாரதம் விதுர நீதி & சாந்தி பர்வம் • உத்தரமேரூர் குடவோலைச் சாசனம் • புறநானூறு அரச அறம்",
+      "chapters_count": 7,
+      "lessons_count": 49,
+      "web_json": "books/book79.json",
+      "color_pdf_id": "",
+      "color_pdf_url": "",
+      "bw_pdf_id": "",
+      "bw_pdf_url": "",
+      "revision": "2026.12.26.02",
+      "slug": "atchiyiyal",
+      "primary_level": 6,
+      "cover": "assets/covers/cover_book79.jpg"
     }
   ]
 }

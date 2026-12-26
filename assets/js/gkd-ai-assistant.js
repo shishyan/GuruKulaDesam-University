@@ -139,7 +139,7 @@
     }
     if (p.includes("/books/")) {
       return [
-        { en: "Which textbook should a beginner start with?", ta: "புதிய மாணவர் எந்தப் பாடநூலில் தொடங்க வேண்டும்?", q: "Which of the 65 textbooks on gurukuladesam.org should a beginner start with, and how do I read or download Chapter PDFs?" },
+        { en: "Which textbook should a beginner start with?", ta: "புதிய மாணவர் எந்தப் பாடநூலில் தொடங்க வேண்டும்?", q: "Which of the 82 textbooks on gurukuladesam.org should a beginner start with, and how do I read or download Chapter PDFs?" },
         { en: "Summarize Thirukkural's key advice on learning", ta: "கல்வி குறித்து திருக்குறள் கூறும் முக்கிய நெறி என்ன?", q: "Summarize Thirukkural's core guidance on education, wisdom, and self-discipline with exact Adhikaram context." },
         { en: "How does Bhagavad Gita explain Karma Yoga?", ta: "பகவத் கீதை கர்ம யோகத்தை எவ்வாறு விளக்குகிறது?", q: "Explain Karma Yoga from the Bhagavad Gita clearly for a student." },
       ];
@@ -1346,7 +1346,7 @@ ${parts.join("\n\n")}`;
                 <div>
                   <div class="gkd-it-kicker">${bi("Native AI Teacher · Text & Voice", "நேரடி வேத ஆசிரியர் · உரை & குரல்")}</div>
                   <h2 class="gkd-it-title">${bi("Ask your Vedic Teacher anything right here", "உங்கள் வேத ஆசிரியரிடம் இங்கேயே கேளுங்கள்")}</h2>
-                  <p class="gkd-it-sub">${bi("Grounded in all 65 textbooks, 40 counseling mini-books & 14 classical scriptures. Speak or type in English or Tamil.", "65 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள் & 14 வேத நூல்களின் அடிப்படையில் ஆங்கிலம் அல்லது தமிழில் பேசியோ தட்டச்சு செய்தோ கேட்கலாம்.")}</p>
+                  <p class="gkd-it-sub">${bi("Grounded in all 82 textbooks, 40 counseling mini-books & 14 classical scriptures. Speak or type in English or Tamil.", "82 பாடநூல்கள், 40 ஆலோசனைச் சிறுநூல்கள் & 14 வேத நூல்களின் அடிப்படையில் ஆங்கிலம் அல்லது தமிழில் பேசியோ தட்டச்சு செய்தோ கேட்கலாம்.")}</p>
                 </div>
               </div>
               <div>

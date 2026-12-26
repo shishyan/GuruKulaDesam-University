@@ -1,0 +1,338 @@
+/* ==========================================================================
+   GOOGLE STITCH — OPTION 3: "NEO-VEDIC ROYAL ACADEMY"
+   Hybrid Architectural Bento · Ceremonial Dark Hero & Crisp Ivory Study Spaces
+   Typography: Playfair Display (Display) + Inter (UI) + Noto Sans Tamil
+   ========================================================================== */
+
+:root {
+  --bg: #F8F6F1;
+  --bg-soft: #EFECE4;
+  --bg-elevated: #FFFFFF;
+  --obsidian: #121A24;
+  --obsidian-slate: #1B2634;
+  --obsidian-border: #2B3A4D;
+  --ink: #121A24;
+  --ink-2: #3A4454;
+  --ink-muted: #57606F;
+  --border: #DFD9CC;
+  --border-strong: #C9C0AF;
+  --accent: #121A24;
+  --accent-hover: #1B2634;
+  --crimson: #B83814;
+  --crimson-hover: #962C0E;
+  --crimson-soft: #FCF0EC;
+  --gold: #8A6214;
+  --brass: #D4A13E;
+  --indigo: #1B2634;
+  --emerald: #0F6E52;
+  --emerald-soft: #EBF7F3;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --shadow-xs: 0 2px 6px rgba(18, 26, 36, 0.05);
+  --shadow-sm: 0 10px 26px rgba(18, 26, 36, 0.08);
+  --shadow-md: 0 20px 48px rgba(18, 26, 36, 0.14);
+  --font-display: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Inter", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --max-w: 1420px;
+}
+
+html, body.vwa-site {
+  background-color: var(--bg) !important;
+  color: var(--ink) !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* Header — Ceremonial Royal Obsidian Flagship Bar */
+.vwa-header {
+  background: rgba(18, 26, 36, 0.96) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid #2B3A4D !important;
+  color: #FFFFFF !important;
+}
+.vwa-header-inner { height: 74px !important; }
+.vwa-brand img {
+  width: 38px !important;
+  height: 38px !important;
+  border: 1.5px solid #D4A13E !important;
+  background: #1B2634;
+}
+.vwa-brand-name {
+  font-family: var(--font-display) !important;
+  font-size: 1.15rem !important;
+  color: #FFFFFF !important;
+}
+.vwa-brand-sub {
+  color: #D4A13E !important;
+  font-size: 0.72rem !important;
+}
+.vwa-nav a { color: #CBD5E1 !important; font-size: 0.87rem !important; }
+.vwa-nav a:hover, .vwa-nav a.active { color: #FFFFFF !important; }
+.vwa-nav a.active::after {
+  background: #D4A13E !important;
+  height: 2.5px !important;
+}
+.vwa-role-bar, .vwa-lang-switch {
+  background: #1B2634 !important;
+  border: 1px solid #2B3A4D !important;
+}
+.vwa-role-link, .vwa-lang-btn {
+  color: #CBD5E1 !important;
+  font-family: var(--font-sans) !important;
+}
+.vwa-role-link:hover, .vwa-lang-btn:hover { color: #FFFFFF !important; background: rgba(255,255,255,0.06) !important; }
+.vwa-role-link.active,
+html[data-lang="en"] .vwa-lang-btn[data-set-lang="en"],
+html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
+  background: #D4A13E !important;
+  color: #121A24 !important;
+}
+.vwa-header .vwa-btn-primary {
+  background: #B83814 !important;
+  color: #FFFFFF !important;
+  border-color: #B83814 !important;
+}
+.vwa-header .vwa-btn-primary:hover { background: #D44820 !important; }
+.gkd-nav-teacher-btn {
+  background: #1B2634 !important;
+  border: 1px solid rgba(212, 161, 62, 0.55) !important;
+  color: #F8F6F1 !important;
+}
+.gkd-nav-teacher-btn:hover {
+  border-color: #D4A13E !important;
+  color: #D4A13E !important;
+}
+.gkd-inline-teacher-sec {
+  background: #F8F6F1 !important;
+  border-bottom: 1px solid #DFD9CC !important;
+}
+.gkd-inline-teacher-card {
+  background: #FFFFFF !important;
+  border: 1px solid #DFD9CC !important;
+  border-top: 2px solid #D4A13E !important;
+  border-radius: 14px !important;
+}
+.gkd-it-kicker { color: #8A6214 !important; }
+.vwa-menu-btn { color: #FFFFFF !important; border-color: #2B3A4D !important; }
+.vwa-mobile-drawer { background: #121A24 !important; border-color: #2B3A4D !important; }
+.vwa-mobile-drawer a { color: #F8F6F1 !important; border-color: #1B2634 !important; }
+
+/* Ceremonial Royal Obsidian Hero (Homepage + Subpage Top Banners) */
+.vwa-hero-split,
+main > section.vwa-section-sm:first-child {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 58% 72% at 84% 30%, rgba(212, 161, 62, 0.16) 0%, transparent 65%),
+    linear-gradient(135deg, #121A24 0%, #172230 58%, #121A24 100%) !important;
+  color: #FFFFFF !important;
+  border-bottom: 3px solid #D4A13E !important;
+}
+.vwa-hero-split { padding: 80px 0 88px !important; }
+main > section.vwa-section-sm:first-child:not(.vwa-hero-split) {
+  padding: 52px 0 !important;
+}
+.vwa-hero-split .vwa-eyebrow,
+main > section.vwa-section-sm:first-child .vwa-eyebrow {
+  color: #D4A13E !important;
+}
+.vwa-hero-split .vwa-h1,
+main > section.vwa-section-sm:first-child .vwa-h1 {
+  color: #FFFFFF !important;
+}
+.vwa-hero-split .vwa-lead,
+main > section.vwa-section-sm:first-child .vwa-lead {
+  color: #CBD5E1 !important;
+}
+main > section.vwa-section-sm:first-child .vwa-breadcrumb,
+main > section.vwa-section-sm:first-child .vwa-breadcrumb a {
+  color: #94A3B8 !important;
+}
+main > section.vwa-section-sm:first-child .vwa-breadcrumb a:hover { color: #D4A13E !important; }
+/* Keep Student page's first section ivory if it contains the student dashboard */
+main > section.vwa-section-sm:first-child:has(#vwaStudentDashboard) {
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+  border-bottom: 0 !important;
+}
+
+.vwa-invocation {
+  background: rgba(27, 38, 52, 0.92);
+  border: 1px solid rgba(212, 161, 62, 0.45) !important;
+  border-left: 3px solid #D4A13E !important;
+  border-radius: 8px;
+  padding: 7px 14px !important;
+  color: #CBD5E1 !important;
+}
+.vwa-invocation strong { color: #D4A13E !important; }
+
+.vwa-hero-split .vwa-btn-outline {
+  color: #FFFFFF !important;
+  border-color: rgba(212, 161, 62, 0.55) !important;
+  background: rgba(27, 38, 52, 0.72) !important;
+}
+.vwa-hero-split .vwa-btn-outline:hover {
+  border-color: #D4A13E !important;
+  background: rgba(212, 161, 62, 0.16) !important;
+}
+.vwa-hero-split .vwa-btn-primary {
+  background: #D4A13E !important;
+  color: #121A24 !important;
+  font-weight: 700 !important;
+}
+.vwa-hero-split .vwa-btn-primary:hover { background: #E3B452 !important; }
+
+.vwa-hero-meta {
+  border-top: 1px solid #2B3A4D !important;
+  color: #94A3B8 !important;
+}
+.vwa-hero-meta strong {
+  color: #D4A13E !important;
+  font-family: var(--font-display) !important;
+  font-size: 1.55rem !important;
+}
+.vwa-cover-trio a {
+  border: 1.5px solid rgba(212, 161, 62, 0.50) !important;
+  background: #1B2634 !important;
+  box-shadow: 0 24px 52px rgba(0, 0, 0, 0.48) !important;
+}
+.vwa-cover-trio figcaption {
+  background: #121A24 !important;
+  color: #D4A13E !important;
+  border-top: 1px solid rgba(212, 161, 62, 0.35);
+}
+
+/* Typography — Prestige Royal Academy Serif + Crisp Inter */
+.vwa-eyebrow {
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.14em !important;
+  color: var(--gold) !important;
+}
+.vwa-h1 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(2.45rem, 4.4vw, 3.85rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.02em !important;
+}
+html[data-lang="ta"] .vwa-h1 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.95rem, 3.4vw, 2.9rem) !important;
+  line-height: 1.25 !important;
+}
+.vwa-h2 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(1.75rem, 3vw, 2.55rem) !important;
+  font-weight: 700 !important;
+  color: var(--ink);
+}
+html[data-lang="ta"] .vwa-h2 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.45rem, 2.3vw, 2.0rem) !important;
+}
+.vwa-h3 {
+  font-family: var(--font-display) !important;
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+}
+html[data-lang="ta"] .vwa-h3 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: 1.06rem !important;
+}
+
+/* Buttons */
+.vwa-btn {
+  font-family: var(--font-sans) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+.vwa-btn-crimson {
+  background: #B83814 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 8px 22px rgba(184, 56, 20, 0.25);
+}
+.vwa-btn-crimson:hover { background: #962C0E !important; }
+.vwa-btn-primary { background: #121A24 !important; color: #FFFFFF !important; }
+.vwa-btn-primary:hover { background: #B83814 !important; }
+.vwa-section-link { border-bottom-color: #B83814 !important; }
+
+/* Ivory Study Spaces & Architectural Bento Cards */
+.vwa-section { padding: 84px 0 !important; }
+main > section.vwa-section-sm[style*="background:#FFFFFF"] { background: #FFFFFF !important; }
+.vwa-section-tint {
+  background: #EFECE4 !important;
+  border-top: 1px solid #DFD9CC !important;
+  border-bottom: 1px solid #DFD9CC !important;
+}
+
+.vwa-role-card, .vwa-cert-card, .vwa-level-row, .vwa-book-card, .vwa-course-card, .vwa-card, .vwa-finder-box {
+  background: #FFFFFF !important;
+  border: 1px solid #DFD9CC !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-role-card {
+  border-top: 3px solid #121A24 !important;
+}
+.vwa-role-card:nth-child(2) { border-top-color: #B83814 !important; }
+.vwa-role-card:nth-child(3) { border-top-color: #0F6E52 !important; }
+.vwa-role-card:nth-child(4) { border-top-color: #D4A13E !important; }
+.vwa-role-card:hover, .vwa-cert-card:hover, .vwa-level-row:hover, .vwa-book-card:hover, .vwa-course-card:hover {
+  border-color: #121A24 !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+.vwa-level-card {
+  border-radius: 12px !important;
+  border: 1px solid #DFD9CC !important;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-level-card:hover {
+  border-color: #121A24 !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+.vwa-student-hero {
+  background: linear-gradient(135deg, #121A24 0%, #1B2634 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #2B3A4D !important;
+  border-top: 3px solid #D4A13E !important;
+}
+.vwa-student-hero h1, .vwa-student-hero h2, .vwa-student-hero .vwa-h2, .vwa-student-hero strong {
+  color: #FFFFFF !important;
+}
+.vwa-student-hero p, .vwa-student-hero .vwa-lead { color: #CBD5E1 !important; }
+.vwa-student-hero .vwa-eyebrow { color: #D4A13E !important; }
+.vwa-student-hero .vwa-stat-tile {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: #2B3A4D !important;
+}
+.vwa-student-hero .vwa-stat-tile strong { color: #D4A13E !important; }
+.vwa-student-hero .vwa-stat-tile span { color: #CBD5E1 !important; }
+
+/* Ceremonial Classroom Dark Band */
+.vwa-section-dark {
+  background:
+    radial-gradient(ellipse 60% 60% at 80% 20%, rgba(212, 161, 62, 0.14), transparent 60%),
+    #121A24 !important;
+  border-top: 2px solid #D4A13E;
+  border-bottom: 2px solid #D4A13E;
+}
+.vwa-section-dark .vwa-eyebrow-dark { color: #D4A13E !important; }
+.vwa-section-dark .vwa-btn-light { background: #D4A13E !important; color: #121A24 !important; font-weight: 700 !important; }
+
+.vwa-pill.active {
+  background: #121A24 !important;
+  border-color: #121A24 !important;
+  color: #D4A13E !important;
+}
+
+/* Footer */
+.vwa-footer {
+  background: #121A24 !important;
+  border-top: 3px solid #D4A13E !important;
+  color: #CBD5E1 !important;
+}
+.vwa-footer h4 { color: #D4A13E !important; }
+.vwa-footer a:hover { color: #FFFFFF !important; }

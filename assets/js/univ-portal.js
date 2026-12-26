@@ -964,6 +964,28 @@
         <div class="gkd-wb-main">
           ${topNavHtml}
 
+          ${curChIdx === 0 ? `
+          <section class="gkd-wb-frontpage" aria-label="${t("Book Front Page", "நூல் முகப்புப் பக்கம்")}">
+            <div class="gkd-wb-fp-cover">
+              <img src="${BASE}/${esc(catMeta.cover || (catMeta.cover_thumb ? "assets/covers/" + catMeta.cover_thumb : "assets/covers/cover_grade1.jpg"))}" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
+            </div>
+            <div class="gkd-wb-fp-meta">
+              <div class="gkd-wb-fp-kicker">
+                <span class="gkd-book-badge">${esc(catMeta.tier_ta || curBookData.tier_ta || t(`Book ${curBookKey}`, `நூல் ${curBookKey}`))}</span>
+                <span class="gkd-wb-fp-inst">${t("Vedic Wisdom Institute · Guru Kula Desam", "வேத ஞானக் கழகம் · குரு குல தேசம்")}</span>
+              </div>
+              <h1 class="gkd-wb-fp-title">${esc(en ? (curBookData.title_en || curBookData.title_ta) : curBookData.title_ta)}</h1>
+              <div class="gkd-wb-fp-subtitle">${esc(en ? curBookData.title_ta : (curBookData.title_en || ""))}</div>
+              ${curBookData.stage_ta ? `<p class="gkd-wb-fp-stage">${esc(curBookData.stage_ta)}</p>` : ""}
+              ${curBookData.sources_line ? `<div class="gkd-wb-fp-sources"><strong>${t("Classical Primary Sources:", "மூல ஆதார நூல்கள்:")}</strong> ${esc(curBookData.sources_line)}</div>` : ""}
+              <div class="gkd-wb-fp-stats">
+                <span>📖 ${totalChapters} ${t("Chapters", "இயல்கள்")}</span>
+                <span>✦ ${catMeta.lessons || (totalChapters * 7)} ${t("Lessons", "பாடங்கள்")}</span>
+                <span>🏛️ ${t("Open Library Edition", "திறந்த நூலகப் பதிப்பு")}</span>
+              </div>
+            </div>
+          </section>` : ""}
+
           <section class="gkd-wb-chapter-hero">
             ${ch.hero_image ? `<div class="vwa-chapter-art-banner"><img src="${BASE}/assets/chapters/${esc(ch.hero_image.replace(/\.[^.]+$/, ".jpg"))}" alt="${esc(ch.title_en || ch.title_ta)}" loading="lazy" onerror="this.parentElement.style.display='none'"></div>` : ""}
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">

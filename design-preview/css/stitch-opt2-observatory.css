@@ -1,0 +1,455 @@
+/* ==========================================================================
+   GOOGLE STITCH — OPTION 2: "COSMIC GURUKUL OBSERVATORY"
+   Dark Futuristic Divine · Celestial Sanctum & Orbital Sacred Geometry
+   Typography: Cinzel (Display) + Space Grotesk (UI) + Noto Sans Tamil
+   ========================================================================== */
+
+:root {
+  --bg: #0A0C14;
+  --bg-soft: #111524;
+  --bg-elevated: #161B2E;
+  --ink: #F5F2EB;
+  --ink-2: #C5CBD9;
+  --ink-muted: #8E97B0;
+  --border: #252C44;
+  --border-strong: #374166;
+  --accent: #E5A93C;
+  --accent-hover: #F5BF58;
+  --crimson: #E5A93C;
+  --crimson-hover: #F27D24;
+  --crimson-soft: rgba(229, 169, 60, 0.14);
+  --gold: #E5A93C;
+  --solar: #F27D24;
+  --indigo: #161B2E;
+  --emerald: #34D399;
+  --emerald-soft: rgba(16, 185, 129, 0.16);
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius: 16px;
+  --radius-lg: 22px;
+  --shadow-xs: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 24px 60px rgba(0, 0, 0, 0.62);
+  --font-display: "Cinzel", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Space Grotesk", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --max-w: 1400px;
+}
+
+html, body.vwa-site {
+  background-color: var(--bg) !important;
+  color: var(--ink) !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* Header — Translucent Celestial Glass Sanctum */
+.vwa-header {
+  background: rgba(16, 20, 35, 0.80) !important;
+  backdrop-filter: blur(18px) saturate(1.4) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.4) !important;
+  border-bottom: 1px solid rgba(229, 169, 60, 0.22) !important;
+}
+.vwa-header-inner { height: 76px !important; }
+.vwa-brand img {
+  width: 40px !important;
+  height: 40px !important;
+  border: 1.5px solid rgba(229, 169, 60, 0.65) !important;
+  box-shadow: 0 0 18px rgba(229, 169, 60, 0.28);
+}
+.vwa-brand-name {
+  font-family: var(--font-display) !important;
+  font-size: 1.06rem !important;
+  letter-spacing: 0.04em !important;
+  color: #F5F2EB !important;
+}
+.vwa-brand-sub {
+  color: #E5A93C !important;
+  font-size: 0.7rem !important;
+  letter-spacing: 0.05em !important;
+}
+.vwa-nav a {
+  color: #9CA3B8 !important;
+  font-size: 0.88rem !important;
+}
+.vwa-nav a:hover, .vwa-nav a.active { color: #E5A93C !important; }
+.vwa-nav a.active::after {
+  background: linear-gradient(90deg, #E5A93C, #F27D24) !important;
+  box-shadow: 0 0 10px rgba(229, 169, 60, 0.65);
+}
+
+.vwa-role-bar, .vwa-lang-switch {
+  background: rgba(22, 27, 46, 0.9) !important;
+  border: 1px solid #252C44 !important;
+}
+.vwa-role-link, .vwa-lang-btn {
+  color: #9CA3B8 !important;
+  font-family: var(--font-sans) !important;
+}
+.vwa-role-link:hover, .vwa-lang-btn:hover { color: #F5F2EB !important; }
+.vwa-role-link.active,
+html[data-lang="en"] .vwa-lang-btn[data-set-lang="en"],
+html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
+  background: linear-gradient(135deg, #E5A93C, #F27D24) !important;
+  color: #0A0C14 !important;
+}
+.vwa-menu-btn { color: #F5F2EB !important; border-color: #374166 !important; }
+.vwa-mobile-drawer { background: #111524 !important; border-color: #252C44 !important; }
+.vwa-mobile-drawer a { color: #F5F2EB !important; border-color: #252C44 !important; }
+
+/* Hero — Cosmic Celestial Halo + Orbital Sacred Rings */
+.vwa-hero-split {
+  position: relative;
+  overflow: hidden;
+  padding: 84px 0 92px !important;
+  background:
+    radial-gradient(circle at 62% 24%, rgba(229, 169, 60, 0.18) 0%, rgba(242, 125, 36, 0.08) 28%, rgba(17, 21, 36, 0.45) 55%, #0A0C14 86%),
+    linear-gradient(180deg, #0D101D 0%, #0A0C14 100%) !important;
+  border-bottom: 1px solid #252C44 !important;
+}
+.vwa-hero-split::before {
+  content: "";
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  border: 1px solid rgba(229, 169, 60, 0.26);
+  box-shadow: 0 0 90px rgba(229, 169, 60, 0.09);
+  pointer-events: none;
+}
+.vwa-hero-split::after {
+  content: "";
+  position: absolute;
+  right: calc(4% + 80px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  border: 1px dashed rgba(242, 125, 36, 0.24);
+  pointer-events: none;
+}
+
+/* Native AI Teacher Strip — Seamless Cosmic Sanctum Dark Glass */
+.gkd-nav-teacher-btn {
+  background: rgba(22, 27, 46, 0.92) !important;
+  border: 1px solid rgba(229, 169, 60, 0.45) !important;
+  color: #F5F2EB !important;
+}
+.gkd-nav-teacher-btn:hover {
+  border-color: #E5A93C !important;
+  color: #E5A93C !important;
+}
+.gkd-inline-teacher-sec {
+  background: #0D111F !important;
+  border-top: 1px solid #252C44 !important;
+  border-bottom: 1px solid #252C44 !important;
+}
+.gkd-inline-teacher-card {
+  background: rgba(22, 27, 46, 0.86) !important;
+  backdrop-filter: blur(14px) !important;
+  border: 1px solid rgba(229, 169, 60, 0.34) !important;
+  border-radius: 18px !important;
+  color: #F5F2EB !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45) !important;
+}
+.gkd-it-kicker { color: #E5A93C !important; }
+.gkd-it-title { color: #F5F2EB !important; }
+.gkd-it-sub { color: #9CA3B8 !important; }
+.gkd-it-form {
+  background: #0A0C14 !important;
+  border-color: #374166 !important;
+}
+.gkd-it-form input {
+  background: transparent !important;
+  color: #F5F2EB !important;
+}
+.gkd-it-form input::placeholder { color: #8E97B0 !important; }
+.gkd-it-form button:not(.gkd-ask-submit) {
+  background: #161B2E !important;
+  color: #F5F2EB !important;
+  border-color: #374166 !important;
+}
+.gkd-ask-submit {
+  background: linear-gradient(135deg, #E5A93C, #F27D24) !important;
+  color: #0A0C14 !important;
+  font-weight: 700 !important;
+}
+.gkd-it-chips .gkd-chip, .gkd-chip {
+  background: rgba(229, 169, 60, 0.10) !important;
+  border: 1px solid rgba(229, 169, 60, 0.32) !important;
+  color: #E8D5A7 !important;
+}
+.gkd-it-chips .gkd-chip:hover, .gkd-chip:hover {
+  background: rgba(229, 169, 60, 0.22) !important;
+  color: #FFFFFF !important;
+}
+
+/* Typography — Inscribed Gold Celestial Authority */
+.vwa-eyebrow {
+  font-family: var(--font-sans) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.18em !important;
+  color: #E5A93C !important;
+}
+.vwa-invocation {
+  background: rgba(22, 27, 46, 0.78);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 169, 60, 0.38) !important;
+  border-left: 3px solid #E5A93C !important;
+  border-radius: 999px;
+  padding: 7px 16px !important;
+  color: #C5CBD9 !important;
+}
+.vwa-invocation strong { color: #E5A93C !important; }
+
+.vwa-h1 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(2.25rem, 4.1vw, 3.65rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.12 !important;
+  letter-spacing: 0.01em !important;
+  color: #F5F2EB !important;
+  text-shadow: 0 6px 32px rgba(229, 169, 60, 0.14);
+}
+html[data-lang="ta"] .vwa-h1 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.95rem, 3.4vw, 2.9rem) !important;
+  line-height: 1.26 !important;
+}
+.vwa-h2 {
+  font-family: var(--font-display) !important;
+  font-size: clamp(1.65rem, 2.8vw, 2.4rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.015em !important;
+  color: #F5F2EB !important;
+}
+html[data-lang="ta"] .vwa-h2 {
+  font-family: "Noto Sans Tamil", var(--font-sans) !important;
+  font-size: clamp(1.45rem, 2.3vw, 2.0rem) !important;
+}
+.vwa-h3 {
+  font-family: var(--font-sans) !important;
+  font-size: 1.16rem !important;
+  font-weight: 700 !important;
+  color: #F5F2EB !important;
+}
+.vwa-lead { color: #B4BCCF !important; }
+.vwa-section-link {
+  color: #E5A93C !important;
+  border-bottom-color: rgba(229, 169, 60, 0.55) !important;
+}
+.vwa-section-link:hover { color: #F5F2EB !important; border-bottom-color: #F27D24 !important; }
+.vwa-breadcrumb, .vwa-breadcrumb a { color: #8E97B0 !important; }
+.vwa-breadcrumb a:hover { color: #E5A93C !important; }
+
+/* Buttons — Radiant Gold & Translucent Starlight Glass */
+.vwa-btn {
+  font-family: var(--font-sans) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+}
+.vwa-btn-crimson {
+  background: linear-gradient(135deg, #E5A93C 0%, #F27D24 100%) !important;
+  color: #0A0C14 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 0 28px rgba(229, 169, 60, 0.32);
+}
+.vwa-btn-crimson:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+.vwa-btn-primary {
+  background: rgba(229, 169, 60, 0.16) !important;
+  border: 1px solid rgba(229, 169, 60, 0.55) !important;
+  color: #F5F2EB !important;
+}
+.vwa-btn-primary:hover {
+  background: #E5A93C !important;
+  color: #0A0C14 !important;
+}
+.vwa-btn-outline {
+  background: rgba(22, 27, 46, 0.65) !important;
+  border-color: #374166 !important;
+  color: #F5F2EB !important;
+}
+.vwa-btn-outline:hover {
+  border-color: #E5A93C !important;
+  color: #E5A93C !important;
+}
+.vwa-btn-light {
+  background: #E5A93C !important;
+  color: #0A0C14 !important;
+  font-weight: 700 !important;
+}
+
+/* Hero Metrics & Book Showcase */
+.vwa-hero-meta { border-top-color: rgba(229, 169, 60, 0.22) !important; color: #8E97B0 !important; }
+.vwa-hero-meta strong { color: #E5A93C !important; font-family: var(--font-sans) !important; }
+.vwa-cover-trio a {
+  background: #161B2E !important;
+  border: 1px solid rgba(229, 169, 60, 0.42) !important;
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.68), 0 0 24px rgba(229, 169, 60, 0.12) !important;
+}
+.vwa-cover-trio figcaption {
+  background: linear-gradient(90deg, #111524, #1C233B) !important;
+  color: #E5A93C !important;
+  border-top: 1px solid rgba(229, 169, 60, 0.28);
+}
+
+/* Sections — Override ALL Light Inline Backgrounds to Deep Cosmic Sanctum */
+.vwa-section,
+.vwa-section-sm,
+main > section[style] {
+  background: #0A0C14 !important;
+  border-color: #252C44 !important;
+  color: #F5F2EB !important;
+}
+.vwa-section-tint,
+main > section.vwa-section-sm[style*="linear-gradient"],
+main > section.vwa-section-sm[style*="background:var(--bg-soft)"] {
+  background:
+    radial-gradient(ellipse 70% 80% at 80% 0%, rgba(229, 169, 60, 0.10) 0%, transparent 60%),
+    #111524 !important;
+  border-top: 1px solid #252C44 !important;
+  border-bottom: 1px solid #252C44 !important;
+}
+.vwa-section-dark {
+  background:
+    radial-gradient(ellipse 55% 65% at 25% 50%, rgba(242, 125, 36, 0.14) 0%, transparent 65%),
+    #0D111F !important;
+  border-top: 1px solid rgba(229, 169, 60, 0.20) !important;
+  border-bottom: 1px solid rgba(229, 169, 60, 0.20) !important;
+}
+
+/* Glassmorphic Sanctum Cards (Overrides inline pastel backgrounds on Role/Level/Course cards!) */
+.vwa-role-card,
+.vwa-cert-card,
+.vwa-level-card,
+.vwa-level-row,
+.vwa-book-card,
+.vwa-course-card,
+.vwa-card,
+.vwa-finder-box,
+.vwa-action-card,
+.vwa-ch-acc,
+.vwa-badge-trophy-item {
+  background: rgba(22, 27, 46, 0.78) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-color: #252C44 !important;
+  color: #F5F2EB !important;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-role-card:hover,
+.vwa-cert-card:hover,
+.vwa-level-card:hover,
+.vwa-level-row:hover,
+.vwa-book-card:hover,
+.vwa-course-card:hover {
+  border-color: rgba(229, 169, 60, 0.68) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55), 0 0 20px rgba(229, 169, 60, 0.16) !important;
+}
+
+/* Ensure nested text inside dark cards stays crystal legible */
+.vwa-role-card p, .vwa-cert-card p, .vwa-level-row p, .vwa-book-sub, .vwa-course-card p {
+  color: #B4BCCF !important;
+}
+.vwa-role-card span[style*="color:#"],
+.vwa-role-card div[style*="color:#"] {
+  color: #E5A93C !important;
+}
+.vwa-badge-chip {
+  background: rgba(229, 169, 60, 0.14) !important;
+  color: #F5D080 !important;
+  border-color: rgba(229, 169, 60, 0.45) !important;
+}
+.vwa-crest-pill {
+  background: #111524 !important;
+  border-color: #374166 !important;
+  color: #F5F2EB !important;
+}
+.vwa-level-kicker, .vwa-book-kicker, .vwa-book-foot, .vwa-cert-tag {
+  color: #8E97B0 !important;
+  border-color: #252C44 !important;
+}
+.vwa-level-title, .vwa-book-title { color: #F5F2EB !important; }
+.vwa-level-dur, .vwa-open-arrow { color: #E5A93C !important; border-color: #252C44 !important; }
+.vwa-book-cover-wrap { background: #111524 !important; border-bottom-color: #252C44 !important; }
+
+/* Interactive Controls, Filters, Inputs, Student Dashboard */
+.vwa-pill {
+  background: #161B2E !important;
+  color: #C5CBD9 !important;
+  border-color: #252C44 !important;
+}
+.vwa-pill:hover { border-color: #E5A93C !important; color: #F5F2EB !important; }
+.vwa-pill.active {
+  background: linear-gradient(135deg, #E5A93C, #F27D24) !important;
+  color: #0A0C14 !important;
+  border-color: #E5A93C !important;
+}
+.vwa-filter-select, .vwa-search, .vwa-field input, .vwa-field select, .vwa-field textarea {
+  background: #111524 !important;
+  border-color: #374166 !important;
+  color: #F5F2EB !important;
+}
+.vwa-finder-result {
+  background: #111524 !important;
+  border-color: #374166 !important;
+  color: #F5F2EB !important;
+}
+.vwa-student-hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(229, 169, 60, 0.16), transparent 55%),
+    linear-gradient(135deg, #161B2E 0%, #111524 100%) !important;
+  border: 1px solid rgba(229, 169, 60, 0.35) !important;
+}
+.vwa-stat-tile, .vwa-kpi-pill {
+  background: rgba(10, 12, 20, 0.65) !important;
+  border-color: #252C44 !important;
+  color: #F5F2EB !important;
+}
+.vwa-stat-tile strong, .vwa-kpi-pill strong { color: #E5A93C !important; }
+.vwa-stat-tile span, .vwa-kpi-lbl { color: #9CA3B8 !important; }
+.vwa-mission-row {
+  background: #111524 !important;
+  border-color: #252C44 !important;
+  color: #C5CBD9 !important;
+}
+.vwa-mission-row.done {
+  background: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(52, 211, 153, 0.45) !important;
+  color: #6EE7B7 !important;
+}
+.vwa-prog-track { background: #252C44 !important; }
+
+/* Inline style dark-mode rescue inside JS-rendered school-os.js cards */
+#vwaCoursesApp [style*="background:#FFFFFF"],
+#vwaCoursesApp [style*="background: #FFFFFF"],
+#vwaStudentDashboard [style*="background:#FFFFFF"],
+#vwaStudentDashboard [style*="background:#F8FAFC"],
+#vwaStudentDashboard [style*="background:#EEF2FF"],
+#vwaStudentDashboard [style*="background:#FFFBEB"],
+#vwaStudentDashboard [style*="background:#ECFDF5"],
+#vwaStudentDashboard [style*="background:#FFF1F2"] {
+  background: rgba(22, 27, 46, 0.85) !important;
+  color: #F5F2EB !important;
+  border-color: #2E3756 !important;
+}
+#vwaStudentDashboard [style*="color:#0F172A"],
+#vwaStudentDashboard [style*="color:#1E293B"],
+#vwaCoursesApp [style*="color:#0F172A"] {
+  color: #F5F2EB !important;
+}
+
+/* Footer */
+.vwa-footer {
+  background: #07080E !important;
+  border-top: 1px solid rgba(229, 169, 60, 0.28) !important;
+  color: #9CA3B8 !important;
+}
+.vwa-footer h4 { color: #E5A93C !important; }
+.vwa-footer a:hover { color: #E5A93C !important; }
