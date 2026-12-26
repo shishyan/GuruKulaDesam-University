@@ -1,3 +1,5 @@
+@import url("./tamil-fonts.css");
+
 /* Guru Kula Desam Open School, College & University Portal — Complete Online LMS UI (v2.0) */
 :root {
   --bg: #07111d;
@@ -22,8 +24,9 @@ html, body {
   padding: 0;
   background: radial-gradient(circle at 18% 0%, #0f2744 0%, #07111d 55%, #040a12 100%);
   color: var(--ink);
-  font-family: 'Noto Sans Tamil', 'Inter', system-ui, -apple-system, sans-serif;
-  line-height: 1.65;
+  font-family: 'Inter', 'Noto Sans Tamil', 'Anek Tamil', system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
   min-height: 100vh;
 }
 

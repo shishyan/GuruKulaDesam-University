@@ -1,3 +1,5 @@
+@import url("./tamil-fonts.css");
+
 /* ==========================================================================
    Guru Kula Desam — Vedic Wisdom Institute
    v8.0 Neo-Vedic Royal Academy Design System (Google Stitch Option 3)
@@ -37,8 +39,9 @@
   --shadow-xs: 0 2px 6px rgba(18, 26, 36, 0.05);
   --shadow-sm: 0 10px 26px rgba(18, 26, 36, 0.08);
   --shadow-md: 0 20px 48px rgba(18, 26, 36, 0.14);
-  --font-display: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
-  --font-sans: "Inter", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Playfair Display", "Noto Serif Tamil", "Anek Tamil", Georgia, serif;
+  --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-tamil-book: "Tiro Tamil", "Noto Serif Tamil", "Noto Sans Tamil", serif;
   --max-w: 1440px;
   --gutter: clamp(20px, 3.8vw, 60px);
 }
@@ -46,6 +49,23 @@
 /* Instant Zero-Flash Bilingual Switcher (EN | தமிழ்) */
 html[data-lang="en"] .t-ta { display: none !important; }
 html[data-lang="ta"] .t-en { display: none !important; }
+
+/* Modern Tamil Typographic Polish */
+html[data-lang="ta"] body.vwa-site,
+.t-ta,
+[lang="ta"] {
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+html[data-lang="ta"] body.vwa-site {
+  line-height: 1.72;
+}
+html[data-lang="ta"] h1,
+html[data-lang="ta"] h2,
+html[data-lang="ta"] h3 {
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+}
 
 *, *::before, *::after { box-sizing: border-box; }
 
