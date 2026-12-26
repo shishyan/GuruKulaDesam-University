@@ -39,9 +39,11 @@
   --shadow-xs: 0 2px 6px rgba(18, 26, 36, 0.05);
   --shadow-sm: 0 10px 26px rgba(18, 26, 36, 0.08);
   --shadow-md: 0 20px 48px rgba(18, 26, 36, 0.14);
-  --font-display: "Playfair Display", "Noto Serif Tamil", "Anek Tamil", Georgia, serif;
+  --font-display: "Playfair Display", "Anek Tamil", "Noto Sans Tamil", Georgia, serif;
   --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-tamil-book: "Tiro Tamil", "Noto Serif Tamil", "Noto Sans Tamil", serif;
+  --font-tamil-display: "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  --font-tamil-sans: "Noto Sans Tamil", "Anek Tamil", sans-serif;
+  --font-tamil-book: "Noto Serif Tamil", "Noto Sans Tamil", serif;
   --max-w: 1440px;
   --gutter: clamp(20px, 3.8vw, 60px);
 }
@@ -2794,7 +2796,7 @@ html[data-lang="ta"] .vwa-series-title {
   margin-bottom: 3px;
 }
 html[data-lang="ta"] .gkd-hc-title {
-  font-family: "Noto Sans Tamil", sans-serif;
+  font-family: "Anek Tamil", "Noto Sans Tamil", sans-serif;
   font-size: 0.98rem;
   line-height: 1.28;
 }
@@ -4309,7 +4311,7 @@ html[data-lang="ta"] .vwa-series-title {
   margin-bottom: 3px;
 }
 html[data-lang="ta"] .gkd-hc-title {
-  font-family: "Noto Sans Tamil", sans-serif;
+  font-family: "Anek Tamil", "Noto Sans Tamil", sans-serif;
   font-size: 0.98rem;
   line-height: 1.28;
 }
@@ -4601,7 +4603,7 @@ html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
 }
 
 
-/* === V9.0 DIVINE SACRED MANDALA, HISTORIC TAMIL & HOVER MEGA MENU === */
+/* === V10.0 MODERN CONTEMPORARY TAMIL TYPOGRAPHY, SACRED MANDALA & HOVER MEGA MENU === */
 :root {
   --bg: #FFFFFF;
   --bg-soft: #F3F6FC;
@@ -4618,26 +4620,83 @@ html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
   --crimson-hover: #991B1B;
   --brass: #E0AE38;
   --gold: #9A6B0E;
-  --font-display: "Cinzel", "Playfair Display", "Noto Serif Tamil", "Tiro Tamil", Georgia, serif;
-  --font-sans: "Inter", "Tiro Tamil", "Noto Serif Tamil", "Noto Sans Tamil", -apple-system, sans-serif;
-  --font-ta-engraved: "Noto Serif Tamil", "Tiro Tamil", serif;
+  --font-display: "Cinzel", "Playfair Display", "Anek Tamil", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-ta-display: "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  --font-ta-engraved: "Anek Tamil", "Noto Sans Tamil", sans-serif;
 }
 
-/* Historic Engraved Chola-Serif Tamil Typography Site-Wide */
+/* Modern Contemporary Tamil Typography Site-Wide (Anek Tamil Display + Noto Sans Tamil UI/Body) */
 html[data-lang="ta"] {
-  --font-display: "Noto Serif Tamil", "Tiro Tamil", serif;
-  --font-sans: "Tiro Tamil", "Noto Serif Tamil", "Noto Sans Tamil", serif;
+  --font-display: "Inter", "Anek Tamil", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+html[data-lang="ta"] body.vwa-site {
+  font-family: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 html[data-lang="ta"] .vwa-h1,
 html[data-lang="ta"] .vwa-h2,
 html[data-lang="ta"] .vwa-h3,
-html[data-lang="ta"] .vwa-brand-name {
-  font-family: "Noto Serif Tamil", "Tiro Tamil", serif !important;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+html[data-lang="ta"] .vwa-brand-name,
+html[data-lang="ta"] h1,
+html[data-lang="ta"] h2,
+html[data-lang="ta"] h3,
+html[data-lang="ta"] h4 {
+  font-family: "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif !important;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.32;
 }
 html[data-lang="ta"] .vwa-hero-split .vwa-h1 {
-  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(224, 174, 56, 0.28);
+  font-size: clamp(2.05rem, 3.35vw, 2.95rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.005em;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+}
+html[data-lang="ta"] .vwa-brand-name {
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+html[data-lang="ta"] .vwa-brand-sub {
+  font-family: "Noto Sans Tamil", "Anek Tamil", sans-serif;
+  letter-spacing: 0.01em !important;
+  font-weight: 500 !important;
+}
+html[data-lang="ta"] .vwa-mega-trigger,
+html[data-lang="ta"] .vwa-nav a {
+  font-family: "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+html[data-lang="ta"] .vwa-btn,
+html[data-lang="ta"] button,
+html[data-lang="ta"] input,
+html[data-lang="ta"] select,
+html[data-lang="ta"] textarea {
+  font-family: "Inter", "Noto Sans Tamil", "Anek Tamil", sans-serif;
+  letter-spacing: 0;
+}
+html[data-lang="ta"] .vwa-eyebrow,
+html[data-lang="ta"] .vwa-mega-col h5,
+html[data-lang="ta"] .vwa-mega-feature-badge {
+  font-family: "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+html[data-lang="ta"] .vwa-stat-num,
+html[data-lang="ta"] .vwa-kpi-val {
+  font-family: "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 /* Pure Sacred Marble White + Mild Non-Distracting Sri Chakra Mandala Canvas */
