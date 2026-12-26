@@ -82,8 +82,27 @@ def e(s):
     return html.escape("" if s is None else str(s), quote=True)
 
 
-def bi(en_html: str, ta_html: str) -> str:
-    return f'<span class="t-en">{en_html}</span><span class="t-ta">{ta_html}</span>'
+_I18N_HI = {}
+_I18N_TE = {}
+for _fn in ("hi_core.json", "hi_books.json"):
+    _p = DATA / "i18n" / _fn
+    if _p.exists():
+        _I18N_HI.update(json.loads(_p.read_text(encoding="utf-8")))
+for _fn in ("te_core.json", "te_books.json"):
+    _p = DATA / "i18n" / _fn
+    if _p.exists():
+        _I18N_TE.update(json.loads(_p.read_text(encoding="utf-8")))
+
+
+def bi(en_html: str, ta_html: str, hi_html: str = None, te_html: str = None) -> str:
+    hi = hi_html if hi_html is not None else _I18N_HI.get(en_html, en_html)
+    te = te_html if te_html is not None else _I18N_TE.get(en_html, en_html)
+    return (
+        f'<span class="t-en">{en_html}</span>'
+        f'<span class="t-ta">{ta_html}</span>'
+        f'<span class="t-hi">{hi}</span>'
+        f'<span class="t-te">{te}</span>'
+    )
 
 
 def write_page(rel_path: str, content: str):
@@ -242,7 +261,9 @@ def render_shell(
     (function(){{
       try {{
         var p = new URLSearchParams(location.search).get("lang");
-        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
       }} catch(e) {{}}
@@ -250,9 +271,9 @@ def render_shell(
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700;800&family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Tamil:wght@400;500;600;700;800&family=Anek+Telugu:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=10.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=11.0">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -434,6 +455,8 @@ def render_shell(
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="hi">हिन्दी</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="te">తెలుగు</button>
         </div>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/enroll/">{bi("Enroll", "சேர்க்கை")}</a>
       </div>
@@ -462,7 +485,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=9.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=11.0"></script>
   {extra_scripts}
 </body>
 </html>

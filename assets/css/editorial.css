@@ -1,4 +1,6 @@
+@import url("./english-fonts.css");
 @import url("./tamil-fonts.css");
+@import url("./indic-fonts.css");
 
 /* ==========================================================================
    Guru Kula Desam — Vedic Wisdom Institute
@@ -39,8 +41,10 @@
   --shadow-xs: 0 2px 6px rgba(18, 26, 36, 0.05);
   --shadow-sm: 0 10px 26px rgba(18, 26, 36, 0.08);
   --shadow-md: 0 20px 48px rgba(18, 26, 36, 0.14);
-  --font-display: "Playfair Display", "Anek Tamil", "Noto Sans Tamil", Georgia, serif;
-  --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", "Anek Tamil", "Anek Devanagari", "Anek Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   --font-tamil-display: "Anek Tamil", "Noto Sans Tamil", sans-serif;
   --font-tamil-sans: "Noto Sans Tamil", "Anek Tamil", sans-serif;
   --font-tamil-book: "Noto Serif Tamil", "Noto Sans Tamil", serif;
@@ -48,9 +52,14 @@
   --gutter: clamp(20px, 3.8vw, 60px);
 }
 
-/* Instant Zero-Flash Bilingual Switcher (EN | தமிழ்) */
-html[data-lang="en"] .t-ta { display: none !important; }
-html[data-lang="ta"] .t-en { display: none !important; }
+/* Instant Zero-Flash 4-Language Switcher (EN | தமிழ் | हिन्दी | తెలుగు) */
+html[data-lang="en"] :is(.t-ta, .t-hi, .t-te) { display: none !important; }
+html[data-lang="ta"] :is(.t-en, .t-hi, .t-te) { display: none !important; }
+html[data-lang="hi"] :is(.t-en, .t-ta, .t-te) { display: none !important; }
+html[data-lang="te"] :is(.t-en, .t-ta, .t-hi) { display: none !important; }
+/* Keep crisp English hardcover art visible for Hindi & Telugu until dedicated HI/TE covers exist */
+html[data-lang="hi"] .gkd-cover-dual img.t-en,
+html[data-lang="te"] .gkd-cover-dual img.t-en { display: block !important; }
 
 /* Modern Tamil Typographic Polish */
 html[data-lang="ta"] body.vwa-site,
@@ -3259,7 +3268,9 @@ html[data-lang="ta"] .vwa-brand-name {
 }
 .vwa-role-link.active,
 html[data-lang="en"] .vwa-lang-btn[data-set-lang="en"],
-html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"] {
+html[data-lang="ta"] .vwa-lang-btn[data-set-lang="ta"],
+html[data-lang="hi"] .vwa-lang-btn[data-set-lang="hi"],
+html[data-lang="te"] .vwa-lang-btn[data-set-lang="te"] {
   background: #E0AE38 !important;
   color: #081022 !important;
   font-weight: 700 !important;
@@ -4603,7 +4614,7 @@ html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
 }
 
 
-/* === V10.0 MODERN CONTEMPORARY TAMIL TYPOGRAPHY, SACRED MANDALA & HOVER MEGA MENU === */
+/* === V11.0 STANDARDIZED MODERN 4-LANGUAGE TYPOGRAPHY (EN | TA | HI | TE) === */
 :root {
   --bg: #FFFFFF;
   --bg-soft: #F3F6FC;
@@ -4620,15 +4631,52 @@ html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
   --crimson-hover: #991B1B;
   --brass: #E0AE38;
   --gold: #9A6B0E;
-  --font-display: "Cinzel", "Playfair Display", "Anek Tamil", "Noto Sans Tamil", Georgia, serif;
-  --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", "Anek Tamil", "Anek Devanagari", "Anek Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", "Noto Sans Tamil", "Noto Sans Devanagari", "Noto Sans Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   --font-ta-display: "Anek Tamil", "Noto Sans Tamil", sans-serif;
   --font-ta-engraved: "Anek Tamil", "Noto Sans Tamil", sans-serif;
 }
 
+/* Standardized Modern English Typography (Plus Jakarta Sans Display + Inter UI/Body) */
+html[data-lang="en"] body.vwa-site {
+  font-family: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-feature-settings: "cv02" 1, "cv03" 1, "cv04" 1, "cv11" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html[data-lang="en"] .vwa-h1,
+html[data-lang="en"] .vwa-h2,
+html[data-lang="en"] .vwa-h3,
+html[data-lang="en"] .vwa-brand-name,
+html[data-lang="en"] h1,
+html[data-lang="en"] h2,
+html[data-lang="en"] h3,
+html[data-lang="en"] h4 {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif !important;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+}
+html[data-lang="en"] .vwa-hero-split .vwa-h1 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+html[data-lang="en"] .vwa-stat-num,
+html[data-lang="en"] .vwa-kpi-val {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+code, pre, .vwa-mono, .vwa-code {
+  font-family: var(--font-mono);
+}
+
 /* Modern Contemporary Tamil Typography Site-Wide (Anek Tamil Display + Noto Sans Tamil UI/Body) */
 html[data-lang="ta"] {
-  --font-display: "Inter", "Anek Tamil", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", "Anek Tamil", "Noto Sans Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-sans: "Inter", "Noto Sans Tamil", "Anek Tamil", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 html[data-lang="ta"] body.vwa-site {
@@ -4648,7 +4696,7 @@ html[data-lang="ta"] h1,
 html[data-lang="ta"] h2,
 html[data-lang="ta"] h3,
 html[data-lang="ta"] h4 {
-  font-family: "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif !important;
+  font-family: "Plus Jakarta Sans", "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif !important;
   font-weight: 700;
   letter-spacing: 0;
   line-height: 1.32;
@@ -4673,7 +4721,7 @@ html[data-lang="ta"] .vwa-brand-sub {
 html[data-lang="ta"] .vwa-mega-trigger,
 html[data-lang="ta"] .vwa-nav a {
   font-family: "Anek Tamil", "Noto Sans Tamil", sans-serif;
-  font-size: 0.92rem;
+  font-size: 0.90rem;
   font-weight: 500;
   letter-spacing: 0;
 }
@@ -4694,9 +4742,145 @@ html[data-lang="ta"] .vwa-mega-feature-badge {
 }
 html[data-lang="ta"] .vwa-stat-num,
 html[data-lang="ta"] .vwa-kpi-val {
-  font-family: "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif;
+  font-family: "Plus Jakarta Sans", "Inter", "Anek Tamil", "Noto Sans Tamil", sans-serif;
   font-weight: 700;
   letter-spacing: 0;
+}
+
+/* Modern Contemporary Hindi Typography Site-Wide (Anek Devanagari Display + Noto Sans Devanagari UI/Body) */
+html[data-lang="hi"] {
+  --font-display: "Plus Jakarta Sans", "Inter", "Anek Devanagari", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Noto Sans Devanagari", "Anek Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+html[data-lang="hi"] body.vwa-site {
+  font-family: "Inter", "Noto Sans Devanagari", "Anek Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.74;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+html[data-lang="hi"] .vwa-h1,
+html[data-lang="hi"] .vwa-h2,
+html[data-lang="hi"] .vwa-h3,
+html[data-lang="hi"] .vwa-brand-name,
+html[data-lang="hi"] h1,
+html[data-lang="hi"] h2,
+html[data-lang="hi"] h3,
+html[data-lang="hi"] h4 {
+  font-family: "Plus Jakarta Sans", "Inter", "Anek Devanagari", "Noto Sans Devanagari", sans-serif !important;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.32;
+}
+html[data-lang="hi"] .vwa-hero-split .vwa-h1 {
+  font-size: clamp(2.15rem, 3.6vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.26;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+}
+html[data-lang="hi"] .vwa-brand-sub,
+html[data-lang="hi"] .vwa-eyebrow,
+html[data-lang="hi"] .vwa-mega-col h5,
+html[data-lang="hi"] .vwa-mega-feature-badge {
+  font-family: "Anek Devanagari", "Noto Sans Devanagari", sans-serif;
+  letter-spacing: 0.01em !important;
+}
+html[data-lang="hi"] .vwa-mega-trigger,
+html[data-lang="hi"] .vwa-nav a {
+  font-family: "Anek Devanagari", "Noto Sans Devanagari", sans-serif;
+  font-size: 0.93rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+html[data-lang="hi"] .vwa-btn,
+html[data-lang="hi"] button,
+html[data-lang="hi"] input,
+html[data-lang="hi"] select,
+html[data-lang="hi"] textarea {
+  font-family: "Inter", "Noto Sans Devanagari", "Anek Devanagari", sans-serif;
+  letter-spacing: 0;
+}
+
+/* Modern Contemporary Telugu Typography Site-Wide (Anek Telugu Display + Noto Sans Telugu UI/Body) */
+html[data-lang="te"] {
+  --font-display: "Plus Jakarta Sans", "Inter", "Anek Telugu", "Noto Sans Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", "Noto Sans Telugu", "Anek Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+html[data-lang="te"] body.vwa-site {
+  font-family: "Inter", "Noto Sans Telugu", "Anek Telugu", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.76;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+html[data-lang="te"] .vwa-h1,
+html[data-lang="te"] .vwa-h2,
+html[data-lang="te"] .vwa-h3,
+html[data-lang="te"] .vwa-brand-name,
+html[data-lang="te"] h1,
+html[data-lang="te"] h2,
+html[data-lang="te"] h3,
+html[data-lang="te"] h4 {
+  font-family: "Plus Jakarta Sans", "Inter", "Anek Telugu", "Noto Sans Telugu", sans-serif !important;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+html[data-lang="te"] .vwa-hero-split .vwa-h1 {
+  font-size: clamp(2.05rem, 3.4vw, 2.95rem);
+  font-weight: 700;
+  line-height: 1.30;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+}
+html[data-lang="te"] .vwa-brand-sub,
+html[data-lang="te"] .vwa-eyebrow,
+html[data-lang="te"] .vwa-mega-col h5,
+html[data-lang="te"] .vwa-mega-feature-badge {
+  font-family: "Anek Telugu", "Noto Sans Telugu", sans-serif;
+  letter-spacing: 0.01em !important;
+}
+html[data-lang="te"] .vwa-mega-trigger,
+html[data-lang="te"] .vwa-nav a {
+  font-family: "Anek Telugu", "Noto Sans Telugu", sans-serif;
+  font-size: 0.91rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+html[data-lang="te"] .vwa-btn,
+html[data-lang="te"] button,
+html[data-lang="te"] input,
+html[data-lang="te"] select,
+html[data-lang="te"] textarea {
+  font-family: "Inter", "Noto Sans Telugu", "Anek Telugu", sans-serif;
+  letter-spacing: 0;
+}
+
+/* Compact 4-Language Switcher Fit Across Desktop & Indic Locales */
+.vwa-lang-switch {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 2px;
+  padding: 2px !important;
+  border-radius: 999px !important;
+  flex-shrink: 0;
+}
+.vwa-lang-btn {
+  padding: 4px 7px !important;
+  font-size: 0.72rem !important;
+  line-height: 1.2 !important;
+  border-radius: 999px !important;
+  white-space: nowrap;
+}
+html[data-lang="hi"] .vwa-header-inner,
+html[data-lang="te"] .vwa-header-inner {
+  padding: 0 20px !important;
+  gap: 10px !important;
+}
+html[data-lang="hi"] .vwa-header-actions,
+html[data-lang="te"] .vwa-header-actions {
+  gap: 6px !important;
 }
 
 /* Pure Sacred Marble White + Mild Non-Distracting Sri Chakra Mandala Canvas */
@@ -4718,8 +4902,11 @@ html, body.vwa-site {
 
 /* Deep Cosmic Temple Indigo Hero, Sub-Heroes & Footer with Golden Chakra Mandala */
 .vwa-header {
-  background: rgba(8, 16, 34, 0.97) !important;
+  background: rgba(8, 16, 34, 0.98) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
   border-bottom: 1.5px solid rgba(224, 174, 56, 0.35) !important;
+  z-index: 400 !important;
 }
 .vwa-hero-split,
 .vwa-page-hero,
@@ -4836,12 +5023,12 @@ section.vwa-section-sm[style*="linear-gradient"] {
 }
 
 /* ==========================================================================
-   V9.0 ARCHITECTURAL HOVER MEGA MENU (All Top-Level Items)
+   V11.0 CLICK-ACTIVATED EXPANDED-HERO MEGA MENU (#FAFAFA Mild Translucency)
    ========================================================================== */
 .vwa-header-inner { position: relative; }
 .vwa-nav { position: static; }
 .vwa-mega-item {
-  position: relative;
+  position: static;
   display: inline-flex;
   align-items: center;
 }
@@ -4852,193 +5039,272 @@ section.vwa-section-sm[style*="linear-gradient"] {
   font-family: var(--font-sans);
   font-size: 0.87rem;
   font-weight: 500;
-  padding: 10px 2px;
+  padding: 10px 4px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 5px;
   white-space: nowrap;
   text-decoration: none;
-  transition: color 0.14s ease;
+  position: relative;
+  transition: color 0.16s ease;
 }
 .vwa-mega-trigger:hover,
-.vwa-mega-item:hover > .vwa-mega-trigger,
 .vwa-mega-item.open > .vwa-mega-trigger,
 .vwa-mega-trigger.active {
   color: #FFFFFF !important;
 }
-.vwa-mega-trigger.active::after {
+.vwa-mega-trigger.active::after,
+.vwa-mega-item.open > .vwa-mega-trigger::after {
   content: "";
   position: absolute;
   left: 0;
   right: 0;
   bottom: 2px;
-  height: 2px;
+  height: 2.5px;
   background: #E0AE38;
+  border-radius: 2px;
 }
 .vwa-mega-caret {
   font-size: 0.64rem;
   opacity: 0.72;
-  transition: transform 0.18s ease;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.16s ease;
 }
-.vwa-mega-item:hover .vwa-mega-caret,
 .vwa-mega-item.open .vwa-mega-caret {
   transform: rotate(180deg);
   color: #E0AE38;
-}
-
-/* Rich Floating Hover Mega Panel */
-.vwa-mega-panel {
-  position: absolute;
-  top: calc(100% + 12px);
-  left: 50%;
-  transform: translateX(-50%) translateY(6px);
-  width: min(820px, calc(100vw - 40px));
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 440'%3E%3Cg fill='none' stroke='%23E0AE38' stroke-width='0.9' opacity='0.11'%3E%3Ccircle cx='220' cy='220' r='204' stroke-dasharray='4 6'/%3E%3Ccircle cx='220' cy='220' r='176'/%3E%3Ccircle cx='220' cy='220' r='132'/%3E%3Ccircle cx='220' cy='220' r='84'/%3E%3Ccircle cx='220' cy='220' r='36'/%3E%3Cpolygon points='220,76 344,292 96,292'/%3E%3Cpolygon points='220,364 344,148 96,148'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(30 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(60 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(90 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(120 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(150 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(180 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(210 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(240 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(270 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(300 220 220)'/%3E%3Cpath d='M220 44 C238 100 238 140 220 174 C202 140 202 100 220 44Z' transform='rotate(330 220 220)'/%3E%3C/g%3E%3C/svg%3E") right -45px bottom -45px / 280px 280px no-repeat,
-    linear-gradient(160deg, #091228 0%, #101E3F 100%);
-  border: 1.5px solid rgba(224, 174, 56, 0.58);
-  border-radius: 16px;
-  padding: 22px 24px;
-  box-shadow: 0 30px 70px rgba(3, 8, 20, 0.68), 0 0 0 1px rgba(255,255,255,0.05) inset;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
-  z-index: 400;
-}
-.vwa-mega-panel.mega-md { width: min(620px, calc(100vw - 40px)); }
-.vwa-mega-panel.mega-sm { width: min(320px, calc(100vw - 32px)); left: auto; right: 0; transform: translateY(6px); }
-.vwa-mega-item.mega-align-left .vwa-mega-panel { left: -24px; transform: translateY(6px); }
-.vwa-mega-item.mega-align-right .vwa-mega-panel { left: auto; right: -20px; transform: translateY(6px); }
-
-/* Invisible Hover Bridge so mouse moves seamlessly into Mega Panel */
-.vwa-mega-panel::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: -22px;
-  height: 22px;
-}
-
-.vwa-mega-item:hover > .vwa-mega-panel,
-.vwa-mega-item:focus-within > .vwa-mega-panel,
-.vwa-mega-item.open > .vwa-mega-panel {
   opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translateX(-50%) translateY(0);
-}
-.vwa-mega-item.mega-align-left:hover > .vwa-mega-panel,
-.vwa-mega-item.mega-align-left:focus-within > .vwa-mega-panel,
-.vwa-mega-item.mega-align-left.open > .vwa-mega-panel,
-.vwa-mega-item.mega-align-right:hover > .vwa-mega-panel,
-.vwa-mega-item.mega-align-right:focus-within > .vwa-mega-panel,
-.vwa-mega-item.mega-align-right.open > .vwa-mega-panel,
-.vwa-mega-item:hover > .vwa-mega-panel.mega-sm,
-.vwa-mega-item.open > .vwa-mega-panel.mega-sm {
-  transform: translateY(0);
 }
 
+@keyframes vwaMegaFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes vwaMegaExpand {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Soft Dim Backdrop Scrim Below Expanded Hero Mega Menu */
+.vwa-mega-backdrop {
+  display: none;
+  position: fixed;
+  inset: 74px 0 0 0;
+  background: rgba(8, 16, 34, 0.38);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 340;
+}
+body.vwa-mega-open .vwa-mega-backdrop {
+  display: block;
+  animation: vwaMegaFadeIn 0.20s ease forwards;
+}
+
+/* Full-Width Expanded Hero Mega Panel — #FAFAFA with Mild Translucency */
+.vwa-header-inner { position: static !important; }
+.vwa-mega-panel,
+.vwa-mega-panel.mega-md,
+.vwa-mega-panel.mega-sm,
+.vwa-mega-item.mega-align-left .vwa-mega-panel,
+.vwa-mega-item.mega-align-right .vwa-mega-panel {
+  display: none !important;
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-height: calc(100vh - 82px);
+  overflow-y: auto;
+  transform: none !important;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 440'%3E%3Cg fill='none' stroke='%239A6B0E' stroke-width='0.9' opacity='0.06'%3E%3Ccircle cx='220' cy='220' r='204' stroke-dasharray='4 6'/%3E%3Ccircle cx='220' cy='220' r='176'/%3E%3Ccircle cx='220' cy='220' r='132'/%3E%3Ccircle cx='220' cy='220' r='84'/%3E%3Ccircle cx='220' cy='220' r='36'/%3E%3Cpolygon points='220,76 344,292 96,292'/%3E%3Cpolygon points='220,364 344,148 96,148'/%3E%3C/g%3E%3C/svg%3E") right -40px center / 420px 420px no-repeat,
+    radial-gradient(ellipse at 12% 0%, rgba(224, 174, 56, 0.08) 0%, transparent 55%),
+    rgba(250, 250, 250, 0.91) !important;
+  backdrop-filter: blur(22px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(150%) !important;
+  border: 0 !important;
+  border-top: 2px solid rgba(224, 174, 56, 0.55) !important;
+  border-bottom: 1px solid rgba(8, 16, 34, 0.10) !important;
+  border-radius: 0 0 24px 24px !important;
+  padding: 38px var(--gutter) 48px !important;
+  box-shadow: 0 36px 80px -12px rgba(8, 16, 34, 0.24), 0 10px 26px rgba(8, 16, 34, 0.08) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  z-index: 420;
+  color: #081022;
+}
+.vwa-mega-panel::before { display: none !important; }
+
+/* Strictly Click-Activated (Zero Hover Flicker) */
+.vwa-mega-item.open > .vwa-mega-panel,
+.vwa-mega-item.mega-align-left.open > .vwa-mega-panel,
+.vwa-mega-item.mega-align-right.open > .vwa-mega-panel,
+.vwa-mega-item.open > .vwa-mega-panel.mega-md,
+.vwa-mega-item.open > .vwa-mega-panel.mega-sm {
+  display: block !important;
+  animation: vwaMegaExpand 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Subtle Architectural Close Button in Top-Right of Expanded Hero Menu */
+.vwa-mega-close {
+  position: absolute;
+  top: 18px;
+  right: max(20px, var(--gutter));
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(8, 16, 34, 0.14);
+  background: rgba(255, 255, 255, 0.85);
+  color: #081022;
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+.vwa-mega-close:hover {
+  background: #081022;
+  color: #FFFFFF;
+  border-color: #081022;
+  transform: rotate(90deg);
+}
+
+/* Centered Expanded-Hero Grid Inside #FAFAFA Curtain */
 .vwa-mega-grid {
+  max-width: var(--max-w);
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: 36px;
+  align-items: start;
 }
 .vwa-mega-grid.cols-2 {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 44px;
 }
 .vwa-mega-grid.cols-1 {
   grid-template-columns: 1fr;
-  gap: 4px;
 }
+.vwa-mega-grid.cols-1 .vwa-mega-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px 18px;
+}
+.vwa-mega-grid.cols-1 .vwa-mega-col h5 {
+  grid-column: 1 / -1;
+}
+
 .vwa-mega-col h5 {
-  margin: 0 0 10px;
-  padding-bottom: 7px;
-  border-bottom: 1px solid rgba(224, 174, 56, 0.28);
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(8, 16, 34, 0.10);
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
-  color: #E8C266;
+  color: #9A6B0E;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
 }
 .vwa-mega-col a {
   display: flex !important;
   flex-direction: column;
-  padding: 8px 10px !important;
-  border-radius: 9px;
+  padding: 12px 14px !important;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  border: 1px solid transparent;
   text-decoration: none;
-  color: #F8FAFC !important;
-  font-size: 0.84rem !important;
+  color: #081022 !important;
+  font-size: 0.96rem !important;
   font-weight: 600 !important;
-  line-height: 1.3;
-  transition: background 0.14s ease, color 0.14s ease, transform 0.14s ease;
+  line-height: 1.35;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
 }
 .vwa-mega-col a::after { display: none !important; }
 .vwa-mega-col a small {
-  font-size: 0.72rem;
+  font-size: 0.80rem;
   font-weight: 400;
-  color: #9FB1CF;
-  margin-top: 2px;
+  color: #475569;
+  margin-top: 3px;
+  line-height: 1.45;
 }
 .vwa-mega-col a:hover {
-  background: rgba(224, 174, 56, 0.14);
-  color: #F7D98B !important;
-  transform: translateX(3px);
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(224, 174, 56, 0.55);
+  color: #B83814 !important;
+  box-shadow: 0 8px 22px rgba(8, 16, 34, 0.06);
+  transform: translateY(-1px);
 }
+
+/* Expanded-Hero Feature Spotlight Card on #FAFAFA */
 .vwa-mega-feature {
-  background: rgba(255, 255, 255, 0.045);
-  border: 1px solid rgba(224, 174, 56, 0.34);
-  border-radius: 12px;
-  padding: 16px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(224, 174, 56, 0.42);
+  border-top: 3.5px solid #E0AE38;
+  border-radius: 18px;
+  padding: 28px 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 10px;
+  gap: 14px;
+  box-shadow: 0 16px 38px rgba(8, 16, 34, 0.07);
 }
 .vwa-mega-feature-badge {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.68rem;
+  gap: 7px;
+  font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #F7D98B;
+  color: #9A6B0E;
 }
 .vwa-mega-feature h6 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1rem;
+  font-size: 1.32rem;
   font-weight: 700;
-  color: #FFFFFF;
-  line-height: 1.3;
+  color: #081022;
+  line-height: 1.28;
 }
 .vwa-mega-feature p {
   margin: 0;
-  font-size: 0.78rem;
-  line-height: 1.5;
-  color: #B6C5DE;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: #334155;
 }
 .vwa-mega-cta {
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
-  padding: 8px 14px !important;
-  border-radius: 8px;
-  background: #B91C1C !important;
+  align-self: flex-start;
+  padding: 11px 22px !important;
+  margin-top: 4px;
+  border-radius: 10px;
+  background: #B83814 !important;
   color: #FFFFFF !important;
-  font-size: 0.78rem !important;
+  font-size: 0.88rem !important;
   font-weight: 700 !important;
   text-align: center;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(184, 56, 20, 0.24);
+  transition: background 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
 }
 .vwa-mega-cta:hover {
-  background: #D9A432 !important;
-  color: #081022 !important;
-  transform: none !important;
+  background: #081022 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(8, 16, 34, 0.22);
+  transform: translateY(-1px) !important;
+}
+@media (max-width: 960px) {
+  .vwa-mega-grid,
+  .vwa-mega-grid.cols-2 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }

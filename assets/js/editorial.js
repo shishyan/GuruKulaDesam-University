@@ -1,11 +1,15 @@
-/* Vedic Wisdom Academy — v5.0 Executive Minimalism & Bilingual EN | தமிழ் Engine */
+/* Vedic Wisdom Academy — v11.0 4-Language (EN | தமிழ் | हिन्दी | తెలుగు) & Expanded-Hero Mega Menu Engine */
 (function () {
   "use strict";
 
   const LANG_KEY = "vwa_lang_v5";
+  const VALID_LANGS = ["en", "ta", "hi", "te"];
   const PLAN_KEY = "vwa_custom_plans_v4";
   const ENROLL_KEY = "vwa_enrollments_v4";
   const LMS_KEY = "gkd_univ_lms_v2";
+  let RUNTIME_I18N = null;
+  let RUNTIME_I18N_PROMISE = null;
+  let I18N_OBSERVER_STARTED = false;
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -15,33 +19,107 @@
       .replace(/"/g, "&quot;");
   }
 
-  function bi(en, ta) {
-    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span>`;
+  function lookupRuntime(enStr, lang) {
+    if (!RUNTIME_I18N) return null;
+    const entry = RUNTIME_I18N[enStr];
+    return entry && entry[lang] ? entry[lang] : null;
+  }
+
+  function bi(en, ta, hi, te) {
+    const hiTxt = hi || lookupRuntime(en, "hi") || en;
+    const teTxt = te || lookupRuntime(en, "te") || en;
+    return `<span class="t-en">${en}</span><span class="t-ta">${ta}</span><span class="t-hi">${hiTxt}</span><span class="t-te">${teTxt}</span>`;
   }
 
   function getLang() {
-    return document.documentElement.dataset.lang === "ta" ? "ta" : "en";
+    const l = document.documentElement.dataset.lang || "en";
+    return VALID_LANGS.indexOf(l) >= 0 ? l : "en";
   }
 
-  /* 0. Instant Global EN | தமிழ் Language Switcher */
+  function hydrateDynamicLang(rootEl) {
+    if (!RUNTIME_I18N) return;
+    const scope = rootEl && rootEl.querySelectorAll ? rootEl : document;
+    scope.querySelectorAll("span.t-en").forEach((enEl) => {
+      const parent = enEl.parentNode;
+      if (!parent) return;
+      const next = enEl.nextElementSibling;
+      // Only hydrate bi() pairs that have .t-ta right after .t-en and are missing .t-hi / .t-te
+      if (!next || !next.classList || !next.classList.contains("t-ta")) return;
+      const afterTa = next.nextElementSibling;
+      if (afterTa && afterTa.classList && afterTa.classList.contains("t-hi")) return;
+      const key = enEl.innerHTML;
+      const entry = RUNTIME_I18N[key] || RUNTIME_I18N[enEl.textContent.trim()];
+      if (!entry) return;
+      const hiSpan = document.createElement("span");
+      hiSpan.className = "t-hi";
+      hiSpan.innerHTML = entry.hi || key;
+      const teSpan = document.createElement("span");
+      teSpan.className = "t-te";
+      teSpan.innerHTML = entry.te || key;
+      next.after(hiSpan, teSpan);
+    });
+  }
+
+  function ensureRuntimeI18n() {
+    if (RUNTIME_I18N) return Promise.resolve(RUNTIME_I18N);
+    if (RUNTIME_I18N_PROMISE) return RUNTIME_I18N_PROMISE;
+    const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
+    RUNTIME_I18N_PROMISE = fetch(`${root}/data/i18n/ui_runtime.json?v=11.0`)
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((data) => {
+        RUNTIME_I18N = data || {};
+        window.__GKD_I18N__ = RUNTIME_I18N;
+        hydrateDynamicLang(document);
+        if (!I18N_OBSERVER_STARTED && document.body && window.MutationObserver) {
+          I18N_OBSERVER_STARTED = true;
+          let rafId = 0;
+          const obs = new MutationObserver(() => {
+            const cur = getLang();
+            if (cur !== "hi" && cur !== "te") return;
+            if (rafId) return;
+            rafId = requestAnimationFrame(() => {
+              rafId = 0;
+              hydrateDynamicLang(document.body);
+            });
+          });
+          obs.observe(document.body, { childList: true, subtree: true });
+        }
+        return RUNTIME_I18N;
+      })
+      .catch(() => {
+        RUNTIME_I18N = {};
+        return RUNTIME_I18N;
+      });
+    return RUNTIME_I18N_PROMISE;
+  }
+
+  /* 0. Instant Global 4-Language Switcher (EN | தமிழ் | हिन्दी | తెలుగు) */
   function initLangSwitch() {
     const setLang = (lang) => {
-      const clean = lang === "ta" ? "ta" : "en";
+      const clean = VALID_LANGS.indexOf(lang) >= 0 ? lang : "en";
       document.documentElement.dataset.lang = clean;
       document.documentElement.lang = clean;
       try { localStorage.setItem(LANG_KEY, clean); } catch {}
       document.querySelectorAll("[data-placeholder-en]").forEach((el) => {
-        el.placeholder = clean === "ta" ? (el.dataset.placeholderTa || el.dataset.placeholderEn) : el.dataset.placeholderEn;
+        const key = "placeholder" + clean.charAt(0).toUpperCase() + clean.slice(1);
+        el.placeholder = el.dataset[key] || el.dataset.placeholderEn;
       });
       if (!document.documentElement.dataset.baseTitle) {
         document.documentElement.dataset.baseTitle = document.title;
       }
       const baseT = document.documentElement.dataset.baseTitle;
+      const titleRe = /Guru Kula Desam — (?:Vedic Wisdom Institute|Duty\. Dignity\. Discipline\.)(\s*\|\s*குரு குல தேசம்)?/g;
       if (clean === "ta") {
-        document.title = baseT
-          .replace(/Guru Kula Desam — (?:Vedic Wisdom Institute|Duty\. Dignity\. Discipline\.)(\s*\|\s*குரு குல தேசம்)?/g, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.");
+        document.title = baseT.replace(titleRe, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.");
+      } else if (clean === "hi") {
+        document.title = baseT.replace(titleRe, "गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन.");
+      } else if (clean === "te") {
+        document.title = baseT.replace(titleRe, "గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ.");
       } else {
         document.title = baseT;
+      }
+      if (clean === "hi" || clean === "te") {
+        ensureRuntimeI18n().then(() => hydrateDynamicLang(document));
       }
       window.dispatchEvent(new CustomEvent("vwa:lang-changed", { detail: { lang: clean } }));
     };
@@ -51,6 +129,8 @@
     setLang(initial);
 
     document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      if (btn.dataset.boundLang) return;
+      btn.dataset.boundLang = "1";
       btn.addEventListener("click", () => setLang(btn.dataset.setLang));
     });
   }
@@ -762,30 +842,79 @@
     });
   }
 
+  function closeAllMegaMenus() {
+    document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => {
+      d.classList.remove("open");
+      const t = d.querySelector(".vwa-nav-drop-btn, .vwa-mega-trigger");
+      if (t) t.setAttribute("aria-expanded", "false");
+    });
+    document.body.classList.remove("vwa-mega-open");
+  }
+
   function initNavDropdowns() {
+    let backdrop = document.getElementById("vwaMegaBackdrop");
+    if (!backdrop && document.body) {
+      backdrop = document.createElement("div");
+      backdrop.id = "vwaMegaBackdrop";
+      backdrop.className = "vwa-mega-backdrop";
+      backdrop.setAttribute("aria-hidden", "true");
+      backdrop.addEventListener("click", closeAllMegaMenus);
+      document.body.appendChild(backdrop);
+    }
+
     const drops = document.querySelectorAll(".vwa-nav-drop, .vwa-mega-item");
     drops.forEach((drop) => {
-      const btn = drop.querySelector(".vwa-nav-drop-btn, button.vwa-mega-trigger");
+      const btn = drop.querySelector(".vwa-nav-drop-btn, .vwa-mega-trigger");
+      const panel = drop.querySelector(".vwa-mega-panel");
       if (!btn || btn.dataset.boundDrop) return;
       btn.dataset.boundDrop = "1";
+      btn.setAttribute("aria-expanded", "false");
+
+      if (panel && !panel.querySelector(".vwa-mega-close")) {
+        const closeBtn = document.createElement("button");
+        closeBtn.type = "button";
+        closeBtn.className = "vwa-mega-close";
+        closeBtn.setAttribute("aria-label", "Close menu");
+        closeBtn.innerHTML = "&times;";
+        closeBtn.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          closeAllMegaMenus();
+        });
+        panel.appendChild(closeBtn);
+        panel.addEventListener("click", (ev) => {
+          const link = ev.target.closest("a[href]");
+          if (link) {
+            closeAllMegaMenus();
+          } else {
+            ev.stopPropagation();
+          }
+        });
+      }
+
       btn.addEventListener("click", (ev) => {
+        // Allow Ctrl/Cmd/middle-click to open link in new tab if it's an anchor
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button === 1) return;
         ev.preventDefault();
         ev.stopPropagation();
         const willOpen = !drop.classList.contains("open");
-        document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
-        if (willOpen) drop.classList.add("open");
-        btn.setAttribute("aria-expanded", String(willOpen));
+        closeAllMegaMenus();
+        if (willOpen) {
+          drop.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+          document.body.classList.add("vwa-mega-open");
+        }
       });
     });
+
     if (!window.__VWA_DROP_DOC_BOUND__) {
       window.__VWA_DROP_DOC_BOUND__ = true;
-      document.addEventListener("click", () => {
-        document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
+      document.addEventListener("click", (ev) => {
+        if (!ev.target.closest(".vwa-mega-item, .vwa-nav-drop")) {
+          closeAllMegaMenus();
+        }
       });
       document.addEventListener("keydown", (ev) => {
-        if (ev.key === "Escape") {
-          document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
-        }
+        if (ev.key === "Escape") closeAllMegaMenus();
       });
     }
   }

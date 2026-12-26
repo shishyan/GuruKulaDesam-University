@@ -10,7 +10,7 @@
     (function(){
       try {
         var p = new URLSearchParams(location.search).get("lang");
-        var l = (p === "ta" || p === "en") ? p : (localStorage.getItem("vwa_lang_v5") || "en");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te"); var sv = localStorage.getItem("vwa_lang_v5"); var l = ok ? p : ((sv === "ta" || sv === "en" || sv === "hi" || sv === "te") ? sv : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
       } catch(e) {}
@@ -18,9 +18,9 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700;800&family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Tamil:wght@400;500;600;700;800&family=Anek+Telugu:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=10.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=11.0">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
@@ -28,38 +28,38 @@
       <a class="vwa-brand" href="../">
         <img src="../assets/logo.png" alt="Guru Kula Desam — Duty. Dignity. Discipline.">
         <div>
-          <div class="vwa-brand-name"><span class="t-en">Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
-          <div class="vwa-brand-sub"><span class="t-en">Duty. Dignity. Discipline.</span><span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு.</span></div>
+          <div class="vwa-brand-name"><span class="t-en">Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span><span class="t-hi">गुरु कुल देशम</span><span class="t-te">గురు కుల దేశం</span></div>
+          <div class="vwa-brand-sub"><span class="t-en">Duty. Dignity. Discipline.</span><span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு.</span><span class="t-hi">कर्तव्य. गरिमा. अनुशासन.</span><span class="t-te">కర్తవ్యం. గౌరవం. క్రమశిక్షణ.</span></div>
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
         <!-- 1. ACADEMY HOVER MEGA MENU -->
         <div class="vwa-mega-item mega-align-left">
           <a href="../levels/" class="vwa-mega-trigger">
-            <span class="t-en">Academy</span><span class="t-ta">கழகம்</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Academy</span><span class="t-ta">கழகம்</span><span class="t-hi">अकादमी</span><span class="t-te">అకాడమీ</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel">
             <div class="vwa-mega-grid">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></h5>
-                <a href="../levels/level-1-seeker/"><span class="t-en">L1 · Seeker (6 Months)</span><span class="t-ta">நிலை 1 · ஆர்வலர்</span><small><span class="t-en">Virtues, habits & golden foundations</span><span class="t-ta">நற்பண்புகள் & அடித்தளம்</span></small></a>
-                <a href="../levels/level-2-disciple/"><span class="t-en">L2 · Disciple (1 Year)</span><span class="t-ta">நிலை 2 · மாணவர்</span><small><span class="t-en">Karma, Dharma & Bhakti pillars</span><span class="t-ta">கன்மம், தன்மம் & பக்தி</span></small></a>
-                <a href="../levels/level-3-apprentice/"><span class="t-en">L3 · Apprentice (2 Years)</span><span class="t-ta">நிலை 3 · பயிற்சியாளர்</span><small><span class="t-en">Yoga, Pranayama & focus mastery</span><span class="t-ta">யோகம் & மன ஒருமைப்பாடு</span></small></a>
-                <a href="../levels/level-4-practitioner/"><span class="t-en">L4 · Practitioner (3 Years)</span><span class="t-ta">நிலை 4 · சாதகர்</span><small><span class="t-en">Gita, Upanishads & ethics</span><span class="t-ta">கீதை & உபநிடத நெறி</span></small></a>
-                <a href="../levels/"><span class="t-en">All 7 Levels (L1–L7) →</span><span class="t-ta">அனைத்து 7 நிலைகளும் →</span></a>
+                <h5>☸ <span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span><span class="t-hi">7-स्तरीय प्रगति</span><span class="t-te">7-స్థాయిల ప్రగతి క్రమం</span></h5>
+                <a href="../levels/level-1-seeker/"><span class="t-en">L1 · Seeker (6 Months)</span><span class="t-ta">நிலை 1 · ஆர்வலர்</span><span class="t-hi">L1 · जिज्ञासु (6 माह)</span><span class="t-te">L1 · జిజ్ఞాసువు (6 నెలలు)</span><small><span class="t-en">Virtues, habits & golden foundations</span><span class="t-ta">நற்பண்புகள் & அடித்தளம்</span><span class="t-hi">सद्गुण, आदतें और स्वर्णिम आधार</span><span class="t-te">సద్గుణాలు, సదలవాట్లు & సువర్ణ పునాదులు</span></small></a>
+                <a href="../levels/level-2-disciple/"><span class="t-en">L2 · Disciple (1 Year)</span><span class="t-ta">நிலை 2 · மாணவர்</span><span class="t-hi">L2 · शिष्य (1 वर्ष)</span><span class="t-te">L2 · శిష్యుడు (1 సంవత్సరం)</span><small><span class="t-en">Karma, Dharma & Bhakti pillars</span><span class="t-ta">கன்மம், தன்மம் & பக்தி</span><span class="t-hi">कर्म, धर्म और भक्ति के स्तंभ</span><span class="t-te">కర్మ, ధర్మం & భక్తి స్తంభాలు</span></small></a>
+                <a href="../levels/level-3-apprentice/"><span class="t-en">L3 · Apprentice (2 Years)</span><span class="t-ta">நிலை 3 · பயிற்சியாளர்</span><span class="t-hi">L3 · साधक (2 वर्ष)</span><span class="t-te">L3 · అభ్యాసి (2 సంవత్సరాలు)</span><small><span class="t-en">Yoga, Pranayama & focus mastery</span><span class="t-ta">யோகம் & மன ஒருமைப்பாடு</span><span class="t-hi">योग, प्राणायाम और एकाग्रता में दक्षता</span><span class="t-te">యోగం, ప్రాణాయామం & ఏకాగ్రత నైపుణ్యం</span></small></a>
+                <a href="../levels/level-4-practitioner/"><span class="t-en">L4 · Practitioner (3 Years)</span><span class="t-ta">நிலை 4 · சாதகர்</span><span class="t-hi">L4 · अभ्यासी (3 वर्ष)</span><span class="t-te">L4 · సాధకుడు (3 సంవత్సరాలు)</span><small><span class="t-en">Gita, Upanishads & ethics</span><span class="t-ta">கீதை & உபநிடத நெறி</span><span class="t-hi">गीता, उपनिषद और नीतिशास्त्र</span><span class="t-te">గీత, ఉపనిషత్తులు & నైతిక విలువలు</span></small></a>
+                <a href="../levels/"><span class="t-en">All 7 Levels (L1–L7) →</span><span class="t-ta">அனைத்து 7 நிலைகளும் →</span><span class="t-hi">सभी 7 स्तर (L1–L7) →</span><span class="t-te">మొత్తం 7 స్థాయిలు (L1–L7) →</span></a>
               </div>
               <div class="vwa-mega-col">
-                <h5>✦ <span class="t-en">Academy Programs</span><span class="t-ta">கழகப் பிரிவுகள்</span></h5>
-                <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span><small><span class="t-en">90-Second personalized level guide</span><span class="t-ta">90 விநாடி பாடத்திட்ட வழிகாட்டி</span></small></a>
-                <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span><small><span class="t-en">Teacher Lotus, Guru & mentoring</span><span class="t-ta">ஆசிரியை தாமரை & குரு வகுப்புகள்</span></small></a>
-                <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><small><span class="t-en">Core texts + parent electives</span><span class="t-ta">கட்டாய & விருப்ப நூல் தேர்வு</span></small></a>
-                <a href="../about/"><span class="t-en">Mission & Dharmic Authority</span><span class="t-ta">நோக்கம் & பாரத மரபு</span><small><span class="t-en">Indian traditional lineage & safety</span><span class="t-ta">பாரத வேத அதிகாரம் & பாதுகாப்பு</span></small></a>
+                <h5>✦ <span class="t-en">Academy Programs</span><span class="t-ta">கழகப் பிரிவுகள்</span><span class="t-hi">अकादमी कार्यक्रम</span><span class="t-te">అకాడమీ కార్యక్రమాలు</span></h5>
+                <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span><span class="t-hi">बाल एवं विद्यार्थी मूल्यांकन</span><span class="t-te">బాలల & అభ్యాసకుల మూల్యాంకనం</span><small><span class="t-en">90-Second personalized level guide</span><span class="t-ta">90 விநாடி பாடத்திட்ட வழிகாட்டி</span><span class="t-hi">90-सेकंड व्यक्तिगत स्तर मार्गदर्शन</span><span class="t-te">90-సెకన్ల వ్యక్తిగత స్థాయి మార్గదర్శి</span></small></a>
+                <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span><span class="t-hi">कक्षाएँ एवं लाइव प्रश्नोत्तर</span><span class="t-te">తరగతులు & ప్రత్యక్ష ప్రశ్నోత్తరాలు</span><small><span class="t-en">Teacher Lotus, Guru & mentoring</span><span class="t-ta">ஆசிரியை தாமரை & குரு வகுப்புகள்</span><span class="t-hi">शिक्षिका लोटस, गुरु एवं मार्गदर्शन</span><span class="t-te">టీచర్ లోటస్, గురువు & మార్గదర్శకత్వం</span></small></a>
+                <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">అనుకూల అధ్యయన ప్రణాళిక</span><small><span class="t-en">Core texts + parent electives</span><span class="t-ta">கட்டாய & விருப்ப நூல் தேர்வு</span><span class="t-hi">मूल ग्रंथ + अभिभावक द्वारा चयनित विषय</span><span class="t-te">ప్రధాన గ్రంథాలు + తల్లిదండ్రుల ఐచ్ఛికాలు</span></small></a>
+                <a href="../about/"><span class="t-en">Mission & Dharmic Authority</span><span class="t-ta">நோக்கம் & பாரத மரபு</span><span class="t-hi">ध्येय एवं धार्मिक प्रामाणिकता</span><span class="t-te">లక్ష్యం & ధార్మిక ప్రామాణికత</span><small><span class="t-en">Indian traditional lineage & safety</span><span class="t-ta">பாரத வேத அதிகாரம் & பாதுகாப்பு</span><span class="t-hi">भारतीय पारंपरिक गुरु-शिष्य परंपरा और सुरक्षा</span><span class="t-te">భారతీయ సంప్రదాయ పరంపర & భద్రత</span></small></a>
               </div>
               <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">ॐ <span class="t-en">24.5-Year Gurukulam Path</span><span class="t-ta">24.5 ஆண்டு குருகுலப் பயணம்</span></span>
-                <h6><span class="t-en">Begin with the 90-Second Learner Assessment</span><span class="t-ta">90 விநாடி மாணவர் திறன் மதிப்பீட்டில் தொடங்குங்கள்</span></h6>
-                <p><span class="t-en">Discover the right level, core Vedic books, and daily rhythm tailored to each student.</span><span class="t-ta">ஒவ்வொரு மாணவருக்கும் ஏற்ற நிலை, பாடநூல்கள் & தினசரி ஒழுக்கத்தைப் பெறுங்கள்.</span></p>
-                <a class="vwa-mega-cta" href="../assessment/"><span class="t-en">Start Assessment →</span><span class="t-ta">மதிப்பீட்டைத் தொடங்கு →</span></a>
+                <span class="vwa-mega-feature-badge">ॐ <span class="t-en">24.5-Year Gurukulam Path</span><span class="t-ta">24.5 ஆண்டு குருகுலப் பயணம்</span><span class="t-hi">24.5-वर्षीय गुरुकुलम पथ</span><span class="t-te">24.5-సంవత్సరాల గురుకుల మార్గం</span></span>
+                <h6><span class="t-en">Begin with the 90-Second Learner Assessment</span><span class="t-ta">90 விநாடி மாணவர் திறன் மதிப்பீட்டில் தொடங்குங்கள்</span><span class="t-hi">90-सेकंड विद्यार्थी मूल्यांकन से शुरुआत करें</span><span class="t-te">90-సెకన్ల అభ్యాసకుల మూల్యాంకనంతో ప్రారంభించండి</span></h6>
+                <p><span class="t-en">Discover the right level, core Vedic books, and daily rhythm tailored to each student.</span><span class="t-ta">ஒவ்வொரு மாணவருக்கும் ஏற்ற நிலை, பாடநூல்கள் & தினசரி ஒழுக்கத்தைப் பெறுங்கள்.</span><span class="t-hi">प्रत्येक विद्यार्थी के अनुरूप सही स्तर, प्रमुख वैदिक पुस्तकें और दैनिक दिनचर्या जानें।</span><span class="t-te">ప్రతి విద్యార్థికి తగిన స్థాయి, ప్రధాన వైదిక పుస్తకాలు మరియు దైనందిన క్రమాన్ని తెలుసుకోండి.</span></p>
+                <a class="vwa-mega-cta" href="../assessment/"><span class="t-en">Start Assessment →</span><span class="t-ta">மதிப்பீட்டைத் தொடங்கு →</span><span class="t-hi">मूल्यांकन शुरू करें →</span><span class="t-te">మూల్యాంకనం ప్రారంభించండి →</span></a>
               </div>
             </div>
           </div>
@@ -68,22 +68,22 @@
         <!-- 2. SCHOOL (INDIAN BOARDS) HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="../boards/" class="vwa-mega-trigger">
-            <span class="t-en">School</span><span class="t-ta">பள்ளி</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">School</span><span class="t-ta">பள்ளி</span><span class="t-hi">विद्यालय</span><span class="t-te">పాఠశాల</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">Indian Education Boards</span><span class="t-ta">இந்தியக் கல்வி வாரியங்கள்</span></h5>
-                <a href="../boards/"><span class="t-en">CBSE / NCERT (Classes 1–12)</span><span class="t-ta">சி.பி.எஸ்.இ / NCERT (வகுப்பு 1–12)</span><small><span class="t-en">Full syllabus & chapter tutorials</span><span class="t-ta">முழுப் பாடத்திட்டம் & இயல் விளக்கம்</span></small></a>
-                <a href="../boards/"><span class="t-en">TN Samacheer Kalvi (Classes 1–12)</span><span class="t-ta">தமிழ்நாடு சமச்சீர் கல்வி</span><small><span class="t-en">Tamil & English Medium chapter guides</span><span class="t-ta">தமிழ் & ஆங்கில வழி இயல் வகுப்புகள்</span></small></a>
-                <a href="../boards/"><span class="t-en">ICSE / ISC (CISCE)</span><span class="t-ta">ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி</span><small><span class="t-en">Structured chapter tutorials & practice</span><span class="t-ta">ஆழமான இயல் பாட விளக்கங்கள்</span></small></a>
-                <a href="../boards/"><span class="t-en">All State Boards & NIOS</span><span class="t-ta">அனைத்து மாநில வாரியங்கள் & NIOS</span><small><span class="t-en">South & Pan-India state curriculums</span><span class="t-ta">தென் & வட இந்திய மாநிலப் பாடத்திட்டம்</span></small></a>
+                <h5>☸ <span class="t-en">Indian Education Boards</span><span class="t-ta">இந்தியக் கல்வி வாரியங்கள்</span><span class="t-hi">भारतीय शिक्षा बोर्ड</span><span class="t-te">భారతీయ విద్యా బోర్డులు</span></h5>
+                <a href="../boards/"><span class="t-en">CBSE / NCERT (Classes 1–12)</span><span class="t-ta">சி.பி.எஸ்.இ / NCERT (வகுப்பு 1–12)</span><span class="t-hi">CBSE / NCERT (कक्षा 1–12)</span><span class="t-te">CBSE / NCERT (1–12 తరగతులు)</span><small><span class="t-en">Full syllabus & chapter tutorials</span><span class="t-ta">முழுப் பாடத்திட்டம் & இயல் விளக்கம்</span><span class="t-hi">संपूर्ण पाठ्यक्रम एवं अध्याय ट्यूटोरियल</span><span class="t-te">పూర్తి సిలబస్ & అధ్యాయ పాఠ్యాంశాలు</span></small></a>
+                <a href="../boards/"><span class="t-en">TN Samacheer Kalvi (Classes 1–12)</span><span class="t-ta">தமிழ்நாடு சமச்சீர் கல்வி</span><span class="t-hi">तमिलनाडु समचीर कल्वि (कक्षा 1–12)</span><span class="t-te">TN సమచీర్ కల్వి (1–12 తరగతులు)</span><small><span class="t-en">Tamil & English Medium chapter guides</span><span class="t-ta">தமிழ் & ஆங்கில வழி இயல் வகுப்புகள்</span><span class="t-hi">तमिल एवं अंग्रेजी माध्यम अध्याय मार्गदर्शिकाएँ</span><span class="t-te">తమిళ & ఆంగ్ల మాధ్యమ అధ్యాయ మార్గదర్శులు</span></small></a>
+                <a href="../boards/"><span class="t-en">ICSE / ISC (CISCE)</span><span class="t-ta">ஐ.சி.எஸ்.இ / ஐ.எஸ்.சி</span><span class="t-hi">ICSE / ISC (CISCE)</span><span class="t-te">ICSE / ISC (CISCE)</span><small><span class="t-en">Structured chapter tutorials & practice</span><span class="t-ta">ஆழமான இயல் பாட விளக்கங்கள்</span><span class="t-hi">सुव्यवस्थित अध्याय ट्यूटोरियल एवं अभ्यास</span><span class="t-te">క్రమబద్ధమైన అధ్యాయ పాఠ్యాంశాలు & అభ్యాసం</span></small></a>
+                <a href="../boards/"><span class="t-en">All State Boards & NIOS</span><span class="t-ta">அனைத்து மாநில வாரியங்கள் & NIOS</span><span class="t-hi">सभी राज्य बोर्ड एवं NIOS</span><span class="t-te">అన్ని రాష్ట్ర బోర్డులు & NIOS</span><small><span class="t-en">South & Pan-India state curriculums</span><span class="t-ta">தென் & வட இந்திய மாநிலப் பாடத்திட்டம்</span><span class="t-hi">दक्षिण एवं अखिल भारतीय राज्य पाठ्यक्रम</span><span class="t-te">దక్షిణ & అఖిల భారత రాష్ట్ర పాఠ్యప్రణాళికలు</span></small></a>
               </div>
               <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ <span class="t-en">AI Curriculum Build Active</span><span class="t-ta">பாடத்திட்ட உருவாக்கம்</span></span>
-                <h6><span class="t-en">Classes 1–12 Board-Aligned Chapter Tutorials</span><span class="t-ta">வகுப்பு 1–12 இயல் வாரியான முழுப் பாடங்கள்</span></h6>
-                <p><span class="t-en">Dedicated AI curriculum agents are assembling complete Indian board syllabi and chapter tutorials.</span><span class="t-ta">அனைத்து இந்திய வாரியங்களுக்கும் இயல் வாரியான பாடங்கள் உருவாக்கப்பட்டு வருகின்றன.</span></p>
-                <a class="vwa-mega-cta" href="../boards/"><span class="t-en">View All Boards →</span><span class="t-ta">அனைத்து வாரியங்களும் →</span></a>
+                <span class="vwa-mega-feature-badge">✦ <span class="t-en">AI Curriculum Build Active</span><span class="t-ta">பாடத்திட்ட உருவாக்கம்</span><span class="t-hi">AI पाठ्यक्रम निर्माण सक्रिय</span><span class="t-te">AI పాఠ్యప్రణాళిక నిర్మాణం క్రియాశీలకంగా ఉంది</span></span>
+                <h6><span class="t-en">Classes 1–12 Board-Aligned Chapter Tutorials</span><span class="t-ta">வகுப்பு 1–12 இயல் வாரியான முழுப் பாடங்கள்</span><span class="t-hi">कक्षा 1–12 बोर्ड-अनुरूप अध्याय ट्यूटोरियल</span><span class="t-te">1–12 తరగతుల బోర్డు-ఆధారిత అధ్యాయ పాఠ్యాంశాలు</span></h6>
+                <p><span class="t-en">Dedicated AI curriculum agents are assembling complete Indian board syllabi and chapter tutorials.</span><span class="t-ta">அனைத்து இந்திய வாரியங்களுக்கும் இயல் வாரியான பாடங்கள் உருவாக்கப்பட்டு வருகின்றன.</span><span class="t-hi">समर्पित AI पाठ्यक्रम एजेंट संपूर्ण भारतीय बोर्ड पाठ्यक्रम और अध्याय ट्यूटोरियल तैयार कर रहे हैं।</span><span class="t-te">ప్రత్యేక AI పాఠ్యప్రణాళిక ఏజెంట్లు సమగ్ర భారతీయ బోర్డు సిలబస్‌లను మరియు అధ్యాయ పాఠ్యాంశాలను రూపొందిస్తున్నాయి.</span></p>
+                <a class="vwa-mega-cta" href="../boards/"><span class="t-en">View All Boards →</span><span class="t-ta">அனைத்து வாரியங்களும் →</span><span class="t-hi">सभी बोर्ड देखें →</span><span class="t-te">అన్ని బోర్డులను చూడండి →</span></a>
               </div>
             </div>
           </div>
@@ -92,22 +92,22 @@
         <!-- 3. COUNSELING HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="../courses/" class="vwa-mega-trigger active">
-            <span class="t-en">Counseling</span><span class="t-ta">ஆலோசனை</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Counseling</span><span class="t-ta">ஆலோசனை</span><span class="t-hi">परामर्श</span><span class="t-te">కౌన్సెలింగ్</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">Vedic Life & Recovery Tracks</span><span class="t-ta">வாழ்வியல் & மீட்புத் திட்டங்கள்</span></h5>
-                <a href="../courses/"><span class="t-en">Student Focus & Exam Calm</span><span class="t-ta">மாணவர் கவனம் & தேர்வு அமைதி</span><small><span class="t-en">Concentration, habits & self-mastery</span><span class="t-ta">மன ஒருமைப்பாடு & நல்ல பழக்கங்கள்</span></small></a>
-                <a href="../courses/"><span class="t-en">Youth Addiction Recovery</span><span class="t-ta">இளைஞர் அடிமைத்தன மீட்பு</span><small><span class="t-en">Screen, gaming & substance recovery</span><span class="t-ta">திரை, விளையாட்டு & பழக்க மீட்பு</span></small></a>
-                <a href="../courses/"><span class="t-en">Family, Marriage & Parenting</span><span class="t-ta">குடும்பம், இல்லறம் & பெற்றோர் வழிகாட்டி</span><small><span class="t-en">Harmony, patience & dharmic home</span><span class="t-ta">குடும்ப அமைதி & தர்ம இல்லறம்</span></small></a>
-                <a href="../courses/"><span class="t-en">Dharmic Leadership & Business</span><span class="t-ta">தர்மத் தலைமை & தொழில் நெறி</span><small><span class="t-en">Clarity, ethics & fearless action</span><span class="t-ta">தெளிவான முடிவு & அறவழித் தொழில்</span></small></a>
+                <h5>☸ <span class="t-en">Vedic Life & Recovery Tracks</span><span class="t-ta">வாழ்வியல் & மீட்புத் திட்டங்கள்</span><span class="t-hi">वैदिक जीवन एवं पुनर्वास मार्ग</span><span class="t-te">వైదిక జీవన & పునరుద్ధరణ మార్గాలు</span></h5>
+                <a href="../courses/"><span class="t-en">Student Focus & Exam Calm</span><span class="t-ta">மாணவர் கவனம் & தேர்வு அமைதி</span><span class="t-hi">विद्यार्थी एकाग्रता एवं परीक्षा शांति</span><span class="t-te">విద్యార్థుల ఏకాగ్రత & పరీక్షా ప్రశాంతత</span><small><span class="t-en">Concentration, habits & self-mastery</span><span class="t-ta">மன ஒருமைப்பாடு & நல்ல பழக்கங்கள்</span><span class="t-hi">एकाग्रता, आदतें और आत्म-संयम</span><span class="t-te">ఏకాగ్రత, అలవాట్లు & ఆత్మనిగ్రహం</span></small></a>
+                <a href="../courses/"><span class="t-en">Youth Addiction Recovery</span><span class="t-ta">இளைஞர் அடிமைத்தன மீட்பு</span><span class="t-hi">युवा व्यसन मुक्ति एवं पुनर्वास</span><span class="t-te">యువత వ్యసన విముక్తి</span><small><span class="t-en">Screen, gaming & substance recovery</span><span class="t-ta">திரை, விளையாட்டு & பழக்க மீட்பு</span><span class="t-hi">स्क्रीन, गेमिंग और नशा मुक्ति पुनर्वास</span><span class="t-te">తెర, గేమింగ్ & మత్తుపదార్థాల వ్యసన విముక్తి</span></small></a>
+                <a href="../courses/"><span class="t-en">Family, Marriage & Parenting</span><span class="t-ta">குடும்பம், இல்லறம் & பெற்றோர் வழிகாட்டி</span><span class="t-hi">परिवार, विवाह एवं अभिभावकत्व</span><span class="t-te">కుటుంబం, వివాహం & తల్లిదండ్రుల బాధ్యత</span><small><span class="t-en">Harmony, patience & dharmic home</span><span class="t-ta">குடும்ப அமைதி & தர்ம இல்லறம்</span><span class="t-hi">सामंजस्य, धैर्य और धर्ममय गृहस्थ जीवन</span><span class="t-te">సామరస్యం, సహనం & ధార్మిక గృహం</span></small></a>
+                <a href="../courses/"><span class="t-en">Dharmic Leadership & Business</span><span class="t-ta">தர்மத் தலைமை & தொழில் நெறி</span><span class="t-hi">धार्मिक नेतृत्व एवं व्यवसाय</span><span class="t-te">ధార్మిక నాయకత్వం & వ్యాపారం</span><small><span class="t-en">Clarity, ethics & fearless action</span><span class="t-ta">தெளிவான முடிவு & அறவழித் தொழில்</span><span class="t-hi">स्पष्टता, नैतिकता और निर्भीक कर्म</span><span class="t-te">స్పష్టత, నైతికత & నిర్భయ కార్యాచరణ</span></small></a>
               </div>
               <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ <span class="t-en">40 Guided Mini-Books</span><span class="t-ta">40 வழிகாட்டிச் சிறுநூல்கள்</span></span>
-                <h6><span class="t-en">1–3 Month Vedic Counseling & Recovery Crests</span><span class="t-ta">1–3 மாத வேத ஆலோசனை & மீட்புப் பதக்கங்கள்</span></h6>
-                <p><span class="t-en">Step-by-step daily disciplines rooted in Gita, Thirukkural, and classical Acharyas.</span><span class="t-ta">கீதை, திருக்குறள் & ஆச்சாரியர் போதனைகளால் வழிநடத்தப்படும் அன்றாடப் பயிற்சிகள்.</span></p>
-                <a class="vwa-mega-cta" href="../courses/"><span class="t-en">Explore All 40 Programs →</span><span class="t-ta">40 ஆலோசனைத் திட்டங்கள் →</span></a>
+                <span class="vwa-mega-feature-badge">✦ <span class="t-en">40 Guided Mini-Books</span><span class="t-ta">40 வழிகாட்டிச் சிறுநூல்கள்</span><span class="t-hi">40 मार्गदर्शित लघु-पुस्तिकाएँ</span><span class="t-te">40 మార్గదర్శక లఘు పుస్తకాలు</span></span>
+                <h6><span class="t-en">1–3 Month Vedic Counseling & Recovery Crests</span><span class="t-ta">1–3 மாத வேத ஆலோசனை & மீட்புப் பதக்கங்கள்</span><span class="t-hi">1–3 माह के वैदिक परामर्श एवं पुनर्वास शिखर कार्यक्रम</span><span class="t-te">1–3 నెలల వైదిక కౌన్సెలింగ్ & పునరుద్ధరణ శిఖరాలు</span></h6>
+                <p><span class="t-en">Step-by-step daily disciplines rooted in Gita, Thirukkural, and classical Acharyas.</span><span class="t-ta">கீதை, திருக்குறள் & ஆச்சாரியர் போதனைகளால் வழிநடத்தப்படும் அன்றாடப் பயிற்சிகள்.</span><span class="t-hi">गीता, तिरुक्कुरल और प्राचीन आचार्यों पर आधारित चरणबद्ध दैनिक अनुशासन।</span><span class="t-te">గీత, తిరుక్కురళ్ మరియు ప్రాచీన ఆచార్యుల బోధనలపై ఆధారపడిన దశలవారీ దైనందిన క్రమశిక్షణలు.</span></p>
+                <a class="vwa-mega-cta" href="../courses/"><span class="t-en">Explore All 40 Programs →</span><span class="t-ta">40 ஆலோசனைத் திட்டங்கள் →</span><span class="t-hi">सभी 40 कार्यक्रम देखें →</span><span class="t-te">మొత్తం 40 కార్యక్రమాలను అన్వేషించండి →</span></a>
               </div>
             </div>
           </div>
@@ -116,21 +116,21 @@
         <!-- 4. BOOKS HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="../books/" class="vwa-mega-trigger">
-            <span class="t-en">Books</span><span class="t-ta">நூல்கள்</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Books</span><span class="t-ta">நூல்கள்</span><span class="t-hi">पुस्तकें</span><span class="t-te">పుస్తకాలు</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">82-Book Sacred Library</span><span class="t-ta">82 வேத-தமிழ் பாடநூல்கள்</span></h5>
-                <a href="../books/"><span class="t-en">Complete 82-Book Catalog</span><span class="t-ta">82 நூல் முழு அட்டவணை</span><small><span class="t-en">Dedicated English & Tamil engraved editions</span><span class="t-ta">தனி ஆங்கிலம் & தமிழ் மரபுப் பதிப்புகள்</span></small></a>
-                <a href="../reader/?book=1&ch=1"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span><small><span class="t-en">Read chapters with live AI Acharya</span><span class="t-ta">நேரடி AI ஆசிரியருடன் இயல் வாசிப்பு</span></small></a>
-                <a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் வாரியான PDF வாசிப்பகம்</span><small><span class="t-en">Full color & clean print B&W editions</span><span class="t-ta">வண்ணம் & கருப்பு-வெள்ளை அச்சுப் பதிப்பு</span></small></a>
+                <h5>☸ <span class="t-en">82-Book Sacred Library</span><span class="t-ta">82 வேத-தமிழ் பாடநூல்கள்</span><span class="t-hi">82-पुस्तक पावन पुस्तकालय</span><span class="t-te">82-పుస్తకాల పవిత్ర గ్రంథాలయం</span></h5>
+                <a href="../books/"><span class="t-en">Complete 82-Book Catalog</span><span class="t-ta">82 நூல் முழு அட்டவணை</span><span class="t-hi">संपूर्ण 82-पुस्तक सूची</span><span class="t-te">సమగ్ర 82-పుస్తకాల సూచిక</span><small><span class="t-en">Dedicated English & Tamil engraved editions</span><span class="t-ta">தனி ஆங்கிலம் & தமிழ் மரபுப் பதிப்புகள்</span><span class="t-hi">समर्पित अंग्रेजी एवं तमिल उत्कीर्ण संस्करण</span><span class="t-te">ప్రత్యేక ఆంగ్ల & తమిళ ముద్రిత సంచికలు</span></small></a>
+                <a href="../reader/?book=1&ch=1"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span><span class="t-hi">AI-मार्गदर्शित वेब पुस्तक पाठक</span><span class="t-te">AI-మార్గదర్శిత వెబ్ పుస్తక రీడర్</span><small><span class="t-en">Read chapters with live AI Acharya</span><span class="t-ta">நேரடி AI ஆசிரியருடன் இயல் வாசிப்பு</span><span class="t-hi">लाइव AI आचार्य के साथ अध्याय पढ़ें</span><span class="t-te">ప్రత్యక్ష AI ఆచార్యునితో అధ్యాయాలను చదవండి</span></small></a>
+                <a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் வாரியான PDF வாசிப்பகம்</span><span class="t-hi">अध्याय-विभाजित PDF अध्ययन कक्ष</span><span class="t-te">అధ్యాయాల వారీ PDF అధ్యయన గది</span><small><span class="t-en">Full color & clean print B&W editions</span><span class="t-ta">வண்ணம் & கருப்பு-வெள்ளை அச்சுப் பதிப்பு</span><span class="t-hi">पूर्ण रंगीन एवं स्वच्छ प्रिंट श्वेत-श्याम संस्करण</span><span class="t-te">పూర్తి వర్ణ & స్పష్టమైన నలుపు-తెలుపు ముద్రణ సంచికలు</span></small></a>
               </div>
               <div class="vwa-mega-col">
-                <h5>✦ <span class="t-en">Featured Classics</span><span class="t-ta">சிறப்பு மூல நூல்கள்</span></h5>
-                <a href="../books/panbiyal/"><span class="t-en">Book 1 · Panbiyal</span><span class="t-ta">நூல் 1 · பண்பியல்</span><small><span class="t-en">Virtues & Foundations of a Golden Heart</span><span class="t-ta">நற்பண்புகளின் பொற்களஞ்சியம்</span></small></a>
-                <a href="../books/bhakthiyiyal/"><span class="t-en">Book 6 · Bhakthiyiyal</span><span class="t-ta">நூல் 6 · பக்தியியல்</span><small><span class="t-en">Devotion, Sacred Hymns & Grace</span><span class="t-ta">பக்தி நெறி & அருள்மறை</span></small></a>
-                <a href="../books/yogaviyal/"><span class="t-en">Book 12 · Yogaviyal</span><span class="t-ta">நூல் 12 · யோகவியல்</span><small><span class="t-en">Patanjali Yoga & Inner Stillness</span><span class="t-ta">பதஞ்சலி யோகம் & அக அமைதி</span></small></a>
+                <h5>✦ <span class="t-en">Featured Classics</span><span class="t-ta">சிறப்பு மூல நூல்கள்</span><span class="t-hi">प्रमुख श्रेष्ठ ग्रंथ</span><span class="t-te">ప్రముఖ ప్రామాణిక గ్రంథాలు</span></h5>
+                <a href="../books/panbiyal/"><span class="t-en">Book 1 · Panbiyal</span><span class="t-ta">நூல் 1 · பண்பியல்</span><span class="t-hi">पुस्तक 1 · पण्बियल (सद्गुण शास्त्र)</span><span class="t-te">పుస్తకం 1 · పణ్బియల్</span><small><span class="t-en">Virtues & Foundations of a Golden Heart</span><span class="t-ta">நற்பண்புகளின் பொற்களஞ்சியம்</span><span class="t-hi">सद्गुण एवं स्वर्णिम हृदय की नींव</span><span class="t-te">సువర్ణ హృదయ సద్గుణాలు & పునాదులు</span></small></a>
+                <a href="../books/bhakthiyiyal/"><span class="t-en">Book 6 · Bhakthiyiyal</span><span class="t-ta">நூல் 6 · பக்தியியல்</span><span class="t-hi">पुस्तक 6 · भक्तियियल (भक्ति शास्त्र)</span><span class="t-te">పుస్తకం 6 · భక్తియియల్</span><small><span class="t-en">Devotion, Sacred Hymns & Grace</span><span class="t-ta">பக்தி நெறி & அருள்மறை</span><span class="t-hi">भक्ति, पावन स्तोत्र एवं दिव्य कृपा</span><span class="t-te">భక్తి, పవిత్ర స్తోత్రాలు & కృప</span></small></a>
+                <a href="../books/yogaviyal/"><span class="t-en">Book 12 · Yogaviyal</span><span class="t-ta">நூல் 12 · யோகவியல்</span><span class="t-hi">पुस्तक 12 · योगवियल (योग शास्त्र)</span><span class="t-te">పుస్తకం 12 · యోగవియల్</span><small><span class="t-en">Patanjali Yoga & Inner Stillness</span><span class="t-ta">பதஞ்சலி யோகம் & அக அமைதி</span><span class="t-hi">पतंजलि योग एवं आंतरिक स्थिरता</span><span class="t-te">పతంజలి యోగం & అంతరంగ నిశ్చలత</span></small></a>
               </div>
             </div>
           </div>
@@ -139,21 +139,21 @@
         <!-- 5. MEDIA HOVER MEGA MENU -->
         <div class="vwa-mega-item">
           <a href="../videos/" class="vwa-mega-trigger">
-            <span class="t-en">Media</span><span class="t-ta">ஊடகம்</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Media</span><span class="t-ta">ஊடகம்</span><span class="t-hi">मीडिया</span><span class="t-te">మీడియా</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">Official Video Channels</span><span class="t-ta">அதிகாரப்பூர்வ காணொளித் தொடர்கள்</span></h5>
-                <a href="../videos/"><span class="t-en">Guru Kula Desam Series</span><span class="t-ta">குரு குல தேசம் தொடர்கள்</span><small><span class="t-en">Thala Varalaru, Purana & Thirukkural</span><span class="t-ta">தல வரலாறு, புராணக் கதைகள் & திருக்குறள்</span></small></a>
-                <a href="../videos/"><span class="t-en">Karmic Genie Cinema</span><span class="t-ta">கார்மிக் ஜீனி திரைப்படங்கள்</span><small><span class="t-en">Singularity Chronicles & Wisdom Films</span><span class="t-ta">தத்துவத் திரைப்படங்கள் & தொடர்கள்</span></small></a>
-                <a href="../videos/"><span class="t-en">Influenzian Manuals</span><span class="t-ta">இன்ஃப்ளூயன்சியன் வழிகாட்டிகள்</span><small><span class="t-en">Cognitive models, AI & clear thinking</span><span class="t-ta">சிந்தனைத் தெளிவு & செயற்கை நுண்ணறிவு</span></small></a>
+                <h5>☸ <span class="t-en">Official Video Channels</span><span class="t-ta">அதிகாரப்பூர்வ காணொளித் தொடர்கள்</span><span class="t-hi">आधिकारिक वीडियो चैनल</span><span class="t-te">అధికారిక వీడియో ఛానెల్స్</span></h5>
+                <a href="../videos/"><span class="t-en">Guru Kula Desam Series</span><span class="t-ta">குரு குல தேசம் தொடர்கள்</span><span class="t-hi">गुरु कुल देशम श्रृंखला</span><span class="t-te">గురు కుల దేశం ధారావాహికలు</span><small><span class="t-en">Thala Varalaru, Purana & Thirukkural</span><span class="t-ta">தல வரலாறு, புராணக் கதைகள் & திருக்குறள்</span><span class="t-hi">स्थल इतिहास, पुराण एवं तिरुक्कुरल</span><span class="t-te">స్థల చరిత్ర, పురాణాలు & తిరుక్కురళ్</span></small></a>
+                <a href="../videos/"><span class="t-en">Karmic Genie Cinema</span><span class="t-ta">கார்மிக் ஜீனி திரைப்படங்கள்</span><span class="t-hi">कार्मिक जिनी सिनेमा</span><span class="t-te">కార్మిక్ జీనీ సినిమా</span><small><span class="t-en">Singularity Chronicles & Wisdom Films</span><span class="t-ta">தத்துவத் திரைப்படங்கள் & தொடர்கள்</span><span class="t-hi">सिंगुलैरिटी क्रॉनिकल्स एवं प्रज्ञा फिल्में</span><span class="t-te">సింగులారిటీ గాథలు & జ్ఞాన చిత్రాలు</span></small></a>
+                <a href="../videos/"><span class="t-en">Influenzian Manuals</span><span class="t-ta">இன்ஃப்ளூயன்சியன் வழிகாட்டிகள்</span><span class="t-hi">इन्फ्लुएंज़ियन मार्गदर्शिकाएँ</span><span class="t-te">ఇన్‌ఫ్లుయెంజియన్ మార్గదర్శకాలు</span><small><span class="t-en">Cognitive models, AI & clear thinking</span><span class="t-ta">சிந்தனைத் தெளிவு & செயற்கை நுண்ணறிவு</span><span class="t-hi">संज्ञानात्मक मॉडल, AI और स्पष्ट चिंतन</span><span class="t-te">జ్ఞానాత్మక నమూనాలు, AI & స్పష్టమైన ఆలోచన</span></small></a>
               </div>
               <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">✦ <span class="t-en">Google Drive + Fast Stream</span><span class="t-ta">Google Drive காப்பகம்</span></span>
-                <h6><span class="t-en">Full Episode Series & Playlists</span><span class="t-ta">முழு அத்தியாயத் தொடர்கள்</span></h6>
-                <p><span class="t-en">Watch complete devotional series and playlists inside a clean theater with episode rails.</span><span class="t-ta">விளம்பர இரைச்சலின்றி முழுத் தொடர்களையும் வரிசையாகக் காணலாம்.</span></p>
-                <a class="vwa-mega-cta" href="../videos/"><span class="t-en">Open Media Theater →</span><span class="t-ta">ஊடக அரங்கம் →</span></a>
+                <span class="vwa-mega-feature-badge">✦ <span class="t-en">Google Drive + Fast Stream</span><span class="t-ta">Google Drive காப்பகம்</span><span class="t-hi">Google Drive + त्वरित स्ट्रीम</span><span class="t-te">Google Drive + వేగవంతమైన స్ట్రీమ్</span></span>
+                <h6><span class="t-en">Full Episode Series & Playlists</span><span class="t-ta">முழு அத்தியாயத் தொடர்கள்</span><span class="t-hi">संपूर्ण एपिसोड श्रृंखला एवं प्लेलिस्ट</span><span class="t-te">పూర్తి ఎపిసోడ్ ధారావాహికలు & ప్లేలిస్ట్‌లు</span></h6>
+                <p><span class="t-en">Watch complete devotional series and playlists inside a clean theater with episode rails.</span><span class="t-ta">விளம்பர இரைச்சலின்றி முழுத் தொடர்களையும் வரிசையாகக் காணலாம்.</span><span class="t-hi">एपिसोड सूची युक्त स्वच्छ मीडिया थिएटर में संपूर्ण भक्ति श्रृंखलाएँ और प्लेलिस्ट देखें।</span><span class="t-te">ఎపిసోడ్ శ్రేణులతో కూడిన ప్రశాంతమైన థియేటర్‌లో పూర్తి భక్తి ధారావాహికలు మరియు ప్లేలిస్ట్‌లను వీక్షించండి.</span></p>
+                <a class="vwa-mega-cta" href="../videos/"><span class="t-en">Open Media Theater →</span><span class="t-ta">ஊடக அரங்கம் →</span><span class="t-hi">मीडिया थिएटर खोलें →</span><span class="t-te">మీడియా థియేటర్ తెరవండి →</span></a>
               </div>
             </div>
           </div>
@@ -162,20 +162,20 @@
         <!-- 6. MUSIC HOVER MEGA MENU -->
         <div class="vwa-mega-item mega-align-right">
           <a href="../audio/" class="vwa-mega-trigger">
-            <span class="t-en">Music</span><span class="t-ta">இசை</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Music</span><span class="t-ta">இசை</span><span class="t-hi">संगीत</span><span class="t-te">సంగీతం</span> <span class="vwa-mega-caret">▾</span>
           </a>
           <div class="vwa-mega-panel mega-md">
             <div class="vwa-mega-grid cols-2">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">Sacred Music Sanctuary</span><span class="t-ta">பக்தி இசை ஆலயம்</span></h5>
-                <a href="../audio/"><span class="t-en">Official YouTube Music Albums</span><span class="t-ta">அதிகாரப்பூர்வ YouTube Music ஆல்பங்கள்</span><small><span class="t-en">126 albums · 329 square art-track hymns</span><span class="t-ta">126 ஆல்பங்கள் · 329 பக்திப் பாடல்கள்</span></small></a>
-                <a href="../audio/"><span class="t-en">Google Drive Audio Masters</span><span class="t-ta">Google Drive ஆடியோ மாஸ்டர்</span><small><span class="t-en">831 direct-stream sacred audio tracks</span><span class="t-ta">831 தூய ஒலிப் பக்திப் பாடல்கள்</span></small></a>
+                <h5>☸ <span class="t-en">Sacred Music Sanctuary</span><span class="t-ta">பக்தி இசை ஆலயம்</span><span class="t-hi">पावन संगीत आश्रम</span><span class="t-te">పవిత్ర సంగీత మందిరం</span></h5>
+                <a href="../audio/"><span class="t-en">Official YouTube Music Albums</span><span class="t-ta">அதிகாரப்பூர்வ YouTube Music ஆல்பங்கள்</span><span class="t-hi">आधिकारिक YouTube संगीत एल्बम</span><span class="t-te">అధికారిక YouTube సంగీత ఆల్బమ్‌లు</span><small><span class="t-en">126 albums · 329 square art-track hymns</span><span class="t-ta">126 ஆல்பங்கள் · 329 பக்திப் பாடல்கள்</span><span class="t-hi">126 एल्बम · 329 वर्गाकार आर्ट-ट्रैक भजन</span><span class="t-te">126 ఆల్బమ్‌లు · 329 ఆర్ట్-ట్రాక్ భక్తి గీతాలు</span></small></a>
+                <a href="../audio/"><span class="t-en">Google Drive Audio Masters</span><span class="t-ta">Google Drive ஆடியோ மாஸ்டர்</span><span class="t-hi">Google Drive ऑडियो मास्टर्स</span><span class="t-te">Google Drive ఆడియో మాస్టర్స్</span><small><span class="t-en">831 direct-stream sacred audio tracks</span><span class="t-ta">831 தூய ஒலிப் பக்திப் பாடல்கள்</span><span class="t-hi">831 डायरेक्ट-स्ट्रीम पावन ऑडियो ट्रैक</span><span class="t-te">831 ప్రత్యక్ష-స్ట్రీమ్ పవిత్ర ఆడియో గీతాలు</span></small></a>
               </div>
               <div class="vwa-mega-feature">
-                <span class="vwa-mega-feature-badge">♪ <span class="t-en">Uninterrupted Playback</span><span class="t-ta">தடையற்ற தொடர் இசை</span></span>
-                <h6><span class="t-en">Plays Continuously Across Every Page</span><span class="t-ta">பக்கங்களை மாற்றினாலும் இசை தொடரும்</span></h6>
-                <p><span class="t-en">Start any Thiruppugazh, Thevaram, or chant and keep reading Books or exploring School.</span><span class="t-ta">திருப்புகழ், தேவாரம் தொடங்கிவிட்டு நூல்களைப் படிக்கும்போதும் இசை தடையின்றி ஒலிக்கும்.</span></p>
-                <a class="vwa-mega-cta" href="../audio/"><span class="t-en">Open Music Sanctuary →</span><span class="t-ta">இசை ஆலயம் →</span></a>
+                <span class="vwa-mega-feature-badge">♪ <span class="t-en">Uninterrupted Playback</span><span class="t-ta">தடையற்ற தொடர் இசை</span><span class="t-hi">निर्बाध प्लेबैक</span><span class="t-te">అంతరాయం లేని ప్రసారం</span></span>
+                <h6><span class="t-en">Plays Continuously Across Every Page</span><span class="t-ta">பக்கங்களை மாற்றினாலும் இசை தொடரும்</span><span class="t-hi">हर पृष्ठ पर निरंतर बजता रहता है</span><span class="t-te">ప్రతి పేజీలోనూ నిరంతరంగా వినిపిస్తుంది</span></h6>
+                <p><span class="t-en">Start any Thiruppugazh, Thevaram, or chant and keep reading Books or exploring School.</span><span class="t-ta">திருப்புகழ், தேவாரம் தொடங்கிவிட்டு நூல்களைப் படிக்கும்போதும் இசை தடையின்றி ஒலிக்கும்.</span><span class="t-hi">कोई भी तिरुप्पुगल, तेवारम या मंत्र आरंभ करें और पुस्तकें पढ़ते रहें या विद्यालय का अन्वेषण करते रहें।</span><span class="t-te">ఏదైనా తిరుప్పుగళ్, తేవారం లేదా మంత్రాన్ని ప్రారంభించి, పుస్తకాలు చదవడం లేదా పాఠశాలను అన్వేషించడం కొనసాగించండి.</span></p>
+                <a class="vwa-mega-cta" href="../audio/"><span class="t-en">Open Music Sanctuary →</span><span class="t-ta">இசை ஆலயம் →</span><span class="t-hi">संगीत धाम खोलें →</span><span class="t-te">సంగీత మందిరాన్ని తెరవండి →</span></a>
               </div>
             </div>
           </div>
@@ -184,17 +184,17 @@
       <div class="vwa-header-actions">
         <div class="vwa-mega-item">
           <button type="button" class="vwa-nav-drop-btn vwa-portal-pill" aria-expanded="false">
-            <span class="t-en">Portals</span><span class="t-ta">பிரிவுகள்</span> <span class="vwa-mega-caret">▾</span>
+            <span class="t-en">Portals</span><span class="t-ta">பிரிவுகள்</span><span class="t-hi">पोर्टल</span><span class="t-te">పోర్టల్స్</span> <span class="vwa-mega-caret">▾</span>
           </button>
           <div class="vwa-mega-panel mega-sm">
             <div class="vwa-mega-grid cols-1">
               <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">4-Role Workspaces</span><span class="t-ta">4-பங்குப் பிரிவுகள்</span></h5>
-                <a href="../student/"><span class="t-en">Student Mode</span><span class="t-ta">மாணவர் பிரிவு</span><small><span class="t-en">Self-Study Hub, XP & Badges</span><span class="t-ta">சுய கற்றல், XP & பதக்கங்கள்</span></small></a>
-                <a href="../parent/"><span class="t-en">Parent Mode</span><span class="t-ta">பெற்றோர் பிரிவு</span><small><span class="t-en">Family Console & Reports</span><span class="t-ta">குடும்ப கண்காணிப்பு & அறிக்கை</span></small></a>
-                <a href="../teacher/"><span class="t-en">Teacher Mode</span><span class="t-ta">ஆசிரியர் பிரிவு</span><small><span class="t-en">Cohort & Assignments Studio</span><span class="t-ta">வகுப்பு & பணி வழிகாட்டல்</span></small></a>
-                <a href="../admin/"><span class="t-en">Admin Mode</span><span class="t-ta">நிர்வாகப் பிரிவு</span><small><span class="t-en">AI Engine & LMS Control</span><span class="t-ta">AI & தளக் கட்டுப்பாடு</span></small></a>
-                <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span><small><span class="t-en">Progress & Chapter Assessments</span><span class="t-ta">இயல் தேர்வு & முன்னேற்றம்</span></small></a>
+                <h5>☸ <span class="t-en">4-Role Workspaces</span><span class="t-ta">4-பங்குப் பிரிவுகள்</span><span class="t-hi">4-भूमिका कार्यक्षेत्र</span><span class="t-te">4-పాత్రల కార్యక్షేత్రాలు</span></h5>
+                <a href="../student/"><span class="t-en">Student Mode</span><span class="t-ta">மாணவர் பிரிவு</span><span class="t-hi">विद्यार्थी मोड</span><span class="t-te">విద్యార్థి విధానం</span><small><span class="t-en">Self-Study Hub, XP & Badges</span><span class="t-ta">சுய கற்றல், XP & பதக்கங்கள்</span><span class="t-hi">स्वाध्याय केंद्र, XP और बैज</span><span class="t-te">స్వీయ-అధ్యయన కేంద్రం, XP & పతకాలు</span></small></a>
+                <a href="../parent/"><span class="t-en">Parent Mode</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड</span><span class="t-te">తల్లిదండ్రుల విధానం</span><small><span class="t-en">Family Console & Reports</span><span class="t-ta">குடும்ப கண்காணிப்பு & அறிக்கை</span><span class="t-hi">परिवार कंसोल और रिपोर्ट</span><span class="t-te">కుటుంబ కన్సోల్ & నివేదికలు</span></small></a>
+                <a href="../teacher/"><span class="t-en">Teacher Mode</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड</span><span class="t-te">ఉపాధ్యాయ విధానం</span><small><span class="t-en">Cohort & Assignments Studio</span><span class="t-ta">வகுப்பு & பணி வழிகாட்டல்</span><span class="t-hi">समूह और गृहकार्य स्टूडियो</span><span class="t-te">బృందం & అసైన్‌మెంట్ స్టూడియో</span></small></a>
+                <a href="../admin/"><span class="t-en">Admin Mode</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड</span><span class="t-te">నిర్వాహక విధానం</span><small><span class="t-en">AI Engine & LMS Control</span><span class="t-ta">AI & தளக் கட்டுப்பாடு</span><span class="t-hi">AI इंजन और LMS नियंत्रण</span><span class="t-te">AI ఇంజిన్ & LMS నియంత్రణ</span></small></a>
+                <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span><span class="t-hi">मेरा अध्ययन और प्रश्नोत्तरी</span><span class="t-te">నా అభ్యాసం & క్విజ్‌లు</span><small><span class="t-en">Progress & Chapter Assessments</span><span class="t-ta">இயல் தேர்வு & முன்னேற்றம்</span><span class="t-hi">प्रगति और अध्याय मूल्यांकन</span><span class="t-te">ప్రగతి & అధ్యాయ మూల్యాంకనాలు</span></small></a>
               </div>
             </div>
           </div>
@@ -202,25 +202,27 @@
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="hi">हिन्दी</button>
+          <button type="button" class="vwa-lang-btn" data-set-lang="te">తెలుగు</button>
         </div>
-        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span></a>
+        <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">నమోదు</span></a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
-      <a href="../levels/"><span class="t-en">Academy — 7-Level Progression</span><span class="t-ta">கழகம் — 7-நிலை பயணம்</span></a>
-      <a href="../assessment/"><span class="t-en">Academy — Child & Learner Assessment</span><span class="t-ta">கழகம் — மாணவர் திறன் மதிப்பீடு</span></a>
-      <a href="../classroom/"><span class="t-en">Academy — Classes & Live Q&A</span><span class="t-ta">கழகம் — வகுப்புகள் & நேரலை Q&A</span></a>
-      <a href="../boards/"><span class="t-en">School — All Indian Boards (Classes 1–12)</span><span class="t-ta">பள்ளி — இந்திய கல்வி வாரியங்கள்</span></a>
-      <a href="../courses/"><span class="t-en">Counseling — 40 Life & Recovery Mini-Books</span><span class="t-ta">ஆலோசனை — 40 வாழ்வியல் & மீட்பு நூல்கள்</span></a>
-      <a href="../books/"><span class="t-en">Books — 82-Book Open Library</span><span class="t-ta">நூல்கள் — 82 நூல் திறந்த நூலகம்</span></a>
-      <a href="../videos/"><span class="t-en">Media — Episode Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span></a>
-      <a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span></a>
-      <a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span></a>
-      <a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span></a>
-      <a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span></a>
-      <a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span></a>
-      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span></a>
+      <a href="../levels/"><span class="t-en">Academy — 7-Level Progression</span><span class="t-ta">கழகம் — 7-நிலை பயணம்</span><span class="t-hi">अकादमी — 7-स्तरीय प्रगति</span><span class="t-te">అకాడమీ — 7-స్థాయిల ప్రగతి క్రమం</span></a>
+      <a href="../assessment/"><span class="t-en">Academy — Child & Learner Assessment</span><span class="t-ta">கழகம் — மாணவர் திறன் மதிப்பீடு</span><span class="t-hi">अकादमी — बाल एवं शिक्षार्थी मूल्यांकन</span><span class="t-te">అకాడమీ — శిశు మరియు అభ్యాసకుల మూల్యాంకనం</span></a>
+      <a href="../classroom/"><span class="t-en">Academy — Classes & Live Q&A</span><span class="t-ta">கழகம் — வகுப்புகள் & நேரலை Q&A</span><span class="t-hi">अकादमी — कक्षाएं और लाइव प्रश्नोत्तर</span><span class="t-te">అకాడమీ — తరగతులు మరియు ప్రత్యక్ష ప్రశ్నోత్తరాలు</span></a>
+      <a href="../boards/"><span class="t-en">School — All Indian Boards (Classes 1–12)</span><span class="t-ta">பள்ளி — இந்திய கல்வி வாரியங்கள்</span><span class="t-hi">विद्यालय — सभी भारतीय बोर्ड (कक्षा 1–12)</span><span class="t-te">పాఠశాల — అన్ని భారతీయ బోర్డులు (1–12 తరగతులు)</span></a>
+      <a href="../courses/"><span class="t-en">Counseling — 40 Life & Recovery Mini-Books</span><span class="t-ta">ஆலோசனை — 40 வாழ்வியல் & மீட்பு நூல்கள்</span><span class="t-hi">परामर्श — 40 जीवन एवं पुनरुद्धार लघु-पुस्तकें</span><span class="t-te">కౌన్సెలింగ్ — 40 జీవన మరియు పునరుద్ధరణ మినీ-పుస్తకాలు</span></a>
+      <a href="../books/"><span class="t-en">Books — 82-Book Open Library</span><span class="t-ta">நூல்கள் — 82 நூல் திறந்த நூலகம்</span><span class="t-hi">पुस्तकें — 82 पुस्तकों का मुक्त पुस्तकालय</span><span class="t-te">పుస్తకాలు — 82 పుస్తకాల సార్వత్రిక గ్రంథాలయం</span></a>
+      <a href="../videos/"><span class="t-en">Media — Episode Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span><span class="t-hi">मीडिया — एपिसोड श्रृंखला और प्लेलिस्ट</span><span class="t-te">మీడియా — ఎపిసోడ్ ధారావాహికలు మరియు ప్లేలిస్ట్‌లు</span></a>
+      <a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span><span class="t-hi">संगीत — भक्ति एल्बम और ऑडियो</span><span class="t-te">సంగీతం — భక్తి ఆల్బమ్‌లు మరియు ఆడియో</span></a>
+      <a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span><span class="t-hi">विद्यार्थी मोड (स्वाध्याय केंद्र)</span><span class="t-te">విద్యార్థి మోడ్ (స్వీయ-అధ్యయన కేంద్రం)</span></a>
+      <a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड (परिवार कंसोल)</span><span class="t-te">తల్లిదండ్రుల మోడ్ (కుటుంబ కన్సోల్)</span></a>
+      <a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड (समूह स्टूडियो)</span><span class="t-te">ఉపాధ్యాయ మోడ్ (బృంద స్టూడియో)</span></a>
+      <a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड (AI एवं LMS नियंत्रण)</span><span class="t-te">అడ్మిన్ మోడ్ (AI మరియు LMS నియంత్రణ)</span></a>
+      <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">నమోదు</span></a>
     </div>
   </header>
 
@@ -229,15 +231,15 @@
     <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:linear-gradient(135deg,#EEF2FF 0%,#FFFBEB 55%,#ECFDF5 100%);">
       <div class="vwa-container" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
         <div>
-          <nav class="vwa-breadcrumb"><a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span></a> <span>/</span> <span><span class="t-en">108 Vedic Counseling Programs</span><span class="t-ta">108 வேத ஆலோசனைத் திட்டங்கள்</span></span></nav>
-          <div class="vwa-eyebrow"><span class="t-en">Vedic Life-Coaching · 1–3 Month Mini-Books · Zero Shortcuts</span><span class="t-ta">வேத வாழ்வியல் வழிகாட்டி · 1–3 மாதச் சிறுநூல்கள் · குறுக்குவழி இல்லை</span></div>
-          <h1 class="vwa-h1"><span class="t-en">108 Vedic Counseling & Emotional Recovery Programs</span><span class="t-ta">108 வேத வாழ்வியல் & மீட்பு ஆலோசனைத் திட்டங்கள்</span></h1>
-          <p class="vwa-lead"><span class="t-en">For students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen. Vedic wisdom holds the solution to every test once we understand the Source of it all—earn each colorful Recovery Crest honestly.</span><span class="t-ta">மாணவர்கள், இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள் & வண்ண மீட்புப் பதக்கங்கள்.</span></p>
+          <nav class="vwa-breadcrumb"><a href="../"><span class="t-en">Home</span><span class="t-ta">முகப்பு</span><span class="t-hi">मुखपृष्ठ</span><span class="t-te">హోమ్</span></a> <span>/</span> <span><span class="t-en">108 Vedic Counseling Programs</span><span class="t-ta">108 வேத ஆலோசனைத் திட்டங்கள்</span><span class="t-hi">108 वैदिक परामर्श कार्यक्रम</span><span class="t-te">108 వైదిక కౌన్సెలింగ్ కార్యక్రమాలు</span></span></nav>
+          <div class="vwa-eyebrow"><span class="t-en">Vedic Life-Coaching · 1–3 Month Mini-Books · Zero Shortcuts</span><span class="t-ta">வேத வாழ்வியல் வழிகாட்டி · 1–3 மாதச் சிறுநூல்கள் · குறுக்குவழி இல்லை</span><span class="t-hi">वैदिक जीवन-प्रशिक्षण · 1–3 माह की लघु-पुस्तिकाएँ · कोई शॉर्टकट नहीं</span><span class="t-te">వైదిక జీవన మార్గదర్శకత్వం · 1–3 నెలల మినీ-పుస్తకాలు · శీఘ్ర మార్గాలు లేవు</span></div>
+          <h1 class="vwa-h1"><span class="t-en">108 Vedic Counseling & Emotional Recovery Programs</span><span class="t-ta">108 வேத வாழ்வியல் & மீட்பு ஆலோசனைத் திட்டங்கள்</span><span class="t-hi">108 वैदिक परामर्श एवं भावनात्मक पुनरुद्धार कार्यक्रम</span><span class="t-te">108 వైదిక కౌన్సెలింగ్ & భావోద్వేగ పునరుద్ధరణ కార్యక్రమాలు</span></h1>
+          <p class="vwa-lead"><span class="t-en">For students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen. Vedic wisdom holds the solution to every test once we understand the Source of it all—earn each colorful Recovery Crest honestly.</span><span class="t-ta">மாணவர்கள், இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள் & வண்ண மீட்புப் பதக்கங்கள்.</span><span class="t-hi">विद्यार्थियों, आधुनिक व्यसनों से उबरते युवाओं, दंपतियों एवं संयुक्त परिवारों, संघर्षरत माता-पिता और व्यवसायियों के लिए। जब हम इस संपूर्ण सृष्टि के मूल स्रोत को समझ लेते हैं, तो वैदिक ज्ञान में प्रत्येक परीक्षा का समाधान निहित है—प्रत्येक रंगीन पुनर्प्राप्ति प्रतीक को ईमानदारी से अर्जित करें।</span><span class="t-te">విద్యార్థులు, ఆధునిక వ్యసనాలను అధిగమిస్తున్న యువత, దంపతులు మరియు ఉమ్మడి కుటుంబాలు, కష్టపడుతున్న తల్లిదండ్రులు, వ్యాపారవేత్తల కోసం. అన్నింటికీ మూలమైన ఆ పరమ సత్యాన్ని మనం అర్థం చేసుకున్నప్పుడు ప్రతి పరీక్షకూ వైదిక జ్ఞానంలో పరిష్కారం లభిస్తుంది—ప్రతి రంగురంగుల పునరుద్ధరణ చిహ్నాన్ని నిజాయితీగా ఆర్జించండి.</span></p>
         </div>
-        <a class="vwa-btn vwa-btn-crimson" href="../assessment/"><span class="t-en">Match Mini-Books via Assessment →</span><span class="t-ta">மதிப்பீடு மூலம் பரிந்துரை →</span></a>
+        <a class="vwa-btn vwa-btn-crimson" href="../assessment/"><span class="t-en">Match Mini-Books via Assessment →</span><span class="t-ta">மதிப்பீடு மூலம் பரிந்துரை →</span><span class="t-hi">मूल्यांकन के माध्यम से लघु-पुस्तिकाओं का मिलान करें →</span><span class="t-te">మదింపు ద్వారా మినీ-పుస్తకాలను సరిపోల్చండి →</span></a>
       </div>
     </section>
-    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card"><span class="t-en">Loading 108 Vedic Counseling Programs…</span><span class="t-ta">108 வேத ஆலோசனைத் திட்டங்கள் ஏற்றப்படுகின்றன…</span></div></div></div></section>
+    <section class="vwa-section-sm"><div class="vwa-container"><div id="vwaCoursesApp"><div class="vwa-card"><span class="t-en">Loading 108 Vedic Counseling Programs…</span><span class="t-ta">108 வேத ஆலோசனைத் திட்டங்கள் ஏற்றப்படுகின்றன…</span><span class="t-hi">108 वैदिक परामर्श कार्यक्रम लोड हो रहे हैं…</span><span class="t-te">108 వైదిక కౌన్సెలింగ్ కార్యక్రమాలు లోడ్ అవుతున్నాయి…</span></div></div></div></section>
     
   </main>
   
@@ -248,62 +250,62 @@
           <div style="display:flex;align-items:center;gap:11px;margin-bottom:14px;">
             <img src="../assets/logo.png" alt="Guru Kula Desam" style="width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,0.2);">
             <div>
-              <div style="font-family:var(--font-display);font-size:1.08rem;color:#FFF;font-weight:700;"><span class="t-en">Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span></div>
-              <div style="font-size:0.74rem;color:#E8C266;font-weight:600;letter-spacing:0.04em;"><span class="t-en">Duty. Dignity. Discipline.</span><span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு.</span></div>
+              <div style="font-family:var(--font-display);font-size:1.08rem;color:#FFF;font-weight:700;"><span class="t-en">Guru Kula Desam</span><span class="t-ta">குரு குல தேசம்</span><span class="t-hi">गुरु कुल देशम</span><span class="t-te">గురు కుల దేశం</span></div>
+              <div style="font-size:0.74rem;color:#E8C266;font-weight:600;letter-spacing:0.04em;"><span class="t-en">Duty. Dignity. Discipline.</span><span class="t-ta">கடமை. கண்ணியம். கட்டுப்பாடு.</span><span class="t-hi">कर्तव्य. गरिमा. अनुशासन.</span><span class="t-te">కర్తవ్యం. గౌరవం. క్రమశిక్షణ.</span></div>
             </div>
           </div>
           <p style="margin:0 0 14px;line-height:1.62;color:#B6C5DE;max-width:38ch;">
-            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. Open worldwide under sacred Gurukulam dharma and voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைவருக்கும் திறந்த தர்மக் கல்வி; தன்னார்வக் குருதட்சணை மரபு.</span>
+            <span class="t-en">Reinforcing good habits, respect, discipline, and timeless Vedic clarity across a 24.5-year lifelong journey. Open worldwide under sacred Gurukulam dharma and voluntary Guru-Dakshina.</span><span class="t-ta">நல்லொழுக்கம், மரியாதை, கட்டுப்பாடு மற்றும் ஆழமான வேதத் தெளிவை 24.5 ஆண்டுகள் தொடர்ந்து வளர்க்கும் திறந்த கழகம். அனைவருக்கும் திறந்த தர்மக் கல்வி; தன்னார்வக் குருதட்சணை மரபு.</span><span class="t-hi">24.5-वर्षीय आजीवन यात्रा में उत्तम आदतों, सम्मान, अनुशासन और शाश्वत वैदिक स्पष्टता को सुदृढ़ करना। पवित्र गुरुकुलम् धर्म और स्वैच्छिक गुरु-दक्षिणा के अंतर्गत विश्वभर में खुला।</span><span class="t-te">24.5 సంవత్సరాల జీవితకాల ప్రయాణంలో మంచి అలవాట్లు, గౌరవం, క్రమశిక్షణ మరియు శాశ్వత వైదిక స్పష్టతను బలోపేతం చేయడం. పవిత్ర గురుకుల ధర్మం మరియు స్వచ్ఛంద గురుదక్షిణ కింద ప్రపంచవ్యాప్తంగా అందుబాటులో ఉంది.</span>
           </p>
           <p style="margin:0;font-size:0.77rem;color:#E2E8F0;">
-            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span>
+            <span class="t-en">Standing strictly under Indian Dharmic, Vedic, and Indian statutory traditional scholarly authorities.</span><span class="t-ta">பாரதத்தின் மரபார்ந்த வேத–தர்ம அறிஞர் அமைப்புகள் மற்றும் இந்திய கல்வி அதிகார வரம்பிற்கு மட்டுமே உட்பட்டது.</span><span class="t-hi">भारतीय धार्मिक, वैदिक और भारतीय वैधानिक पारंपरिक विद्वत प्राधिकरणों के अंतर्गत पूर्णतः प्रतिष्ठित।</span><span class="t-te">భారతీయ ధార్మిక, వైదిక మరియు భారతీయ చట్టబద్ధమైన సంప్రదాయ విద్వత్ పీఠాల అధికార పరిధిలో కట్టుదిట్టంగా నిలుస్తుంది.</span>
           </p>
         </div>
         <div>
-          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span></h4>
-          <ul><li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span></a></li>
-<li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span></a></li>
-<li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span></a></li>
-<li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span></a></li>
-<li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span></a></li>
-<li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span></a></li>
-<li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span></a></li></ul>
+          <h4><span class="t-en">7-Level Path</span><span class="t-ta">7-நிலை பயணம்</span><span class="t-hi">7-स्तरीय मार्ग</span><span class="t-te">7-స్థాయిల మార్గం</span></h4>
+          <ul><li><a href="../levels/level-1-seeker/"><span class="t-en">Level 1: Seeker (Brown · 6 Months)</span><span class="t-ta">நிலை 1: வேத ஞான ஆர்வலர் (6 மாதங்கள்)</span><span class="t-hi">स्तर 1: जिज्ञासु (भूरा · 6 माह)</span><span class="t-te">స్థాయి 1: అన్వేషకుడు (గోధుమ · 6 నెలలు)</span></a></li>
+<li><a href="../levels/level-2-disciple/"><span class="t-en">Level 2: Disciple (Blue · 1 Year)</span><span class="t-ta">நிலை 2: வேத ஞான மாணவர் (1 ஆண்டு)</span><span class="t-hi">स्तर 2: शिष्य (नीला · 1 वर्ष)</span><span class="t-te">స్థాయి 2: శిష్యుడు (నీలం · 1 సంవత్సరం)</span></a></li>
+<li><a href="../levels/level-3-apprentice/"><span class="t-en">Level 3: Apprentice (Green · 2 Years)</span><span class="t-ta">நிலை 3: வேத ஞானப் பயிற்சியாளர் (2 ஆண்டுகள்)</span><span class="t-hi">स्तर 3: प्रशिक्षु (हरा · 2 वर्ष)</span><span class="t-te">స్థాయి 3: అభ్యాసి (ఆకుపచ్చ · 2 సంవత్సరాలు)</span></a></li>
+<li><a href="../levels/level-4-practitioner/"><span class="t-en">Level 4: Practitioner (Gold · 3 Years)</span><span class="t-ta">நிலை 4: வேத ஞான சாதகர் (3 ஆண்டுகள்)</span><span class="t-hi">स्तर 4: साधक (स्वर्ण · 3 वर्ष)</span><span class="t-te">స్థాయి 4: సాధకుడు (బంగారు · 3 సంవత్సరాలు)</span></a></li>
+<li><a href="../levels/level-5-master/"><span class="t-en">Level 5: Master (Indigo · 4 Years)</span><span class="t-ta">நிலை 5: வேத ஞான ஆசாரிய மாணவர் (4 ஆண்டுகள்)</span><span class="t-hi">स्तर 5: आचार्य (नील · 4 वर्ष)</span><span class="t-te">స్థాయి 5: నిష్ణాతుడు (ఇండిగో · 4 సంవత్సరాలు)</span></a></li>
+<li><a href="../levels/level-6-scholar/"><span class="t-en">Level 6: Scholar (Violet · 6 Years)</span><span class="t-ta">நிலை 6: வேத ஞான அறிஞர் (6 ஆண்டுகள்)</span><span class="t-hi">स्तर 6: विद्वान (बैंगनी · 6 वर्ष)</span><span class="t-te">స్థాయి 6: విద్వాంసుడు (ఊదా · 6 సంవత్సరాలు)</span></a></li>
+<li><a href="../levels/level-7-fellow/"><span class="t-en">Level 7: Fellow (White · 8 Years)</span><span class="t-ta">நிலை 7: வேத ஞான வித்வான் / சாத்திர சாதகர் (8 ஆண்டுகள்)</span><span class="t-hi">स्तर 7: अध्येता (श्वेत · 8 वर्ष)</span><span class="t-te">స్థాయి 7: ఫెలో (తెలుపు · 8 సంవత్సరాలు)</span></a></li></ul>
         </div>
         <div>
-          <h4><span class="t-en">Online School</span><span class="t-ta">இணையப் பள்ளி</span></h4>
+          <h4><span class="t-en">Online School</span><span class="t-ta">இணையப் பள்ளி</span><span class="t-hi">ऑनलाइन विद्यालय</span><span class="t-te">ఆన్‌లైన్ పాఠశాల</span></h4>
           <ul>
-            <li><a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span></a></li>
-            <li><a href="../courses/"><span class="t-en">40 Life, Addiction & Family Mini-Books</span><span class="t-ta">40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்</span></a></li>
-            <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
-            <li><a href="../books/"><span class="t-en">82-Book Open Library</span><span class="t-ta">82 நூல் திறந்த நூலகம்</span></a></li>
-            <li><a href="../boards/"><span class="t-en">Indian Boards School (Classes 1–12)</span><span class="t-ta">இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)</span></a></li>
-            <li><a href="../videos/"><span class="t-en">Media — Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span></a></li>
-            <li><a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span></a></li>
-            <li><a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span></a></li>
-            <li><a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் PDF வாசிப்பகம்</span></a></li>
+            <li><a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span><span class="t-hi">विद्यार्थी मोड (स्वाध्याय केंद्र)</span><span class="t-te">విద్యార్థి మోడ్ (స్వీయ-అధ్యయన కేంద్రం)</span></a></li>
+            <li><a href="../courses/"><span class="t-en">40 Life, Addiction & Family Mini-Books</span><span class="t-ta">40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்</span><span class="t-hi">जीवन, व्यसन-मुक्ति और परिवार से जुड़ी 40 लघु पुस्तकें</span><span class="t-te">40 జీవిత, వ్యసన విముక్తి & కుటుంబ మినీ-పుస్తకాలు</span></a></li>
+            <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span><span class="t-hi">बाल एवं विद्यार्थी मूल्यांकन</span><span class="t-te">బాలల & అభ్యాసకుల మూల్యాంకనం</span></a></li>
+            <li><a href="../books/"><span class="t-en">82-Book Open Library</span><span class="t-ta">82 நூல் திறந்த நூலகம்</span><span class="t-hi">82 पुस्तकों का मुक्त पुस्तकालय</span><span class="t-te">82 పుస్తకాల ఓపెన్ గ్రంథాలయం</span></a></li>
+            <li><a href="../boards/"><span class="t-en">Indian Boards School (Classes 1–12)</span><span class="t-ta">இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)</span><span class="t-hi">भारतीय बोर्ड विद्यालय (कक्षा 1–12)</span><span class="t-te">భారతీయ బోర్డుల పాఠశాల (1–12 తరగతులు)</span></a></li>
+            <li><a href="../videos/"><span class="t-en">Media — Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span><span class="t-hi">मीडिया — शृंखलाएँ और प्लेलिस्ट</span><span class="t-te">మీడియా — సిరీస్ & ప్లేలిస్ట్‌లు</span></a></li>
+            <li><a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span><span class="t-hi">संगीत — भक्ति एल्बम और ऑडियो</span><span class="t-te">సంగీతం — భక్తి ఆల్బమ్‌లు మరియు ఆడియో</span></a></li>
+            <li><a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span><span class="t-hi">AI-मार्गदर्शित वेब पुस्तक पाठक</span><span class="t-te">AI-మార్గదర్శిత వెబ్ పుస్తక రీడర్</span></a></li>
+            <li><a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் PDF வாசிப்பகம்</span><span class="t-hi">अध्याय-विभाजित PDF अध्ययन कक्ष</span><span class="t-te">అధ్యాయాల వారీ PDF అధ్యయన గది</span></a></li>
           </ul>
         </div>
         <div>
-          <h4><span class="t-en">4-Role Portals & Governance</span><span class="t-ta">பங்குப் பிரிவுகள் & நெறிமுறை</span></h4>
+          <h4><span class="t-en">4-Role Portals & Governance</span><span class="t-ta">பங்குப் பிரிவுகள் & நெறிமுறை</span><span class="t-hi">4-भूमिका पोर्टल और शासन</span><span class="t-te">4-పాత్రల పోర్టల్స్ & పాలన</span></h4>
           <ul>
-            <li><a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span></a></li>
-            <li><a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span></a></li>
-            <li><a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span></a></li>
-            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span></a></li>
-            <li><a href="../enroll/"><span class="t-en">Student Enrollment</span><span class="t-ta">மாணவர் சேர்க்கை</span></a></li>
-            <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span></a></li>
+            <li><a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड (परिवार कंसोल)</span><span class="t-te">తల్లిదండ్రుల మోడ్ (కుటుంబ కన్సోల్)</span></a></li>
+            <li><a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड (समूह स्टूडियो)</span><span class="t-te">ఉపాధ్యాయ మోడ్ (బృంద స్టూడియో)</span></a></li>
+            <li><a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड (AI एवं LMS नियंत्रण)</span><span class="t-te">అడ్మిన్ మోడ్ (AI మరియు LMS నియంత్రణ)</span></a></li>
+            <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">అనుకూల అధ్యయన ప్రణాళిక</span></a></li>
+            <li><a href="../enroll/"><span class="t-en">Student Enrollment</span><span class="t-ta">மாணவர் சேர்க்கை</span><span class="t-hi">छात्र प्रवेश</span><span class="t-te">విద్యార్థి నమోదు</span></a></li>
+            <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span><span class="t-hi">ध्येय और भारतीय प्राधिकार</span><span class="t-te">లక్ష్యం & భారతీయ ప్రామాణికత</span></a></li>
           </ul>
         </div>
       </div>
       <div class="vwa-footer-bottom">
-        <span><span class="t-en">☸ © Guru Kula Desam — Duty. Dignity. Discipline.</span><span class="t-ta">☸ © குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.</span></span>
-        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span></span>
+        <span><span class="t-en">☸ © Guru Kula Desam — Duty. Dignity. Discipline.</span><span class="t-ta">☸ © குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.</span><span class="t-hi">☸ © गुरु कुल देशम — कर्तव्य. गरिमा. अनुशासन.</span><span class="t-te">☸ © గురు కుల దేశం — కర్తవ్యం. గౌరవం. క్రమశిక్షణ.</span></span>
+        <span><span class="t-en">Languages: English & Tamil Live · Telugu & Hindi Roadmap</span><span class="t-ta">மொழிகள்: தமிழ் & ஆங்கிலம் · தெலுங்கு & இந்தி அடுத்த கட்டம்</span><span class="t-hi">भाषाएँ: अंग्रेज़ी और तमिल लाइव · तेलुगु और हिंदी आगामी</span><span class="t-te">భాషలు: ఇంగ్లీష్ & తమిళం అందుబాటులో · తెలుగు & హిందీ త్వరలో</span></span>
       </div>
     </div>
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=9.0"></script>
+  <script src="../assets/js/editorial.js?v=11.0"></script>
   <script src="../assets/js/school-os.js?v=7.0"></script>
 </body>
 </html>
