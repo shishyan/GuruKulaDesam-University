@@ -474,6 +474,7 @@ def render_shell(
 
   <script>window.VWA_ROOT = "{r}";</script>
   <script src="{r}/assets/js/editorial.js?v=11.1"></script>
+  <script src="{r}/assets/js/scroll-atlas-viewer.js?v=12.0" defer></script>
   {extra_scripts}
 </body>
 </html>
@@ -1179,6 +1180,7 @@ def main():
         atlas_cards = []
         if atlas_entry:
             atlas_cards.append({
+                "spec_id": f"book_{key}",
                 "title_en": atlas_entry.get("title_en") or f"{short_en} — Illuminated Scroll Atlas",
                 "title_ta": atlas_entry.get("title_ta") or b.get("title_ta", ""),
                 "jpg": atlas_entry["jpg"],
@@ -1189,6 +1191,7 @@ def main():
             })
             for bonus in atlas_entry.get("bonus", []):
                 atlas_cards.append({
+                    "spec_id": "satya_yuga" if "satya_yuga" in bonus["id"] else bonus["id"],
                     "title_en": bonus["title_en"],
                     "title_ta": bonus.get("title_ta", bonus["title_en"]),
                     "jpg": bonus["jpg"],
@@ -1210,14 +1213,14 @@ def main():
                       <figcaption style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0;">{bi(e(ac["title_en"]), e(ac["title_ta"]))}</figcaption>
                     </div>
                     <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                      <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/{e(ac["jpg"])}" target="_blank" rel="noopener">{bi("Full-Screen View", "முழுத்திரை")}</a>
+                      <button type="button" class="vwa-btn vwa-btn-outline vwa-btn-sm" data-open-atlas-modal="{e(ac["spec_id"])}">{bi("Zoom & Explore (70%)", "பெரிதாக்கிப் பார் (70%)")}</button>
                       <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/{e(ac["pdf"])}" target="_blank" rel="noopener">{bi("Atlas PDF", "வரைபட PDF")}</a>
                       {drawio_btn}
                     </div>
                   </div>
-                  <a href="{r}/{e(ac["jpg"])}" target="_blank" rel="noopener" style="display:block;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;background:#f8fafc;">
+                  <div class="gkd-scroll-atlas-mount" data-atlas-spec="{e(ac["spec_id"])}">
                     <img src="{r}/{e(ac["jpg"])}?v=2026.1" alt="{e(ac["title_en"])}" loading="lazy" style="width:100%;height:auto;display:block;">
-                  </a>
+                  </div>
                 </figure>''')
             atlas_html = f'''
                 <div id="visual-scroll-atlas" style="margin:22px 0 26px;">

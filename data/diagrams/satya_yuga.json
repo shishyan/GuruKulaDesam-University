@@ -1,0 +1,223 @@
+{
+  "book_key": "satya_yuga",
+  "slug": "satya_yuga_earth_kingdom_hierarchy",
+  "artwork_web": "assets/diagrams/scroll_atlas/satya_yuga_header_art.jpg",
+  "title": "Kingdom Hierarchy of Earth — From Brahma's Sons",
+  "subtitle_footer": "PURANIC COSMOLOGY & SOVEREIGN GENEALOGY · DAWN OF SATYA YUGA",
+  "sources": "Srimad Bhagavatam (Cantos 3–5) · Vishnu Purana (Books 1–2, 4) · Matsya Purana",
+  "root": {
+    "badge": "LEVEL 1 · COSMIC ORIGIN",
+    "title": "Lord Brahma (Hiranyagarbha)",
+    "lines": [
+      "Creator of the Universe · Dawn of Svayambhuva Manvantara (First Satya Yuga)",
+      "Manifested Mind-Born Sons (Manasaputras) & Body-Born First Monarch (Svayambhuva Manu)"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "HOUSE I",
+      "title": "Emperor Priyavrata — Global Partition of Earth",
+      "accent": "teal",
+      "edge_label": "Elder Son · Global Empire",
+      "lead": {
+        "badge": "LEVEL 3 · GLOBAL SOVEREIGN",
+        "title": "Emperor Priyavrata (m. Barhishmati)",
+        "lines": [
+          "Elder Son of Svayambhuva Manu · Carved 7 Great Oceans Around Mt. Meru",
+          "7 Crowned Continental Kings + 3 Renunciates (Kavi, Mahavira, Savana)"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "badge": "SAPTA-DVIPA · 7 CONTINENTS",
+          "title": "1. Agnidhra (Jambudvipa) + 6 Continents",
+          "lines": [
+            "Jambudvipa (Central · Salt) · Plaksha (Idhmajihva) · Shalmali (Yajnabahu)",
+            "Kusha (Hiranyaretas) · Krauncha (Ghritaprishtha) · Shaka · Pushkara"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "7 Crowned Sons"
+        },
+        {
+          "badge": "NAVA-VARSHA · 9 REALMS",
+          "title": "9 Sons of King Agnidhra (Jambudvipa)",
+          "lines": [
+            "Nabhi (Ajanabha → Bharata-Varsha) · Ilavrita (Mt. Meru) · Kimpurusha · Hari",
+            "Ramyaka · Hiranmaya · Uttara-Kuru · Bhadrashva · Ketumala"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "9 Varshas"
+        },
+        {
+          "badge": "LEVEL 3 · VISHNU AVATARA",
+          "title": "King Nabhi → Bhagavan Rishabhadeva",
+          "lines": [
+            "Emperor of Ajanabha-Varsha · Father of 100 Sons (Bharata + 9 Kings + 90 Sages)",
+            "Taught Bhagavata Dharma & Renounced Throne as Avadhuta"
+          ],
+          "accent": "gold",
+          "level": 3,
+          "dashed": false,
+          "edge_label": "Bharata-Varsha Line"
+        },
+        {
+          "badge": "CHAKRAVARTIN · BHARATA LINE",
+          "title": "Emperor Bharata & 9 Nava-Khanda Kings",
+          "lines": [
+            "Named Earth 'Bharata-Varsha' · 9 Island Kings + 9 Nava-Yogendras + 81 Brahmanas",
+            "Succession: Sumati → Devatajit → Rajarshi Gaya → Viraja"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Imperial Succession"
+        }
+      ]
+    },
+    {
+      "kicker": "HOUSE II",
+      "title": "King Uttanapada — Dhruva & Emperor Prithu",
+      "accent": "crimson",
+      "edge_label": "Younger Son · Brahmavarta",
+      "lead": {
+        "badge": "LEVEL 3 · BRAHMAVARTA",
+        "title": "King Uttanapada → Emperor Dhruva",
+        "lines": [
+          "Younger Son of Svayambhuva Manu · Queens Suniti (Dhruva) & Suruchi (Uttama)",
+          "Emperor Dhruva Ruled 36,000 Years & Attained Dhruvaloka (Pole Star)"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "badge": "6TH MANU & DHARMA CRISIS",
+          "title": "Vatsara → Chakshusha → Anga → Vena",
+          "lines": [
+            "Successive Satya Yuga Sovereigns (Chakshusha became 6th Manu)",
+            "Tyrant King Vena Deposed by Rishis → Earth Fell Into Anarchy"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Royal Descent"
+        },
+        {
+          "badge": "LEVEL 3 · ADI-RAJA CHAKRAVARTIN",
+          "title": "Emperor Prithu & Queen Archi",
+          "lines": [
+            "Shaktyavesha Avatara of Vishnu · Churned from Vena's Right Arm",
+            "Leveled Earth · Founded Cities, Agriculture & Named Earth 'PRITHVI'"
+          ],
+          "accent": "gold",
+          "level": 3,
+          "dashed": false,
+          "edge_label": "Churned from Vena"
+        },
+        {
+          "badge": "FIVE-FOLD GOVERNANCE",
+          "title": "Vijitashva + 4 Cardinal Kings",
+          "lines": [
+            "Central Sovereign: Vijitashva (Antardhana) · 4 Cardinal Governors:",
+            "Haryaksha (E) · Dhumrakesha (S) · Vrika (W) · Dravina (N)"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5 Sons Partition"
+        },
+        {
+          "badge": "COSMIC RESTORATION",
+          "title": "Prachinabarhi → 10 Prachetas → Daksha",
+          "lines": [
+            "Havirdhana → Barhishat (Prachinabarhi) → 10 Prachetas (m. Marisha)",
+            "Restored Earthly Prosperity & Progeny in Chakshusha Manvantara"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "10 Pracheta Sons"
+        }
+      ]
+    },
+    {
+      "kicker": "HOUSE III",
+      "title": "Mind-Born Sons → Solar & Lunar Dynasties",
+      "accent": "cobalt",
+      "edge_label": "Manasaputras & Saptarishis",
+      "lead": {
+        "badge": "LEVEL 3 · SAPTARISHI PROGENITORS",
+        "title": "Four Kumaras & Saptarishis (Marichi · Atri)",
+        "lines": [
+          "Four Kumaras Declined Rule · Manu's 3 Daughters (Akuti, Devahuti, Prasuti)",
+          "Marichi → Kashyapa → Surya (Solar)  &  Atri → Chandra → Budha (Lunar)"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "badge": "CURRENT SATYA YUGA",
+          "title": "Vaivasvata Manu (7th & Present Manu)",
+          "lines": [
+            "Son of Vivasvan (Surya) · Sovereign of Present Satya Yuga",
+            "10 Sons (Ikshvaku, Nabhaga, Sharyati...) & Daughter Princess Ila (m. Budha)"
+          ],
+          "accent": "solar",
+          "level": 3,
+          "dashed": false,
+          "edge_label": "Solar Descent"
+        },
+        {
+          "badge": "SOLAR DYNASTY · AYODHYA",
+          "title": "Suryavamsha (King Ikshvaku & Realms)",
+          "lines": [
+            "Kakutstha · Mandhata · Harishchandra · Sagara · Bhagiratha · Raghu · Lord Rama",
+            "Kingdoms: Kosala (Ayodhya) · Videha (Janaka) · Vaishali · Anarta · Karusha"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Eldest: Ikshvaku"
+        },
+        {
+          "badge": "LUNAR DYNASTY · PRATISHTHANA",
+          "title": "Emperor Pururavas → Nahusha → Yayati",
+          "lines": [
+            "Born of Budha & Princess Ila · Founded Aila / Chandravamsha at Prayaga",
+            "Yayati Partitioned Earth: Puru (Center) · Yadu (SW) · Turvasu · Druhyu · Anu"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Via Ila & Budha"
+        },
+        {
+          "badge": "MAHAJANAPADA & EPIC LEGACY",
+          "title": "Kuru, Yadava & Satya Yuga Rajadharma",
+          "lines": [
+            "Hastinapura (Bharata/Pandavas) · Mathura/Dvaraka (Yadavas) · Panchala · Kashi",
+            "Culminates in Rajarshi Governance — Kingship as Dharmic Trusteeship"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Epic Realms"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "COSMIC CONTINUITY OF EARTHLY SOVEREIGNTY",
+    "title": "From Svayambhuva Manu's Bhu-Mandala to Vaivasvata's Solar & Lunar Kingdoms",
+    "lines": [
+      "Unites Brahma's Body-Born Sovereign Line (Priyavrata & Uttanapada) with His Mind-Born Saptarishi Line (Marichi & Atri)",
+      "Establishes the Ideal of Rajarshi Kingship: Earth ('Prithvi') Nurtured Through Dharma, Agriculture, Yajna & Compassion"
+    ],
+    "accent": "gold"
+  }
+}

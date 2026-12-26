@@ -992,7 +992,7 @@
 
           ${(curChIdx === 0 && SCROLL_ATLASES[curBookKey]) ? (() => {
             const at = SCROLL_ATLASES[curBookKey];
-            const items = [at, ...(at.bonus || [])];
+            const items = [Object.assign({ spec_id: `book_${curBookKey}` }, at), ...(at.bonus || []).map((b) => Object.assign({ spec_id: b.id && b.id.includes("satya_yuga") ? "satya_yuga" : b.id }, b))];
             return items.map((item) => `
           <section class="gkd-wb-scroll-atlas" style="margin:18px 0 22px;padding:16px 18px;border-radius:14px;background:#ffffff;border:1px solid #cbd5e1;box-shadow:0 4px 18px rgba(15,23,42,0.06);break-inside:avoid;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
@@ -1001,14 +1001,14 @@
                 <div style="font-size:0.98rem;font-weight:800;color:#0f172a;">${esc(en ? (item.title_en || item.title_ta) : (item.title_ta || item.title_en))}</div>
               </div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                <a class="gkd-btn gkd-btn-sm" href="${BASE}/${esc(item.jpg)}" target="_blank" rel="noopener">${t("Full Screen", "முழுத்திரை")}</a>
+                <button type="button" class="gkd-btn gkd-btn-sm" data-open-atlas-modal="${esc(item.spec_id)}">${t("Zoom & Explore (70%)", "பெரிதாக்கிப் பார் (70%)")}</button>
                 <a class="gkd-btn gkd-btn-sm gkd-btn-gold" href="${BASE}/${esc(item.pdf)}" target="_blank" rel="noopener">${t("Atlas PDF", "PDF")}</a>
                 ${item.drawio ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/${esc(item.drawio)}" download>.drawio</a>` : ""}
               </div>
             </div>
-            <a href="${BASE}/${esc(item.jpg)}" target="_blank" rel="noopener" style="display:block;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;">
+            <div class="gkd-scroll-atlas-mount" data-atlas-spec="${esc(item.spec_id)}">
               <img src="${BASE}/${esc(item.jpg)}?v=2026.1" alt="${esc(item.title_en || "")}" loading="lazy" style="width:100%;height:auto;display:block;">
-            </a>
+            </div>
           </section>`).join("");
           })() : ""}
 
@@ -1290,9 +1290,14 @@
                   ? `<div style="padding:20px;background:#f8fafc;height:100%;overflow:auto;">
                        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
                          <strong style="color:#0f172a;">${esc(SCROLL_ATLASES[pdfBookKey].title_en || book.title_en)} — ${t("Illuminated Scroll Atlas", "காட்சி ஓலைச்சுவடி வரைபடம்")}</strong>
-                         <a class="gkd-btn gkd-btn-sm gkd-btn-primary" href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].pdf)}" target="_blank" rel="noopener">${t("Download Vector Atlas PDF", "வரைபட PDF பதிவிறக்கம்")}</a>
+                         <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                           <button type="button" class="gkd-btn gkd-btn-sm" data-open-atlas-modal="book_${esc(pdfBookKey)}">${t("Zoom & Explore (70%)", "பெரிதாக்கிப் பார் (70%)")}</button>
+                           <a class="gkd-btn gkd-btn-sm gkd-btn-primary" href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].pdf)}" target="_blank" rel="noopener">${t("Download Vector Atlas PDF", "வரைபட PDF பதிவிறக்கம்")}</a>
+                         </div>
                        </div>
-                       <a href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].jpg)}" target="_blank" rel="noopener"><img src="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].jpg)}?v=2026.1" alt="${esc(book.title_en || "")}" style="width:100%;height:auto;border-radius:10px;border:1px solid #cbd5e1;display:block;"></a>
+                       <div class="gkd-scroll-atlas-mount" data-atlas-spec="book_${esc(pdfBookKey)}">
+                         <img src="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].jpg)}?v=2026.1" alt="${esc(book.title_en || "")}" style="width:100%;height:auto;display:block;">
+                       </div>
                      </div>`
                   : `<div class="gkd-card-block" style="margin:20px;">${t("PDF preview is unavailable for this edition.", "இந்நூலுக்கான PDF இணைப்பு கிடைக்கவில்லை.")}</div>`)}
           </div>
