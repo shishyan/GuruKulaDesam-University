@@ -223,7 +223,7 @@
               </div>
               <div class="vwa-player-source-bar">
                 <span style="font-size:0.75rem;color:#94A3B8;font-weight:600;">${bi("Playback Source:", "இயக்க மூலம்:")}</span>
-                ${hasDrive ? `<button type="button" class="vwa-src-pill ${mode === "drive" ? "active" : ""}" data-player-mode="drive">Google Drive (${bi("Ad-Free", "விளம்பரமற்றது")})</button>` : ""}
+                ${hasDrive ? `<button type="button" class="vwa-src-pill ${mode === "drive" ? "active" : ""}" data-player-mode="drive">Google Drive (${bi("Direct Stream", "நேரடி ஒளிபரப்பு")})</button>` : ""}
                 ${!isDriveAlb ? `<button type="button" class="vwa-src-pill ${mode === "youtube" ? "active" : ""}" data-player-mode="youtube">${bi("Fast Stream (Episode)", "வேக இயக்கம்")}</button>` : ""}
                 ${!isDriveAlb ? `<button type="button" class="vwa-src-pill ${mode === "yt_playlist" ? "active" : ""}" data-player-mode="yt_playlist">${bi("Auto-Play Full Series", "தொடர் முழுதும் இயக்கு")}</button>` : ""}
                 ${hasDrive ? `<a class="vwa-src-pill" href="${esc(cur.drive_preview)}" target="_blank" rel="noopener">Open in Drive ↗</a>` : `<a class="vwa-src-pill" href="${esc(pl.yt_playlist_url)}" target="_blank" rel="noopener">${bi("Watch on YouTube ↗", "YouTube-இல் காண்க ↗")}</a>`}

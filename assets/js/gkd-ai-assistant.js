@@ -147,7 +147,7 @@
     if (p.includes("/levels/") || p.includes("/assessment/") || p.includes("/study-plan/")) {
       return [
         { en: "Help me pick the right Academy Level for my age", ta: "என் வயதிற்கு ஏற்ற நிலையைத் தேர்வு செய்ய உதவுங்கள்", q: "Explain the 7 Academy Levels on gurukuladesam.org and help me choose the right level by age and experience." },
-        { en: "How many hours per week does study take?", ta: "வாரம் எத்தனை மணி நேரம் படிக்க வேண்டும்?", q: "How many hours per week do the Academy levels require, and is everything free?" },
+        { en: "How many hours per week does study take?", ta: "வாரம் எத்தனை மணி நேரம் படிக்க வேண்டும்?", q: "How many hours per week do the Academy levels require?" },
         { en: "What is the 3D Dharma framework?", ta: "3D அறப் பயிற்சி என்றால் என்ன?", q: "Explain Duty, Discipline, and Dignity in Vedic student life." },
       ];
     }
@@ -167,7 +167,7 @@
     }
     if (p.includes("/classroom/") || p.includes("/enroll/")) {
       return [
-        { en: "How do I enroll for free right now?", ta: "இப்போதே இலவசமாக எவ்வாறு பதிவு செய்வது?", q: "Walk me step by step through free enrollment and Live Q&A classes on gurukuladesam.org." },
+        { en: "How do I enroll right now?", ta: "இப்போதே எவ்வாறு சேர்க்கை பெறுவது?", q: "Walk me step by step through enrollment and Live Q&A classes on gurukuladesam.org." },
         { en: "Who teaches the classes and in what languages?", ta: "வகுப்புகளை யார் எந்த மொழிகளில் கற்பிக்கிறார்கள்?", q: "Explain the classes, teachers, and English/Tamil bilingual learning options on gurukuladesam.org." },
         { en: "What makes Vedic Wisdom Institute unique?", ta: "வேத ஞானக் கழகத்தின் தனித்துவம் என்ன?", q: "What makes Vedic Wisdom Institute by Guru Kula Desam unique across its 7 levels and 40 counseling mini-books?" },
       ];
@@ -750,8 +750,8 @@
   async function runZeroModelAnswer(query, hits, pageCtx) {
     if (!hits.length) {
       return isTa()
-        ? `நான் குரு குல தேசத்தின் 15 வேத மற்றும் ஆலோசனைத் திறன்களிலும் தேடினேன்.\n\nநீங்கள் இவற்றைப் பற்றிக் கேட்கலாம்:\n- இலவசப் பதிவு, 7 நிலைகள், 31 பாடநூல்கள் அல்லது 40 ஆலோசனைச் சிறுநூல்கள்\n- மாணவர் கவனம், தேர்வு பயம், கோபம், குடும்ப அமைதி அல்லது அடிமைத்தன மீட்பு\n- திருக்குறள், பகவத் கீதை, பதஞ்சலி யோகம், ஆதி சங்கரர், பிரம்ம சூத்திரம் அல்லது ஆயுர்வேதம்`
-        : `I searched all 15 verified Vedic Wisdom Institute skills locally while viewing **${pageCtx.title}**.\n\nTry asking about:\n- Free enrollment, the 7 Academy Levels, 31 Textbooks, or 40 Counseling Mini-Books\n- Student study focus, exam anxiety, anger, fear, family harmony, or addiction recovery\n- Thirukkural, Chanakya/Vidura Niti, Bhagavad Gita, Patanjali Yoga Sutras, Adi Shankaracharya, Brahma Sutras, Yoga Vasishtha, or Ayurveda`;
+        ? `நான் குரு குல தேசத்தின் 15 வேத மற்றும் ஆலோசனைத் திறன்களிலும் தேடினேன்.\n\nநீங்கள் இவற்றைப் பற்றிக் கேட்கலாம்:\n- மாணவர் சேர்க்கை, 7 நிலைகள், 82 பாடநூல்கள் அல்லது 40 ஆலோசனைச் சிறுநூல்கள்\n- மாணவர் கவனம், தேர்வு பயம், கோபம், குடும்ப அமைதி அல்லது அடிமைத்தன மீட்பு\n- திருக்குறள், பகவத் கீதை, பதஞ்சலி யோகம், ஆதி சங்கரர், பிரம்ம சூத்திரம் அல்லது ஆயுர்வேதம்`
+        : `I searched all 15 verified Guru Kula Desam skills locally while viewing **${pageCtx.title}**.\n\nTry asking about:\n- Student enrollment, the 7 Academy Levels, 82 Textbooks, or 40 Counseling Mini-Books\n- Student study focus, exam anxiety, anger, fear, family harmony, or addiction recovery\n- Thirukkural, Chanakya/Vidura Niti, Bhagavad Gita, Patanjali Yoga Sutras, Adi Shankaracharya, Brahma Sutras, Yoga Vasishtha, or Ayurveda`;
     }
     const blocks = [];
     for (const h of hits.slice(0, 2)) {
@@ -1180,7 +1180,7 @@ ${parts.join("\n\n")}`;
       </div>
 
       <div class="gkd-d-meta-bar">
-        <span id="gkdActiveRoleSummary">${bi("Auto-guided for this page · Free & Open-Weight", "இப்பக்கத்திற்கு ஏற்ப வழிகாட்டும் இலவச ஆசிரியர்")}</span>
+        <span id="gkdActiveRoleSummary">${bi("Auto-guided for this page · Open-Weight Acharya", "இப்பக்கத்திற்கு ஏற்ப வழிகாட்டும் வேத ஆசிரியர்")}</span>
         <button type="button" id="gkdSettingsBtn" class="gkd-settings-toggle">${ICO_SLIDERS}<span>${bi("Teacher & Model", "ஆசிரியர்")}</span></button>
       </div>
 
@@ -1195,7 +1195,7 @@ ${parts.join("\n\n")}`;
           <label for="gkdEngineSel">${bi("Local / Open-Weight Engine (Zero Frontier Models)", "திறந்த / உள்ளூர் AI இயந்திரம்")}</label>
           <select id="gkdEngineSel">
             <option value="cloud:gemma-sea-lion" ${cfg.model === "gemma-sea-lion" || !cfg.model ? "selected" : ""}>Open-Weight Edge: Gemma SEA-LION 27B (Fast · EN &amp; Tamil)</option>
-            <option value="cloud:qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Open-Weight Edge: Qwen 3.8 27B (Free)</option>
+            <option value="cloud:qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Open-Weight Edge: Qwen 3.8 27B</option>
             <option value="cloud:gemma4-26b" ${cfg.model === "gemma4-26b" ? "selected" : ""}>Open-Weight Edge: Gemma 4 26B (Deep Reasoning)</option>
             <option value="zero" ${cfg.model === "zero" ? "selected" : ""}>Zero-Model Instant Skills (Offline · No LLM)</option>
             ${hasWebGPU ? `<option value="webllm:${hasF16 ? "Qwen3.5-2B-q4f16_1-MLC" : "Qwen3.5-2B-q4f32_1-MLC"}">In-Browser Local WebGPU: Qwen 3.5 2B (100% Private)</option>

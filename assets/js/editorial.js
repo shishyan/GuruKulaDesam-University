@@ -39,7 +39,7 @@
       const baseT = document.documentElement.dataset.baseTitle;
       if (clean === "ta") {
         document.title = baseT
-          .replace(/Guru Kula Desam — Vedic Wisdom Institute(\s*\|\s*குரு குல தேசம்)?/g, "குரு குல தேசம் — வேத ஞானக் கழகம்");
+          .replace(/Guru Kula Desam — (?:Vedic Wisdom Institute|Duty\. Dignity\. Discipline\.)(\s*\|\s*குரு குல தேசம்)?/g, "குரு குல தேசம் — கடமை. கண்ணியம். கட்டுப்பாடு.");
       } else {
         document.title = baseT;
       }
@@ -763,16 +763,16 @@
   }
 
   function initNavDropdowns() {
-    const drops = document.querySelectorAll(".vwa-nav-drop");
+    const drops = document.querySelectorAll(".vwa-nav-drop, .vwa-mega-item");
     drops.forEach((drop) => {
-      const btn = drop.querySelector(".vwa-nav-drop-btn");
+      const btn = drop.querySelector(".vwa-nav-drop-btn, button.vwa-mega-trigger");
       if (!btn || btn.dataset.boundDrop) return;
       btn.dataset.boundDrop = "1";
       btn.addEventListener("click", (ev) => {
         ev.preventDefault();
         ev.stopPropagation();
         const willOpen = !drop.classList.contains("open");
-        document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+        document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
         if (willOpen) drop.classList.add("open");
         btn.setAttribute("aria-expanded", String(willOpen));
       });
@@ -780,11 +780,11 @@
     if (!window.__VWA_DROP_DOC_BOUND__) {
       window.__VWA_DROP_DOC_BOUND__ = true;
       document.addEventListener("click", () => {
-        document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+        document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
       });
       document.addEventListener("keydown", (ev) => {
         if (ev.key === "Escape") {
-          document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+          document.querySelectorAll(".vwa-nav-drop.open, .vwa-mega-item.open").forEach((d) => d.classList.remove("open"));
         }
       });
     }
@@ -815,7 +815,7 @@
     if (!window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
       window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
       const pm = document.createElement("script");
-      pm.src = `${root}/assets/js/persistent-music.js?v=8.5`;
+      pm.src = `${root}/assets/js/persistent-music.js?v=9.0`;
       pm.defer = true;
       document.body.appendChild(pm);
     }
@@ -823,7 +823,7 @@
     // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=3.2`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.0`;
       s.defer = true;
       document.body.appendChild(s);
     }

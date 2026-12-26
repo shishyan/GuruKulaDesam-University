@@ -2053,7 +2053,7 @@
     function getVoiceBadgeLabel() {
       if (voiceMode === "male") return `Male · ${SPEAKER_LABELS[maleSpeaker] || capitalize(maleSpeaker)}`;
       if (voiceMode === "female") return `Female · ${SPEAKER_LABELS[femaleSpeaker] || capitalize(femaleSpeaker)}`;
-      return "தமிழ் · Free TTS";
+      return "தமிழ் · Neural Voice";
     }
 
     function getVoiceShortLabel() {
@@ -2076,7 +2076,7 @@
       if (voiceMode === "female") {
         return `Warm Female Voice (${SPEAKER_LABELS[femaleSpeaker] || "Athena"}) · ${beatCount}-Scene Documentary`;
       }
-      return `தமிழ் குரல் வழிகாட்டல் (Google Free TTS) · ${beatCount}-காட்சி ஆவணப்படம்`;
+      return `தமிழ் குரல் வழிகாட்டல் · ${beatCount}-காட்சி ஆவணப்படம்`;
     }
 
     function getVolumeIconSvg() {

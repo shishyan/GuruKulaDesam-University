@@ -502,7 +502,7 @@
               </div>
               <div class="vwa-field">
                 <label for="vtTitle">${bi("Assignment / Chapter / Badge Goal", "பணி / இயல் / பதக்க இலக்கு")}</label>
-                <input id="vtTitle" type="text" required placeholder="e.g., Read Panbiyal Ch. 3 + Complete Screen-Free Focus Mission 1">
+                <input id="vtTitle" type="text" required placeholder="e.g., Read Panbiyal Ch. 3 + Complete Deep Focus Mission 1">
               </div>
               <div class="vwa-field">
                 <label for="vtDue">${bi("Target Date / Rhythm", "இலக்கு நாள்")}</label>
@@ -602,7 +602,7 @@
           <h2 class="vwa-h3" style="margin-bottom:14px;">${bi("Open-Weight Model & Voice Configuration", "திறந்த AI & குரல் அமைப்பு")}</h2>
           <form id="vwaAdminAiForm">
             <div class="vwa-field">
-              <label for="vaModel">Default Open-Weight Model (Zero Frontier Models · Free)</label>
+              <label for="vaModel">Default Open-Weight Model (Sovereign Edge AI)</label>
               <select id="vaModel">
                 <option value="qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Qwen 3.8 27B (Recommended — Fast &amp; Clear)</option>
                 <option value="gemma-sea-lion" ${cfg.model === "gemma-sea-lion" ? "selected" : ""}>Gemma SEA-LION v4 27B (Tamil &amp; Indic Specialist)</option>
@@ -638,7 +638,7 @@
           <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border);font-size:0.85rem;color:var(--ink-2);">
             <strong>Domain Readiness:</strong> <code>gurukuladesam.org</code> (Live HTTPS · 15 Skills · Zero Frontier Models)<br>
             <strong>Authority Policy:</strong> Sovereign Indian Dharmic &amp; Vedic Traditional Authorities Only<br>
-            <strong>Access Policy:</strong> 100% Open Free · Voluntary Guru-Dakshina Only
+            <strong>Access Policy:</strong> Open Sacred Access · Voluntary Guru-Dakshina Only
           </div>
         </div>
       </div>
