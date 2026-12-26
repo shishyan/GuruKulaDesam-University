@@ -1,0 +1,183 @@
+{
+  "book_key": "72",
+  "slug": "kanithaviyal",
+  "title": "Kanithaviyal — Indian & Tamil Mathematics Heritage",
+  "subtitle_footer": "KANITHAVIYAL · BOOK 72 · RESEARCH ARCHIVE",
+  "sources": "Shulba Sutras · Pingala · Aryabhata · Brahmagupta · Bhaskara II · Madhava · Kanakathikaram · Ramanujan",
+  "root": {
+    "badge": "LEVEL 1 · MATHEMATICAL HERITAGE",
+    "title": "Shulba Ropes & Shunya to Madhava & Ramanujan",
+    "lines": [
+      "Three Millennia of Geometric Proof, Zero, Algebra & Calculus",
+      "Uniting Sanskrit Siddhantas with Tamil Kanitham & Kolam Math"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Shulba Geometry & Shunya Revolution",
+      "accent": "teal",
+      "edge_label": "Geometric & Base-10",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATIONS",
+        "title": "Baudhayana Theorem, Zero & Negative Arithmetic",
+        "lines": [
+          "Vedic Altar Rope Constructions, √2 Precision & Area Conservation",
+          "Decimal Place Value, Shunya Rules, Negatives & Kuttaka Solver"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Sacred Geometry of the Shulba Sutras",
+          "badge": "ROPE GEOMETRY",
+          "lines": [
+            "Baudhayana Diagonal Theorem & Five-Decimal √2 Dvikarani",
+            "Shyenachit Falcon Bricks & Circle-Square Area Preservation"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Altar Proofs"
+        },
+        {
+          "title": "Ch 2: Shunya, Decimal Place & Brahmagupta",
+          "badge": "ARITHMETIC",
+          "lines": [
+            "Bakhshali-Gwalior Zero, Aryabhata & Dhana-Rina Negatives",
+            "Mahaviracharya Unit Fractions & Kuttaka Linear Diophantines"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Zero & Algebra"
+        },
+        {
+          "title": "Area Transformation & Cord Triples Craft",
+          "badge": "APPLICATION",
+          "lines": [
+            "Apastamba Right-Angle Cords & Multi-Shaped Brick Symmetry",
+            "Rooting Abstract Number Theory in Tangible Visual Proof"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Visual Proof"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Binary Prosody, Lilavati & Calculus",
+      "accent": "indigo",
+      "edge_label": "Combinatorics & Series",
+      "lead": {
+        "badge": "LEVEL 3 · ALGORITHMIC PEAK",
+        "title": "Pingala Binary, Chakravala & Infinite Series",
+        "lines": [
+          "Chandas Binary Tables, Meru Prastara & Fibonacci Matrameru",
+          "Bhaskara II's Pell Solver & Madhava's Pre-Newtonian Calculus"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Pingala Combinatorics & Tamil Prosody",
+          "badge": "BINARY & FIBONACCI",
+          "lines": [
+            "Laghu-Guru Binary Bits, O(log n) Lagakriya & Meru Prastara",
+            "Virahanka-Hemachandra Matrameru & Yapparunkala Karikai"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Binary Prosody"
+        },
+        {
+          "title": "Ch 4: Bhaskara II's Lilavati & Chakravala",
+          "badge": "ALGEBRA",
+          "lines": [
+            "Khahara Infinity, Poetic Puzzles & Sridhara Quadratics",
+            "Brahmagupta Bhavana & Chakravala Cyclic Pell Algorithm"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cyclic Solver"
+        },
+        {
+          "title": "Ch 5: Madhava & Kerala School Calculus",
+          "badge": "INFINITE SERIES",
+          "lines": [
+            "Madhava 11-Digit Pi, Sine-Cosine-Arctan Power Series",
+            "Jyeshthadeva's Yuktibhasha Proofs & Parameshvara Motion"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Calculus Proofs"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamil Kanitham & Ramanujan",
+      "accent": "gold",
+      "edge_label": "Fractions & Intuition",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING GENIUS",
+        "title": "Muntiri Fractions, Kolam Graphs & 1729 Tapas",
+        "lines": [
+          "Enchuvadi, Kanakathikaram Metrology & Chola Temple Ratios",
+          "Kumbakonam Prodigy Srinivasa Ramanujan's Modern Legacy"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Classical Tamil Kanitham & Kolam",
+          "badge": "TAMIL MATH",
+          "lines": [
+            "Muntiri (1/320) to Immi-Anu-Mummii & Kari Nayanar Canons",
+            "Brihadisvara Talamana Proportions & Kolam Eulerian Graphs"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Micro-Fractions"
+        },
+        {
+          "title": "Ch 7: Srinivasa Ramanujan's Sacred Intuition",
+          "badge": "MODERN APEX",
+          "lines": [
+            "1729 Taxicab, Partition p(n) Congruences & Rapid 1/Pi Series",
+            "Lost Notebook Mock Theta Functions & Rogers-Ramanujan"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mock Theta"
+        },
+        {
+          "title": "Counting Ethics & Mathematical Tapas",
+          "badge": "PHILOSOPHY",
+          "lines": [
+            "Ennum Ezhuthum Kannena Thagum: Number & Letter as Two Eyes",
+            "Rigorous Proof United with Aesthetic Joy & Integrity"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Two Eyes"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · POETIC PROOF TO QUANTUM MATH",
+    "title": "Where Verse, Rigorous Proof & Intuition Meet",
+    "lines": [
+      "Links Shulba, Pingala Binary, Madhava, Tamil Fractions & 1729",
+      "Rule: Teach Calculation as Joyful Proof in Ethical Clarity"
+    ],
+    "accent": "indigo"
+  }
+}

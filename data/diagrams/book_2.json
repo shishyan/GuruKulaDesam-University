@@ -1,0 +1,198 @@
+{
+  "book_key": "2",
+  "slug": "gunaviyal",
+  "title": "Gunaviyal — Innate Nature, Trigunas & Character",
+  "subtitle_footer": "GUNAVIYAL · GRADE 2 SACRED TEXTBOOK",
+  "sources": "Bhagavad Gita (Ch 14) · Thirukkural · Naladiyar · Moodhurai · Thiruppavai · Panchatantra",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 2 CORE FRAMEWORK",
+    "title": "Understanding & Polishing the Three Gunas",
+    "lines": [
+      "Discovering how Sattva, Rajas & Tamas work within nature and mind",
+      "Channeling anger, hunger, rest & fear into radiant noble character"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Innate Nature & The Trigunas",
+      "accent": "emerald",
+      "edge_label": "Ch 1–2 · Gunas",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Creation's Traits & Sattva-Rajas-Tamas",
+        "lines": [
+          "Every natural quality has a wise purpose when balanced",
+          "Seeing how food, time of day & habits shift our inner Guna"
+        ],
+        "accent": "emerald"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Innate Nature in Creation",
+          "badge": "CH 1 · NATURE",
+          "lines": [
+            "Sun's warmth, water's flow, honeybee duty & peacock joy",
+            "Child's curiosity and unity of diverse traits in creation"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Natural Gifts"
+        },
+        {
+          "title": "Ch 2: Sattva, Rajas & Tamas in Daily Life",
+          "badge": "CH 2 · TRIGUNAS",
+          "lines": [
+            "Sattva clarity, Rajas active drive & Tamas healing rest",
+            "How fresh food & time of day balance Gunas like a lamp"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Lamp Balance"
+        },
+        {
+          "title": "Practice: Guna-Aware Food & Routine",
+          "badge": "APPLICATION",
+          "lines": [
+            "Choosing calm Sattvic foods & noticing daily energy shifts",
+            "Respecting each child's natural trait while guiding balance"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Lamp"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Channeling Anger, Want & Rest",
+      "accent": "solar",
+      "edge_label": "Ch 3–5 · Mastery",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Transforming Rajas & Tamas Impulses",
+        "lines": [
+          "Steering fire from wildfire rage to protective courage",
+          "Distinguishing healthy need from greed, and rest from sloth"
+        ],
+        "accent": "solar"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Natural Anger vs. Blind Rage",
+          "badge": "CH 3 · RAJAS",
+          "lines": [
+            "Fire as lamp vs wildfire; Rama, Prahlada & Hanuman courage",
+            "Cooling hot words & turning hurt into noble resolve"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Noble Resolve"
+        },
+        {
+          "title": "Ch 4: Natural Hunger & Want vs. Greed",
+          "badge": "CH 4 · CONTENTMENT",
+          "lines": [
+            "Nature's healthy bell vs endless bucket of hoarding",
+            "Possessions as tools, healthy curiosity & joyful sharing"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tools Not Boss"
+        },
+        {
+          "title": "Ch 5: Natural Rest vs. Sloth",
+          "badge": "CH 5 · RHYTHM",
+          "lines": [
+            "Healing night sleep vs sloth; dawn waking into Sattva",
+            "Duty before rest, guarding focus & steady joyful steps"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dawn Sattva"
+        },
+        {
+          "title": "Practice: Pause, Share & Rise at Dawn",
+          "badge": "APPLICATION",
+          "lines": [
+            "Pausing before hot words, sharing toys & avoiding distraction",
+            "Keeping steady work-rest balance without laziness or rush"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Calm Drive"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Caution, Humility & Panbu Craft",
+      "accent": "purple",
+      "edge_label": "Ch 6–7 · Panbu",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Refining Raw Gold Into Luminous Panbu",
+        "lines": [
+          "Turning natural fear into alert courage & grounded humility",
+          "Using Satsanga, sense-chariot discipline & inner reflection"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Natural Fear, Caution & Humility",
+          "badge": "CH 6 · VIGILANCE",
+          "lines": [
+            "Wise alarm vs imaginary fear; Bala Krishna alert courage",
+            "Replacing blind pride with lifelong humble learning"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Alert Courage"
+        },
+        {
+          "title": "Ch 7: Polishing Raw Nature Into Character",
+          "badge": "CH 7 · REFINEMENT",
+          "lines": [
+            "Raw gold to jewel; Satsanga & chariot of five senses",
+            "Tending daily seeds, breath pause & evening inner mirror"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Guna to Panbu"
+        },
+        {
+          "title": "Practice: Satsanga & Evening Inner Mirror",
+          "badge": "APPLICATION",
+          "lines": [
+            "Resetting inner Guna with a calm breath before choosing",
+            "Checking daily choices each night to polish character"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Self-Mastery"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 2 GUNAVIYAL",
+    "title": "Mastering One's Nature Through Triguna Wisdom",
+    "lines": [
+      "Guides natural instincts with Sattvic wisdom rather than force",
+      "Refines anger, appetite, rest & caution into luminous Panbu"
+    ],
+    "accent": "gold"
+  }
+}

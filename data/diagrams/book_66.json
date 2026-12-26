@@ -1,0 +1,183 @@
+{
+  "book_key": "66",
+  "slug": "ganapathiyaviyal",
+  "title": "Ganapathiyaviyal — Vinayagar Agaval & 32 Forms",
+  "subtitle_footer": "GANAPATHIYAVIYAL · BOOK 66 · RESEARCH ARCHIVE",
+  "sources": "Ganapati Atharvashirsha · Avvaiyar Vinayagar Agaval · Mudgala & Ganesha Puranas · Sritattvanidhi",
+  "root": {
+    "badge": "LEVEL 1 · COMPLETE GANAPATYAM",
+    "title": "Pranava Pillaiyar Suzhi & Muladhara Awakening",
+    "lines": [
+      "From Rig Vedic Brahmanaspati to Avvaiyar's 72-Line Kundalini",
+      "Conquering Eight Inner Vices Through Mindful Beginnings"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Origins & Atharvashirsha",
+      "accent": "indigo",
+      "edge_label": "Pranava Root",
+      "lead": {
+        "badge": "LEVEL 3 · METAPHYSICS",
+        "title": "Gananam Tva, Pillaiyar Suzhi & Gam Bija",
+        "lines": [
+          "Rig/Yajur Vedic Invocations, Shanmata First & 11th Canon",
+          "Ganapati Atharvashirsha Upanishad in Muladhara Grounding"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic & Agamic Ganapati Consciousness",
+          "badge": "FOUNDATION",
+          "lines": [
+            "Gananam Tva (RV 2.23), Pillaiyar Suzhi & Tirumular Five-Hand",
+            "Vighnaharta & Vighnakarta Cosmic Justice of Obstacles"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "First Worship"
+        },
+        {
+          "title": "Ch 2: Ganapati Atharvashirsha Upanishad",
+          "badge": "UPANISHAD",
+          "lines": [
+            "Tvam Evam Pratyaksham Tattvam Asi & Beyond Three Gunas",
+            "Muladhara Three Shaktis, Gam Bija & Ganapati Gayatri"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Gam Bija"
+        },
+        {
+          "title": "Pillaiyar Suzhi: Tamil Epigraphic Omkara",
+          "badge": "SACRED SIGN",
+          "lines": [
+            "Consecrating Every Palm-Leaf & Enterprise with Pranava",
+            "Anchoring Intellect in Equanimity Before Action Begins"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Mindful Start"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Vinayagar Agaval, Avatars & 32 Forms",
+      "accent": "solar",
+      "edge_label": "Yoga & Iconography",
+      "lead": {
+        "badge": "LEVEL 3 · INNER SCIENCE",
+        "title": "72-Line Yoga, Eight Avatars & Sritattvanidhi",
+        "lines": [
+          "Avvaiyar's Six-Adhara Ascent & Shaktinipatam Grace",
+          "Mudgala Victory Over 8 Vices & 32 Classical Icon Forms"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Avvaiyar's Vinayagar Agaval (72 Lines)",
+          "badge": "TAMIL YOGA",
+          "lines": [
+            "Ida-Pingala-Sushumna Ascent from Muladhara to Sahasrara",
+            "Iruvinai Oppu, Malaparipakam & Eight Siddhis Surrender"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kundalini Path"
+        },
+        {
+          "title": "Ch 4: Mudgala Purana Eight Inner Victories",
+          "badge": "INNER VICES",
+          "lines": [
+            "Vakratunda to Dhumravarna Conquering Envy, Pride & Anger",
+            "Ganesha Gita Synthesis Overcoming Delusion & Possessiveness"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "8 Vices Tamed"
+        },
+        {
+          "title": "Ch 5: Iconography of the 32 Ganapati Forms",
+          "badge": "SRITATTVANIDHI",
+          "lines": [
+            "Elephant Head, Broken Tusk, Modaka, Ankusha & Mushika",
+            "Bala & Heramba to Nritta, Yoga, Runamochana & Sankatahara"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "32 Archetypes"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sacred Temples & Chaturthi Discipline",
+      "accent": "teal",
+      "edge_label": "Shrines & Daily Rhythm",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING TRADITION",
+        "title": "Cave Shrines, Eco-Chaturthi & Neural Calm",
+        "lines": [
+          "Pillaiyarpatti, Rockfort, Thiruvalanchuzhi & Ashtavinayaka",
+          "Unbaked Clay Vratam, Thoppukaranam & Vyasa-Ganesha Focus"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Great Vinayagar Shrines Across Bharat",
+          "badge": "PILGRIMAGE",
+          "lines": [
+            "Pillaiyarpatti Cave, Uchippillaiyar & Sweta Thiruvalanchuzhi",
+            "Manakula Vinayagar, Eelam Shrines & Eight Ashtavinayakas"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Swayambhu"
+        },
+        {
+          "title": "Ch 7: Ganapatya Daily Discipline & Chaturthi",
+          "badge": "VRATA & YOGA",
+          "lines": [
+            "Eco-Clay Chaturthi, 21 Leaves & Monthly Sankatahara Vow",
+            "Thoppukaranam Cross-Lateral Neural Yoga & Annadhanam"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mindful Craft"
+        },
+        {
+          "title": "Vyasa–Ganesha Pact for Focused Execution",
+          "badge": "APPLICATION",
+          "lines": [
+            "Never Writing Without Comprehension: Precision Meets Speed",
+            "Beginning Every Study or Work Cycle with Inner Stillness"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clear Resolve"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · PRANAVA TO VIGHNAHARTA",
+    "title": "Grounded Wisdom Turning Obstacles into Clarity",
+    "lines": [
+      "Unites Atharvashirsha, Vinayagar Agaval, 8 Avatars & 32 Icons",
+      "Practice: Pillaiyar Suzhi Calm, Conquer Vices & Serve Nature"
+    ],
+    "accent": "gold"
+  }
+}

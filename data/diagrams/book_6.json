@@ -1,0 +1,239 @@
+{
+  "book_key": "6",
+  "slug": "bhakthiyiyal",
+  "title": "Bhakthiyiyal — Bhakti Path, Saranagathi & Mantras",
+  "subtitle_footer": "BHAKTHIYIYAL · GRADE 6 SACRED TEXTBOOK",
+  "sources": "Guru Gita · Kanninun Siruthambu · Bhagavad Gita 18.66 · Thirumurai · Divya Prabandham · Vedas",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 6 CORE FRAMEWORK",
+    "title": "Path of Bhakti, Guru Seva & Complete Saranagathi",
+    "lines": [
+      "Eight-chapter journey from Mahavakya refuge & Guru-Pathi bhakti",
+      "Through Vedic mantras, Thirumurai & Prabandham to total surrender"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Refuge & Guru-Pathi Bhakti",
+      "accent": "purple",
+      "edge_label": "Ch 1–2 · Roots",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Saranagathi & Devotion in Life",
+        "lines": [
+          "Advaitic awareness & Vibhishana's refuge",
+          "Guru seva and sacred household Pathi Bhakti"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Foundations of Surrender",
+          "badge": "CH 1 · REFUGE",
+          "lines": [
+            "Hayagriva grace, Mahavakyas & Turiya peace",
+            "Infinite awareness & Vibhishana's refuge"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Supreme Refuge"
+        },
+        {
+          "title": "Ch 2: Guru Bhakti & Pathi Bhakti",
+          "badge": "CH 2 · DEVOTION",
+          "lines": [
+            "Kanninun Siruthambu & Aruni-Upamanyu seva",
+            "Savitri, Vasuki & Karaikkal Ammaiyar"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living Dharma"
+        },
+        {
+          "title": "Practice: Selfless Seva & Fidelity",
+          "badge": "APPLICATION",
+          "lines": [
+            "Serving teacher and family with integrity",
+            "Anchoring household life in mutual respect"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Guru Grace"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ego Offering & Mantra Refuge",
+      "accent": "crimson",
+      "edge_label": "Ch 3–4 · Shruti",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Gita Surrender & Vedic Mantras",
+        "lines": [
+          "Transforming duty into loving offering",
+          "Conquering fear through sacred Vedic chants"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Offering the Ego (Gita 18.66)",
+          "badge": "CH 3 · ARJUNA",
+          "lines": [
+            "Arjuna, Janaka & Prahlada's steady love",
+            "Aditya Hridayam & total offering of ego"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nishkama Duty"
+        },
+        {
+          "title": "Ch 4: Vedic Mantra Refuge",
+          "badge": "CH 4 · MANTRAS",
+          "lines": [
+            "Gayatri, Sri Rudram & Pavamana light",
+            "Six-syllable refuge conquering death-fear"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vedic Light"
+        },
+        {
+          "title": "Practice: Dawn Japa & Fearless Calm",
+          "badge": "APPLICATION",
+          "lines": [
+            "Daily Gayatri & Shanti teacher-student vow",
+            "Offering all daily work without ego pride"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Mantra Shield"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Thirumurai & Stotra Path",
+      "accent": "teal",
+      "edge_label": "Ch 5–6 · Hymns",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Saiva Silence & Puranic Stotras",
+        "lines": [
+          "Om resonance under the silent banyan tree",
+          "Heartfelt cries of compassion & rescue"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Thirumurai Surrender",
+          "badge": "CH 5 · SAIVA",
+          "lines": [
+            "Kailasa search, Om & Bhusunda's wisdom",
+            "Banyan silence, Brahma's quest & inner light"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Light"
+        },
+        {
+          "title": "Ch 6: Stotra Devotion & Gajendra",
+          "badge": "CH 6 · STOTRAS",
+          "lines": [
+            "Shuka-Vyasa, Kashi sage & compassion tears",
+            "Mahadeva dialogue & Gajendra's Adimoola cry"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cry of Grace"
+        },
+        {
+          "title": "Practice: Silence & Sacred Recital",
+          "badge": "APPLICATION",
+          "lines": [
+            "Turning helplessness into trusting prayer",
+            "Resting in quiet contemplation of Om"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Quiet Heart"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Prabandham & Full Prapatti",
+      "accent": "cobalt",
+      "edge_label": "Ch 7–8 · Union",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Azhwar Hymns & Supreme Surrender",
+        "lines": [
+          "Narada Bhakti Sutras & Tamil Bhakti crowns",
+          "Realizing love itself is the Divine Truth"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Prabandham & Bhakti Classics",
+          "badge": "CH 7 · AZHWARS",
+          "lines": [
+            "Nammazhwar, Narada Sutras & Suprabhatam",
+            "Vinayagar Agaval, Muruga Kavacham & Andal"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tamil Hymns"
+        },
+        {
+          "title": "Ch 8: Complete Surrender (Prapatti)",
+          "badge": "CH 8 · PRAPATTI",
+          "lines": [
+            "Sabari, Koorathazhvan & Sambandar grace",
+            "Manikkavasagar, Sundarar & unity in love"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Total Trust"
+        },
+        {
+          "title": "Practice: Love Itself Is the Divine",
+          "badge": "APPLICATION",
+          "lines": [
+            "Singing Pathigams & Pasurams at dawn",
+            "Serving humanity with humble universal love"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Bhakti"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 6 BHAKTHIYIYAL",
+    "title": "Saranagathi Uniting Guru, Mantra, Hymn & Life",
+    "lines": [
+      "Unites Shruti mantras, Guru bhakti, Thirumurai & Prabandham",
+      "Turns ego-fear into fearless, compassionate love for all"
+    ],
+    "accent": "gold"
+  }
+}

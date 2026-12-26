@@ -1,0 +1,183 @@
+{
+  "title": "Veda-Mantraviyal — Four Vedas, Swara, Brahmanas & Exegesis",
+  "subtitle_footer": "VEDA-MANTRAVIYAL · PG-1 SACRED TEXTBOOK",
+  "sources": "Rig, Yajur, Sama & Atharva Samhitas · Sayana Bhashya · Brahmanas & Aranyakas",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Four Samhitas, Swara Phonetics & Vedic Exegesis",
+    "lines": [
+      "Rishi-Chandas-Devata triad & cosmic Rta across the four Vedas",
+      "From oral Vikriti Pathas & Shrauta Yajna to inner Aranyaka Upasana"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–3: The Four Vedic Samhitas",
+      "accent": "teal",
+      "edge_label": "Four Samhitas",
+      "lead": {
+        "badge": "LEVEL 3 · SAMHITA CORE",
+        "title": "Samhita Mantras: Praise, Liturgy & Song",
+        "lines": [
+          "RV Mandalas, Yajur Namakam-Chamakam, Sama Swaras & AV Suktas",
+          "Uniting Rta cosmic order, Rudram grace & ecological Bhumi hymns"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Rig Veda — Ten Mandalas & Suktas",
+          "badge": "RIG VEDA",
+          "lines": [
+            "Rishi-Chandas-Devata triad, Agni (1.1), Varuna Rta & Vak Ambhrini",
+            "Hiranyagarbha (10.121) & Purusha Sukta (10.90) cosmic architecture"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rig Mandalas"
+        },
+        {
+          "title": "Ch 2: Yajur Veda — Krishna & Shukla",
+          "badge": "YAJUR VEDA",
+          "lines": [
+            "Taittiriya Rudram Namakam-Chamakam & Ashtama Panchakshara heart",
+            "Purusha, Narayana, Sri-Bhu-Nila & Shivasankalpa Suktas"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rudram & Yajna"
+        },
+        {
+          "title": "Ch 3: Sama Swaras & Atharva Ecology",
+          "badge": "SAMA & ATHARVA",
+          "lines": [
+            "Seven Sama Swaras (Krushhta to Atisvarya) & fivefold Udgitha",
+            "AV Prithvi Bhumi, Skambha cosmic axis, Kala & Shanti hymns"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Song & Ecology"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 4–5: Swara, Vikritis & Brahmanas",
+      "accent": "crimson",
+      "edge_label": "Oral Science",
+      "lead": {
+        "badge": "LEVEL 3 · PRESERVATION",
+        "title": "Zero-Error Oral Science & Ritual Vidhi",
+        "lines": [
+          "Paninian pitch accents & 8 Vikriti recitations guard syllables",
+          "Brahmana Vidhi-Arthavada grounds Shrauta Yajna & Svadhyaya"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Swara & Eight Vikriti Pathas",
+          "badge": "PHONETICS",
+          "lines": [
+            "Udatta, Anudatta, Svarita & Prachaya pitch (Indrashatru lesson)",
+            "Samhita-Pada-Krama to Jata, Mala, Shikha, Ratha & Ghana Pathas"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ghana Patha"
+        },
+        {
+          "title": "Ch 5: Brahmanas — Vidhi & Arthavada",
+          "badge": "BRAHMANAS",
+          "lines": [
+            "Aitareya Charaiveti, Shatapatha Agni-Chayana & Pancha Mahayajna",
+            "Taittiriya Nachiketa Fire, Ananta Vai Vedah, Tandya & Gopatha"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shrauta & Yajna"
+        },
+        {
+          "title": "Pratisakhya & Svadhyaya Practice",
+          "badge": "PRACTICE",
+          "lines": [
+            "Six Shiksha Angas preserve accent, meter & exact phoneme purity",
+            "Daily Svadhyaya & fivefold Mahayajna bridge ritual with ethics"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Vedic Praxis"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 6–7: Aranyakas & Sayana Bhashya",
+      "accent": "purple",
+      "edge_label": "Inner Exegesis",
+      "lead": {
+        "badge": "LEVEL 3 · UPASANA",
+        "title": "From Outer Fire to Inner Upasana",
+        "lines": [
+          "Aranyakas internalize Shrauta sacrifice into Prana & heart-lotus",
+          "Classical commentators decode Vedic layers from ritual to Adhyatma"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Aranyakas — Inner Fire & Upasana",
+          "badge": "ARANYAKAS",
+          "lines": [
+            "Aruna Prashna Surya Cycle & Mahanarayana Nyasa-Tyaga bridge",
+            "Narayana Dahara flame, Aitareya Prana & BU Ashvamedha dawn"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Heart-Lotus"
+        },
+        {
+          "title": "Ch 7: Sayana & Vedic Commentators",
+          "badge": "BHASHYA",
+          "lines": [
+            "Sayana Vedartha Prakasha, Skandaswamin, Bhatta Bhaskara & Uvvata",
+            "Yaska Nirukta triad, Madhva Rig-Bhashya & Aurobindo-Kapali Sastry"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Hermeneutics"
+        },
+        {
+          "title": "Triple Reading: Adhibhautika to Adhyatma",
+          "badge": "APPLICATION",
+          "lines": [
+            "Harmonizes outer cosmos, cosmic Devas & inner Self-realization",
+            "Unites Kanchi-Sringeri preservation with Tamil Vedic synthesis"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Triad Synthesis"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Mantra Sound, Dharma Order & Inner Realization",
+    "lines": [
+      "Chanting with exact Swara & Vikriti discipline preserves timeless Vedic vibration",
+      "Advancing from outer Karma-Kanda Yajna to Aranyaka Upasana & Adhyatmic wisdom"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "19",
+  "slug": "veda-mantraviyal"
+}

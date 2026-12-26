@@ -1,0 +1,187 @@
+{
+  "title": "Sastraviyal — Six Darshanas, Vedangas & Meykanda Shastras",
+  "subtitle_footer": "SASTRAVIYAL · ENCYCLOPEDIC RESEARCH EDITION",
+  "sources": "Six Darshanas · Six Vedangas · 14 Meykanda Shastras · Dharmashastra · Arthashastra",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Chaturdasha Vidyasthanas & Shastra Samanvaya",
+    "lines": [
+      "Six Pramanas, Six Vedangas & Six Darshanas mapped in one corpus",
+      "Uniting Dharmashastra, Arthashastra & 14 Tamil Meykanda Shastras"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Pramanas & Six Vedangas",
+      "accent": "indigo",
+      "edge_label": "Epistemics & Limbs",
+      "lead": {
+        "badge": "LEVEL 3 · EPISTEMOLOGY",
+        "title": "Valid Knowledge & Vedic Auxiliaries",
+        "lines": [
+          "14 Vidyasthanas & Six Pramanas test every philosophical claim",
+          "Six Vedangas protect Vedic sound, meter, grammar, meaning & time"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Nature of Shastra & Six Pramanas",
+          "badge": "PRAMANAS",
+          "lines": [
+            "Pratyaksha, Anumana 5-limb syllogism, Shabda & Upamana logic",
+            "Arthapatti postulation, Anupalabdhi & Pramana-Vada synthesis"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Pramanas"
+        },
+        {
+          "title": "Ch 2: The Six Vedangas (Veda-Purusha)",
+          "badge": "VEDANGAS",
+          "lines": [
+            "Shiksha phonetics, Chandas prosody, Panini grammar & Yaska Nirukta",
+            "Jyotisha astronomy & Kalpa (Shrauta, Grihya, Dharma, Shulba)"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Vedangas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Nyaya-Vaisheshika & Sankhya-Yoga",
+      "accent": "emerald",
+      "edge_label": "Four Darshanas",
+      "lead": {
+        "badge": "LEVEL 3 · DARSHANAS I–IV",
+        "title": "Logic, Atomism, 25 Tattvas & Mind",
+        "lines": [
+          "Gautama 16 categories & Kanada 7 Padarthas analyze outer reality",
+          "Sankhya 25 Tattvas & Patanjali Ashtanga Yoga liberate awareness"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Nyaya & Vaisheshika Shastras",
+          "badge": "LOGIC & ATOMS",
+          "lines": [
+            "Vada-Jalpa-Vitanda, Nigrahasthana & Tamil logic (Manimekalai)",
+            "Seven Padarthas, Paramanu atomism, Asatkaryavada & Navya-Nyaya"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nyaya-Vaisheshika"
+        },
+        {
+          "title": "Ch 4: Sankhya & Patanjali Yoga",
+          "badge": "25 TATTVAS",
+          "lines": [
+            "Satkaryavada, 25 Tattvas (Purusha-Prakriti) & Triguna dynamics",
+            "Citta-Vritti-Nirodha, Ashtanga Yoga, Samyama & Kaivalya freedom"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sankhya & Yoga"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Mimamsa-Vedanta & Dharmashastra",
+      "accent": "crimson",
+      "edge_label": "Mimamsa & Dharma",
+      "lead": {
+        "badge": "LEVEL 3 · DARSHANAS V–VI",
+        "title": "Hermeneutics, Brahman & Civic Ethics",
+        "lines": [
+          "Jaimini Shad-Lingas & Badarayana Brahma Sutras interpret Shruti",
+          "Manu, Yajnavalkya, Kautilya & Vidura structure civic dharma"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Purva Mimamsa & Vedanta",
+          "badge": "MIMAMSA & VEDANTA",
+          "lines": [
+            "Vidhi-Nishedha, Apurva & Shad-Linga hermeneutics on Brahma Sutras",
+            "Advaita, Visishtadvaita & Dvaita Bhashyas on Brahman & liberation"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shad-Lingas"
+        },
+        {
+          "title": "Ch 6: Dharma, Grihya & Arthashastra",
+          "badge": "CIVIC DHARMA",
+          "lines": [
+            "16 Samskaras, Pancha Maha Yajnas & Yajnavalkya judicial ethics",
+            "Kautilya Saptanga economy, Vidura Pandita ethics & Thirukkural"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Smriti & Niti"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: 14 Meykanda Shastras & Unity",
+      "accent": "gold",
+      "edge_label": "Tamil Siddhanta",
+      "lead": {
+        "badge": "LEVEL 3 · TAMIL SHASTRAS",
+        "title": "Tamil Saiva Canon & Sarva-Samanvaya",
+        "lines": [
+          "All 14 Meykanda Shastras expound Pati-Pasu-Pasam & 36 Tattvas",
+          "Crowns the encyclopedia with unified Indian-Tamil Shastra harmony"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Meykandar to Arulnandi",
+          "badge": "MEYKANDA I",
+          "lines": [
+            "Thiruvundiyar, Thirukkalitruppadiyar & Sivagnana Bodham 12 Sutras",
+            "Sivagnana Siddhiyar Parapakkam-Supakkam & Sivaprakasam 36 Tattvas"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bodham & Siddhi"
+        },
+        {
+          "title": "Ch 7B: Thiruvarutpayan & Samanvaya",
+          "badge": "SAMANVAYA",
+          "lines": [
+            "Irupa Irupakthu, Unmai Vilakkam, Thiruvarutpayan & Nirakaranam",
+            "Sarva-Shastra Samanvaya harmonizing Sanskrit & Tamil wisdom"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Grand Unity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Pramanas, Darshanas & Civic Dharma as One Living Tree",
+    "lines": [
+      "Logic, Vedanga precision, Yoga discipline & civic ethics support supreme Vedanta-Siddhanta",
+      "Every Shastra serves both Abhyudaya (earthly flourishing) & Nihshreyasa (spiritual freedom)"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "30",
+  "slug": "sastraviyal-encyclopedia"
+}

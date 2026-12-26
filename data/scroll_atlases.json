@@ -1,0 +1,853 @@
+{
+  "version": "2026.1",
+  "total_books": 82,
+  "books": {
+    "A": {
+      "key": "A",
+      "slug": "anbiyal",
+      "title_en": "Anbiyal — Humantics A–Z & Tamil Uyir Virtues",
+      "title_ta": "அன்பியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_A_anbiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_A_anbiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_A_anbiyal.drawio",
+      "bonus": []
+    },
+    "B": {
+      "key": "B",
+      "slug": "ezhuthiyal",
+      "title_en": "Ezhuthiyal — Tamil Mei & Aathichoodi Uyirmei",
+      "title_ta": "எழுத்தியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_B_ezhuthiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_B_ezhuthiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_B_ezhuthiyal.drawio",
+      "bonus": []
+    },
+    "C": {
+      "key": "C",
+      "slug": "enniyal",
+      "title_en": "Enniyal — Kondrai Vendhan & Sacred Numbers 1–10",
+      "title_ta": "எண்ணியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_C_enniyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_C_enniyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_C_enniyal.drawio",
+      "bonus": []
+    },
+    "1": {
+      "key": "1",
+      "slug": "panbiyal",
+      "title_en": "Panbiyal — Virtues & Foundations of a Golden Heart",
+      "title_ta": "பண்பியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_1_panbiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_1_panbiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_1_panbiyal.drawio",
+      "bonus": []
+    },
+    "2": {
+      "key": "2",
+      "slug": "gunaviyal",
+      "title_en": "Gunaviyal — Innate Nature, Trigunas & Character",
+      "title_ta": "குணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_2_gunaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_2_gunaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_2_gunaviyal.drawio",
+      "bonus": []
+    },
+    "3": {
+      "key": "3",
+      "slug": "kanmaviyal",
+      "title_en": "Kanmaviyal — Karma, Responsibility & Manu Neethi",
+      "title_ta": "கன்மவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_3_kanmaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_3_kanmaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_3_kanmaviyal.drawio",
+      "bonus": []
+    },
+    "4": {
+      "key": "4",
+      "slug": "thanmaviyal",
+      "title_en": "Thanmaviyal — Sanatana Dharma & Illara Dharma",
+      "title_ta": "தன்மவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_4_thanmaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_4_thanmaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_4_thanmaviyal.drawio",
+      "bonus": []
+    },
+    "5": {
+      "key": "5",
+      "slug": "andaviyal",
+      "title_en": "Andaviyal — Vedic Universe & Cosmic Harmony",
+      "title_ta": "அண்டவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_5_andaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_5_andaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_5_andaviyal.drawio",
+      "bonus": [
+        {
+          "id": "satya_yuga_earth_kingdom_hierarchy",
+          "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
+          "title_ta": "சத்ய யுகம் — பிரம்மாவின் புதல்வர்களிலிருந்து பூமியின் அரசு மரபு",
+          "jpg": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.jpg",
+          "pdf": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.pdf",
+          "drawio": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.drawio"
+        }
+      ]
+    },
+    "6": {
+      "key": "6",
+      "slug": "bhakthiyiyal",
+      "title_en": "Bhakthiyiyal — Bhakti Path, Saranagathi & Mantras",
+      "title_ta": "பக்தியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_6_bhakthiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_6_bhakthiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_6_bhakthiyiyal.drawio",
+      "bonus": []
+    },
+    "7": {
+      "key": "7",
+      "slug": "vazhviyal",
+      "title_en": "Vazhviyal — Art of Daily Living & Civic Wisdom",
+      "title_ta": "வாழ்வியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_7_vazhviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_7_vazhviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_7_vazhviyal.drawio",
+      "bonus": []
+    },
+    "8": {
+      "key": "8",
+      "slug": "poruliyal",
+      "title_en": "Poruliyal — Dharmic Wealth, Leadership & Governance",
+      "title_ta": "பொருளியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_8_poruliyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_8_poruliyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_8_poruliyal.drawio",
+      "bonus": []
+    },
+    "9": {
+      "key": "9",
+      "slug": "inbaviyal",
+      "title_en": "Inbaviyal — Sacred Joy, Rasa & Emotional Mastery",
+      "title_ta": "இன்பவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_9_inbaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_9_inbaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_9_inbaviyal.drawio",
+      "bonus": []
+    },
+    "10": {
+      "key": "10",
+      "slug": "meiyiyal",
+      "title_en": "Meiyiyal — Truth Inquiry & Unshakeable Mind",
+      "title_ta": "மெய்யியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_10_meiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_10_meiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_10_meiyiyal.drawio",
+      "bonus": []
+    },
+    "11": {
+      "key": "11",
+      "slug": "gnanaviyal",
+      "title_en": "Gnanaviyal — Principal Upanishads & Darshanas",
+      "title_ta": "ஞானவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_11_gnanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_11_gnanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_11_gnanaviyal.drawio",
+      "bonus": []
+    },
+    "12": {
+      "key": "12",
+      "slug": "yogaviyal",
+      "title_en": "Yogaviyal — Iyamam, Niyamam & Union with Source",
+      "title_ta": "யோகவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_12_yogaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_12_yogaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_12_yogaviyal.drawio",
+      "bonus": []
+    },
+    "13": {
+      "key": "13",
+      "slug": "sutraviyal",
+      "title_en": "Sutraviyal — Indian Logic & Six Darshana Sutras",
+      "title_ta": "சூத்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_13_sutraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_13_sutraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_13_sutraviyal.drawio",
+      "bonus": []
+    },
+    "14": {
+      "key": "14",
+      "slug": "vedangaviyal",
+      "title_en": "Vedangaviyal — The Six Vedangas & Sacred Sciences",
+      "title_ta": "வேதாங்கவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_14_vedangaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_14_vedangaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_14_vedangaviyal.drawio",
+      "bonus": []
+    },
+    "15": {
+      "key": "15",
+      "slug": "ramayanaviyal",
+      "title_en": "Ramayanaviyal — Valmiki & Kamba Ramayanam",
+      "title_ta": "இராமாயணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_15_ramayanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_15_ramayanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_15_ramayanaviyal.drawio",
+      "bonus": []
+    },
+    "16": {
+      "key": "16",
+      "slug": "bharataviyal",
+      "title_en": "Bharataviyal — Vyasa Mahabharata & Villibharatam",
+      "title_ta": "பாரதவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_16_bharataviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_16_bharataviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_16_bharataviyal.drawio",
+      "bonus": []
+    },
+    "17": {
+      "key": "17",
+      "slug": "ilakkanaviyal",
+      "title_en": "Ilakkanaviyal — Tolkappiyam, Nannul & Sahitya",
+      "title_ta": "இலக்கணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_17_ilakkanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_17_ilakkanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_17_ilakkanaviyal.drawio",
+      "bonus": []
+    },
+    "18": {
+      "key": "18",
+      "slug": "shastraviyal",
+      "title_en": "Shastraviyal — Meykanda Shastras & Ubhaya Vedanta",
+      "title_ta": "சாத்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_18_shastraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_18_shastraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_18_shastraviyal.drawio",
+      "bonus": []
+    },
+    "19": {
+      "key": "19",
+      "slug": "veda-mantraviyal",
+      "title_en": "Veda-Mantraviyal — Four Vedas, Swara, Brahmanas & Exegesis",
+      "title_ta": "வேதமந்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_19_veda-mantraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_19_veda-mantraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_19_veda-mantraviyal.drawio",
+      "bonus": []
+    },
+    "20": {
+      "key": "20",
+      "slug": "agamaviyal",
+      "title_en": "Agamaviyal — Saiva, Pancharatra, Vaikhanasa & Shakta Agamas",
+      "title_ta": "ஆகமவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_20_agamaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_20_agamaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_20_agamaviyal.drawio",
+      "bonus": []
+    },
+    "21": {
+      "key": "21",
+      "slug": "bhashyaviyal",
+      "title_en": "Bhashyaviyal — Comparative Prasthana Traya Bhashyas",
+      "title_ta": "பாடியவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_21_bhashyaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_21_bhashyaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_21_bhashyaviyal.drawio",
+      "bonus": []
+    },
+    "22": {
+      "key": "22",
+      "slug": "upavedaviyal",
+      "title_en": "Upavedaviyal — Ayurveda, Sthapatya, Gandharva & Dhanurveda",
+      "title_ta": "உபவேதவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_22_upavedaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_22_upavedaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_22_upavedaviyal.drawio",
+      "bonus": []
+    },
+    "23": {
+      "key": "23",
+      "slug": "purana-vasishthaviyal",
+      "title_en": "Purana-Vasishthaviyal — Yoga Vasishtha & 18 Puranas",
+      "title_ta": "புராண-வாசிஷ்டவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_23_purana-vasishthaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_23_purana-vasishthaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_23_purana-vasishthaviyal.drawio",
+      "bonus": []
+    },
+    "24": {
+      "key": "24",
+      "slug": "madalaya-marabiyal",
+      "title_en": "Madalaya-Marabiyal — Indian Mathams & Tamil Aadheenams",
+      "title_ta": "மடாலய-மரபியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_24_madalaya-marabiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_24_madalaya-marabiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_24_madalaya-marabiyal.drawio",
+      "bonus": []
+    },
+    "25": {
+      "key": "25",
+      "slug": "vada-shastra",
+      "title_en": "Vada-Shastra — Classical Indian Dialectical Debates",
+      "title_ta": "வாத-சாத்திர ஆய்வு",
+      "jpg": "assets/diagrams/scroll_atlas/book_25_vada-shastra.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_25_vada-shastra.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_25_vada-shastra.drawio",
+      "bonus": []
+    },
+    "26": {
+      "key": "26",
+      "slug": "olai-chuvadiyiyal",
+      "title_en": "Olai-Chuvadiyiyal — Palm-Leaf Manuscripts & Urai Marabu",
+      "title_ta": "ஓலைச்சுவடியியல் & உரைமரபு",
+      "jpg": "assets/diagrams/scroll_atlas/book_26_olai-chuvadiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_26_olai-chuvadiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_26_olai-chuvadiyiyal.drawio",
+      "bonus": []
+    },
+    "27": {
+      "key": "27",
+      "slug": "samarasa-sampradaya",
+      "title_en": "Samarasa-Sampradaya — Pan-Indian Samanvaya Theology",
+      "title_ta": "சமரச-சம்பிரதாய ஆய்வு",
+      "jpg": "assets/diagrams/scroll_atlas/book_27_samarasa-sampradaya.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_27_samarasa-sampradaya.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_27_samarasa-sampradaya.drawio",
+      "bonus": []
+    },
+    "28": {
+      "key": "28",
+      "slug": "kovil-agama-dharma",
+      "title_en": "Kovil-Agama-Dharma — Living Temple Ecology & Heritage",
+      "title_ta": "கோயில்-ஆகம-தர்ம ஆய்வு",
+      "jpg": "assets/diagrams/scroll_atlas/book_28_kovil-agama-dharma.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_28_kovil-agama-dharma.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_28_kovil-agama-dharma.drawio",
+      "bonus": []
+    },
+    "29": {
+      "key": "29",
+      "slug": "agamaviyal-28",
+      "title_en": "Agamaviyal — Complete 28 Shaiva Agamas Research Edition",
+      "title_ta": "ஆகமவியல் (28 சைவ ஆகமங்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_29_agamaviyal-28.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_29_agamaviyal-28.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_29_agamaviyal-28.drawio",
+      "bonus": []
+    },
+    "30": {
+      "key": "30",
+      "slug": "sastraviyal-encyclopedia",
+      "title_en": "Sastraviyal — Six Darshanas, Vedangas & Meykanda Shastras",
+      "title_ta": "சாத்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.drawio",
+      "bonus": []
+    },
+    "31": {
+      "key": "31",
+      "slug": "sutraviyal-encyclopedia",
+      "title_en": "Sutraviyal — Master Sutra Corpus & Tamil Noorpa",
+      "title_ta": "சூத்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_31_sutraviyal-encyclopedia.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_31_sutraviyal-encyclopedia.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_31_sutraviyal-encyclopedia.drawio",
+      "bonus": []
+    },
+    "32": {
+      "key": "32",
+      "slug": "mantraviyal",
+      "title_en": "Mantraviyal — Vedic & Agamic Mantra Shastra Science",
+      "title_ta": "மந்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_32_mantraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_32_mantraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_32_mantraviyal.drawio",
+      "bonus": []
+    },
+    "33": {
+      "key": "33",
+      "slug": "tantraviyal",
+      "title_en": "Tantraviyal — Vedic-Agamic Tantra, Chakras & Sri Vidya",
+      "title_ta": "தந்திரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_33_tantraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_33_tantraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_33_tantraviyal.drawio",
+      "bonus": []
+    },
+    "34": {
+      "key": "34",
+      "slug": "kalaiyiyal",
+      "title_en": "Kalaiyiyal — The 64 Classical Indian Arts (Ayakalaigal)",
+      "title_ta": "கலையியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_34_kalaiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_34_kalaiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_34_kalaiyiyal.drawio",
+      "bonus": []
+    },
+    "35": {
+      "key": "35",
+      "slug": "kaviyaviyal",
+      "title_en": "Kaviyaviyal — Tamil Five Epics & Sanskrit Mahakavyas",
+      "title_ta": "காவியவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_35_kaviyaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_35_kaviyaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_35_kaviyaviyal.drawio",
+      "bonus": []
+    },
+    "36": {
+      "key": "36",
+      "slug": "oviyaviyal",
+      "title_en": "Oviyaviyal — Chitrasutra, Ajanta, Sittanavasal & Tanjore",
+      "title_ta": "ஓவியவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_36_oviyaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_36_oviyaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_36_oviyaviyal.drawio",
+      "bonus": []
+    },
+    "37": {
+      "key": "37",
+      "slug": "sirpaviyal",
+      "title_en": "Sirpaviyal — Shilpa Shastra, Talamana & Chola Bronzes",
+      "title_ta": "சிற்பவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_37_sirpaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_37_sirpaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_37_sirpaviyal.drawio",
+      "bonus": []
+    },
+    "38": {
+      "key": "38",
+      "slug": "unaviyal",
+      "title_en": "Unaviyal — Vedic Ahara, Triguna & Siddha Food Science",
+      "title_ta": "உணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_38_unaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_38_unaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_38_unaviyal.drawio",
+      "bonus": []
+    },
+    "39": {
+      "key": "39",
+      "slug": "atmaviyal",
+      "title_en": "Atmaviyal — Science of the Self, Koshas & Atma-Vichara",
+      "title_ta": "ஆத்மவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_39_atmaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_39_atmaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_39_atmaviyal.drawio",
+      "bonus": []
+    },
+    "40": {
+      "key": "40",
+      "slug": "brahmaviyal",
+      "title_en": "Brahmaviyal — Brahma Vidya, Mahavakyas & Vedanta Synthesis",
+      "title_ta": "பிரம்மவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_40_brahmaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_40_brahmaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_40_brahmaviyal.drawio",
+      "bonus": []
+    },
+    "41": {
+      "key": "41",
+      "slug": "sakthiyiyal",
+      "title_en": "Sakthiyiyal — Para Shakti, Devi Mahatmyam & Sri Vidya",
+      "title_ta": "சக்தியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_41_sakthiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_41_sakthiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_41_sakthiyiyal.drawio",
+      "bonus": []
+    },
+    "42": {
+      "key": "42",
+      "slug": "mukthiyiyal",
+      "title_en": "Mukthiyiyal — Moksha Shastra, Jnana Bhumikas & Liberation",
+      "title_ta": "முக்தியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_42_mukthiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_42_mukthiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_42_mukthiyiyal.drawio",
+      "bonus": []
+    },
+    "43": {
+      "key": "43",
+      "slug": "isaiyiyal",
+      "title_en": "Isaiyiyal — Vipulananda's Yal Nul, 103 Panns & Nada Yoga",
+      "title_ta": "இசையியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_43_isaiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_43_isaiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_43_isaiyiyal.drawio",
+      "bonus": []
+    },
+    "44": {
+      "key": "44",
+      "slug": "nadakaviyal",
+      "title_en": "Nadakaviyal — Natya Shastra, Rasa, Dasharupaka & Koothu",
+      "title_ta": "நாடகவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_44_nadakaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_44_nadakaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_44_nadakaviyal.drawio",
+      "bonus": []
+    },
+    "45": {
+      "key": "45",
+      "slug": "narthanaviyal",
+      "title_en": "Narthanaviyal — Cosmic Tandava, Bharatarnava & 108 Karanas",
+      "title_ta": "நர்த்தனவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_45_narthanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_45_narthanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_45_narthanaviyal.drawio",
+      "bonus": []
+    },
+    "46": {
+      "key": "46",
+      "slug": "itihasaviyal",
+      "title_en": "Itihasaviyal — Ramayana, Mahabharata, Gita & Rajadharma",
+      "title_ta": "இதிகாசவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_46_itihasaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_46_itihasaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_46_itihasaviyal.drawio",
+      "bonus": []
+    },
+    "47": {
+      "key": "47",
+      "slug": "puranaviyal",
+      "title_en": "Puranaviyal — 18 Mahapuranas, Kalpa Cosmology & Tamil Puranas",
+      "title_ta": "புராணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_47_puranaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_47_puranaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_47_puranaviyal.drawio",
+      "bonus": [
+        {
+          "id": "satya_yuga_earth_kingdom_hierarchy",
+          "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
+          "title_ta": "சத்ய யுகம் — பிரம்மாவின் புதல்வர்களிலிருந்து பூமியின் அரசு மரபு",
+          "jpg": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.jpg",
+          "pdf": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.pdf",
+          "drawio": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.drawio"
+        }
+      ]
+    },
+    "48": {
+      "key": "48",
+      "slug": "upadesaviyal",
+      "title_en": "Upadesaviyal — 108 Upanishads (Adyar Canon) & Upadesha",
+      "title_ta": "உபதேசவியல் (108 உபநிடதங்கள்)",
+      "jpg": "assets/diagrams/scroll_atlas/book_48_upadesaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_48_upadesaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_48_upadesaviyal.drawio",
+      "bonus": []
+    },
+    "49": {
+      "key": "49",
+      "slug": "maruthuvayiyal",
+      "title_en": "Maruthuvayiyal — Pararajasekaram, Siddha & Wellness Heritage",
+      "title_ta": "மருத்துவயியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_49_maruthuvayiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_49_maruthuvayiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_49_maruthuvayiyal.drawio",
+      "bonus": []
+    },
+    "50": {
+      "key": "50",
+      "slug": "chintamaniyiyal",
+      "title_en": "Chintamaniyiyal — Abithana Chintamani & Tamil Encyclopedias",
+      "title_ta": "சிந்தாமணியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_50_chintamaniyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_50_chintamaniyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_50_chintamaniyiyal.drawio",
+      "bonus": []
+    },
+    "51": {
+      "key": "51",
+      "slug": "ilakkiyaviyal",
+      "title_en": "Ilakkiyaviyal — Sangam Canons, Epics & 96 Prabandhams",
+      "title_ta": "இலக்கியவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_51_ilakkiyaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_51_ilakkiyaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_51_ilakkiyaviyal.drawio",
+      "bonus": []
+    },
+    "52": {
+      "key": "52",
+      "slug": "ilakkanaviyal",
+      "title_en": "Ilakkanaviyal — Five-Fold Tamil Grammar, Etymology & Logic",
+      "title_ta": "இலக்கணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_52_ilakkanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_52_ilakkanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_52_ilakkanaviyal.drawio",
+      "bonus": []
+    },
+    "53": {
+      "key": "53",
+      "slug": "thalapuranaviyal",
+      "title_en": "Thalapuranaviyal — Madurai 64 Lilas, Eelam & Kanchi Lore",
+      "title_ta": "தலபுராணவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_53_thalapuranaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_53_thalapuranaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_53_thalapuranaviyal.drawio",
+      "bonus": []
+    },
+    "54": {
+      "key": "54",
+      "slug": "moorthiyiyal",
+      "title_en": "Moorthiyiyal — Agamic Iconography, 64 Shiva Forms & Shilpa",
+      "title_ta": "மூர்த்தியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_54_moorthiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_54_moorthiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_54_moorthiyiyal.drawio",
+      "bonus": []
+    },
+    "55": {
+      "key": "55",
+      "slug": "sanmargaviyal",
+      "title_en": "Sanmargaviyal — Vallalar's Thiruvarutpa & Arutperunjothi",
+      "title_ta": "சன்மார்க்கவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_55_sanmargaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_55_sanmargaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_55_sanmargaviyal.drawio",
+      "bonus": []
+    },
+    "56": {
+      "key": "56",
+      "slug": "poorvikaviyal",
+      "title_en": "Poorvikaviyal — Tamil Heritage via Kalvettiyal Epigraphy",
+      "title_ta": "பூர்வீகவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_56_poorvikaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_56_poorvikaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_56_poorvikaviyal.drawio",
+      "bonus": [
+        {
+          "id": "satya_yuga_earth_kingdom_hierarchy",
+          "title_en": "Satya Yuga — Kingdom Hierarchy of Earth (From Brahma's Sons)",
+          "title_ta": "சத்ய யுகம் — பிரம்மாவின் புதல்வர்களிலிருந்து பூமியின் அரசு மரபு",
+          "jpg": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.jpg",
+          "pdf": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.pdf",
+          "drawio": "assets/diagrams/scroll_atlas/satya_yuga_earth_kingdom_hierarchy.drawio"
+        }
+      ]
+    },
+    "57": {
+      "key": "57",
+      "slug": "siddhanthaviyal",
+      "title_en": "Siddhanthaviyal — Saiva Siddhanta, 14 Shastras & 36 Tattvas",
+      "title_ta": "சித்தாந்தவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_57_siddhanthaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_57_siddhanthaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_57_siddhanthaviyal.drawio",
+      "bonus": []
+    },
+    "58": {
+      "key": "58",
+      "slug": "sengunthaviyal",
+      "title_en": "Sengunthaviyal — Prabandha Thirattu, Ottakoothar & 211 Stones",
+      "title_ta": "செங்குந்தவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_58_sengunthaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_58_sengunthaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_58_sengunthaviyal.drawio",
+      "bonus": []
+    },
+    "59": {
+      "key": "59",
+      "slug": "keerthanaviyal",
+      "title_en": "Keerthanaviyal — Thiruppugazh Chandam, Moovar & Keerthanais",
+      "title_ta": "கீர்த்தனவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_59_keerthanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_59_keerthanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_59_keerthanaviyal.drawio",
+      "bonus": []
+    },
+    "60": {
+      "key": "60",
+      "slug": "adheenaviyal",
+      "title_en": "Adheenaviyal — Saiva Adheenams, Guru Parampara & Libraries",
+      "title_ta": "ஆதினவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_60_adheenaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_60_adheenaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_60_adheenaviyal.drawio",
+      "bonus": []
+    },
+    "61": {
+      "key": "61",
+      "slug": "oliyiyal-nada",
+      "title_en": "Oliyiyal (Nada) — Sacred Sound & Pondicherry Mystics",
+      "title_ta": "ஒலியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_61_oliyiyal-nada.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_61_oliyiyal-nada.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_61_oliyiyal-nada.drawio",
+      "bonus": []
+    },
+    "62": {
+      "key": "62",
+      "slug": "oliyiyal-jyoti",
+      "title_en": "Oliyiyal (Jyoti) — Supreme Light & Transformation",
+      "title_ta": "ஒளியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_62_oliyiyal-jyoti.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_62_oliyiyal-jyoti.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_62_oliyiyal-jyoti.drawio",
+      "bonus": []
+    },
+    "63": {
+      "key": "63",
+      "slug": "saivaviyal",
+      "title_en": "Saivaviyal — Complete Shaivism & 12 Thirumurais",
+      "title_ta": "சைவவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_63_saivaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_63_saivaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_63_saivaviyal.drawio",
+      "bonus": []
+    },
+    "64": {
+      "key": "64",
+      "slug": "vaishnavaviyal",
+      "title_en": "Vaishnavaviyal — 12 Azhwars, Agamas & Prapatti",
+      "title_ta": "வைணவவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_64_vaishnavaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_64_vaishnavaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_64_vaishnavaviyal.drawio",
+      "bonus": []
+    },
+    "65": {
+      "key": "65",
+      "slug": "kaumaraviyal",
+      "title_en": "Kaumaraviyal — Lord Murugan, Arupadaiveedu & Vel",
+      "title_ta": "கௌமாரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_65_kaumaraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_65_kaumaraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_65_kaumaraviyal.drawio",
+      "bonus": []
+    },
+    "66": {
+      "key": "66",
+      "slug": "ganapathiyaviyal",
+      "title_en": "Ganapathiyaviyal — Vinayagar Agaval & 32 Forms",
+      "title_ta": "கணாபத்தியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_66_ganapathiyaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_66_ganapathiyaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_66_ganapathiyaviyal.drawio",
+      "bonus": []
+    },
+    "67": {
+      "key": "67",
+      "slug": "sauraviyal",
+      "title_en": "Sauraviyal — Surya, Gayatri & Aditya Hridayam",
+      "title_ta": "சௌரவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_67_sauraviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_67_sauraviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_67_sauraviyal.drawio",
+      "bonus": []
+    },
+    "68": {
+      "key": "68",
+      "slug": "gurugnanaviyal",
+      "title_en": "Gurugnanaviyal — Living Wisdom of Great Gurus",
+      "title_ta": "குருஞானவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_68_gurugnanaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_68_gurugnanaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_68_gurugnanaviyal.drawio",
+      "bonus": []
+    },
+    "69": {
+      "key": "69",
+      "slug": "yagaviyal",
+      "title_en": "Yagaviyal — Vedic Yajna, Agnihotra & Antaryaga",
+      "title_ta": "யாகவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_69_yagaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_69_yagaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_69_yagaviyal.drawio",
+      "bonus": []
+    },
+    "70": {
+      "key": "70",
+      "slug": "sathakaviyal",
+      "title_en": "Sathakaviyal — Classical Tamil & Vedic Jyotisha",
+      "title_ta": "சாதகவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_70_sathakaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_70_sathakaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_70_sathakaviyal.drawio",
+      "bonus": []
+    },
+    "71": {
+      "key": "71",
+      "slug": "vinniyal",
+      "title_en": "Vinniyal — Vedic & Tamil Astronomy & Cosmology",
+      "title_ta": "விண்ணியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_71_vinniyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_71_vinniyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_71_vinniyal.drawio",
+      "bonus": []
+    },
+    "72": {
+      "key": "72",
+      "slug": "kanithaviyal",
+      "title_en": "Kanithaviyal — Indian & Tamil Mathematics Heritage",
+      "title_ta": "கணிதவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_72_kanithaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_72_kanithaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_72_kanithaviyal.drawio",
+      "bonus": []
+    },
+    "73": {
+      "key": "73",
+      "slug": "agathiyiyal",
+      "title_en": "Agathiyiyal — Maharishi Agastya & Cultural Bridge",
+      "title_ta": "அகத்தியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_73_agathiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_73_agathiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_73_agathiyiyal.drawio",
+      "bonus": []
+    },
+    "74": {
+      "key": "74",
+      "slug": "manaiyiyal",
+      "title_en": "Manaiyiyal — Tamil Domestic Architecture & Vastu",
+      "title_ta": "மனையியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_74_manaiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_74_manaiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_74_manaiyiyal.drawio",
+      "bonus": []
+    },
+    "75": {
+      "key": "75",
+      "slug": "theerthamiyal",
+      "title_en": "Theerthamiyal — Sacred Waters, Temples & Tirthas",
+      "title_ta": "தீர்த்தமியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_75_theerthamiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_75_theerthamiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_75_theerthamiyal.drawio",
+      "bonus": []
+    },
+    "76": {
+      "key": "76",
+      "slug": "virathamiyal",
+      "title_en": "Virathamiyal — Science of Vows, Fasting & Festivals",
+      "title_ta": "விரதமியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_76_virathamiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_76_virathamiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_76_virathamiyal.drawio",
+      "bonus": []
+    },
+    "77": {
+      "key": "77",
+      "slug": "panpattiyal",
+      "title_en": "Panpattiyal — Tamil & Bharatiya Civilization",
+      "title_ta": "பண்பாட்டியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_77_panpattiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_77_panpattiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_77_panpattiyal.drawio",
+      "bonus": []
+    },
+    "78": {
+      "key": "78",
+      "slug": "boothaviyal",
+      "title_en": "Boothaviyal — Five Great Elements & Sacred Ecology",
+      "title_ta": "பூதவியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_78_boothaviyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_78_boothaviyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_78_boothaviyal.drawio",
+      "bonus": []
+    },
+    "79": {
+      "key": "79",
+      "slug": "atchiyiyal",
+      "title_en": "Atchiyiyal — Vedic & Tamil Statecraft & Dharma",
+      "title_ta": "ஆட்சியியல்",
+      "jpg": "assets/diagrams/scroll_atlas/book_79_atchiyiyal.jpg",
+      "pdf": "assets/diagrams/scroll_atlas/book_79_atchiyiyal.pdf",
+      "drawio": "assets/diagrams/scroll_atlas/book_79_atchiyiyal.drawio",
+      "bonus": []
+    }
+  }
+}

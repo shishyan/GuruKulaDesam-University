@@ -1,0 +1,211 @@
+{
+  "title": "Agamaviyal — Saiva, Pancharatra, Vaikhanasa & Shakta Agamas",
+  "subtitle_footer": "AGAMAVIYAL · PG-2 SACRED TEXTBOOK",
+  "sources": "28 Saiva Agamas · Pancharatra & Vaikhanasa · Sri Vidya & Tripura Rahasya",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "The Four Living Agamic Traditions of India",
+    "lines": [
+      "Nigama-Agama unity across Saiva, Vaishnava & Shakta streams",
+      "Temple as living cosmos: Diksha, Mantra, Sri Chakra & daily Puja"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: 28 Saiva Agamas & Canons",
+      "accent": "teal",
+      "edge_label": "Saiva Agama",
+      "lead": {
+        "badge": "LEVEL 3 · SAIVA CANON",
+        "title": "Sadashiva Revelation & Four Padas",
+        "lines": [
+          "10 Shiva-Bheda + 18 Rudra-Bheda Agamas & 207 Upagamas",
+          "Charya, Kriya, Yoga & Jnana Padas united with Veda (TM 2397)"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Origins & 28-Agama Architecture",
+          "badge": "ORIGINS",
+          "lines": [
+            "A-Ga-Ma etymology, Sadashiva transmission & Aadheenam lineage",
+            "Graduated four-pada path from service & ritual to non-dual Jnana"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "28 Mula Texts"
+        },
+        {
+          "title": "Ch 2: Kamika, Karana, Ajita & Makuta",
+          "badge": "TREATISES",
+          "lines": [
+            "Purva/Uttara Kamika, Karana Utsava, Ajita & Suprabheda precision",
+            "Raurava-Mrigendra Jnana, Kirana & Aghorashiva Kriyakramadyotika"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Core Treatises"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3: Saiva Diksha & Temple Puja",
+      "accent": "crimson",
+      "edge_label": "Saiva Liturgy",
+      "lead": {
+        "badge": "LEVEL 3 · LITURGY",
+        "title": "Consecration, Bhuta-Shuddhi & Utsava",
+        "lines": [
+          "Initiation & Shad-Adhva purification empower temple & inner altar",
+          "Six Kala Pujas & Kumbhabhishekam renew sacred cosmic charge"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3A: Samaya, Vishesha & Nirvana Diksha",
+          "badge": "DIKSHA",
+          "lines": [
+            "Shad-Adhva Shodhana & Acharya Abhisheka transmission of grace",
+            "Atmartha personal worship vs. Parartha public temple liturgy"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Initiation"
+        },
+        {
+          "title": "Ch 3B: Shodashopachara & Brahmotsavam",
+          "badge": "TEMPLE CYCLE",
+          "lines": [
+            "Bhuta-Shuddhi, Antaryaga & Shivoham Bhavana precede 16 offerings",
+            "Dhvajarohana & Kumbhabhishekam cosmic re-energization rituals"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Six Kala Pujas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 4–5: Pancharatra & Vaikhanasa",
+      "accent": "cobalt",
+      "edge_label": "Vaishnava Streams",
+      "lead": {
+        "badge": "LEVEL 3 · VAISHNAVA",
+        "title": "Dual Vaishnava Agamic Traditions",
+        "lines": [
+          "Pancharatra Chaturvyuha tantra & Vaikhanasa Taittiriya Vedic rite",
+          "Serving Srirangam, Kanchi Varadaraja & Tirumala Venkateswara"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Pancharatra & Chaturvyuha",
+          "badge": "PANCHARATRA",
+          "lines": [
+            "Ratna-Traya (Sattvata, Paushkara, Jayakhya), Ahirbudhnya & Lakshmi",
+            "Para-Vyuha-Vibhava-Antaryami-Archa, Panchakala & Panchasamskara"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Srirangam Rite"
+        },
+        {
+          "title": "Ch 5: Vaikhanasa — Four Rishis & Tirumala",
+          "badge": "VAIKHANASA",
+          "lines": [
+            "Rishi Vikhanas lineage: Marichi, Atri, Bhrigu & Kashyapa canons",
+            "Panchabera worship & Amurta-Samurta Vedic liturgy at Tirumala"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tirumala Rite"
+        },
+        {
+          "title": "Pancharatra vs Vaikhanasa Synthesis",
+          "badge": "COMPARATIVE",
+          "lines": [
+            "Comparing Panchasamskara initiation with Vedic birth-samskara",
+            "Shared devotion to Archa-avatara living presence in South India"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Archa Unity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 6–7: Shakta Sri Vidya & Harmony",
+      "accent": "magenta",
+      "edge_label": "Shakta & Unity",
+      "lead": {
+        "badge": "LEVEL 3 · SHAKTA & UNITY",
+        "title": "Sri Chakra Geometry & Agamic Samanvaya",
+        "lines": [
+          "From ninefold Sri Chakra Avaranas to Tripura Rahasya non-duality",
+          "Body as temple, temple as cosmos across all four Agamic streams"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Shakta Agamas & Sri Vidya",
+          "badge": "SRI VIDYA",
+          "lines": [
+            "Vamakeshwara, Tantraraja 15 Nityas & Yoginihridaya Sanketa triad",
+            "9-Avarana Sri Chakra, Panchadashi, Bhaskararaya & Saundarya Lahari"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sri Chakra"
+        },
+        {
+          "title": "Ch 7: Tripura Rahasya & Fivefold Unity",
+          "badge": "SAMANVAYA",
+          "lines": [
+            "Dattatreya, Hemalekha Mirror-City & Janaka Sahaja Samadhi",
+            "Kanchi-Kamakhya-Sringeri Pithas & Shankara Panchayatana synthesis"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mirror-City"
+        },
+        {
+          "title": "Body-Temple Architectural Yoga",
+          "badge": "PRACTICE",
+          "lines": [
+            "Uniting inner Chakra meditation with outer Sanctum worship",
+            "Harmonizing Saiva, Vaishnava & Shakta streams as living Dharma"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Temple"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Body as Temple, Sanctum as Cosmos",
+    "lines": [
+      "Agamas bridge Vedic revelation with living temple architecture, Diksha & daily Aradhana",
+      "All four streams converge in Panchayatana harmony & direct realization of the Divine"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "20",
+  "slug": "agamaviyal"
+}

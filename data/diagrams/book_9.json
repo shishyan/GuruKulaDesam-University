@@ -1,0 +1,198 @@
+{
+  "book_key": "9",
+  "slug": "inbaviyal",
+  "title": "Inbaviyal — Sacred Joy, Rasa & Emotional Mastery",
+  "subtitle_footer": "INBAVIYAL · GRADE 9 SACRED TEXTBOOK",
+  "sources": "Sangam Akam · Thirukkural · Natya Shastra · Thirumurai Music · Taittiriya Anandavalli · Gita",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 9 CORE FRAMEWORK",
+    "title": "From Fleeting Pleasure to Abiding Ananda",
+    "lines": [
+      "Mastering Navarasa, sacred music, Sangam nature & dignified love",
+      "Rising beyond sense-craving into oceanic equanimity and bliss"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Bliss, Navarasa & Sacred Arts",
+      "accent": "magenta",
+      "edge_label": "Ch 1–3 · Rasa",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Sattvic Joy, Nine Rasas & Pure Aesthetics",
+        "lines": [
+          "Distinguishing lasting Sattvic happiness from restless craving",
+          "Channeling all nine human emotions into Shanta & sacred art"
+        ],
+        "accent": "magenta"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Pleasure vs. Abiding Bliss",
+          "badge": "CH 1 · BLISS",
+          "lines": [
+            "Source of bliss, illusion of craving & Sattvic happiness",
+            "Noble vs pleasant choice & sweetness of inner contentment"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sattvic Joy"
+        },
+        {
+          "title": "Ch 2: Navarasa & Emotional Mastery",
+          "badge": "CH 2 · NAVARASA",
+          "lines": [
+            "Nine Rasas: compassion, righteous courage & sacred wonder",
+            "Transforming fear and disgust into the crown of serenity"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shanta Crown"
+        },
+        {
+          "title": "Ch 3: Sacred Music, Dance & Art",
+          "badge": "CH 3 · KALA",
+          "lines": [
+            "Flawless Veena, melody & meaning, rhythm & cosmic dance",
+            "Sacred architecture, devotional singing & aesthetic purity"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pure Art"
+        },
+        {
+          "title": "Practice: Emotional Alchemy & Devotion",
+          "badge": "APPLICATION",
+          "lines": [
+            "Using devotional music & wonder to uplift restless moods",
+            "Choosing noble inner joy over fleeting sensory highs"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Serene Rasa"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Nature's Joy & Dignified Bonds",
+      "accent": "emerald",
+      "edge_label": "Ch 4–5 · Love",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Five Sangam Landscapes & Heart Attitudes",
+        "lines": [
+          "Experiencing rain, mountains & blossoms with gratitude",
+          "Nurturing red-earth unity, true friendship & Brahmaviharas"
+        ],
+        "accent": "emerald"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Joy in Nature (Five Landscapes)",
+          "badge": "CH 4 · THINAI",
+          "lines": [
+            "Five landscapes, joy of rain, bees, blossoms & streams",
+            "Dawn serenity and gratitude for nature's generous bounty"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nature Bounty"
+        },
+        {
+          "title": "Ch 5: Dignified Love & True Friendship",
+          "badge": "CH 5 · AFFECTION",
+          "lines": [
+            "Red earth and rain, true friendship & joyful speech",
+            "Four heart attitudes, dignified love & grateful bonds"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Noble Bonds"
+        },
+        {
+          "title": "Practice: Dawn Walks & Four Heart Attitudes",
+          "badge": "APPLICATION",
+          "lines": [
+            "Practicing Maitri, Karuna, Mudita & Upeksha in friendships",
+            "Unplugging into nature's stillness at sunrise with thanks"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Grateful Heart"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sense Mastery & Inner Bliss",
+      "accent": "cobalt",
+      "edge_label": "Ch 6–7 · Ananda",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Oceanic Equanimity & Taittiriya Ananda",
+        "lines": [
+          "Withdrawing senses like a tortoise to break craving's chain",
+          "Living the measureless bliss of Vallalar & Anandavalli"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Mastery Over Craving (Senses)",
+          "badge": "CH 6 · MASTERY",
+          "lines": [
+            "Tortoise mastery, breaking craving chain & ocean poise",
+            "Ruling five senses, joy of silence & freedom from impulse"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ocean Poise"
+        },
+        {
+          "title": "Ch 7: Abiding Inner Bliss (Anandavalli)",
+          "badge": "CH 7 · ANANDA",
+          "lines": [
+            "Universe born of bliss, measureless joy & Vallalar's light",
+            "Joy in every season & daily rhythm of Inbaviyal living"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Infinite Joy"
+        },
+        {
+          "title": "Practice: Silence, Balance & Seasonal Joy",
+          "badge": "APPLICATION",
+          "lines": [
+            "Savoring daily quietude and compassionate light in action",
+            "Remaining joyful like the full ocean fed by many rivers"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Ananda"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 9 INBAVIYAL",
+    "title": "Sacred Joy Refined Through Art & Equanimity",
+    "lines": [
+      "Lifts impulse into Navarasa beauty, Sangam nature & Shanta calm",
+      "Reveals Taittiriya Ananda shining within a mastered mind"
+    ],
+    "accent": "gold"
+  }
+}

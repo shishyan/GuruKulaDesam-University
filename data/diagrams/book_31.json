@@ -1,0 +1,187 @@
+{
+  "title": "Sutraviyal — Master Sutra Corpus & Tamil Noorpa",
+  "subtitle_footer": "SUTRAVIYAL · MASTER SUTRA CORPUS EDITION",
+  "sources": "Brahma (555) · Yoga (195) · Panini · Nyaya-Vaisheshika · Bhakti · Shiva Sutras",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Aphoristic Architecture of Sanskrit & Tamil",
+    "lines": [
+      "Six marks of a Sutra, Bhashya-Varttika-Tika & 32 Tantrayuktis",
+      "Grammar, Logic, Vedanta, Yoga, Bhakti, Shiva & Tamil Sutras"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Sutra Craft, Panini & Kalpa",
+      "accent": "slate",
+      "edge_label": "Form & Grammar",
+      "lead": {
+        "badge": "LEVEL 3 · ARCHITECTURE",
+        "title": "Aphoristic Rules, Grammar & Geometry",
+        "lines": [
+          "Alpaksharam compression, Adhikara-Anuvritti & Tolkappiyam Noorpa",
+          "Panini's 14 Maheshvara Sutras & Shulba geometry guide all sciences"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Sutra Science & Tamil Noorpa",
+          "badge": "SUTRA GRAMMAR",
+          "lines": [
+            "Six Sutra marks, 5-tier commentarial ladder & Paribhasha rules",
+            "Tolkappiyam Noorpa hierarchy & Nannul's 6 types, 32 Tantrayuktis"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Meta-Rules"
+        },
+        {
+          "title": "Ch 2: Panini Ashtadhyayi & Kalpa",
+          "badge": "PANINI & KALPA",
+          "lines": [
+            "14 Maheshvara sound-seeds, Pratyahara compression & Mahabhashya",
+            "Shrauta, Grihya, Dharma & Baudhayana Shulba √2 geometry Sutras"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sound & Space"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Darshana & Brahma Sutras",
+      "accent": "emerald",
+      "edge_label": "Logic & Brahma",
+      "lead": {
+        "badge": "LEVEL 3 · LOGIC & VEDANTA",
+        "title": "Nyaya-Vaisheshika-Mimamsa & Brahma",
+        "lines": [
+          "Epistemic logic, Paramanu atomism & Mimamsa hermeneutics",
+          "Badarayana's 555 Brahma Sutras synthesize Upanishadic Vedanta"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Gautama, Kanada & Jaimini Sutras",
+          "badge": "DARSHANA SUTRAS",
+          "lines": [
+            "Nyaya 16 categories, Panchavayava & Vada-Jalpa-Vitanda safeguards",
+            "Vaisheshika 6 categories-Samavaya & Jaimini Codana-Apurva rules"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pramana & Atom"
+        },
+        {
+          "title": "Ch 4: Badarayana Brahma Sutras (555)",
+          "badge": "BRAHMA SUTRAS",
+          "lines": [
+            "Samanvaya Chatussutri, spider causality & Avirodha 8-school Tarka",
+            "Sadhana Ubhayalinga-Neti Neti & Phala Sadyo vs Krama Mukti (555)"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4 Adhyayas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Patanjali & Bhakti Sutras",
+      "accent": "crimson",
+      "edge_label": "Yoga & Bhakti",
+      "lead": {
+        "badge": "LEVEL 3 · SADHANA CORPUS",
+        "title": "195 Yoga Sutras & Devotional Surrender",
+        "lines": [
+          "Patanjali maps Samadhi, Kleshas, Ashtanga & Dharmamegha freedom",
+          "Narada (84) & Shandilya Sutras crown surrender as supreme nectar"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Patanjali Yoga Sutras (195)",
+          "badge": "YOGA SUTRAS",
+          "lines": [
+            "Citta-Vritti-Nirodha, Abhyasa-Vairagya & Kriya-Yoga Kleshas",
+            "Ashtanga limbs, Samyama (Siddhi caution 3.37) & Kaivalya state"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ashtanga Yoga"
+        },
+        {
+          "title": "Ch 6: Narada (84) & Shandilya Bhakti",
+          "badge": "BHAKTI SUTRAS",
+          "lines": [
+            "Parama-Prema, Sarva-Karmarpana, Mahatsanga & Mukasvadanavat awe",
+            "11 Asaktis, Bhakti-Jnana unity & Shandilya Antahkarana Shuddhi"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Para Bhakti"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Shiva Sutras & Tamil Aphorisms",
+      "accent": "gold",
+      "edge_label": "Shaiva & Tamil",
+      "lead": {
+        "badge": "LEVEL 3 · SPANDA & NOORPA",
+        "title": "Spanda Light & Tamil Sutra Mastery",
+        "lines": [
+          "Vasugupta three Upayas awaken Caitanyam Atma & cosmic Spanda",
+          "Thirukkural, Avvaiyar & Sivagnana Bodham perfect Tamil aphorism"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Vasugupta Shiva Sutras & Spanda",
+          "badge": "SHIVA SUTRAS",
+          "lines": [
+            "Caitanyam Atma, Shambhavopaya Matrika, Shaktopaya & Anavopaya",
+            "Kallata Spanda Karika reveals cosmic throb in pure consciousness"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Three Upayas"
+        },
+        {
+          "title": "Ch 7B: Kural, Aathichoodi & Bodham",
+          "badge": "TAMIL APHORISM",
+          "lines": [
+            "Thirukkural 1,330 couplets (Aram-Porul-Inbam) & Avvaiyar lines",
+            "Meykandar's 12 Sivagnana Bodham Sutras as Tamil Vedanta perfection"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Tamil Noorpa"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Concise Seed-Aphorisms Unfolding Infinite Realization",
+    "lines": [
+      "Each Sutra packs grammar, logic, ethics, Yoga & Bhakti into memorable contemplative seeds",
+      "Uniting Sanskrit Sutra & Tamil Noorpa traditions into daily study and inner realization"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "31",
+  "slug": "sutraviyal-encyclopedia"
+}

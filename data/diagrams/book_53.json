@@ -1,0 +1,235 @@
+{
+  "book_key": "53",
+  "slug": "thalapuranaviyal",
+  "title": "Thalapuranaviyal — Madurai 64 Lilas, Eelam & Kanchi Lore",
+  "subtitle_footer": "THALAPURANAVIYAL · RESEARCH EDITION · BOOK 53",
+  "sources": "Paranjothi Thiruvilaiyadal Puranam · Dakshina Kailasa Puranam · Kanchi Puranam · Thirupporur Puranam · Thanigai Puranam",
+  "root": {
+    "badge": "LEVEL 1 · SACRED TEMPLE CHRONICLE ATLAS",
+    "title": "Sthala Puranas — Sacred Geography & Living Yatra",
+    "lines": [
+      "Decoding Moorthi, Thalam, Theertham, Vriksham & Pathigam unity",
+      "Spanning Madurai 64 Lilas, Eelam Ishwarams, Kanchi & Chola sites"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Anatomy & Madurai 64 Lilas",
+      "accent": "indigo",
+      "edge_label": "Madurai Lore",
+      "lead": {
+        "badge": "LEVEL 3 · SACRED GRAMMAR & HALASYA",
+        "title": "Sthala Form & Thiruvilaiyadal 64 Lilas",
+        "lines": [
+          "Every Sthala unites Deity, Place, Water, Tree & Hymn",
+          "Paranjothi's 3 Kandams weave Madurai civic & Sangam dharma"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Anatomy of a Sthala Purana",
+          "badge": "CH 1 · GENRE",
+          "lines": [
+            "Moorthi, Thalam, Theertham, Sthala Vriksham & Pathigam",
+            "Transmission from Kasi Mutt & Navalar to Narasimhalu"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Lilas 1-48"
+        },
+        {
+          "title": "Ch 2: Madurai & Koodal Kandams",
+          "badge": "CH 2 · LILAS 1–48",
+          "lines": [
+            "Meenakshi-Sundareswarar marriage, Indra & flood rescue",
+            "Lilas 1-48 defending Pandya realm, merchants & devotees"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Lilas 49-64"
+        },
+        {
+          "title": "Ch 3: Thiruvalavai & 64-Lila Ethics",
+          "badge": "CH 3 · SANGAM LILAS",
+          "lines": [
+            "Lilas 49-64: Sangam plank, Dharumi, Nakkeerar & Manickam",
+            "Six thematic clusters & Subbaraya Chettiyar's prose"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Moral Core"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Eelam's Five Pancha Ishwarams",
+      "accent": "teal",
+      "edge_label": "Eelam Heritage",
+      "lead": {
+        "badge": "LEVEL 3 · LANKA COASTAL SHIVA RING",
+        "title": "Dakshina Kailasa & Pancha Ishwarams",
+        "lines": [
+          "Pre-Vijayan coastal shrines guard Eelam's sacred perimeter",
+          "Texts & Polonnaruwa bronzes prove unbroken Saiva continuity"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Dakshina Kailasa & 5 Ishwarams",
+          "badge": "CH 4 · EELAM SHRINES",
+          "lines": [
+            "Thirukoneswaram, Thiruketheeswaram, Naguleswaram & Keeri",
+            "Munneswaram, Tondeswaram & Yalpana Vaipava Malai"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pilgrimage"
+        },
+        {
+          "title": "Mantai, Keerimalai & Trincomalee",
+          "badge": "BRANCH · COASTAL RING",
+          "lines": [
+            "Tracing Tevaram hymns & Agamic Theerthams across ports",
+            "Studying 11th-c. Polonnaruwa Siva Devale art & epigraphy"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Port Shrines"
+        },
+        {
+          "title": "Unbroken Eelam Saiva Memory",
+          "badge": "PRAXIS · STEWARDSHIP",
+          "lines": [
+            "Preserving Thampalakamam & Maviddapuram temple heritage",
+            "Connecting Singai Sekarasasekaran's verses to live sites"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Heritage Care"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tondaimandalam & Chola Sthalams",
+      "accent": "crimson",
+      "edge_label": "Kanchi & Chola",
+      "lead": {
+        "badge": "LEVEL 3 · PALLAVA & CHOLA CORRIDOR",
+        "title": "Kanchi, Thanigai & Kaveri Shrines",
+        "lines": [
+          "Tondaimandalam 912p-1,294p Puranas celebrate charity & grace",
+          "Arupadaiveedu, Chidambaram & Kaveri form sacred economy"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Tondaimandalam Chronicles",
+          "badge": "CH 5 · KANCHI & PORUR",
+          "lines": [
+            "Kanchi Puranam (912p), Kamakshi's 32 Arams & Ekambareswarar",
+            "Thirupporur Puranam (1,294p) & Tirukkazhukundram eagles"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chola Belt"
+        },
+        {
+          "title": "Ch 6: Kaumara & Chola Sthalams",
+          "badge": "CH 6 · THANIGAI-KAVERI",
+          "lines": [
+            "Thanigai Puranam (958p), Arupadaiveedu & Chidambaram",
+            "Thiruvavaduthurai (825p), Thiruvarur & Ashtavirattam"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "32 Charities"
+        },
+        {
+          "title": "Kamakshi's 32 Arams & Temple Towns",
+          "badge": "PRAXIS · CIVIC CARE",
+          "lines": [
+            "Practicing Kanchi's 32 charities as civic temple ethos",
+            "Honoring Ashtavirattam & Navakailasam symbolic geography"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Civic Arams"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Living Thala Yatra & Method",
+      "accent": "purple",
+      "edge_label": "Sacred Yatra",
+      "lead": {
+        "badge": "LEVEL 3 · PILGRIMAGE SYNTHESIS",
+        "title": "Tevaram, Epigraphy & Inner Yatra",
+        "lines": [
+          "Outer temple travel awakens inner heart-sanctum awareness",
+          "7-clause epigraphic rigor elevates Thala Varalaru scholarship"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Living Pilgrimage (Thala Yatra)",
+          "badge": "CH 7 · LIVING YATRA",
+          "lines": [
+            "276 Padal Petra Sthalams, 108 Divya Desams & Oduvar Panns",
+            "Subramanian's 7-clause epigraphy & Appar's inner temple"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Verification"
+        },
+        {
+          "title": "Epigraphy + Pann + Annadhanam",
+          "badge": "PRAXIS · PILGRIM CODE",
+          "lines": [
+            "Verifying inscriptions alongside Adheenam Annadhanam seva",
+            "Singing each shrine's own Padigam in authentic Pann mode"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sound & Stone"
+        },
+        {
+          "title": "Inner Sanctum Contemplation",
+          "badge": "BRANCH · MYSTICISM",
+          "lines": [
+            "Entering the heart-cave beyond external granite walls",
+            "Upholding scholarly honesty on Thala Varalaru timelines"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Heart Temple"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Sacred Geography Read Through Stone, Hymn & Inner Heart",
+    "lines": [
+      "Trace Moorthi-Thalam-Theertham-Vriksham across Madurai & Eelam",
+      "Unite 7-clause epigraphy, Oduvar Panns & Appar's inner yatra"
+    ],
+    "accent": "gold"
+  }
+}

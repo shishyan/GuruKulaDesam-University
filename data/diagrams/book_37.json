@@ -1,0 +1,187 @@
+{
+  "title": "Sirpaviyal — Shilpa Shastra, Talamana & Chola Bronzes",
+  "subtitle_footer": "SIRPAVIYAL · SHILPA & ICONOMETRY RESEARCH",
+  "sources": "Mayamata · Manasara · Kasyapa Shilpa · Shilparatna · Swamimalai Panchaloha",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Sacred Geometry in Stone, Bronze & Temple",
+    "lines": [
+      "Vishwakarma guilds & Talamana turn matter into living presence",
+      "From granite acoustics & Swamimalai bronzes to Vimana architecture"
+    ],
+    "accent": "gold"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Shilpa Texts & Talamana",
+      "accent": "indigo",
+      "edge_label": "Canons & Measure",
+      "lead": {
+        "badge": "LEVEL 3 · ICONOMETRY",
+        "title": "Sthapati Guilds & Proportional Precision",
+        "lines": [
+          "Mayamata, Manasara & Kasyapa Shilpa guide fourfold guild masters",
+          "Angula-to-Tala measures, plumb-lines & Bhangas balance form"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Lineage & Core Shilpa Canons",
+          "badge": "SHILPA TEXTS",
+          "lines": [
+            "Vishwakarma fivefold lineage, Mayamata (36 ch) & Manasara (70 ch)",
+            "Kasyapa Shilpa, Shilparatna, Agamic canons & 4 guild masters"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Guild Texts"
+        },
+        {
+          "title": "Ch 2: Talamana & Prathima Lakshana",
+          "badge": "TALAMANA",
+          "lines": [
+            "Paramanu-Angula-Tala & Uttama-Madhyama-Adhama Dashatala (124-116)",
+            "Navatala-Chatustala, Brahma-Lamba Sutras, Bhangas & Netra geometry"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dashatala"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Stone Craft & Panchaloha",
+      "accent": "slate",
+      "edge_label": "Stone & Bronze",
+      "lead": {
+        "badge": "LEVEL 3 · STONE & METAL",
+        "title": "Acoustic Granite & Lost-Wax Metallurgy",
+        "lines": [
+          "Quarry gender-testing & dry-interlocking Pallava-Chola stonework",
+          "Swamimalai Madhuchista beeswax casting in five-metal Panchaloha"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Stone Science & Pallava-Chola Art",
+          "badge": "GRANITE CRAFT",
+          "lines": [
+            "Pullinga-Strilinga-Napumsaka acoustic test & chisel typology",
+            "Mahabalipuram Rathas, Tanjore granite & dry-joint musical pillars"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Stone Resonance"
+        },
+        {
+          "title": "Ch 4: Lost-Wax Panchaloha Casting",
+          "badge": "PANCHALOHA",
+          "lines": [
+            "Odiccedi measure, beeswax-dammar & Kaveri Vandal alluvial clay",
+            "Five-metal pour, Nakshi detailing & Swamimalai solid-hollow QA"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Swamimalai"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Temples & Divine Iconography",
+      "accent": "crimson",
+      "edge_label": "Vimana & Murti",
+      "lead": {
+        "badge": "LEVEL 3 · SACRED FORM",
+        "title": "Shadanga Vimana & Sacred Mudra Grammar",
+        "lines": [
+          "Manduka-Paramasayika grids orient Dravida, Nagara & Vesara Vimanas",
+          "Iconography of Nataraja, Linga, Dakshinamurti, Vishnu & Devi"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Temple Architecture & Equinoxes",
+          "badge": "ALAYA NIRMANA",
+          "lines": [
+            "64/81 Vastu grids, Shadanga Vimana (base to Stupi) & Gopurams",
+            "Solar equinox alignment, Pushkarini tanks & sacred Prakara ecology"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vimana Geometry"
+        },
+        {
+          "title": "Ch 6: Divine Iconography & Mudras",
+          "badge": "MURTI GRAMMAR",
+          "lines": [
+            "Nataraja Ananda Tandava, Linga 3 Bhagas & Dakshinamurti Cinmudra",
+            "Somaskanda, Ardhanarisvara, Vishnu Ayudhas, Devi & Murugan forms"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Mudras"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Netronmilana & Conservation",
+      "accent": "sky",
+      "edge_label": "Awakening & Care",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING CRAFT",
+        "title": "Consecration, Repair & Sthapati Tapas",
+        "lines": [
+          "Netronmilana eye-opening & Prana-Pratishtha awaken stone-bronze",
+          "Non-destructive care, anti-trafficking 3D scans & living guilds"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Eye-Opening & Agama Restoration",
+          "badge": "PRATISHTHA",
+          "lines": [
+            "Gold-honey Netronmilana, Ashtabandhana & Mahakumbhabhisheka",
+            "Angadushana-Jirnoddharana repair rules vs sandblasting damage"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Consecration"
+        },
+        {
+          "title": "Ch 7B: Digital Archiving & Living Craft",
+          "badge": "STHAPATI TAPAS",
+          "lines": [
+            "3D heritage archiving, anti-trafficking & Mamallapuram-Swamimalai",
+            "Sthapati's inner Tapas turning stone and bronze into awakening"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Guilds"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Proportion, Metallurgy & Tapas Awakening Form into Grace",
+    "lines": [
+      "Talamana discipline & Kaveri clay metallurgy manifest cosmic geometry in stone and bronze",
+      "Netronmilana & non-destructive conservation honor living Sthapati guilds across ages"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "37",
+  "slug": "sirpaviyal"
+}

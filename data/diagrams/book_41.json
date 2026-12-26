@@ -1,0 +1,219 @@
+{
+  "book_key": "41",
+  "slug": "sakthiyiyal",
+  "title": "Sakthiyiyal — Para Shakti, Devi Mahatmyam & Sri Vidya",
+  "subtitle_footer": "SAKTHIYIYAL · RESEARCH EDITION · BOOK 41",
+  "sources": "Rig Veda Devi Suktam · Kena Upanishad · Devi Mahatmyam · Lalita Sahasranama · Soundarya Lahari · Abhirami Andadi · Bharathiyar",
+  "root": {
+    "badge": "LEVEL 1 · SUPREME SHAKTA FRAMEWORK",
+    "title": "Para Shakti — Conscious Power of the Absolute",
+    "lines": [
+      "From Vedic Vak & Uma Haimavati to Shiva-Shakti non-dual union",
+      "Transforming inner tamas into creative grace, courage & wisdom"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Roots & Shiva-Shakti Union",
+      "accent": "gold",
+      "edge_label": "Veda & Tantra",
+      "lead": {
+        "badge": "LEVEL 3 · PRIMORDIAL SOURCE",
+        "title": "Devi Suktam to Ardhanarishvara",
+        "lines": [
+          "Rig Veda & Kena Upanishad reveal Shakti as supreme teacher",
+          "Prakasha & Vimarsha unite inextricably as Shiva and Shakti"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Roots of Shakti",
+          "badge": "CH 1 · SHRUTI",
+          "lines": [
+            "Devi Suktam, Sri Suktam, Aditi, Ushas & Vak Saraswati",
+            "Uma Haimavati in Kena Upanishad & Devi Atharvashirsha"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Revelation"
+        },
+        {
+          "title": "Ch 2: Shiva-Shakti Unity",
+          "badge": "CH 2 · ARDHANARISHVARA",
+          "lines": [
+            "Prakasha-Vimarsha & Iccha, Jnana, Kriya Shakti triad",
+            "Thirumoolar Navakkari Chakra, Arul Shakti & 36 Tattvas"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Subtle Body"
+        },
+        {
+          "title": "Gayatri & Sri Suktam Upasana",
+          "badge": "PRAXIS · MANTRA",
+          "lines": [
+            "Daily invocation of radiant illumined intellect & abundance",
+            "Humbling ego before Uma Haimavati's boundless splendour"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Invocation"
+        },
+        {
+          "title": "Kundalini & Shad-Chakra Yoga",
+          "badge": "BRANCH · YOGA",
+          "lines": [
+            "Harmonizing vital Shakti upward through six subtle centers",
+            "Balancing willpower, wisdom & action in everyday conduct"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ascent"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Devi Mahatmyam & Sri Vidya",
+      "accent": "indigo",
+      "edge_label": "Scripture & Yantra",
+      "lead": {
+        "badge": "LEVEL 3 · EPIC & TANTRA",
+        "title": "Saptashati, Lalita & Soundarya Lahari",
+        "lines": [
+          "Three Charitras conquer inner delusion, greed & pride",
+          "Sri Vidya & Shankara's hymns unify yantra, mantra & bliss"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Devi Mahatmyam (Saptashati)",
+          "badge": "CH 3 · CONQUEST",
+          "lines": [
+            "Mahakali, Mahalakshmi & Mahasaraswati three Charitras",
+            "Raktabija, Shumbha-Nishumbha victory & Narayani Stuti"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Victory"
+        },
+        {
+          "title": "Ch 4: Lalita Sahasranama & Sri Vidya",
+          "badge": "CH 4 · SRI VIDYA",
+          "lines": [
+            "Panchakritya acts, Chidagni Kunda & Hayagriva-Agastya lore",
+            "Sri Chakra Navavarana, Panchadashi & Bhaskararaya exegesis"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Geometry"
+        },
+        {
+          "title": "Ch 5: Soundarya Lahari",
+          "badge": "CH 5 · BLISS WAVES",
+          "lines": [
+            "Ananda Lahari (vv. 1-41) & Soundarya Lahari (vv. 42-100)",
+            "Samayachara inner worship & Lakshmidhara commentary"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Samayachara"
+        },
+        {
+          "title": "Sri Chakra & Inner Asura Alchemy",
+          "badge": "PRAXIS · CONTEMPLATION",
+          "lines": [
+            "Dissolving Raktabija-like repetitive cravings via witness mind",
+            "Meditating on nine Sri Chakra enclosures from edge to Bindu"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Bindu Focus"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamil Shakta & Modern Awakening",
+      "accent": "teal",
+      "edge_label": "Tamil Bhakti",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING TAMIL GRACE",
+        "title": "Abhirami Andadi, Peethas & Bharathiyar",
+        "lines": [
+          "Tamil Shakta devotion spans Sangam Korravai to Thirukadaiyur",
+          "Navaratri & Bharathiyar awaken fearless creative dignity"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Tamil Shakta & 51 Peethas",
+          "badge": "CH 6 · DEVOTION",
+          "lines": [
+            "Abhirami Andadi, Meenakshi, Kamakshi & Kashi Visalakshi",
+            "51 Shakti Peethas & Sangam-Silappadikaram Korravai"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Sites"
+        },
+        {
+          "title": "Ch 7: Navaratri & Bharathiyar",
+          "badge": "CH 7 · AWAKENING",
+          "lines": [
+            "Nine-night Durga-Lakshmi-Saraswati ascent to Vijayadashami",
+            "Bharathiyar's Sakthi Koothu, Kaani Nilam & Pudhumai Penn"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Renewal"
+        },
+        {
+          "title": "Abhirami & Kolu Sadhana",
+          "badge": "BRANCH · CULTURE",
+          "lines": [
+            "Cultivating unwavering full-moon faith amid worldly trials",
+            "Reading Kolu tiers as cosmic evolution toward wisdom"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Seasonal Rite"
+        },
+        {
+          "title": "Pudhumai Penn & Fearless Dharma",
+          "badge": "PRAXIS · DIGNITY",
+          "lines": [
+            "Honoring feminine strength, intellect & creative fearlessness",
+            "Channeling Sakthi into ethical service & artistic clarity"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Social Shakti"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Shakti Realized as Courage, Beauty & Maternal Grace",
+    "lines": [
+      "Channel Iccha, Jnana & Kriya from Vedic Vak into ethical action",
+      "Honor the Divine Mother with Navaratri clarity & equal dignity"
+    ],
+    "accent": "gold"
+  }
+}

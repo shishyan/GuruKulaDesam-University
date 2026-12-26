@@ -1,0 +1,219 @@
+{
+  "book_key": "46",
+  "slug": "itihasaviyal",
+  "title": "Itihasaviyal — Ramayana, Mahabharata, Gita & Rajadharma",
+  "subtitle_footer": "ITIHASAVIYAL · RESEARCH EDITION · BOOK 46",
+  "sources": "Valmiki Ramayana · Kamba Ramayanam · Vyasa Mahabharata · Bhagavad Gita · Vidura Niti · Yaksha Prasna · Bhishma Rajadharma",
+  "root": {
+    "badge": "LEVEL 1 · EPIC DHARMA FRAMEWORK",
+    "title": "Itihasa — Eternal Vedas Lived as Moral Choice",
+    "lines": [
+      "Fifth Veda translating subtle Shruti into family, war & statecraft",
+      "Bridging Valmiki-Kamban, Vyasa-Villiputturar, Gita & Vidura Niti"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Itihasa Authority & Ramayana Arc",
+      "accent": "gold",
+      "edge_label": "Vows & Service",
+      "lead": {
+        "badge": "LEVEL 3 · DHARMA PERSONIFIED",
+        "title": "Itihasa Canon & Ramayana Kandas",
+        "lines": [
+          "Ramo Vigrahavan Dharmah models trusteeship & steadfast vows",
+          "Hanuman's Nishkama Seva & Vibhishana seal truth's triumph"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Meaning & Authority of Itihasa",
+          "badge": "CH 1 · CANON",
+          "lines": [
+            "Iti-ha-asa as lived Shruti-Smriti & Purushartha synthesis",
+            "Valmiki Adikavya, Vyasa Fifth Veda & Tamil Kamban-Villi"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ayodhya Vows"
+        },
+        {
+          "title": "Ch 2: Ramayana I — Ayodhya Dharma",
+          "badge": "CH 2 · TRUSTEESHIP",
+          "lines": [
+            "Bala, Ayodhya & Aranya Kandas; Rama as embodied Dharma",
+            "Bharata's Paduka stewardship, Sita's poise & Lakshmana's vigil"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Victory"
+        },
+        {
+          "title": "Ch 3: Ramayana II — Service & Victory",
+          "badge": "CH 3 · HANUMAN",
+          "lines": [
+            "Kishkindha, Jatayu's sacrifice, Sundara Kanda & Vibhishana",
+            "Fall of Ravana, Rama Rajya & contemplative Rama Gita"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Stewardship"
+        },
+        {
+          "title": "Paduka Stewardship & Seva Ethics",
+          "badge": "PRAXIS · TRUST",
+          "lines": [
+            "Holding power as sacred trust rather than personal entitlement",
+            "Serving selflessly like Hanuman without boast or hesitation"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Trustee Ethic"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Mahabharata & Bhagavad Gita",
+      "accent": "crimson",
+      "edge_label": "Crisis & Gita",
+      "lead": {
+        "badge": "LEVEL 3 · SUBTLE DHARMA",
+        "title": "18 Parvas & Kurukshetra Awakening",
+        "lines": [
+          "Mahabharata probes grey moral crises where simple rules collide",
+          "Krishna's Gita turns Arjuna's paralysis into Svadharma yoga"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Vyasa Mahabharata (18 Parvas)",
+          "badge": "CH 4 · HUMAN DRAMA",
+          "lines": [
+            "Bhishma's vow, Dice Hall crisis, Savitri & Nala-Damayanti",
+            "Karna's tragedy, peace mission & choosing Krishna over army"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Field of Dharma"
+        },
+        {
+          "title": "Ch 5: Bhagavad Gita at Kurukshetra",
+          "badge": "CH 5 · GITA YOGA",
+          "lines": [
+            "Arjuna Vishada, Sankhya-Karma Yoga & Svadharma clarity",
+            "Sthitaprajna poise, Visvarupa Darshana & Sharanagati"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Discrimination"
+        },
+        {
+          "title": "Choosing Krishna Over Narayani Sena",
+          "badge": "PRAXIS · ALIGNMENT",
+          "lines": [
+            "Prioritizing inner wisdom & Dharma over sheer external force",
+            "Recognizing complicity traps before crisis escalates to ruin"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Wise Choice"
+        },
+        {
+          "title": "Svadharma & Visvarupa Equanimity",
+          "badge": "BRANCH · YOGA",
+          "lines": [
+            "Performing one's duty with skill and non-attached devotion",
+            "Seeing the cosmic whole so petty fear & hatred dissolve"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Action in Yoga"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Statecraft & Living Conscience",
+      "accent": "indigo",
+      "edge_label": "Wisdom & Today",
+      "lead": {
+        "badge": "LEVEL 3 · APPLIED ETHICS",
+        "title": "Yaksha Prasna, Vidura & Modern Life",
+        "lines": [
+          "Crisp aphorisms distill crisis governance & speech restraint",
+          "Epic insights guide family harmony & conscience under pressure"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Yaksha, Vidura & Rajadharma",
+          "badge": "CH 6 · STATECRAFT",
+          "lines": [
+            "Yaksha Prasna, Vidura Niti 1-10 & Atreya's 4 speech gates",
+            "Bhishma's Shanti Parva Rajadharma & Apaddharma ethics"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Modern Living"
+        },
+        {
+          "title": "Ch 7: Living Itihasa Today",
+          "badge": "CH 7 · CONTEMPORARY",
+          "lines": [
+            "Family dharma, ethical leadership & modern 'Golden Deer' traps",
+            "Conscience in complicit systems & Yogah Karmasu Kaushalam"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily Discernment"
+        },
+        {
+          "title": "Four Gates of Truthful Speech",
+          "badge": "PRAXIS · DIALOGUE",
+          "lines": [
+            "Testing words for truth, kindness, timing & public good",
+            "Applying Yudhishthira's Dharmic discernment over rigid dogma"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Right Speech"
+        },
+        {
+          "title": "Spotting Modern 'Golden Deer' Illusions",
+          "badge": "BRANCH · CONSCIENCE",
+          "lines": [
+            "Resisting glittering distractions that compromise integrity",
+            "Standing firm in institutions through calm, principled duty"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Moral Courage"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Subtle Dharma in Home, Leadership & Crisis",
+    "lines": [
+      "Walk with Rama's trust, Hanuman's seva & Krishna's Gita poise",
+      "Apply Yogah Karmasu Kaushalam to clarify every moral choice"
+    ],
+    "accent": "gold"
+  }
+}

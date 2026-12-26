@@ -1,0 +1,187 @@
+{
+  "title": "Kaviyaviyal — Tamil Five Epics & Sanskrit Mahakavyas",
+  "subtitle_footer": "KAVIYAVIYAL · CLASSICAL EPICS & POETICS",
+  "sources": "Five Tamil Epics · Five Sanskrit Mahakavyas · Dhvanyaloka · Dandiyalankaram",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Mahakavya Architecture & Poetic Resonance",
+    "lines": [
+      "Four Purusharthas sung through Rasa, Dhvani, Alankara & Meyppadu",
+      "Bridging Tamil Five Epics, Pancha Mahakavyas & Bhakti poetry"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Kavya Theory, Rasa & Dhvani",
+      "accent": "indigo",
+      "edge_label": "Poetic Theory",
+      "lead": {
+        "badge": "LEVEL 3 · POETICS",
+        "title": "Grammar of Grand Poetry & Suggestion",
+        "lines": [
+          "Dandiyalankaram, Sahityadarpana & 18 Varnanas define Mahakavya",
+          "Bharata Rasa, Tolkappiyam Meyppadu & Anandavardhana's Dhvani soul"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Purpose & Grammar of Mahakavya",
+          "badge": "EPIC CANON",
+          "lines": [
+            "Kavi-Prajapati, Mammata's sixfold aim & Dandiyalankaram Sutra 8",
+            "Dhirodatta hero, 18 Varnanas, Pratibha-Vyutpatti-Abhyasa triad"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mahakavya Rules"
+        },
+        {
+          "title": "Ch 2: Rasa, Dhvani, Alankara & Meyppadu",
+          "badge": "RASA & DHVANI",
+          "lines": [
+            "Vibhava-Anubhava Rasa & Tolkappiyam 8 Meyppadus; Shanta Rasa apex",
+            "Dhvanyaloka suggestion, Artha-Shabdalankara, Vakrokti & Auchitya"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Poetic Soul"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Aimperum & Ainchiru Epics",
+      "accent": "crimson",
+      "edge_label": "Tamil Epics",
+      "lead": {
+        "badge": "LEVEL 3 · TAMIL EPICS",
+        "title": "Five Great & Five Minor Tamil Epics",
+        "lines": [
+          "Silappatikaram Muttamil justice & Manimekalai social compassion",
+          "Civaka Chintamani Viruttam craft, Valayapathi & Kundalakesi"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Silappatikaram & Manimekalai",
+          "badge": "TWIN EPICS",
+          "lines": [
+            "Ilango's three axioms, folk-classical Vari songs & Kannagi's trial",
+            "Chathanar Manimekalai: feeding hunger & Canto 27-29 Pramana logic"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Muttamil & Logic"
+        },
+        {
+          "title": "Ch 4: Chintamani, Minor Epics & Ethics",
+          "badge": "VIRUTTAM & ETHICS",
+          "lines": [
+            "Thiruthakka Thevar 13 Ilambakams, Valayapathi & Kundalakesi",
+            "Chulamani, Neelakesi, Udayana, Nagakumara & Yasodhara Ahimsa"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Minor Epics"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Sanskrit & Bhakti Mahakavyas",
+      "accent": "emerald",
+      "edge_label": "Sanskrit & Bhakti",
+      "lead": {
+        "badge": "LEVEL 3 · PANCHA KAVYAS",
+        "title": "Pancha Mahakavyas & Tamil Bhakti",
+        "lines": [
+          "Kalidasa, Bharavi, Magha & Sriharsha forge Sanskrit poetic summits",
+          "Kamban, Sekkizhar & Sangam Akam-Puram infuse epic with devotion"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Kalidasa, Bharavi, Magha, Sriharsha",
+          "badge": "SANSKRIT EPICS",
+          "lines": [
+            "Raghuvamsha kingship & Kumarasambhava tapasya; Kiratarjuniya",
+            "Shishupalavadha three qualities & Naishadhiyacharita vs Naidatham"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5 Mahakavyas"
+        },
+        {
+          "title": "Ch 6: Kamba Ramayanam, Periyapuranam",
+          "badge": "BHAKTI & SANGAM",
+          "lines": [
+            "Kamban brotherhood ethics, Sekkizhar Ulagelam & Villibharatam",
+            "Sangam Aintinai-Ullurai, Yadum Oore Puram & Tamil Prabandhas"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kamban & Sangam"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Prosody, Structure & Poetic Dharma",
+      "accent": "slate",
+      "edge_label": "Craft & Ethics",
+      "lead": {
+        "badge": "LEVEL 3 · METER & DHARMA",
+        "title": "Yappu, Chandas & Timeless Ethics",
+        "lines": [
+          "Tamil Yappu (Ezhuttu to Adi) & Sanskrit Pingala meters cadence",
+          "Panchasandhi plotting & transcreation serve universal welfare"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Tamil Yappu & Sanskrit Chandas",
+          "badge": "PROSODY",
+          "lines": [
+            "Venpa, Asiriyappa, Kalippa, Vanjippa & Viruttam; Pingala meters",
+            "Swabhavokti realism, Panchasandhi plot & Valmiki-to-Kamban shift"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Meter Craft"
+        },
+        {
+          "title": "Ch 7B: Literary Ethics & Welfare",
+          "badge": "POETIC DHARMA",
+          "lines": [
+            "Distinguishing creative adaptation from literal translation",
+            "Truth, beauty & compassion as enduring dharma of classical poetry"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Literary Ethics"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Word, Meter & Suggestion Awakening Moral & Spiritual Vision",
+    "lines": [
+      "Rasa-Dhvani and Yappu-Chandas turn grand storytelling into emotional & ethical refinement",
+      "From Silappatikaram & Raghuvamsha to Kamban, epics mirror Dharma in immortal music"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "35",
+  "slug": "kaviyaviyal"
+}

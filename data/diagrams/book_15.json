@@ -1,0 +1,198 @@
+{
+  "book_key": "15",
+  "slug": "ramayanaviyal",
+  "title": "Ramayanaviyal — Valmiki & Kamba Ramayanam",
+  "subtitle_footer": "RAMAYANAVIYAL · UG-3 SEMESTER 3 TEXTBOOK",
+  "sources": "Valmiki Ramayana (7 Kandas · 24,000 Slokas) · Kamba Ramayanam (6 Kandas · 10,569 Viruttams)",
+  "root": {
+    "badge": "LEVEL 1 · UG-3 CORE FRAMEWORK",
+    "title": "Adi-Kavya & Tamil Viruttam Sharanagati Epic",
+    "lines": [
+      "Complete 7-Kanda journey of Sri Rama's dharma, equanimity & grace",
+      "Comparative study of Valmiki's Anushtup and Kamban's Tamil genius"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Avatar, Exile & Brotherhood",
+      "accent": "cobalt",
+      "edge_label": "Ch 1–2 · Roots",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Bala & Ayodhya Kandas: Equanimity",
+        "lines": [
+          "From Narada's 16 ideal virtues & Shiva's bow to Paduka rule",
+          "Modeling lotus-like poise in triumph, exile & brotherhood"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Bala Kanda — Avatar & Foundation",
+          "badge": "CH 1 · BALA",
+          "lines": [
+            "Narada's 16 virtues, Krauncha Adi-Kavya & Putrakameshti",
+            "Vishwamitra yajna, Ahalya grace, Mithila bow & humility"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "16 Virtues"
+        },
+        {
+          "title": "Ch 2: Ayodhya Kanda — Renunciation & Poise",
+          "badge": "CH 2 · AYODHYA",
+          "lines": [
+            "Exile poise, Sita's resolve, Lakshmana & Guha brotherhood",
+            "Bharata's Paduka rule, Kachchit statecraft & Atri-Anasuya"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Paduka Dharma"
+        },
+        {
+          "title": "Practice: Equanimity & Kachchit Ethics",
+          "badge": "APPLICATION",
+          "lines": [
+            "Remaining steady amid sudden loss or praise like Sri Rama",
+            "Treating leadership as sacred trust like Bharata's Paduka"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Lotus Poise"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Forest, Alliance & Sundara Bhakti",
+      "accent": "teal",
+      "edge_label": "Ch 3–5 · Trials",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Aranya, Kishkindha & Sundara Kandas",
+        "lines": [
+          "Sage protection, Hanuman's diplomacy & Sita's Ashoka Vana tapas",
+          "Awakening dormant infinite potential in service of Dharma"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Aranya Kanda — Trials & Pure Bhakti",
+          "badge": "CH 3 · ARANYA",
+          "lines": [
+            "Sage protection, Agastya Tamil heritage & Panchavati test",
+            "Golden deer illusion, Jatayu's sacrifice & Sabari's bhakti"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Jatayu & Sabari"
+        },
+        {
+          "title": "Ch 4: Kishkindha Kanda — Alliance & Envoy",
+          "badge": "CH 4 · KISHKINDHA",
+          "lines": [
+            "Sollin Selvan Hanuman, Sugriva pact & Vali dharma debate",
+            "Tara's poise, monsoon discipline & Jambavan's awakening"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sollin Selvan"
+        },
+        {
+          "title": "Ch 5: Sundara Kanda — Valor & Ashoka Vana",
+          "badge": "CH 5 · SUNDARA",
+          "lines": [
+            "Ocean leap, conquering Surasa-Simhika & mind-sense mastery",
+            "Sita's tapas, Chudamani, Ravana court & Kanden Seethaiyai"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sundara Heart"
+        },
+        {
+          "title": "Practice: Fearless Mission & Mind Mastery",
+          "badge": "APPLICATION",
+          "lines": [
+            "Speaking with Hanuman's clarity & guarding inner purity",
+            "Refusing despair through Sita's unwavering moral resolve"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Awakened Force"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Victory, Governance & Poetics",
+      "accent": "crimson",
+      "edge_label": "Ch 6–7 · Crown",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Yuddha, Uttara & Comparative Poetics",
+        "lines": [
+          "Vibhishana Sharanagati, chivalry in war & Rama Rajya welfare",
+          "Comparing Valmiki, Kamban's Viruttam & pan-Asian heritage"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Yuddha Kanda — Sharanagati & Triumph",
+          "badge": "CH 6 · YUDDHA",
+          "lines": [
+            "Vibhishana Abhaya, Setu engineering & Sanjeevani devotion",
+            "Aditya Hridayam, 'Come Tomorrow' chivalry & Pattabhishekam"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Abhaya Vow"
+        },
+        {
+          "title": "Ch 7: Uttara Kanda & Kamban–Valmiki Art",
+          "badge": "CH 7 · POETICS",
+          "lines": [
+            "Rama Rajya welfare, Agastya discourses & Lava-Kusha music",
+            "Anushtup vs Viruttam, Ulagam Yavaiyum & Asian legacy"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rama Rajya"
+        },
+        {
+          "title": "Practice: Sharanagati & Chivalry in Action",
+          "badge": "APPLICATION",
+          "lines": [
+            "Extending Abhaya refuge even to repentant adversaries",
+            "Savoring Sharanagati Shastra across Sanskrit & Tamil verse"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Abhaya Grace"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-3 RAMAYANAVIYAL",
+    "title": "Dharma Incarnate Across Valmiki & Kamban",
+    "lines": [
+      "Unites 7 Kandas as statecraft manual & Sharanagati Shastra",
+      "Bridges Valmiki's Anushtup with Kamban's Tamil Viruttams"
+    ],
+    "accent": "gold"
+  }
+}

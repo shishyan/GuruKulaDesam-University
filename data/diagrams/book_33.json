@@ -1,0 +1,187 @@
+{
+  "title": "Tantraviyal — Vedic-Agamic Tantra, Chakras & Sri Vidya",
+  "subtitle_footer": "TANTRAVIYAL · AUTHENTIC VEDIC-AGAMIC TANTRA",
+  "sources": "Thirumandiram · Sharada Tilaka · Vijnana Bhairava · Sri Vidya · Saundarya Lahari",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Sattvic Samayachara & Embodied Consciousness",
+    "lines": [
+      "Tanoti Trayati: uniting Mantra sound, Tantra method & Yantra form",
+      "From 36 Tattvas, Chakras & Ojas sublimation to Vijnana Bhairava"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Samayachara & 36 Tattvas",
+      "accent": "indigo",
+      "edge_label": "Purity & Anatomy",
+      "lead": {
+        "badge": "LEVEL 3 · ONTOLOGY",
+        "title": "Authentic Roots & Microcosm Anatomy",
+        "lines": [
+          "Vedic-Agamic purity favors inner Dakshinachara over distortion",
+          "Pindanda-Brahmanda maps all 36 Tattvas across bodies & Speech"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Tantra & Samayachara",
+          "badge": "SAMAYACHARA",
+          "lines": [
+            "Tanoti Trayati, Nigama-Agama unity, Sharada Tilaka & Mahanirvana",
+            "Mantra-Tantra-Yantra triad, 5 Acharas & Thirumandiram 9 Tantras"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pure Lineage"
+        },
+        {
+          "title": "Ch 2: Pindanda & the 36 Tattvas",
+          "badge": "36 TATTVAS",
+          "lines": [
+            "5 Shuddha, 7 Shuddhashuddha (Kanchukas) & 24 Ashuddha Tattvas",
+            "Prakasha-Vimarsha polarity, Pancha Koshas & Para-to-Vaikhari"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Microcosm"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Chakras & Safe Sublimation",
+      "accent": "emerald",
+      "edge_label": "Prana & Kundalini",
+      "lead": {
+        "badge": "LEVEL 3 · SUBTLE ENERGY",
+        "title": "Nadis, Six Centers & Ethical Kundalini",
+        "lines": [
+          "72,000 Nadis, ten Vayus & Muladhara-to-Sahasrara energy centers",
+          "Brahmacharya, Nadi Shodhana & Tri-Bandha safely elevate vital Ojas"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Nadis, Vayus & Shad-Chakras",
+          "badge": "SHAD-CHAKRA",
+          "lines": [
+            "Ida-Pingala-Sushumna axis, ten Vayus & 6 Chakras + Soma flow",
+            "Three Granthis & Thirumoolar's Tamil Shad-Adhara synthesis"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Centers"
+        },
+        {
+          "title": "Ch 4: Kundalini & Ojas Sublimation",
+          "badge": "SAFE YOGA",
+          "lines": [
+            "Brahmacharya, Nadi Shodhana Kumbhaka, Tri-Bandha & Svara Yoga",
+            "Strict ethical safeguards against forceful arousal; Ajapa 21,600"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ojas Elevation"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Sri Chakra & Inner Worship",
+      "accent": "magenta",
+      "edge_label": "Geometry & Ritual",
+      "lead": {
+        "badge": "LEVEL 3 · YANTRA & PUJA",
+        "title": "Sacred Geometry & Antaryaga Liturgy",
+        "lines": [
+          "Bindu, Trikona, Shatkona & 9-Avarana Sri Chakra map cosmic energy",
+          "Bhuta-Shuddhi, Nyasa, Mudras & Manasa Puja turn body into temple"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Yantra Shastra & Sri Chakra",
+          "badge": "SRI CHAKRA",
+          "lines": [
+            "Bindu-Shatkona geometry, Sri Chakra Bhupura-to-Bindu & Sri Vidya",
+            "Samhara vs Srishti Krama, Thiruambala Chakram & Subramanya Yantra"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Navavarana"
+        },
+        {
+          "title": "Ch 6: Bhuta-Shuddhi, Nyasa & Antaryaga",
+          "badge": "ANTARYAGA",
+          "lines": [
+            "Element dissolution, Matrika Nyasa, Mudra circuits & Diksha light",
+            "Body as temple (TM 1823) & Sattvic Samayachara Pancha-Makara view"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Puja"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Vijnana Bhairava & Daily Life",
+      "accent": "gold",
+      "edge_label": "Non-Dual Life",
+      "lead": {
+        "badge": "LEVEL 3 · NON-DUAL REALIZATION",
+        "title": "112 Gateways & Sahaja Samarasya",
+        "lines": [
+          "Vijnana Bhairava turns breath pauses, senses & sky into stillness",
+          "Culminating in non-dual daily action, compassion & Jivanmukti"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Breath-Pause, Senses & Nada",
+          "badge": "112 GATEWAYS",
+          "lines": [
+            "Resting in two breath-turning gaps; sight, sound & joy as Bhairava",
+            "Sky/void gaze Dharanas & inner Nadanusandhana unstruck resonance"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Breath & Nada"
+        },
+        {
+          "title": "Ch 7B: Action as Shakti & Jivanmukti",
+          "badge": "LIVING ADVAITA",
+          "lines": [
+            "Seeing work, relationships & world as play of living Shakti",
+            "Jivanmukti, universal compassion & Samarasya completion of Tantra"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Shakti"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Body as Sacred Mandala, Every Moment as Shakti",
+    "lines": [
+      "Authentic Samayachara harmonizes 36 Tattvas, breath & Sri Chakra with strict ethical purity",
+      "Vijnana Bhairava brings cosmic awareness directly into work, relationships & compassion"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "33",
+  "slug": "tantraviyal"
+}

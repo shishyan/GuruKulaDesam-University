@@ -1,0 +1,183 @@
+{
+  "book_key": "70",
+  "slug": "sathakaviyal",
+  "title": "Sathakaviyal — Classical Tamil & Vedic Jyotisha",
+  "subtitle_footer": "SATHAKAVIYAL · BOOK 70 · RESEARCH ARCHIVE",
+  "sources": "TMSSM Jataka Alankaram & Sara Dipa · Eelam Jataka Bhaskaran & Sekarasasekaramalai · GOML Saptarishi Nadi",
+  "root": {
+    "badge": "LEVEL 1 · KALA-VIDYA",
+    "title": "Eye of the Veda: Time-Wisdom & Free Effort",
+    "lines": [
+      "Integrating Panchangam Astronomy, Tamil Horoscopy & Ethics",
+      "Illuminating Dharma & Timing Without Fatalism or Superstition"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedanga Time & 5-Limb Panchangam",
+      "accent": "sky",
+      "edge_label": "Astronomical Base",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Nazhigai Reckoning & Five Panchangam Limbs",
+        "lines": [
+          "Sidereal Ayanamsa, Purushartha Effort & Anti-Superstition Charter",
+          "Tithi, Vara, 27 Nakshatras, Nitya Yoga & Karana Synthesis"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Jyotisha as Vedanga & Purushartha",
+          "badge": "KALA-VIDYA",
+          "lines": [
+            "Nazhigai-Vinadi Sunrise Reckoning & Sidereal Solar-Lunar Motion",
+            "TMSSM Anti-Fatalism Charter: Effort Illuminating Karma"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Free Effort"
+        },
+        {
+          "title": "Ch 2: Five Limbs of Tamil Panchangam",
+          "badge": "PANCHANGAM",
+          "lines": [
+            "12° Tithi Phases, Planetary Hora & 27 Lunar Mansions (13°20')",
+            "27 Yogas, 11 Karanas & Vakya vs. Drigganita Calendrics"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5-Limb Matrix"
+        },
+        {
+          "title": "Vakya vs. Drigganita in TN & Jaffna",
+          "badge": "EPHEMERIS",
+          "lines": [
+            "Reconciling Classical Memorized Tables with Observed Sky",
+            "Using Cosmic Time Awareness for Clarity, Never Anxiety"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sky Precision"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Charts, Shadbala & TMSSM Classics",
+      "accent": "purple",
+      "edge_label": "Chart Engine",
+      "lead": {
+        "badge": "LEVEL 3 · INTERPRETATION",
+        "title": "South Indian Square Rasi, Bhavas & Alankaram",
+        "lines": [
+          "Navagrahas, 12 Rasis, Navamsa D-9 & Six-Fold Shadbala",
+          "Keeranur Natarajan's Jataka Alankaram & Jataka Sara Dipa"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Navagrahas, 12 Rasis & Square Chart",
+          "badge": "RASI & D-9",
+          "lines": [
+            "Surya-Ketu Archetypes, Lunar Nodes & Chara-Sthira-Ubhaya",
+            "Fixed-Sign South Indian Square & Harmonic Navamsa D-9"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "12 Rasis"
+        },
+        {
+          "title": "Ch 4: 12 Bhavas, Shadbala & Classical Yogas",
+          "badge": "STRENGTHS",
+          "lines": [
+            "Kendra-Trikona-Dusthana Houses, Uchcha-Neecha & Drishti",
+            "Raja, Pancha Mahapurusha, Sunapha & Arishta Bhanga Yogas"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "6-Fold Power"
+        },
+        {
+          "title": "Ch 5: TMSSM Jataka Alankaram & Sara Dipa",
+          "badge": "TAMIL CANON",
+          "lines": [
+            "Viruttam Prosody, 9-Fold Triguna Matrix & 12-Bhava Engine",
+            "Pengal Jatakam Symmetry & Multi-Factor Synthesis Rules"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Poetic Mastery"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Eelam Nadi, Dashas & Ethics",
+      "accent": "gold",
+      "edge_label": "Timing & Counsel",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING APPLICATION",
+        "title": "Jaffna Jyotisha, Saptarishi Nadi & Muhurtha",
+        "lines": [
+          "Sekarasasekaramalai, Jataka Bhaskaran & GOML 16-Vol Nadi",
+          "120-Year Vimshottari Dasha, Gochara & Strict Counseling Ethics"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Eelam Jyotisha & GOML Saptarishi Nadi",
+          "badge": "JAFFNA & GOML",
+          "lines": [
+            "Sekarasasekaramalai 8 Padalams & Sabapathi's Subha Lagna",
+            "Jya Math, Dasa Porutham & 3,945-Page Saptarishi Nadi"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nadi Heritage"
+        },
+        {
+          "title": "Ch 7: Dasha Cycles, Muhurtha & Counsel Ethics",
+          "badge": "TIMING & ETHICS",
+          "lines": [
+            "Vimshottari 120-Yr Cycle, Kalachakra, Gochara & Tara Bala",
+            "Harmonious Muhurtha Selection with Zero Fatalistic Fear"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Safe Counsel"
+        },
+        {
+          "title": "Ethical Charter: Zero Medical/Death Forecasts",
+          "badge": "BOUNDARY",
+          "lines": [
+            "Rejecting Fear-Mongering & Predatory Ritual Remedies",
+            "Integrating Cosmic Time Insight with Atma-Jnana & Dharma"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dharmic Clarity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · KALA-VIDYA TO ATMA-JNANA",
+    "title": "Time-Awareness Empowering Free Effort",
+    "lines": [
+      "Unites 5-Limb Panchangam, TMSSM Alankaram, Jaffna & Nadi Lore",
+      "Ethics: Empower Purushartha & Timing — Zero Fatalism or Fear"
+    ],
+    "accent": "emerald"
+  }
+}

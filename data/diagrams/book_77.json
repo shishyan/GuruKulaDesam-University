@@ -1,0 +1,183 @@
+{
+  "book_key": "77",
+  "slug": "panpattiyal",
+  "title": "Panpattiyal — Tamil & Bharatiya Civilization",
+  "subtitle_footer": "PANPATTIYAL · BOOK 77 · RESEARCH ARCHIVE",
+  "sources": "Thirukkural · Sangam Purananuru · Grihya 16 Samskaras · Jaffna Ulakiyal Vilakkam (1922) · Folk Heritage",
+  "root": {
+    "badge": "LEVEL 1 · LIVING CIVILIZATION",
+    "title": "Yadhum Oore: Nobility & Sacred Everyday Life",
+    "lines": [
+      "Harmonizing Inner Character (Panpadu) with Hospitality & Arts",
+      "From 16 Life-Stage Samskaras to Global Roots-and-Wings Ethos"
+    ],
+    "accent": "magenta"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Panpadu Character & Virundhombal",
+      "accent": "crimson",
+      "edge_label": "Heart & Hospitality",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Universal Kinship & Sacred Guest-Reverence",
+        "lines": [
+          "Cultivating the Heart: Salbu Five Pillars & Oppuravu Empathy",
+          "Atithi Devo Bhava, Anicham Warmth & Amudhasurabhi Sharing"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Meaning of Panpadu & Universal Kinship",
+          "badge": "CHARACTER",
+          "lines": [
+            "Yadhum Oore (Purananuru 192), Kural 983 Salbu & Merit Equality",
+            "Kalithogai Oppuravu & Uniting Outer Nagarikam with Inner Soul"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Five Pillars"
+        },
+        {
+          "title": "Ch 2: Virundhombal & Annadanam Hospitality",
+          "badge": "ATITHI DHARMA",
+          "lines": [
+            "Anicham-Flower Facial Warmth, Midnight Guests & 7-Step Farewell",
+            "Manimekalai Amudhasurabhi, Vallalar Hearth & Thinnai Culture"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Warm Welcome"
+        },
+        {
+          "title": "Reviving Thinnai Hospitality in Modern Cities",
+          "badge": "LIVING CIVICS",
+          "lines": [
+            "Intellectual Courtesy (Kural 997) Over Cold Urban Isolation",
+            "Sharing Meals, Attention & Civic Safety Nets Across Neighbors"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Civic Warmth"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "16 Samskaras, Aesthetics & Family",
+      "accent": "teal",
+      "edge_label": "Home & Lineage",
+      "lead": {
+        "badge": "LEVEL 3 · DOMESTIC SANCTITY",
+        "title": "Life-Stage Rites, Kolam & Jaffna Conduct",
+        "lines": [
+          "16 Grihya Samskaras from Valaikappu & Vidyarambham to Shraddha",
+          "Rice-Flour Kolam, Banana-Leaf Dining & Ulakiyal Vilakkam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Shodasha Samskaras Across 16 Life Stages",
+          "badge": "16 RITES",
+          "lines": [
+            "Valaikappu, Annaprashana, Vidyarambham & Upanayana Duty",
+            "Saptapadi-Silappathikaram Marriage & Dignified Ancestor Rites"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Life Sanctified"
+        },
+        {
+          "title": "Ch 4: Everyday Sacred Aesthetics & Rituals",
+          "badge": "HOME AESTHETICS",
+          "lines": [
+            "Rice-Flour Kolam (Bhuta Yajna), Kuthuvilakku & Handloom",
+            "Zero-Waste Banana-Leaf 6 Tastes, Anjali Mudra & Sambrani"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Beauty"
+        },
+        {
+          "title": "Ch 5: Intergenerational Family & Jaffna Conduct",
+          "badge": "KINSHIP",
+          "lines": [
+            "Grandparent Universities, Elder Care & Precise Kinship Terms",
+            "Navaneetha Krishna Bharathiyar's 1922 Ulakiyal Vilakkam (512p)"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Elder Reverence"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Festivals, Folk Arts & Global Future",
+      "accent": "indigo",
+      "edge_label": "Commons & Future",
+      "lead": {
+        "badge": "LEVEL 3 · CULTURAL CONTINUITY",
+        "title": "Temple Commons, Crafts & Roots-with-Wings",
+        "lines": [
+          "Chariot Commons, Yal-Bharatanatyam, Villuppattu & Games",
+          "Digital Palm-Leaf Preservation, Low-Footprint & Youth 3D Code"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Festivals, Folk Arts & Temple Commons",
+          "badge": "LIVING ARTS",
+          "lines": [
+            "Pongal-Navaratri, Pann-Bharatanatyam, Therukoothu & Silambam",
+            "Pallanguzhi Math, Sacred Groves, Oorani Tanks & Panchaloha"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shared Heritage"
+        },
+        {
+          "title": "Ch 7: Living Panpadu in the Digital Future",
+          "badge": "ROOTS & WINGS",
+          "lines": [
+            "Diaspora Mother-Tongue Homes, Open Digital Libraries & Ecology",
+            "Keeping Eternal Soul While Shedding Outdated Social Bias"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Adaptive Soul"
+        },
+        {
+          "title": "Youth 3D Code: Kadamai, Kattuppadu, Kanniyam",
+          "badge": "GLOBAL CITIZEN",
+          "lines": [
+            "Duty, Discipline & Dignity Guiding Modern Diaspora Youth",
+            "Tayumanavar & Sarve Bhavantu Sukhinah Universal Wellbeing"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "3D Ethos"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · YADHUM OORE & ROOTS WITH WINGS",
+    "title": "Refined Character Across Home, Commons & World",
+    "lines": [
+      "Weaves Salbu, Virundhombal, 16 Rites, Kolam & Jaffna Conduct",
+      "Principle: Keep Eternal Panpadu & Live 3D Youth Stewardship"
+    ],
+    "accent": "gold"
+  }
+}

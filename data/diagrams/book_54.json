@@ -1,0 +1,235 @@
+{
+  "book_key": "54",
+  "slug": "moorthiyiyal",
+  "title": "Moorthiyiyal — Agamic Iconography, 64 Shiva Forms & Shilpa",
+  "subtitle_footer": "MOORTHIYIYAL · RESEARCH EDITION · BOOK 54",
+  "sources": "Prof. Gopalakrishna Iyer Shiva Forms (688p) · Sri Kasyapa Shilpa · Vaikhanasa Vimanarchana · Deiva Thirumenigal · Coomaraswamy",
+  "root": {
+    "badge": "LEVEL 1 · AGAMIC ICONOGRAPHY ATLAS",
+    "title": "Sacred Form Science — Agama, Shilpa & Darshana",
+    "lines": [
+      "From Arupa & Linga Ruparupa to 64 Shiva forms & Talamana canons",
+      "Uniting Dhyana-Rupa-Yantra-Mantra, Panchaloha & Prana Pratishtha"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Theology & 64 Shiva Manifestations",
+      "accent": "purple",
+      "edge_label": "Linga & Shiva",
+      "lead": {
+        "badge": "LEVEL 3 · AGAMIC ONTOLOGY",
+        "title": "Arupa-Rupa & 688p Shiva Iconography",
+        "lines": [
+          "Sivalinga bridges formless Arupa & iconic Archavatara Rupa",
+          "Gopalakrishna Iyer maps Ashtamoorthi & 25/64 Shiva forms"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Arupa, Ruparupa & Archavatara",
+          "badge": "CH 1 · THEOLOGY",
+          "lines": [
+            "Atmartha vs Parartha worship, Sadasiva & Linga geometry",
+            "Linga Pitha typology, Swastika Padasila & image classes"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "64 Forms"
+        },
+        {
+          "title": "Ch 2: 688p Shiva Iconography",
+          "badge": "CH 2 · SHIVA FORMS",
+          "lines": [
+            "Ashtamoorthi, 5x5 Panchavimshati & 64 Maheshvara Murthams",
+            "Nataraja, Dakshinamurti, Lingodbhava, Saumya & Samhara"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Matrix"
+        },
+        {
+          "title": "Tripartite Linga & Sadasiva Geometry",
+          "badge": "BRANCH · SYMBOLISM",
+          "lines": [
+            "Reading Brahma-Vishnu-Rudra bhagas on every consecrated Linga",
+            "Distinguishing Saumya grace from Samhara cosmic dissolution"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Threefold Form"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Dhyana-Yantra & Kasyapa Shilpa",
+      "accent": "gold",
+      "edge_label": "Mantra & Measure",
+      "lead": {
+        "badge": "LEVEL 3 · FOURFOLD & TALAMANA",
+        "title": "Dhyana-Rupa-Yantra & Kasyapa Shilpa",
+        "lines": [
+          "Iconography cascades from inner Dhyana & Mantra to Yantra",
+          "92-Patala Kasyapa Shilpa fixes exact Talamana proportions"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Dhyana, Rupa, Yantra & Mantra",
+          "badge": "CH 3 · FOURFOLD",
+          "lines": [
+            "Deiva Thirumenigal cascade: Dhyana Sloka to Mantra-Sharira",
+            "Garbha Ashtabandhana, Sri Chakra Meru & Shakti pairings"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Proportions"
+        },
+        {
+          "title": "Ch 4: Sri Kasyapa Shilpa Shastra",
+          "badge": "CH 4 · TALAMANA",
+          "lines": [
+            "92 Patalas, Uttama Dasatala, plumb-lines & flexion",
+            "Mudra grammar, Makuta crowns, Ayudhas & Vimana geometry"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Exact Ratio"
+        },
+        {
+          "title": "Talamana, Ayudha & Crown Grammar",
+          "badge": "PRAXIS · SCULPTURE",
+          "lines": [
+            "Verifying hand counts, mounts, weapons & crown types strictly",
+            "Keeping Sutra plumb-lines & Tribhanga flexions authentic"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Canon Check"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Vaikhanasa & Sacred Craft Guilds",
+      "accent": "teal",
+      "edge_label": "Deities & Bronze",
+      "lead": {
+        "badge": "LEVEL 3 · PANTHEON & MATERIALS",
+        "title": "Vimanarchana & Chola Panchaloha",
+        "lines": [
+          "Vaikhanasa manuals canonize Vishnu, Devi, Murugan & Ganesha",
+          "Four artisan guilds cast acoustic stone & lost-wax bronzes"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Vaikhanasa Vimanarchana",
+          "badge": "CH 5 · PANTHEON",
+          "lines": [
+            "Marichi's 12-fold Vishnu matrix, Devi, Kaumara & Ganesha",
+            "Parivara Devatas, Dvarapalas & proportional safeguards"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Materials"
+        },
+        {
+          "title": "Ch 6: Sacred Guilds & Panchaloha",
+          "badge": "CH 6 · SILPA ETHOS",
+          "lines": [
+            "Sthapati guilds, acoustic stone testing & timber-stucco",
+            "Madhuchhishta Panchaloha bronzes & Coomaraswamy ethos"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chola Bronze"
+        },
+        {
+          "title": "Madhuchhishta Lost-Wax Mastery",
+          "badge": "BRANCH · METALLURGY",
+          "lines": [
+            "Sculpting beeswax masters for one-of-a-kind Chola bronzes",
+            "Laying out Sanctum Koshtas & Utsava processional icons"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Guild Craft"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Consecration & Modern Fidelity",
+      "accent": "crimson",
+      "edge_label": "Prana & QA",
+      "lead": {
+        "badge": "LEVEL 3 · AWAKENING & GUARDRAILS",
+        "title": "Prana Pratishtha & Visual QA",
+        "lines": [
+          "Garbhanyasa, Ashtabandhana & Nayanonmilana awaken presence",
+          "Darshana Yoga & strict AI iconographic QA protect tradition"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Prana Pratishtha & Darshana",
+          "badge": "CH 7 · CONSECRATION",
+          "lines": [
+            "Garbhapela, Ashtabandhana, Kumbhabhishekam & eye-opening",
+            "Darshana Yoga contemplation & digital-age fidelity"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Safeguard"
+        },
+        {
+          "title": "AI & Digital Iconographic QA",
+          "badge": "PRAXIS · ACCURACY",
+          "lines": [
+            "Auditing hand counts, Trishula, Vel & mudras before release",
+            "Rejecting hallucinated limbs or mixed deity attributes"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Zero Error"
+        },
+        {
+          "title": "Darshana Yoga Contemplation",
+          "badge": "BRANCH · WORSHIP",
+          "lines": [
+            "Moving from outer icon gaze to inner Dhyana stillness",
+            "Preserving temple bronzes & stone heritage for posterity"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sacred Gaze"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Geometry, Sound & Bhakti Unified in Consecrated Form",
+    "lines": [
+      "Honor Kasyapa Talamana, Vaikhanasa canons & Dhyana-Yantra depth",
+      "Enforce strict iconographic fidelity in both temple art and AI"
+    ],
+    "accent": "gold"
+  }
+}

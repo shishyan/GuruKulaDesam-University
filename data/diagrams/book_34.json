@@ -1,0 +1,187 @@
+{
+  "title": "Kalaiyiyal — The 64 Classical Indian Arts (Ayakalaigal)",
+  "subtitle_footer": "KALAIYIYAL · 64 CLASSICAL ARTS RESEARCH",
+  "sources": "Sukraniti · Jayamangala · Silappatikaram · Saraswati Andadi · Vrikshayurveda",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Satyam-Shivam-Sundaram Across the 64 Arts",
+    "lines": [
+      "Kala as spiritual Sadhana unifying 32 Vidyas & 64 classical crafts",
+      "From language, music & Vastu engineering to botany & strategy"
+    ],
+    "accent": "magenta"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Art Philosophy & Literary Arts",
+      "accent": "indigo",
+      "edge_label": "Philosophy & Word",
+      "lead": {
+        "badge": "LEVEL 3 · CANON & WORD",
+        "title": "Aesthetics, Language & Memory Mastery",
+        "lines": [
+          "Saraswati Andadi, Sukraniti & Jayamangala define 64-art canons",
+          "Calligraphy, grammar, riddles, ciphers & Ashtavadhanam training"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Kala Philosophy & 64 Taxonomy",
+          "badge": "64 CANONS",
+          "lines": [
+            "Art as Sadhana, Vidya (32) vs Kala (64) & Vedic-Jain-Buddhist",
+            "Silappatikaram 64-art tradition, Navarasa & Rasa-Dhvani aesthetics"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Taxonomy"
+        },
+        {
+          "title": "Ch 2: Literary, Linguistic & Avadhanam",
+          "badge": "WORD & MEMORY",
+          "lines": [
+            "Likhita calligraphy, Vyakarana, Kavya & extempore Samasya-Purana",
+            "Ciphers, multilingualism, Ganita math & Ashtavadhanam memory feats"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Avadhanam"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Performing & Visual Fine Arts",
+      "accent": "crimson",
+      "edge_label": "Sound & Color",
+      "lead": {
+        "badge": "LEVEL 3 · STAGE & STUDIO",
+        "title": "Rhythm, Stagecraft & Sacred Craft",
+        "lines": [
+          "Shabda-Brahma music, Jalatarangam acoustics & Natya stagecraft",
+          "Chitrasutra painting, Kolam geometry, floral design, gems & loom"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Music, Instruments, Dance & Stage",
+          "badge": "PERFORMING ARTS",
+          "lines": [
+            "Geeta Shruti-Pann, 4 instruments (Yazh, Vina) & 10 Tala Pranas",
+            "Udaka Vadya water-bowls, Karanas-Abhinaya & Silappatikaram stage"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Raga & Natya"
+        },
+        {
+          "title": "Ch 4: Painting, Kolam, Gems & Weaving",
+          "badge": "VISUAL CRAFTS",
+          "lines": [
+            "Alekhya 6 limbs, rice-flour Kolam fractals & floral garland craft",
+            "Gemology assaying, loom silk-weaving, color chemistry & puppetry"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fine Crafts"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Engineering & Wellness Arts",
+      "accent": "teal",
+      "edge_label": "Engineering & Eco",
+      "lead": {
+        "badge": "LEVEL 3 · TECH & ECOLOGY",
+        "title": "Architecture, Metallurgy, Plants & Care",
+        "lines": [
+          "Vastu, Shilpa, shipbuilding, Panchaloha & Kallanai water systems",
+          "Vrikshayurveda groves, Paka Shastra, perfumery & Siddha wellness"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Vastu, Metal, Automata & Water",
+          "badge": "ENGINEERING",
+          "lines": [
+            "Mayamata, temple chariots, shipbuilding & Panchaloha bronze craft",
+            "Yantra-Matrika water-clocks & Kallanai Kumizhi sluice hydraulics"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shilpa & Water"
+        },
+        {
+          "title": "Ch 6: Botany, Culinary, Perfume & Care",
+          "badge": "ECOLOGY & FOOD",
+          "lines": [
+            "Vrikshayurveda ecology, Six-Taste Satvic Paka & probiotic drinks",
+            "Sugandha perfumery, Marma care, Pranayama & animal compassion"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living Ecology"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Strategy, Ethics & 21st Century",
+      "accent": "gold",
+      "edge_label": "Dharma & AI Era",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING FUTURE",
+        "title": "Governance, Play & Craft in AI Age",
+        "lines": [
+          "Niti Shastra, diplomatic rhetoric, martial restraint & Chaturanga",
+          "Living Satyam-Shivam-Sundaram preserves human craft alongside AI"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Niti, Martial Restraint & Play",
+          "badge": "CIVIC STRATEGY",
+          "lines": [
+            "Arthashastra auditing, Sabha rhetoric & Dhanurveda-Kalaripayattu",
+            "Grihastha hospitality aesthetics & Chaturanga strategic cognition"
+          ],
+          "accent": "slate",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Civic Craft"
+        },
+        {
+          "title": "Ch 7B: Satyam-Shivam-Sundaram Today",
+          "badge": "21ST CENTURY",
+          "lines": [
+            "Uniting Truth, Auspiciousness & Beauty as lived spiritual path",
+            "Sustaining human hands-on artistry and holistic mind in AI era"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Future Craft"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Sixty-Four Arts Awakening Head, Heart & Hand as Worship",
+    "lines": [
+      "No sacred-secular divide: poetry, hydraulics, cooking, Kolam & governance are all Sadhana",
+      "Cultivating Satyam-Shivam-Sundaram keeps human creativity radiant in the 21st century"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "34",
+  "slug": "kalaiyiyal"
+}

@@ -1,0 +1,187 @@
+{
+  "title": "Mantraviyal — Vedic & Agamic Mantra Shastra Science",
+  "subtitle_footer": "MANTRAVIYAL · VEDIC & AGAMIC MANTRA SCIENCE",
+  "sources": "Shiksha · Mandukya · Gayatri · Panchakshara · Bija · Sri Rudram · Thirumandiram",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Nada Brahman, Sacred Phonemes & Japa Science",
+    "lines": [
+      "Mananat Trayate: sound matrix from Para Vak to Vaikhari chant",
+      "Uniting Vedic Swara, Gayatri, Panchakshara, Bija & Thirumandiram"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Nada, Six Angas & Swara",
+      "accent": "indigo",
+      "edge_label": "Sound & Prosody",
+      "lead": {
+        "badge": "LEVEL 3 · ACOUSTIC CORE",
+        "title": "Shabda Brahman & Pranava Acoustics",
+        "lines": [
+          "Four Vak tiers, Sphota meaning & Six Angas awaken Chaitanya",
+          "OM A-U-M Turiya, Paninian Shiksha, Chandas & Nyasa sanctify chant"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Shabda Brahman & Six Angas",
+          "badge": "METAPHYSICS",
+          "lines": [
+            "Para-Pashyanti-Madhyama-Vaikhari, Sphota theory & Mantra-Chaitanya",
+            "Rishi, Chandas, Devata, Bija, Shakti & Kilaka across Vedic-Siddha"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Angas"
+        },
+        {
+          "title": "Ch 2: Pranava OM, Shiksha & Nyasa",
+          "badge": "PRANAVA & SWARA",
+          "lines": [
+            "Mandukya A-U-M, 8 articulation seats, 4 pitch accents & 7 meters",
+            "Sama Gana Swaras & Rishyadi, Kara & Anga Nyasa preparation"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pranava & Nyasa"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Gayatri & Sacred Lineages",
+      "accent": "gold",
+      "edge_label": "Solar & Core Mantras",
+      "lead": {
+        "badge": "LEVEL 3 · MAHA MANTRAS",
+        "title": "Solar Illumination & Sectarian Jewels",
+        "lines": [
+          "Savitr Gayatri 24 syllables & Maha Mrityunjaya conquer fear",
+          "Panchakshara, Shadakshara, Ashtakshara & Dvadashakshara paths"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Gayatri & Maha Mrityunjaya",
+          "badge": "SOLAR & HEALING",
+          "lines": [
+            "RV 3.62.10, 7 Vyahritis & dawn-noon-dusk solar contemplation",
+            "Vasishtha Mrityunjaya RV 7.59.12 healing & Vedic-Agamic Gayatris"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Solar Mantras"
+        },
+        {
+          "title": "Ch 4: Panchakshara to Dvadashakshara",
+          "badge": "THREE STREAMS",
+          "lines": [
+            "Sthula, Sukshma & Ati-Sukshma Namah Shivaya; Om Saravana Bhava",
+            "Om Namo Narayanaya, Vasudevaya & Tevaram-Prabandham kirtana"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Maha Mantras"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Bija Matrix & Great Suktas",
+      "accent": "magenta",
+      "edge_label": "Bija & Suktas",
+      "lead": {
+        "badge": "LEVEL 3 · SEED & HYMN",
+        "title": "Seed Phonemes & Tamil-Vedic Hymns",
+        "lines": [
+          "51 Sanskrit Matrikas & 247 Tamil phonemes energize Chakra petals",
+          "Sri Rudram, Purusha-Sri Sukta & Thirumandiram-Tiruppugazh sound"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Bija Mantras & 51/247 Phonemes",
+          "badge": "BIJA SHAKTI",
+          "lines": [
+            "Anusvara Bindu, Hrim-Shrim-Aim-Klim, Chakra & Kavacha Bijas",
+            "51 Sanskrit Varnas, 247 Tamil phonemes & Sri Chakra Yantra link"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Seed Syllables"
+        },
+        {
+          "title": "Ch 6: Rudram, Suktas & Thirumandiram",
+          "badge": "VEDIC & TAMIL",
+          "lines": [
+            "Sri Rudram Namakam-Chamakam, Purusha & Sri Sukta Dharma prosperity",
+            "Thiruvambala-Bhairava Chakras, Thiruvasagam & Tiruppugazh Chandas"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Hymns"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Japa Yoga, Mala & Ethics",
+      "accent": "emerald",
+      "edge_label": "Japa Discipline",
+      "lead": {
+        "badge": "LEVEL 3 · SADHANA",
+        "title": "Purascharana, Ajapa & Ethical Purity",
+        "lines": [
+          "Vaikhari-Upamshu-Manasika Japa deepens into 21,600 Hamsa breaths",
+          "Fivefold Purascharana & Dosha remedies anchored in Satya & Ahimsa"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Japa Tiers, Ajapa & Malas",
+          "badge": "JAPA SADHANA",
+          "lines": [
+            "Verbal-Whisper-Mental Japa, Ajapa Gayatri 21,600 So'ham breaths",
+            "Purascharana 5 limbs & Rudraksha, Tulasi, Sphatika 108-bead Malas"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ajapa Practice"
+        },
+        {
+          "title": "Ch 7B: Sandhya Rules, Remedies & Ethics",
+          "badge": "MANTRA ETHICS",
+          "lines": [
+            "Posture, direction, Kulluka-Setu remedies & non-commercial care",
+            "Daily Satya, Ahimsa & social harmony fulfill true Mantra Sadhana"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Integrity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Purified Speech Turning Every Breath into Sacred Japa",
+    "lines": [
+      "Precision of Shiksha-Chandas combined with Bhava & Nyasa awakens Mantra-Chaitanya",
+      "Grounded in ethical Satya and Ajapa breath, sound becomes direct doorway to Silence"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "32",
+  "slug": "mantraviyal"
+}

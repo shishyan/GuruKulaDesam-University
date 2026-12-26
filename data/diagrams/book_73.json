@@ -1,0 +1,183 @@
+{
+  "book_key": "73",
+  "slug": "agathiyiyal",
+  "title": "Agathiyiyal — Maharishi Agastya & Cultural Bridge",
+  "subtitle_footer": "AGATHIYIYAL · BOOK 73 · RESEARCH ARCHIVE",
+  "sources": "Rig Veda Agastya-Lopamudra · Agattiyam · Valmiki Aditya Hridayam · Pothigai Siddhars · Nusantara",
+  "root": {
+    "badge": "LEVEL 1 · MAHARISHI AGASTYA",
+    "title": "Father of Muttamil & North–South Cultural Bridge",
+    "lines": [
+      "Uniting Rig Vedic Hymns, Tolkappiyar Lineage & Kaveri Rivers",
+      "From Kailasa Equilibrium to Pothigai Tapas & Maritime Legacy"
+    ],
+    "accent": "teal"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Rishi & Father of Muttamil",
+      "accent": "indigo",
+      "edge_label": "Vedic-Tamil Root",
+      "lead": {
+        "badge": "LEVEL 3 · ORIGINS",
+        "title": "Agastya–Lopamudra & First Madurai Sangam",
+        "lines": [
+          "RV 1.165–191, Canopus Navigation & Kailasa-to-South Balance",
+          "Agattiyam Mudanool, 12 Disciples & Iyal-Isai-Natakam Birth"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Agastya, Lopamudra & Equilibrium",
+          "badge": "RIG VEDA",
+          "lines": [
+            "Kumbhamuni Birth (RV 7.33), RV 1.179 Dialogue & Canopus Star",
+            "Shiva–Parvati Wedding Mission Balancing North & South"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "North-South"
+        },
+        {
+          "title": "Ch 2: Father of Muttamil & Agattiyam Canon",
+          "badge": "THALAICHANGAM",
+          "lines": [
+            "Iyal, Isai, Natakam & First Madurai Sangam Primary Treatise",
+            "Panniru Padalam, Tolkappiyar Gurukula & Sikandiyar Music"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Threefold Tamil"
+        },
+        {
+          "title": "Two Eyes: Sanskrit–Tamil Scholarly Dialogue",
+          "badge": "SYNTHESIS",
+          "lines": [
+            "Living Literature Driving Grammar Without Linguistic Hostility",
+            "Kurumuni Humility: Small Stature Holding Vast Wisdom"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dual Mastery"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Rivers, Ramayana & Pothigai Siddhars",
+      "accent": "gold",
+      "edge_label": "Rivers & Tapas",
+      "lead": {
+        "badge": "LEVEL 3 · EPIC & SIDDHA",
+        "title": "Vindhya Humility, Kaveri, Aditya Hridayam & Vasi",
+        "lines": [
+          "Conquering Ego, Kamandalu Ponni & Tamirabarani Rivers",
+          "Solar Victory Hymn, Sri Vidya & 18 Siddhar First Guru"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Legends of Humility, Kaveri & Porunai",
+          "badge": "RIVER ECOLOGY",
+          "lines": [
+            "Bowing Vindhya Mountain, Vatapi Lesson & Ganesha Crow-Kaveri",
+            "Tamirabarani Ecology, Kalakeya Sacrifice & Shiva Darshan"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Waters"
+        },
+        {
+          "title": "Ch 4: Ramayana Aditya Hridayam & Agamas",
+          "badge": "SOLAR & AGAMA",
+          "lines": [
+            "Dandakaranya Bow, VR 6.105 Aditya Hridayam & Lalita Trishati",
+            "Kamika Agama Five Gotras, Dakshinamurti & Kamba Padalam"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Solar Awakening"
+        },
+        {
+          "title": "Ch 5: Pothigai Malai Siddhar & Prana Lineage",
+          "badge": "SIDDHAR GURU",
+          "lines": [
+            "First of 18 Siddhars, Agastiyar Gnanam & Vasi Breath Balance",
+            "Pathartha Guna Six Tastes with Strict Non-Diagnostic Safety"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pothigai Tapas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sacred Abodes & Nusantara Bridge",
+      "accent": "crimson",
+      "edge_label": "Global Legacy",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING ARCHETYPE",
+        "title": "Papanasam to Java-Bali & Living Synthesis",
+        "lines": [
+          "Tamirabarani Shrines, Trincomalee & Bhatara Guru Epigraphy",
+          "Harmonizing Ecology, Household Tapas & Fearless Humility"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Sacred Abodes & Java-Bali Maritime Link",
+          "badge": "NUSANTARA",
+          "lines": [
+            "Papanasam, Kutralam, Kumbakonam & Trincomalee Koneswaram",
+            "Bhatara Guru in Java-Bali, Champa & Non-Imperial Diffusion"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bhatara Guru"
+        },
+        {
+          "title": "Ch 7: Living the Agastya Ideal Today",
+          "badge": "GLOBAL CITIZEN",
+          "lines": [
+            "Two-Eye Tamil-Sanskrit Unity, Vindhya Anti-Ego & River Care",
+            "Lopamudra Grihastha Balance & Aditya Hridayam Resilience"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Collective Balance"
+        },
+        {
+          "title": "Agastya Synthesis Pledge in Gurukula",
+          "badge": "APPLICATION",
+          "lines": [
+            "Sacrificing Comfort for Equilibrium Across Culture & Nature",
+            "Integrating Grammar, Arts, Ecology & Inner Contemplation"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "One Stream"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · KAILASA TO POTHIGAI TO NUSANTARA",
+    "title": "Uniting Languages, Rivers & Global Dharma",
+    "lines": [
+      "Spans RV 1.179, Muttamil, Kaveri, Aditya Hridayam & Nusantara",
+      "Ideal: Practice Humility, Guard Rivers & Honor Both Tongues"
+    ],
+    "accent": "indigo"
+  }
+}

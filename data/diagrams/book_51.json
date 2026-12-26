@@ -1,0 +1,235 @@
+{
+  "book_key": "51",
+  "slug": "ilakkiyaviyal",
+  "title": "Ilakkiyaviyal — Sangam Canons, Epics & 96 Prabandhams",
+  "subtitle_footer": "ILAKKIYAVIYAL · RESEARCH EDITION · BOOK 51",
+  "sources": "Pattuppattu · Ettuthogai · Silappadikaram · Civaka Chintamani · Ottakoothar · Kalladam · 1908 200-Song Anthology",
+  "root": {
+    "badge": "LEVEL 1 · CLASSICAL TAMIL CANON ATLAS",
+    "title": "Muttamil Literature — Sangam to Print Revival",
+    "lines": [
+      "From Akam-Puram Thinai poetics & Five Epics to 96 Prabandhams",
+      "Tracing Ottakoothar, Kalladam & Madras 19th-c. print rescues"
+    ],
+    "accent": "magenta"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Muttamil Poetics & Sangam Peaks",
+      "accent": "teal",
+      "edge_label": "Poetics & Sangam",
+      "lead": {
+        "badge": "LEVEL 3 · ECOLOGY & ANTHOLOGIES",
+        "title": "Akam-Puram, Ettuthogai & Pattuppattu",
+        "lines": [
+          "Five-Thinai ecology mirrors inner human love & civic valor",
+          "Bards sing of Murugan, Madurai & Sangam cosmic harmony"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Muttamil, Thinai & Meyppadu",
+          "badge": "CH 1 · POETICS",
+          "lines": [
+            "Iyal-Isai-Natakam triad, Akam-Puram & 5-Thinai ecology",
+            "Ullurai Uvamam, Iraichi, Yappu prosody & rhetoric"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sangam Corpus"
+        },
+        {
+          "title": "Ch 2: Pattuppattu, Kalittokai, Paripadal",
+          "badge": "CH 2 · SANGAM PEAKS",
+          "lines": [
+            "Thirumurugatruppadai, Madurai Kanchi & Kurinjippattu",
+            "Nedunalvadai, Pattinappalai, Kalittokai & Paripadal"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Subtle Art"
+        },
+        {
+          "title": "Ullurai & Iraichi Ecological Symbolism",
+          "badge": "PRAXIS · READING",
+          "lines": [
+            "Decoding unspoken emotional truth via flora, fauna & seasons",
+            "Reading Ettuthogai & Pattuppattu with landscape sensitivity"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Ecology"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Epics & 96 Sitrilakkiyam Forms",
+      "accent": "indigo",
+      "edge_label": "Epics & Genres",
+      "lead": {
+        "badge": "LEVEL 3 · MORAL & GENRE MASTERY",
+        "title": "Five Great Epics & 96 Prabandhams",
+        "lines": [
+          "Pathinenkilkanakku & Five Epics fuse civic ethics & karma",
+          "96 Sitrilakkiyam forms blossom into devotional craft"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Ethical Texts & Five Epics",
+          "badge": "CH 3 · EPICS",
+          "lines": [
+            "Pathinenkilkanakku, Silappadikaram (Puhar-Madurai-Vanji)",
+            "Manimekalai, Civaka Chintamani & five minor epics"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "96 Genres"
+        },
+        {
+          "title": "Ch 4: 96 Sitrilakkiyam Prabandhams",
+          "badge": "CH 4 · PRABANDHAM",
+          "lines": [
+            "Pillaitamil, Ula, Parani, Kovai, Antadhi & Kalambakam",
+            "Kuravanji, Pallu & Thoothu messenger poetics"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Craft"
+        },
+        {
+          "title": "Silappadikaram Triad & Pillaitamil",
+          "badge": "BRANCH · ARCHITECTURE",
+          "lines": [
+            "Tracking justice, karma & chastity across three capitals",
+            "Celebrating ten childhood stages in Pillaitamil hymns"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Genre Design"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ottakoothar & Regional Classics",
+      "accent": "crimson",
+      "edge_label": "Court & Bhakti",
+      "lead": {
+        "badge": "LEVEL 3 · MEDIEVAL MASTERS",
+        "title": "Chola Laureate & Devotional Gems",
+        "lines": [
+          "Ottakoothar elevates Parani & Ula in Chola royal courts",
+          "Kalladam, Sathakam & Irattaiyar fuse scholarship & wit"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Kavichakravarthy Ottakoothar",
+          "badge": "CH 5 · CHOLA COURT",
+          "lines": [
+            "Thakkayagapparani (Pazhaiya Urai), Moovar Ula & Uttara",
+            "Kulothungan Pillaitamil & Eetti Ezhupathu craft"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Regional Gems"
+        },
+        {
+          "title": "Ch 6: Kalladam, Sathakam & Irattaiyar",
+          "badge": "CH 6 · REGIONAL GEMS",
+          "lines": [
+            "Kalladam (1872), Thondaimandala Sathakam & Irattaiyar",
+            "Thillai-Ekambaranathar works & 1926 Prabandha Thirattu"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Poetic Wit"
+        },
+        {
+          "title": "Kalambakam & Sannidhi Devotion",
+          "badge": "PRAXIS · APPRECIATION",
+          "lines": [
+            "Delighting in twin-poet Kalambakam meters & punning beauty",
+            "Preserving 100-verse Sathakam regional civic histories"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Meter Mastery"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Chennai Print Renaissance",
+      "accent": "gold",
+      "edge_label": "Palm-Leaf Rescue",
+      "lead": {
+        "badge": "LEVEL 3 · 19TH–20TH CENTURY REVIVAL",
+        "title": "1908 Anthology, U.Ve.Sa. & C.W.T.",
+        "lines": [
+          "Dedicated scholars rescued decaying palm-leaves into print",
+          "Madurai Fourth Sangam & Madras presses democratized learning"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Madras Print & Manuscript Rescue",
+          "badge": "CH 7 · RENAISSANCE",
+          "lines": [
+            "1908 200-Song Anthology & 1857 Kandapuranak Keerthanai",
+            "C.W. Thamotharampillai, U.Ve.Sa. & Madurai Fourth Sangam"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Stewardship"
+        },
+        {
+          "title": "Palm-Leaf Collation & Print Care",
+          "badge": "PRAXIS · SCHOLARSHIP",
+          "lines": [
+            "Honoring tireless manuscript collation across rural mutts",
+            "Keeping classical poetry accessible for modern households"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Text Rescue"
+        },
+        {
+          "title": "Muttamil Synthesis in Daily Culture",
+          "badge": "BRANCH · LIVING ART",
+          "lines": [
+            "Reciting Sangam Akam-Puram, Epics & 1908 folk anthologies",
+            "Bridging Abithana Chintamani lookup with verse appreciation"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Canon"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Muttamil Continuum From Sangam Groves to Print Revival",
+    "lines": [
+      "Move fluidly across Thinai poetics, Five Epics & 96 Prabandhams",
+      "Honor U.Ve.Sa. & Thamotharampillai by reading classics closely"
+    ],
+    "accent": "gold"
+  }
+}

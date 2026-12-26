@@ -1,0 +1,171 @@
+{
+  "title": "Unaviyal — Vedic Ahara, Triguna & Siddha Food Science",
+  "subtitle_footer": "UNAVIYAL · VEDIC & SIDDHA NUTRITION SCIENCE",
+  "sources": "Taittiriya Upanishad · Gita Ch.17 · Charaka · Kural 95 · Pathartha Guna Chintamani",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Annam Brahma: Food as Sacred Nourishment",
+    "lines": [
+      "From Pranahuti gratitude & Gita Triguna Ahara to Shad-Rasa balance",
+      "Uniting Kural 95 Mitahara, Siddha herbs, Ritucharya & Annadanam"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Annam Brahma & Triguna Ahara",
+      "accent": "gold",
+      "edge_label": "Theology & Mind",
+      "lead": {
+        "badge": "LEVEL 3 · SACRED AHARA",
+        "title": "Sacred Meal Theology & Mind Qualities",
+        "lines": [
+          "Food sustains Annamaya Kosha and purifies inner consciousness",
+          "Gita Ch.17 contrasts Sattvic, Rajasic, Tamasic & processed food"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Annam Brahma & Pranahuti",
+          "badge": "ANNAM BRAHMA",
+          "lines": [
+            "Taittiriya Bhrigu Valli, Annam Na Nindyat & fivefold Pranahuti",
+            "Ahara Shuddhi -> Sattva Shuddhi, Brahmarpanam & farmer gratitude"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Offering"
+        },
+        {
+          "title": "Ch 2: Triguna Nutrition (Gita Ch. 17)",
+          "badge": "TRIGUNA DIET",
+          "lines": [
+            "Sattvic clarity vs Rajasic restlessness & Tamasic depletion",
+            "Charaka's 9 daily staples, ultra-processed food critique & Ahimsa"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sattvic Plate"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–5: Six Rasas, Kural 95 & Siddha",
+      "accent": "teal",
+      "edge_label": "Tastes & Digestion",
+      "lead": {
+        "badge": "LEVEL 3 · METABOLIC SCIENCE",
+        "title": "Dosha Balance, Agni & Unave Marundhu",
+        "lines": [
+          "Shad-Rasa six-taste science balances Vata, Pitta & Kapha per meal",
+          "Thirukkural Ch. 95 Mitahara & Siddha spices turn kitchen into care"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Six Rasas & Tridosha Equilibrium",
+          "badge": "SHAD-RASA",
+          "lines": [
+            "Madhura-Amla-Lavana-Katu-Tikta-Kashaya & Rasa-Veerya-Vipaka",
+            "Balancing Vata-Pitta-Kapha through traditional Tamil meal sequence"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Tastes"
+        },
+        {
+          "title": "Ch 4: Jatharagni, Mitahara & Kural 95",
+          "badge": "MITAHARA",
+          "lines": [
+            "Digesting prior meal first (Kural 942-947) & 2:1:1 stomach rule",
+            "Sapta Dhatus to Ojas radiance & mindful silent eating discipline"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kural 95"
+        },
+        {
+          "title": "Ch 5: Siddha Kitchen & Ancient Millets",
+          "badge": "UNAVE MARUNDHU",
+          "lines": [
+            "Pathartha Guna Chintamani, 5-spice box, Vallarai-Agathi-Murungai",
+            "Thinai-Varagu-Ragi millets, Pazhaya Soru ferments & Triphala care"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Siddha Kitchen"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 6–7: Ritucharya, Fasting & Annadanam",
+      "accent": "crimson",
+      "edge_label": "Seasons & Sharing",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING RHYTHM",
+        "title": "Seasonal Rhythm, Safety & Sacred Sharing",
+        "lines": [
+          "Adapting diet across six seasons while avoiding Viruddha Ahara",
+          "Transforming temple Naivedyam & Annadanam into zero-waste care"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Ritucharya, Viruddha & Upavasa",
+          "badge": "RITUCHARYA",
+          "lines": [
+            "Adana-Visarga solstices, 6-season menus & incompatible food rules",
+            "Honey-ghee-curd cautions, Ekadashi-Pradosha fast & safety limits"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Seasons"
+        },
+        {
+          "title": "Ch 7: Naivedyam, Annadanam & Kitchen",
+          "badge": "ANNADANAM",
+          "lines": [
+            "Temple Prasadam, Atithi Yajna (Gita 3.13) & Vallalar hearth",
+            "Zero food waste, ecological dharma, cookware & cook's calm mind"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shared Grace"
+        },
+        {
+          "title": "Conscious Modern Kitchen Integration",
+          "badge": "APPLICATION",
+          "lines": [
+            "Bringing Vedic-Siddha seasonality & gratitude into modern homes",
+            "Feeding body, purifying mind & serving community with zero waste"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Modern Kitchen"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Ahara Shuddhi -> Sattva Shuddhi -> Shared Compassion",
+    "lines": [
+      "Honoring Annam Brahma with Mitahara, Six Rasas & millets sustains Ojas & clarity",
+      "From temple Naivedyam to Vallalar's hearth, every meal becomes grateful sacred Yajna"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "38",
+  "slug": "unaviyal"
+}

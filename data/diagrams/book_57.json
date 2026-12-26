@@ -1,0 +1,235 @@
+{
+  "book_key": "57",
+  "slug": "siddhanthaviyal",
+  "title": "Siddhanthaviyal — Saiva Siddhanta, 14 Shastras & 36 Tattvas",
+  "subtitle_footer": "SIDDHANTHAVIYAL · RESEARCH EDITION · BOOK 57",
+  "sources": "14 Meykanda Shastras · Sivagnana Bodham · Kasivasi Senthinathaiyar 1907 Nilakantha Bhashya & 1904 Tattva Chart · Siddhanta Deepika",
+  "root": {
+    "badge": "LEVEL 1 · SAIVA SIDDHANTA & SIVADVAITA ATLAS",
+    "title": "Pati-Pashu-Pasha & Siva-Sayujya Realization",
+    "lines": [
+      "From Meykandar's 12 Sutras & 14 Shastras to 36 cosmic Tattvas",
+      "Uniting Jaffna Sivadvaita, Alavai logic & 4-fold Sadhana"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Mupporul & Sivagnana Bodham",
+      "accent": "indigo",
+      "edge_label": "Ontology & Sutras",
+      "lead": {
+        "badge": "LEVEL 3 · ETERNAL TRIAD",
+        "title": "Pati-Pashu-Pasha & 12 Sutras",
+        "lines": [
+          "Three eternal verities framed by Thadasta & Swarupa marks",
+          "Meykandar's 12 Sutras unfold proof, nature, path & fruition"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Mupporul (Pati, Pashu, Pasha)",
+          "badge": "CH 1 · ONTOLOGY",
+          "lines": [
+            "Thothiram vs Shastram; Siva's 8 attributes & Thadasta marks",
+            "Soul (Pashu) & three Malas: Anava, Karma & Maya (Pasha)"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "12 Sutras"
+        },
+        {
+          "title": "Ch 2: Sivagnana Bodham (12 Sutras)",
+          "badge": "CH 2 · MEYKANDAR",
+          "lines": [
+            "Pramana (1-3), Ilakkana (4-6), Sadhana (7-9) & Payan (10-12)",
+            "Santhana Kuravar lineage from Nandidevar to Umapathi"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fourfold Arc"
+        },
+        {
+          "title": "Satkaryavada & Soul As Mirror",
+          "badge": "BRANCH · METAPHYSICS",
+          "lines": [
+            "Nothing arises from nothing; soul takes color of its company",
+            "Turning Pashu from dark Anava attachment toward Arul light"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Mirror Soul"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "14 Shastras & 36 Tattva Map",
+      "accent": "teal",
+      "edge_label": "Shastras & Tattvas",
+      "lead": {
+        "badge": "LEVEL 3 · CANON & COSMIC CHART",
+        "title": "Meykanda Shastras & 1904 Chart",
+        "lines": [
+          "14 treatises systematically deepen theology & inner yoga",
+          "36 Tattvas & 10 Dasakaryam stages map liberation's ladder"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Fourteen Meykanda Shastras",
+          "badge": "CH 3 · CANON",
+          "lines": [
+            "Tiruvuntiyar, Tirukkalirruppadiyar, Siddhiyar & Unmai",
+            "Sivaprakasam (1306), Tiruvarutpayan & Umapathi's Ashtakam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "36 Tattvas"
+        },
+        {
+          "title": "Ch 4: 36 Tattvas & Dasakaryam",
+          "badge": "CH 4 · 1904 CHART",
+          "lines": [
+            "Senthinathaiyar's 1904 3-tier Tattva chart (5-7-24 split)",
+            "Kevala-Sakala-Suddha states & 10 Dasakaryam stages"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ascent"
+        },
+        {
+          "title": "Dasakaryam Tenfold Self-Witness",
+          "badge": "PRAXIS · CONTEMPLATION",
+          "lines": [
+            "Progressing from Tattva-Rupa discernment to Siva-Bhoga",
+            "Using 1904 Jaffna chart to separate soul from 36 instruments"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ten Stages"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Dialectics & Sivadvaita Vedanta",
+      "accent": "crimson",
+      "edge_label": "Logic & Bhashya",
+      "lead": {
+        "badge": "LEVEL 3 · TARKA & JAFFNA CORPUS",
+        "title": "Siddhiyar Logic & Nilakantha Bhashya",
+        "lines": [
+          "Parapakkam & Sankalpa Nirakaranam engage rival Indian schools",
+          "Senthinathaiyar, Navalar & Deepika unite Vedanta & Siddhanta"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Siddhiyar & Nirakaranam Logic",
+          "badge": "CH 5 · DIALECTICS",
+          "lines": [
+            "Alavai Iyal epistemology, Parapakkam & Supakkam proofs",
+            "Umapathi's Sankalpa Nirakaranam subtle school dialogues"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sivadvaita"
+        },
+        {
+          "title": "Ch 6: Sivadvaita & Eelam Bridge",
+          "badge": "CH 6 · NILAKANTHA",
+          "lines": [
+            "Senthinathaiyar's 1907 Tamil Nilakantha Brahma Sutra Bhashya",
+            "Navalar rigor, Sabaratna Mudaliyar & Siddhanta Deepika"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Harmony"
+        },
+        {
+          "title": "Pasupati Adhikaranam Synthesis",
+          "badge": "BRANCH · VEDANTA",
+          "lines": [
+            "Reconciling Agamic Saiva path with Brahma Sutras 2.2.35-38",
+            "Preserving 14-volume English-Tamil Siddhanta Deepika bridge"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "East-West Bridge"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Fourfold Sadhana & Siva-Sayujya",
+      "accent": "gold",
+      "edge_label": "Sadhana & Union",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING PATH TO SAYUJYA",
+        "title": "Charya to Jnana & Kailasa Awakening",
+        "lines": [
+          "Four graduated paths mirror Appar, Sambandar, Sundarar, Manikkar",
+          "Panchakshara Sadhana blossoms into non-dual Siva-Sayujya"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Fourfold Sadhana & Sayujya",
+          "badge": "CH 7 · LIBERATION",
+          "lines": [
+            "Charya-Saloka, Kriya-Samipa, Yoga-Sarupa & Jnana-Sayujya",
+            "Panchakshara, Kailasa Parampara & Anainthor Thanmai"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living State"
+        },
+        {
+          "title": "Panchakshara & En-Vagai Bhakti",
+          "badge": "PRAXIS · MANTRA",
+          "lines": [
+            "Moving from gross to subtle Panchakshara contemplation",
+            "Practicing eightfold bhakti & selfless temple service daily"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Grace Mantra"
+        },
+        {
+          "title": "Anainthor Thanmai — Living Jivanmukta",
+          "badge": "BRANCH · FRUITION",
+          "lines": [
+            "Abiding in Sat-Chit-Ananda without pride or Mala-clinging",
+            "Honoring Advaita-not-two union in Siva's loving presence"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Siva-Sayujya"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "From Mupporul Discrimination to Luminous Siva-Sayujya",
+    "lines": [
+      "Walk Charya-Kriya-Yoga-Jnana through 14 Shastras & 36 Tattvas",
+      "Unite Nilakantha Sivadvaita rigor with Kailasa Panchakshara grace"
+    ],
+    "accent": "gold"
+  }
+}

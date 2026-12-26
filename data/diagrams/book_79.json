@@ -1,0 +1,183 @@
+{
+  "book_key": "79",
+  "slug": "atchiyiyal",
+  "title": "Atchiyiyal — Vedic & Tamil Statecraft & Dharma",
+  "subtitle_footer": "ATCHIYIYAL · BOOK 79 · RESEARCH ARCHIVE",
+  "sources": "Thirukkural Porutpal · Kautilya Arthashastra · Vidura Niti · Shanti Parva · Uthiramerur · Purananuru",
+  "root": {
+    "badge": "LEVEL 1 · SENGONMAI & RAJADHARMA",
+    "title": "Right Sceptre, Audits & Servant Leadership",
+    "lines": [
+      "From Leader's Indriyajaya Self-Mastery to Constitutional Audits",
+      "Synthesizing Porutpal, Arthashastra, Vidura Niti & Chola Variyams"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Sengonmai Self-Mastery & Porutpal",
+      "accent": "teal",
+      "edge_label": "Ethical Core",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Conquering Six Inner Foes & Four-Gate Strategy",
+        "lines": [
+          "Inside-Out Control: Senses Before Ministers & Daily Access",
+          "Six State Pillars, Rebuke-Welcome Counsel & Integrity Vetting"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Foundations of Sengonmai & Indriyajaya",
+          "badge": "SELF-MASTERY",
+          "lines": [
+            "Sovereign as World's Life-Breath & Four Leadership Sciences",
+            "Millet-Seed Self-Correction, Anti-Complacency & 8-Part Day"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inside-Out Rule"
+        },
+        {
+          "title": "Ch 2: Thirukkural Porutpal Statecraft",
+          "badge": "KURALS 381–660",
+          "lines": [
+            "6 Pillars, 4-Stage Treasury & Rebuke-Welcome Counsel (447)",
+            "4 Strategic Gates, Upadha Vetting & 3-Source Intelligence"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4-Gate Strategy"
+        },
+        {
+          "title": "Rebuke-Welcome Counsel & Purity of Action",
+          "badge": "SAFEGUARD",
+          "lines": [
+            "Inviting Bitter Truth From Wise Advisors (Kurals 389, 447)",
+            "Independent Intelligence Cross-Checking & Pure Execution"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Truth Culture"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Arthashastra, Vidura & Kudavolai",
+      "accent": "gold",
+      "edge_label": "Systems & Law",
+      "lead": {
+        "badge": "LEVEL 3 · GOVERNANCE ENGINE",
+        "title": "Welfare State, Crisis Counsel & Chola Democracy",
+        "lines": [
+          "Saptanga, Yogakshema Welfare, Anti-Embezzlement & Shadgunya",
+          "Bhishma–Vidura Pandita Ethics & 919 CE Uthiramerur Charter"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Kautilya's Arthashastra & Yogakshema",
+          "badge": "ARTHASHASTRA",
+          "lines": [
+            "Saptanga Single-Wheel Law, 40 Embezzlement Audits & Kantaka",
+            "Shadgunya Policy, Equal-Gain Peace & Vyasana Risk Triage"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Welfare & Audit"
+        },
+        {
+          "title": "Ch 4: Mahabharata Rajadharma & Vidura Niti",
+          "badge": "CRISIS ETHICS",
+          "lines": [
+            "Shanti Parva Anti-Anarchy & Bee-Like Gentle Taxation",
+            "Vidura Pandita Portrait, 4 Speech Gates & Counsel Protection"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pandita Wisdom"
+        },
+        {
+          "title": "Ch 5: Chola Kudavolai & Sangam Royal Ethics",
+          "badge": "CONSTITUTION",
+          "lines": [
+            "Uthiramerur 5 Variyams, 7-Degree Corrupt Disqualification",
+            "Rajaraja Ledger Epigraphy, Pisiranthaiyar & Hydraulic Dharma"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ballot & Ledger"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Impartial Justice & Servant Rule",
+      "accent": "cobalt",
+      "edge_label": "Justice & Service",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING ACCOUNTABILITY",
+        "title": "Unbiased Bench & Digital Trusteeship",
+        "lines": [
+          "Manuneedhi Cholan, Kannagi Trial & Proportional Restraint",
+          "Servant Governance, Whistleblowers & Youth Trusteeship"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Impartial Justice & Rule of Dharma",
+          "badge": "SENGONMAI",
+          "lines": [
+            "Kural 4-Step Inquiry, Manuneedhi Bell & Pandya Accountability",
+            "Prahlada Verdict, Karikala Bench & Proportional Punishment"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Equal Bench"
+        },
+        {
+          "title": "Ch 7: Modern Civic & Servant Leadership",
+          "badge": "TRUSTEESHIP",
+          "lines": [
+            "Digital Kudavolai Boards, Integrity Audits & Whistleblowers",
+            "Crisis Effort Over Fate & Five Jewels of a Noble Nation"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Servant Rule"
+        },
+        {
+          "title": "Yaadhum Oore & Sarva-Bhuta-Hita Nationhood",
+          "badge": "GLOBAL CIVICS",
+          "lines": [
+            "Shifting Youth Culture From Entitlement to Civic Trusteeship",
+            "Global Family Ethos Rooted in Transparent Accountability"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Trusteeship"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · INDRIYAJAYA TO KUDAVOLAI",
+    "title": "Self-Mastered Leaders & Transparent Systems",
+    "lines": [
+      "Unites Porutpal, Kautilya Audits, Vidura & Chola Kudavolai",
+      "Rule: Conquer Inner Foes, Welcome Rebuke & Serve Welfare"
+    ],
+    "accent": "crimson"
+  }
+}

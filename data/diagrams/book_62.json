@@ -1,0 +1,183 @@
+{
+  "book_key": "62",
+  "slug": "oliyiyal-jyoti",
+  "title": "Oliyiyal (Jyoti) — Supreme Light & Transformation",
+  "subtitle_footer": "OLIYYIYAL (LIGHT) · BOOK 62 · RESEARCH ARCHIVE",
+  "sources": "Sri Aurobindo (Mystic Fire, Mind of Light, Life Divine) · The Mother · Bharatiyar · Pondicherry & Vadalur",
+  "root": {
+    "badge": "LEVEL 1 · SUPRAMENTAL LIGHT",
+    "title": "Agni-Jyoti, Surya-Savitri & Luminous Matter",
+    "lines": [
+      "Descending Truth-Light from Vedic Altar to Cellular Matter",
+      "Pondicherry–Vadalur Lineage of Integral Transformation"
+    ],
+    "accent": "gold"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Inner Jyoti & Hymns to Mystic Fire",
+      "accent": "solar",
+      "edge_label": "Awakening Flame",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "From Solar Symbol to Inner Flame",
+        "lines": [
+          "Asato Ma Sad Gamaya, Gayatri Savitr & Ajna Third Eye",
+          "Agni Kavikratu as Awakened Human Aspiration"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Light as Consciousness in Vedapuri",
+          "badge": "JYOTI DARSHANA",
+          "lines": [
+            "Lifting the Golden Lid Beyond Sun, Moon & Lightning",
+            "Chinmudra Awakening & Bringing Light to Terrestrial Life"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Sun"
+        },
+        {
+          "title": "Ch 2: Sri Aurobindo's Hymns to Mystic Fire",
+          "badge": "AGNI TAPAS",
+          "lines": [
+            "Agnim Ile Purohitam, Vaishvanara & Seven Tongues of Fire",
+            "Bhrigus & Angirases Recovering Hidden Flame via Abhipsa"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Seer-Will"
+        },
+        {
+          "title": "Go, Ghrita & Double-Meaning Mystic Key",
+          "badge": "HERMENEUTIC",
+          "lines": [
+            "Light-Rays (Go) & Luminous Clarity (Ghrita) in Inner Altar",
+            "Decoding Ritual Symbols into Dynamic Spiritual Aspiration"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Flame"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Savitri, The Mother & Solar Bharati",
+      "accent": "indigo",
+      "edge_label": "Descent of Light",
+      "lead": {
+        "badge": "LEVEL 3 · TRANSFORMATION",
+        "title": "Mind of Light & Cellular Illumination",
+        "lines": [
+          "Surya-Savitri Dawn, Vijnanamaya Kosha & Mind of the Cells",
+          "Bharatiyar's Agni-Kunjondru, Gnana Ratham & Sakti Radiance"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Surya-Savitri & The Mind of Light",
+          "badge": "SUPRAMENTAL",
+          "lines": [
+            "Usha Breaking Night, Sarama Tracking Subconscient Light",
+            "Vijnanamaya Evolution Anchoring the Age of Truth"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Perpetual Dawn"
+        },
+        {
+          "title": "Ch 4: The Mother & Cellular Illumination",
+          "badge": "MIND OF CELLS",
+          "lines": [
+            "Four Aspects of Shakti, Silent Mind & Vital Purification",
+            "Pondicherry Samadhi, Matrimandir Ray & Descent of Grace"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cellular Light"
+        },
+        {
+          "title": "Ch 5: Bharatiyar's Pondicherry Solar Vision",
+          "badge": "SURYA VISION",
+          "lines": [
+            "Agni-Kunjondru Kanden, Gnayiru Vanakkam & Gnana Ratham",
+            "Cosmic Unity in Sea-Waves & Pudiya Aathichoodi Courage"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Solar Freedom"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Vadalur Corridor & Luminous Living",
+      "accent": "teal",
+      "edge_label": "Light-Body & Action",
+      "lead": {
+        "badge": "LEVEL 3 · REALIZATION",
+        "title": "Siddhar Emptying, Suddha Deha & 3Ds",
+        "lines": [
+          "Pondicherry–Vadalur Arutperunjothi Light-Body Tradition",
+          "Dawn Solar Contemplation, Transparency & Noble Action"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Siddhars & Vadalur Light Corridor",
+          "badge": "ARUTPERUNJOTHI",
+          "lines": [
+            "Kullaswamy's Empty Cup, Siddhananda & Thollakkathu Grace",
+            "Vallalar's Suddha-Pranava-Jnana Deha & Jeevakarunya Key"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Light-Body"
+        },
+        {
+          "title": "Ch 7: Applied Oliyiyal & Luminous Action",
+          "badge": "DAILY PRACTICE",
+          "lines": [
+            "Dawn Solar Contemplation, Heart-Cave Karma & Transparency",
+            "Dissolving Anger-Fear Shadows via Courageous Discernment"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Radical Sincerity"
+        },
+        {
+          "title": "Duty, Discipline & Dignity (3Ds) of Light",
+          "badge": "MESSENGER",
+          "lines": [
+            "Think with Light, Act with Courage in Everyday Karma Yoga",
+            "Radiating Pondicherry's Illumination for Global Harmony"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Global Harmony"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · AGNI TO ARUTPERUNJOTHI",
+    "title": "Earth Transformed by Descending Truth-Light",
+    "lines": [
+      "Unites Rig Vedic Agni, Mind of Light & Vallalar's Suddha Deha",
+      "Practice: Dawn Solar Calm, Sincerity, Compassion & 3D Action"
+    ],
+    "accent": "cobalt"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "book_key": "50",
+  "slug": "chintamaniyiyal",
+  "title": "Chintamaniyiyal — Abithana Chintamani & Tamil Encyclopedias",
+  "subtitle_footer": "CHINTAMANIYIYAL · RESEARCH EDITION · BOOK 50",
+  "sources": "Singaravelu Mudaliyar Abithana Chintamani (1910/1934) · Sri Lanka Indhu Kalaikkalanjiyam · Kangeyar Urichol · Kannappa Dictionary",
+  "root": {
+    "badge": "LEVEL 1 · ENCYCLOPEDIC KNOWLEDGE ATLAS",
+    "title": "Tamil-Vedic Encyclopedic Tradition & Rigor",
+    "lines": [
+      "From Divakaram-Urichol Nigandus to 1,651p Abithana Chintamani",
+      "Uniting Chennai & Eelam lexicons via three-layer triangulation"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Nigandus & Abithana Chintamani",
+      "accent": "teal",
+      "edge_label": "Lexicon Evolution",
+      "lead": {
+        "badge": "LEVEL 3 · LEXICOGRAPHIC SHIFT",
+        "title": "From Verse Nigandu to A-Z Prose",
+        "lines": [
+          "Classical metrical Nigandus bridged by Kangeyar & Moli Nul",
+          "Singaravelu Mudaliyar builds 11-domain A-Z encyclopedia"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chintamani Ideal & Nigandus",
+          "badge": "CH 1 · ROOTS",
+          "lines": [
+            "Divakaram, Pingalandai, Choodamani & Kangeyar Urichol",
+            "Solving proper-noun gap via 3-tier Tamil knowledge stack"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "1910-34 Opus"
+        },
+        {
+          "title": "Ch 2: Abithana Chintamani (1910-34)",
+          "badge": "CH 2 · ARCHITECTURE",
+          "lines": [
+            "A. Singaravelu Mudaliyar's 11-domain Pure-Tamil A-Z grid",
+            "1934 posthumous expansion, Grantha bridge & source notes"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ordering"
+        },
+        {
+          "title": "Three-Tier Semantic Knowledge Stack",
+          "badge": "BRANCH · LEXICONS",
+          "lines": [
+            "Linking etymology (Moli Nul), Nigandu & encyclopedic entry",
+            "Ensuring unbiased editorial tone with parenthetical citations"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Lookup"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Cosmology, 64 Arts & Biographies",
+      "accent": "indigo",
+      "edge_label": "Sacred Index",
+      "lead": {
+        "badge": "LEVEL 3 · DOMAINS 1–11",
+        "title": "Puranic Cosmos, Arts & Saintly Lives",
+        "lines": [
+          "Indexing 18 Puranas, 28 Agamas & 64 Chatusshashti Kalas",
+          "Profiling Rishis, 18 Siddhars, 63 Nayanmars & 12 Azhwars"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Vedic, Agamic & Arts Index",
+          "badge": "CH 3 · COSMOS & ARTS",
+          "lines": [
+            "Creation, Yugas, 18 Puranas, 28 Shaiva Agamas & Ratna lore",
+            "64 Classical Arts, Indian Darshanas & sacred epithets"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Lineages"
+        },
+        {
+          "title": "Ch 4: Sacred Biographies & Poets",
+          "badge": "CH 4 · SAINTS & POETS",
+          "lines": [
+            "Sapta Rishis, Agastya, 18 Siddhars & 63 Nayanmars",
+            "12 Azhwars, Sangam poets, medieval laureates & pontiffs"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Synthesis"
+        },
+        {
+          "title": "Cross-Sectarian Encyclopedic Breadth",
+          "badge": "PRAXIS · BALANCE",
+          "lines": [
+            "Cataloging Saiva, Vaishnava, Shakta & Sangam treasures fairly",
+            "Connecting literary legends cleanly to classical canons"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Fair Index"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamilakam Polity & Eelam Bridge",
+      "accent": "crimson",
+      "edge_label": "Land & Dictionaries",
+      "lead": {
+        "badge": "LEVEL 3 · GEOGRAPHY & 20TH-C. WORKS",
+        "title": "Polity, Eelam & 5-in-1 Dictionary",
+        "lines": [
+          "Mapping Tamil dynasties, 24 Kottams, rivers & temple towns",
+          "Linking Sri Lanka's Indhu Kalaikkalanjiyam & 5-in-1 lexicon"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Polity, Rivers & Institutions",
+          "badge": "CH 5 · GEOGRAPHY",
+          "lines": [
+            "Solar-Lunar lineages, Tamil dynasties & 24 Kottam nadus",
+            "Handloom guilds, temple endowments, Mathams & Sangams"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Eelam Corpus"
+        },
+        {
+          "title": "Ch 6: Indhu Kalaikkalanjiyam & 5-in-1",
+          "badge": "CH 6 · EELAM & MADRAS",
+          "lines": [
+            "Sri Lanka Hindu Dept. encyclopedia & Pancha Ishwarams",
+            "Paloor Kannappa Mudaliar's 5-division literary dictionary"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bridge"
+        },
+        {
+          "title": "Pancha Ishwarams & Civic Institutions",
+          "badge": "BRANCH · HERITAGE",
+          "lines": [
+            "Tracing Tamil-Eelam sacred continuity & Matham philanthropy",
+            "Using 5-in-1 cross-indexes for rapid literary lookup"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Cross-Index"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Attribution Firewall & Rigor",
+      "accent": "purple",
+      "edge_label": "Verification",
+      "lead": {
+        "badge": "LEVEL 3 · SCHOLARLY ETHICS",
+        "title": "Triangulation & Knowledge Dharma",
+        "lines": [
+          "Distinguishing myth from epigraphic history transparently",
+          "Building AI-era scholarship on verified primary citations"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Research Rigor & Verification",
+          "badge": "CH 7 · METHOD",
+          "lines": [
+            "Namasivaya Mudaliar's myth-vs-history discipline",
+            "1910 vs 1934 edition checks & Attribution Firewall"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Audit Rules"
+        },
+        {
+          "title": "Three-Layer Triangulation Standard",
+          "badge": "PRAXIS · VERIFICATION",
+          "lines": [
+            "Cross-checking primary verse, lexicon & inscription records",
+            "Flagging editorial insertions separately from 1910 originals"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dual Check"
+        },
+        {
+          "title": "Preserving Knowledge as Living Dharma",
+          "badge": "BRANCH · AI ETHICS",
+          "lines": [
+            "Bringing Chennai print revivals openly into digital archives",
+            "Guarding citation accuracy against hallucinated attributions"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Truthful Archive"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Encyclopedic Stewardship Anchored in Verified Sources",
+    "lines": [
+      "Navigate Abithana Chintamani & Eelam lexicons with precision",
+      "Protect Tamil-Vedic memory through strict source triangulation"
+    ],
+    "accent": "gold"
+  }
+}

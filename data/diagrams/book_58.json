@@ -1,0 +1,219 @@
+{
+  "book_key": "58",
+  "slug": "sengunthaviyal",
+  "title": "Sengunthaviyal — Prabandha Thirattu, Ottakoothar & 211 Stones",
+  "subtitle_footer": "SENGUNTHAVIYAL · RESEARCH EDITION · BOOK 58",
+  "sources": "1926 Sengunthar Prabandha Thirattu · Senguntha Puranam · Ottakoothar · 211 Inscriptions (Dr. S. Rasu) · Moli Nul · Abithana Chintamani",
+  "root": {
+    "badge": "LEVEL 1 · KAUMARA CRAFT & HERITAGE ATLAS",
+    "title": "Senguntha Heritage — Valor, Craft & Scholarship",
+    "lines": [
+      "Tracing Navaveerar Kaumara devotion, Chola verse & 211 stones",
+      "Uniting handloom Karma Yoga, Madras print revival & civic seva"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Kaumara Origins & Literary Canon",
+      "accent": "gold",
+      "edge_label": "Mythos & Poetry",
+      "lead": {
+        "badge": "LEVEL 3 · PURANAM & PRABANDHAMS",
+        "title": "Navaveerar, 1926 Canon & Ottakoothar",
+        "lines": [
+          "Veerabahu & Navaveerar devotion anchor fearless righteousness",
+          "1926 Prabandha Thirattu & Chola classics shine in verse"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Navaveerar & Senguntha Puranam",
+          "badge": "CH 1 · ORIGINS",
+          "lines": [
+            "Veerabahu Devar, 8 brothers, 19-Padalam Puranam & Tiruvarur",
+            "Banugopan defeat & strict myth-vs-history scholarly hygiene"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "1926 Canon"
+        },
+        {
+          "title": "Ch 2: 1926 Prabandha Thirattu",
+          "badge": "CH 2 · ANTHOLOGY",
+          "lines": [
+            "Eetti Ezhupathu, Eluppelupathu & Pugazhendi Thirukkai",
+            "Sengunthar Pillaitamil, Kalithurai Antadhi & Dasangam"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Laureates"
+        },
+        {
+          "title": "Ch 3: Ottakoothar & Classical Poets",
+          "badge": "CH 3 · CHOLA POETS",
+          "lines": [
+            "Ottakoothar's Thakkayagapparani, Moovar Ula & Uttara",
+            "Irattaiyar, Kangeyar Urichol Nigandu & Padikasu Sathakam"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Poetic Ethos"
+        },
+        {
+          "title": "Myth-vs-History Citation Hygiene",
+          "badge": "PRAXIS · RIGOR",
+          "lines": [
+            "Honoring Puranic devotion distinctly from dated inscriptions",
+            "Studying 1926 Chennai print variants with editorial care"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Lens"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "211 Inscriptions & Craft as Yoga",
+      "accent": "indigo",
+      "edge_label": "Stone & Loom",
+      "lead": {
+        "badge": "LEVEL 3 · EPIGRAPHY & KARMA YOGA",
+        "title": "Kaikolar Stones & Handloom Ethics",
+        "lines": [
+          "211 inscriptions & 5 copper plates document temple trusteeship",
+          "Kanchipuram to Salem looms practice craftsmanship as Yoga"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: 211 Inscriptions & 5 Charters",
+          "badge": "CH 4 · EPIGRAPHY",
+          "lines": [
+            "Dr. S. Rasu's 211 stones, Kaikolar regiments & Thanathar",
+            "Tharikkadamai loom endowments, Chithirameli & guilds"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Artisan Yoga"
+        },
+        {
+          "title": "Ch 5: Handloom Craft & Civic Dharma",
+          "badge": "CH 5 · CRAFT AS YOGA",
+          "lines": [
+            "Handloom weaving as Karma Yoga across Kanchi-Salem-Erode",
+            "Ulaganeethi rhymes, 1857 Keerthanai, lakes & feeding halls"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Trusteeship"
+        },
+        {
+          "title": "Thanathar & Guild Trust Integrity",
+          "badge": "BRANCH · CIVIC TRUST",
+          "lines": [
+            "Serving as temple stewards, watershed builders & fair guilds",
+            "Triangulating copper plates against stone donation records"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Civic Duty"
+        },
+        {
+          "title": "Artisanal Perfection & Ulaganeethi",
+          "badge": "PRAXIS · WORK ETHIC",
+          "lines": [
+            "Weaving every thread with honesty, beauty & Ulaganeethi ethics",
+            "Supporting Thirupporur hymns & community feeding halls"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dignified Labor"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Chennai Revival & Universal Seva",
+      "accent": "teal",
+      "edge_label": "Print & Dharma",
+      "lead": {
+        "badge": "LEVEL 3 · MODERN RENAISSANCE",
+        "title": "Lexicographers & Universal Dharma",
+        "lines": [
+          "Singaravelu & Makaral Karthikeya built Tamil knowledge tools",
+          "Heritage culminates in ego-free teamwork & universal service"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Chennai Print & Lexicon Revival",
+          "badge": "CH 6 · RENAISSANCE",
+          "lines": [
+            "Singaravelu's Abithana Chintamani & Karthikeya's Moli Nul",
+            "Chennai presses, Mahajana Sangam & Senguntha Mithran"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Universal Ethic"
+        },
+        {
+          "title": "Ch 7: Valor, Craft, Study & Seva",
+          "badge": "CH 7 · DHARMA",
+          "lines": [
+            "Courage rooted in compassion, craft dignity & scholarship",
+            "Philanthropy as joy, ego-free teamwork & universal humanity"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living Legacy"
+        },
+        {
+          "title": "Three-Tier Knowledge Stewardship",
+          "badge": "BRANCH · SCHOLARSHIP",
+          "lines": [
+            "Maintaining editorial rigor across encyclopedia & etymology",
+            "Sharing cultural archives openly for global Tamil learners"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Open Letters"
+        },
+        {
+          "title": "Courage Rooted in Compassion",
+          "badge": "PRAXIS · CHARACTER",
+          "lines": [
+            "Harmonizing spiritual devotion with fearless civic kindness",
+            "Transforming pride of lineage into humble community seva"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Humble Seva"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Valor, Artisanal Craft & Scholarship United in Seva",
+    "lines": [
+      "Verify 211 stones & 1926 classics alongside Abithana Chintamani",
+      "Turn fearless courage & handloom discipline into humble service"
+    ],
+    "accent": "gold"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "book_key": "44",
+  "slug": "nadakaviyal",
+  "title": "Nadakaviyal — Natya Shastra, Rasa, Dasharupaka & Koothu",
+  "subtitle_footer": "NADAKAVIYAL · RESEARCH EDITION · BOOK 44",
+  "sources": "Bharata Natya Shastra · Dhananjaya Dasharupaka · Tolkappiyam Meyppattiyal · Silappadikaram · Kalidasa · Bhasa · Koothu",
+  "root": {
+    "badge": "LEVEL 1 · SACRED THEATRE FRAMEWORK",
+    "title": "Natya Veda — Consecrated Stage & Rasa Wisdom",
+    "lines": [
+      "Fifth Veda accessible to all, transforming sorrow into Rasa",
+      "Uniting Natya Shastra, Tolkappiyam Meyppadu & Tamil Koothu"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Fifth Veda, Stage & Rasa Theory",
+      "accent": "indigo",
+      "edge_label": "Origin & Rasa",
+      "lead": {
+        "badge": "LEVEL 3 · COSMIC & AESTHETIC BASE",
+        "title": "Natya Veda, Purvaranga & Rasa-Meyppadu",
+        "lines": [
+          "Theatre consecrated as microcosm of the three worlds",
+          "Sthayi Bhavas & Tamil Meyppadu awaken Sahridaya resonance"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Natya Veda (Fifth Veda)",
+          "badge": "CH 1 · ORIGIN",
+          "lines": [
+            "Sarvavarnika inclusivity & Trailokyanukaranam cosmic mirror",
+            "Shiva's 108 Karanas, Parvati's Lasya & Tauryatrika triad"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Consecration"
+        },
+        {
+          "title": "Ch 2: Sacred Stage & Purvaranga",
+          "badge": "CH 2 · ARCHITECTURE",
+          "lines": [
+            "Vikrishta, Chaturasra & Tryasra stages, Jarjara Puja",
+            "Sutradhara, Prastavana, Silappadikaram & Kakshya zones"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Aesthetics"
+        },
+        {
+          "title": "Ch 3: Rasa & Tolkappiyam Meyppadu",
+          "badge": "CH 3 · EMOTION",
+          "lines": [
+            "Rasa Sutra, 8 Sthayi & 33 Vyabhichari Bhavas, Shanta Rasa",
+            "Tolkappiyam 8 Meyppadugal & 32 psychological triggers"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sahridaya"
+        },
+        {
+          "title": "Sahridaya Aesthetic Detachment",
+          "badge": "PRAXIS · EMPATHY",
+          "lines": [
+            "Refining personal emotion into universal Rasa contemplation",
+            "Respecting consecrated stage discipline via Purvaranga rites"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Mirror"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Fourfold Abhinaya & Plot Craft",
+      "accent": "crimson",
+      "edge_label": "Craft & Structure",
+      "lead": {
+        "badge": "LEVEL 3 · DRAMATIC ENGINE",
+        "title": "Chaturvidha Abhinaya & Dasharupaka",
+        "lines": [
+          "Body, speech, costume & involuntary feeling convey truth",
+          "Five Avasthas & Five Sandhis weave tight dramatic arcs"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Chaturvidha Abhinaya Mastery",
+          "badge": "CH 4 · ACTING",
+          "lines": [
+            "Angika mudras-gaits, Vachika diction & Aharya costuming",
+            "Sattvika involuntary states rooted in meditative empathy"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dramaturgy"
+        },
+        {
+          "title": "Ch 5: Dasharupaka & Five-Act Plot",
+          "badge": "CH 5 · STRUCTURE",
+          "lines": [
+            "Vastu-Neta-Rasa triad, Five Avasthas & Five Arthaprakritis",
+            "Five Sandhis, Nayaka-Nayika typology & Ten Rupaka forms"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Synthesis"
+        },
+        {
+          "title": "Kinesiology & Sattvika Presence",
+          "badge": "PRAXIS · EMBODIMENT",
+          "lines": [
+            "Coordinating Charis, Karanas & Hasta Mudras with voice",
+            "Cultivating stillness so genuine Sattvika tears or awe arise"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Embodied Truth"
+        },
+        {
+          "title": "Pancha Sandhi Narrative Architecture",
+          "badge": "BRANCH · WRITING",
+          "lines": [
+            "Structuring Mukha to Nirvahana arcs in ethical storytelling",
+            "Matching Four Vrittis & Uparupakas to story temperament"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Story Craft"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sanskrit Classics & Tamil Koothu",
+      "accent": "teal",
+      "edge_label": "Repertoire",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING TRADITIONS",
+        "title": "Great Playwrights & Temple Koothu",
+        "lines": [
+          "From Bhasa, Kalidasa & Bhavabhuti to Madhavi's Arangetram",
+          "Folk & temple dramas carry Vedantic ethics to every village"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Classical Sanskrit Masterpieces",
+          "badge": "CH 6 · SANSKRIT",
+          "lines": [
+            "Bhasa's 13 plays, Kalidasa's Shakuntalam & Shudraka's clay",
+            "Bhavabhuti Uttararamacharita, Mudrarakshasa & Mattavilasa"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tamil Forms"
+        },
+        {
+          "title": "Ch 7: Tamil Koothu & Temple Theatre",
+          "badge": "CH 7 · KOOTHU",
+          "lines": [
+            "Silappadikaram 11 dances, Madhavi's Arangetram & 7 masters",
+            "Therukoothu, Kutrala Kuravanji, Bhagavata Mela & Pallu"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Heritage"
+        },
+        {
+          "title": "Dharmic Dilemma in Great Plays",
+          "badge": "BRANCH · ETHICS",
+          "lines": [
+            "Examining memory, duty & forgiveness across classical plays",
+            "Recognizing Koodiyattam & Pallava satire in living archives"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Moral Mirror"
+        },
+        {
+          "title": "Village Square to Sanctum Stage",
+          "badge": "PRAXIS · COMMUNITY",
+          "lines": [
+            "Sustaining all-night Therukoothu & Kuravanji folk education",
+            "Honoring drama as shared moral catharsis & joyful devotion"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Stage"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Sacred Theatre as Ethical Catharsis & Awakening",
+    "lines": [
+      "Join Bharata's Abhinaya & Pancha Sandhis with Tolkappiyam Meyppadu",
+      "Experience drama as consecrated Rasa pointing to inner clarity"
+    ],
+    "accent": "gold"
+  }
+}

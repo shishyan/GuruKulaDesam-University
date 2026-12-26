@@ -1,0 +1,219 @@
+{
+  "book_key": "56",
+  "slug": "poorvikaviyal",
+  "title": "Poorvikaviyal — Tamil Heritage via Kalvettiyal Epigraphy",
+  "subtitle_footer": "POORVIKAVIYAL · RESEARCH EDITION · BOOK 56",
+  "sources": "GOML South Indian Temple Inscriptions (T.N. Subramanian) · K.A. Nilakanta Sastri The Colas · 211 Sengunthar Stones · Ancient Jaffna",
+  "root": {
+    "badge": "LEVEL 1 · EPIGRAPHIC HERITAGE ATLAS",
+    "title": "Kalvettiyal — Tamil Civilization Carved in Stone",
+    "lines": [
+      "Reading Tamili, Vatteluttu, Grantha & copper-plates rigorously",
+      "Revealing Kudavolai democracy, guild ethics & Eelam antiquity"
+    ],
+    "accent": "slate"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Scripts, Temples & Chola Democracy",
+      "accent": "teal",
+      "edge_label": "Stone & Ballot",
+      "lead": {
+        "badge": "LEVEL 3 · CIVIC ARCHITECTURE",
+        "title": "Kalvettiyal, GOML & Kudavolai",
+        "lines": [
+          "7-clause stone charters verify dynasties, dates & endowments",
+          "Temples functioned as micro-credit banks, schools & courts"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Science of Kalvettiyal",
+          "badge": "CH 1 · EPIGRAPHY",
+          "lines": [
+            "Tamili, Vatteluttu hero-stones, Grantha & copper plates",
+            "Seven structural clauses & epigraphic authentication"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Civic Hub"
+        },
+        {
+          "title": "Ch 2: GOML Temple Inscriptions",
+          "badge": "CH 2 · INSTITUTIONS",
+          "lines": [
+            "T.N. Subramanian's 1,093p corpus: Devadana & Nandavilakku",
+            "Temples as banks, irrigation trusts, Ghatikas & courts"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Democracy"
+        },
+        {
+          "title": "Ch 3: Chola Kudavolai Democracy",
+          "badge": "CH 3 · UTHIRAMERUR",
+          "lines": [
+            "Nilakanta Sastri's The Colas: Ur, Sabha, Nagaram & Nadu",
+            "Parantaka I's Kudavolai pot-ballot, Variyams & Kanakku audit"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Accountability"
+        },
+        {
+          "title": "Kanakku Audit & Variyam Integrity",
+          "badge": "PRAXIS · GOVERNANCE",
+          "lines": [
+            "Enforcing strict asset disclosure & disqualification for fraud",
+            "Managing village irrigation & temple granaries transparently"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Rule"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Guilds, 211 Stones & Three Dynasties",
+      "accent": "crimson",
+      "edge_label": "Guilds & Kings",
+      "lead": {
+        "badge": "LEVEL 3 · TRADE & WATERWORKS",
+        "title": "Maritime Guilds, Looms & Charters",
+        "lines": [
+          "Ainurruvar & Manigramam guilds bridged oceans & inland fairs",
+          "211 Sengunthar stones & Pandya-Pallava plates record seva"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Maritime & 211 Guild Stones",
+          "badge": "CH 4 · GUILDS",
+          "lines": [
+            "Ainurruvar, Manigramam, Chithirameli & overseas stones",
+            "Dr. S. Rasu's 211 Sengunthar records, looms & 5 charters"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dynasties"
+        },
+        {
+          "title": "Ch 5: Pandya, Chera & Pallava Stones",
+          "badge": "CH 5 · CHARTERS",
+          "lines": [
+            "Velvikudi, Sinnamanur, Mangulam & Sittannavasal records",
+            "Mandagappattu, Kudumiyanmalai music & ancient tank sluices"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Public Works"
+        },
+        {
+          "title": "Ainurruvar & Handloom Guild Seva",
+          "badge": "BRANCH · ECONOMY",
+          "lines": [
+            "Linking Tharikkadamai loom guilds to temple lamps & shrines",
+            "Tracing Tamil merchant inscriptions across Southeast Asia"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ocean Trade"
+        },
+        {
+          "title": "Ancient Tank, Weir & Sluice Legacy",
+          "badge": "PRAXIS · WATER",
+          "lines": [
+            "Studying Pandya-Chola-Pallava stone inscriptions on hydrology",
+            "Honoring cross-dynastic patronage of music & learning"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Water Trusts"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Eelam Antiquity & Historiography",
+      "accent": "indigo",
+      "edge_label": "Eelam & Method",
+      "lead": {
+        "badge": "LEVEL 3 · EELAM & TRIANGULATION",
+        "title": "Ancient Jaffna & Three-Layer Method",
+        "lines": [
+          "Rasanayagam & Vaipava Malai document deep Eelam antiquity",
+          "Scientific triangulation guards history with living gratitude"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Ancient Jaffna & Vaipava Malai",
+          "badge": "CH 6 · EELAM ANTIQUITY",
+          "lines": [
+            "Rasanayagam's Ancient Jaffna, Pancha Ishwarams & Mantai",
+            "Polonnaruwa Siva Devales, Vaipava Malai & colonial survival"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Methodology"
+        },
+        {
+          "title": "Ch 7: Rigorous Reading & Gratitude",
+          "badge": "CH 7 · HISTORIOGRAPHY",
+          "lines": [
+            "Dual-lens historiography & Three-Layer Triangulation rule",
+            "Field estampage care, ethical integrity & ancestor gratitude"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Verification"
+        },
+        {
+          "title": "Three-Layer Epigraphic Triangulation",
+          "badge": "PRAXIS · RIGOR",
+          "lines": [
+            "Verifying claims via stone estampage, literature & context",
+            "Rejecting fabricated dates while respecting oral memory"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Truth Standard"
+        },
+        {
+          "title": "Physical Conservation & Gratitude",
+          "badge": "BRANCH · STEWARDSHIP",
+          "lines": [
+            "Protecting inscribed temple walls from modern whitewashing",
+            "Honoring U.Ve.Sa., Navalar & Chennai's scholarly pioneers"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Nandri Maravom"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Ancestral Memory Verified in Stone & Lived in Gratitude",
+    "lines": [
+      "Apply 3-layer triangulation across GOML, Kudavolai & Eelam stones",
+      "Protect physical inscriptions & practice civic integrity daily"
+    ],
+    "accent": "gold"
+  }
+}

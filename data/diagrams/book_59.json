@@ -1,0 +1,219 @@
+{
+  "book_key": "59",
+  "slug": "keerthanaviyal",
+  "title": "Keerthanaviyal — Thiruppugazh Chandam, Moovar & Keerthanais",
+  "subtitle_footer": "KEERTHANAVIYAL · RESEARCH EDITION · BOOK 59",
+  "sources": "1857 Kandapuranak Keerthanai · 1908 200-Song Anthology · Arunagirinathar Thiruppugazh · Tamil Moovar · Oothukkadu · Papanasam Sivan",
+  "root": {
+    "badge": "LEVEL 1 · TAMIL SACRED SONG ATLAS",
+    "title": "Keerthanai — Chandam, Drama & Living Bhajanai",
+    "lines": [
+      "Tracing Paripadal & Tevaram into Pallavi-Anupallavi-Charanam",
+      "Uniting Thiruppugazh meters, Tamil Trinity & 1857-1908 archives"
+    ],
+    "accent": "sky"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Form, Chandam & Tamil Trinity",
+      "accent": "gold",
+      "edge_label": "Meter & Trinity",
+      "lead": {
+        "badge": "LEVEL 3 · ARCHITECTURE & PIONEERS",
+        "title": "Keerthanai Form, Thiruppugazh & Moovar",
+        "lines": [
+          "Pallavi-Anupallavi-Charanam blossoms out of Tevaram-Virutham",
+          "Arunagirinathar's math meters & Sirkazhi Moovar lead Carnatic"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Form of Tamil Keerthanai",
+          "badge": "CH 1 · STRUCTURE",
+          "lines": [
+            "Paripadal & Tevaram roots; Pallavi, Anupallavi & Charanam",
+            "Edugai, Monai, Prasa rhyme & Nada-Laya Chittaswara"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chandam Math"
+        },
+        {
+          "title": "Ch 2: Arunagirinathar's Thiruppugazh",
+          "badge": "CH 2 · THIRUPPUGAZH",
+          "lines": [
+            "Muththai Tharu awakening, Vanna Chandam & 1,000+ meters",
+            "Arupadai Veedu hymns, Kandar Anubhuti & living choirs"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sirkazhi Pioneers"
+        },
+        {
+          "title": "Ch 3: The Tamil Musical Trinity",
+          "badge": "CH 3 · TAMIL MOOVAR",
+          "lines": [
+            "Chronological priority: Muthuthandavar, Arunachala Kavi",
+            "Rama Nataka Keerthanai voices & Marimutha Pillai"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rhythm & Rhyme"
+        },
+        {
+          "title": "Vanna Chandam & Edugai Precision",
+          "badge": "PRAXIS · PROSODY",
+          "lines": [
+            "Chanting percussive syllables cleanly in Suladi Sapta Talas",
+            "Hearing Edugai-Monai rhymes as structural melodic pillars"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Laya Ear"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "1857 & 1908 Chennai Songbooks",
+      "accent": "crimson",
+      "edge_label": "Print Archives",
+      "lead": {
+        "badge": "LEVEL 3 · ACCESSIBILITY BRIDGES",
+        "title": "Kandapuranak Keerthanai & 200-Song",
+        "lines": [
+          "1857 Madras ledger turns 10,000 epic verses into singable drama",
+          "1908 anthology preserves childhood, folk & festival songs"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: 1857 Kandapuranak Keerthanai",
+          "badge": "CH 4 · 896P OPERA",
+          "lines": [
+            "Salem Kumarasamy Mudaliyar's 896p epic musical bridge",
+            "Virutham-Daru-Kannigal flow across all six Kanda Kaandams"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Folk Repertory"
+        },
+        {
+          "title": "Ch 5: 1908 200-Song Anthology",
+          "badge": "CH 5 · 1,416P CORPUS",
+          "lines": [
+            "Sivakami Vilasa Press: Ulaganeethi & 3-tier song repertory",
+            "Kavadi Chindu, Kummi, Temmangu, Lali, Thalattu & Unjal"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Storytelling"
+        },
+        {
+          "title": "Virutham-to-Daru Narrative Design",
+          "badge": "BRANCH · COMPOSITION",
+          "lines": [
+            "Pairing unmeasured Virutham recitative with rhythmic Daru",
+            "Making dense Puranic epics memorable for entire families"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Epic Song"
+        },
+        {
+          "title": "Chindu, Kummi & Thalattu Pedagogy",
+          "badge": "PRAXIS · HOME SINGING",
+          "lines": [
+            "Teaching youth moral refrains via rhythmic folk melodies",
+            "Bringing lullaby, swing & festival songs back to households"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Home"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Opera Masters & Bhajanai Clarity",
+      "accent": "teal",
+      "edge_label": "Bhava & Choir",
+      "lead": {
+        "badge": "LEVEL 3 · HEART-MELTING BHAKTI",
+        "title": "Bharathi, Oothukkadu, Sivan & Bhajanai",
+        "lines": [
+          "Devotional operas & Tamil Isai restore mother-tongue bhakti",
+          "Clear Ucharippu & Raga Bhava transform listeners into vessels"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Opera & Bhakti Masters",
+          "badge": "CH 6 · COMPOSERS",
+          "lines": [
+            "Gopala Krishna Bharathi's Nandanar & Oothukkadu Venkata Kavi",
+            "Papanasam Sivan classics & 20th-c. Tamil Isai movement"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Congregation"
+        },
+        {
+          "title": "Ch 7: Lyricism & Bhajanai Singing",
+          "badge": "CH 7 · PERFORMANCE",
+          "lines": [
+            "Tamil phonetic Ucharippu clarity & Raga Bhava over flash",
+            "Sampradaya Bhajanai, Oduvar, Araiyar & Harikatha art"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Bhava"
+        },
+        {
+          "title": "Ucharippu Clarity Over Vocal Flash",
+          "badge": "PRAXIS · DICTION",
+          "lines": [
+            "Pronouncing every Tamil syllable faithfully so meaning shines",
+            "Prioritizing devotional Bhava above empty acrobatic display"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Word"
+        },
+        {
+          "title": "Oduvar, Araiyar & Choir Stewardship",
+          "badge": "BRANCH · COMMUNITY",
+          "lines": [
+            "Sustaining congregational Bhajanai & temple music lineages",
+            "Designing modern Tamil audio-visual hymns with reverence"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Vessel"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Sacred Song as Rhythmic Math, Pure Diction & Bhakti",
+    "lines": [
+      "Sing Thiruppugazh, Moovar & 1857-1908 treasures with clear diction",
+      "Let Raga Bhava & congregational Bhajanai awaken heartfelt peace"
+    ],
+    "accent": "gold"
+  }
+}

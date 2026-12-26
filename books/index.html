@@ -10,7 +10,9 @@
     (function(){
       try {
         var p = new URLSearchParams(location.search).get("lang");
-        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te"); var sv = localStorage.getItem("vwa_lang_v5"); var l = ok ? p : ((sv === "ta" || sv === "en" || sv === "hi" || sv === "te") ? sv : "en");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
       } catch(e) {}
@@ -260,7 +262,7 @@
                       <option value="level-6">Level 6: Scholar (Violet)</option>
                       <option value="level-7">Level 7: Fellow (White)</option>
                     </select>
-                    <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக..." data-placeholder-hi="Search title or scripture..." data-placeholder-te="Search title or scripture...">
+                    <input id="vwaCatalogSearch" class="vwa-search" type="search" placeholder="Search title or scripture..." data-placeholder-en="Search title or scripture..." data-placeholder-ta="நூல் அல்லது சாத்திரம் தேடுக...">
                   </div>
                 </div>
                 <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:20px;"></div>

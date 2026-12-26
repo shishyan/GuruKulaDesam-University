@@ -1,0 +1,186 @@
+{
+  "book_key": "B",
+  "slug": "ezhuthiyal",
+  "title": "Ezhuthiyal — Tamil Mei & Aathichoodi Uyirmei",
+  "subtitle_footer": "EZHUTHIYAL · PRE-SCHOOL BALAR B (LKG) TEXTBOOK",
+  "sources": "18 Tamil Mei Virtues (க்–ன்) · 18 Avvaiyar Aathichoodi Uyirmei (க–ன) · Pancha Good Habits",
+  "root": {
+    "badge": "LEVEL 1 · BALAR B CORE FRAMEWORK",
+    "title": "Consonant Roots & Aathichoodi Action",
+    "lines": [
+      "18 Mei virtues (க்–ன்) paired with 18 Uyirmei maxims (க–ன)",
+      "Cultivating pure speech, parent reverence & 5 good habits"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Mei Foundations: Respect & Truth",
+      "accent": "emerald",
+      "edge_label": "Ch 1–2 · க்–ர்",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Twelve Core Mei Consonant Virtues",
+        "lines": [
+          "From Reverence (க்) and Golden Heart (ங்) to Integrity (ர்)",
+          "Grounding early literacy in courage, truth & gratitude"
+        ],
+        "accent": "emerald"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Tamil Mei Virtues Part 1 (க் to ண்)",
+          "badge": "MEI க்–ண்",
+          "lines": [
+            "க் Reverence, ங் Golden Heart, ச் Fearlessness",
+            "ஞ் Courage, ட் Self-Discipline & ண் Dignity"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Strength"
+        },
+        {
+          "title": "Ch 2: Tamil Mei Virtues Part 2 (த் to ர்)",
+          "badge": "MEI த்–ர்",
+          "lines": [
+            "த் Truthfulness, ந் Gratitude, ப் Loving Grace",
+            "ம் Righteousness, ய் Pure Speech & ர் Integrity"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pure Word"
+        },
+        {
+          "title": "Practice: Dawn Greeting & Truthful Habits",
+          "badge": "APPLICATION",
+          "lines": [
+            "Bowing to parents each morning with gratitude and warmth",
+            "Practicing honest, gentle speech in classroom play"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Anjali"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Mei Finale & Early Uyirmei Craft",
+      "accent": "purple",
+      "edge_label": "Ch 3–4 · ல்–ண",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Sweet Speech & Mindful Daily Living",
+        "lines": [
+          "Completing the 18 Mei consonants (ல்–ன்) and Uyirmei (க–ண)",
+          "Uniting joyful warmth with cleanliness and wise friendships"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Tamil Mei Virtues Part 3 (ல் to ன்)",
+          "badge": "MEI ல்–ன்",
+          "lines": [
+            "ல் Sweet Speech, வ் Wisdom, ழ் Pure Joy",
+            "ள் Pure Heart, ற் Patience & ன் Warm Smile"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Joyful Grace"
+        },
+        {
+          "title": "Ch 4: Aathichoodi Uyirmei Part 1 (க to ண)",
+          "badge": "UYIRMEI க–ண",
+          "lines": [
+            "க Speak what you know, ங Care, ச Cleanliness & health",
+            "ஞ Pleasing speech, ட Simple living & ண Good friends"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Clean Habits"
+        },
+        {
+          "title": "Practice: Five Good Habits & Friendships",
+          "badge": "APPLICATION",
+          "lines": [
+            "Washing cleanly, keeping space tidy & choosing kind peers",
+            "Evening Thevaram singing with family warmth and smiles"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pancha Habits"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Uyirmei Dharma & Active Grace",
+      "accent": "solar",
+      "edge_label": "Ch 5–6 · த–ன",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Punctual Duty, Nature & Peace",
+        "lines": [
+          "Avvaiyar's remaining 12 Uyirmei maxims from த to ன",
+          "Building gratitude to parents, punctuality & serene energy"
+        ],
+        "accent": "solar"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Aathichoodi Uyirmei Part 2 (த to ர)",
+          "badge": "UYIRMEI த–ர",
+          "lines": [
+            "த Cherish parents, ந Remember kindness, ப On-time duty",
+            "ம Never take unfairly, ய Stay good & ர Respect nature"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Duty & Care"
+        },
+        {
+          "title": "Ch 6: Aathichoodi Uyirmei Part 3 (ல to ன)",
+          "badge": "UYIRMEI ல–ன",
+          "lines": [
+            "ல Peaceful rest, வ Honest words, ழ Beautiful deeds",
+            "ள Love learning, ற Remember Divine & ன Active energy"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Active Joy"
+        },
+        {
+          "title": "Practice: Time Sense & Peaceful Rest",
+          "badge": "APPLICATION",
+          "lines": [
+            "Waking early, completing small tasks on time & caring for earth",
+            "Quiet reflection before sleep with gratitude for the day"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Day Rhythm"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · BALAR B TAMIL CONSONANT ETHICS",
+    "title": "Every Mei & Uyirmei Letter as a Moral Action",
+    "lines": [
+      "Links all 18 consonants & 18 Aathichoodi lines to daily virtues",
+      "Builds sweet speech, hygiene & parent gratitude into rhythm"
+    ],
+    "accent": "gold"
+  }
+}

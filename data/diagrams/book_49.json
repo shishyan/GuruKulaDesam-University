@@ -1,0 +1,219 @@
+{
+  "book_key": "49",
+  "slug": "maruthuvayiyal",
+  "title": "Maruthuvayiyal — Pararajasekaram, Siddha & Wellness Heritage",
+  "subtitle_footer": "MARUTHUVAYIYAL · RESEARCH EDITION · BOOK 49",
+  "sources": "Royal Jaffna Pararajasekaram · Sekarasasekara Vaithiyam · Pathartha Guna · RMRL Bogar 7000 · TMSSM Sarabhendra Vaidya Ratnavali",
+  "root": {
+    "badge": "LEVEL 1 · CULTURAL WELLNESS ATLAS",
+    "title": "Tamil-Eelam Siddha & Preventive Heritage",
+    "lines": [
+      "Non-diagnostic mastery of classical diets, manuscripts & hygiene",
+      "Uniting Jaffna royal texts, Pathartha Guna, RMRL & TMSSM archives"
+    ],
+    "accent": "teal"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Foundations, Jaffna & Food Energetics",
+      "accent": "emerald",
+      "edge_label": "Principles & Diet",
+      "lead": {
+        "badge": "LEVEL 3 · THEORY & NUTRITION",
+        "title": "96 Tattvas, Pararajasekaram & Arusuvai",
+        "lines": [
+          "Andam-Pindam homology links body, environment & food",
+          "Royal Jaffna texts & Pathartha Guna guide seasonal eating"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Tamil Wellness Foundations",
+          "badge": "CH 1 · PRINCIPLES",
+          "lines": [
+            "Andam-Pindam, Uyir Thathukkal (Vata-Pitta-Kapha), 96 Tattvas",
+            "Kural 95 Marundhu, Theraiyar Pini Anuga Vidhi & boundaries"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Eelam Canon"
+        },
+        {
+          "title": "Ch 2: Pararajasekaram & Sekarasasekaram",
+          "badge": "CH 2 · JAFFNA TEXTS",
+          "lines": [
+            "15th-c. Jaffna royal encyclopedia & Paalaroga Nithaanam",
+            "Saathiyam-Asaathiyam triage & Sivaprakasam editorial guard"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Diet Science"
+        },
+        {
+          "title": "Ch 3: Pathartha Guna Chintamani",
+          "badge": "CH 3 · ARUSUVAI",
+          "lines": [
+            "Six tastes (Arusuvai), Rasa-Veerya-Vipaka & 5 Thinai ecology",
+            "Hydro-energetics, millets, dairy, utensils & digestion timing"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Guardrail"
+        },
+        {
+          "title": "Non-Diagnostic Heritage Boundary",
+          "badge": "PRAXIS · SAFETY",
+          "lines": [
+            "Teaching cultural & culinary heritage strictly without diagnosis",
+            "Respecting licensed physicians for all clinical assessment"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Safe Scope"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "RMRL & Thanjavur Royal Archives",
+      "accent": "indigo",
+      "edge_label": "Manuscripts",
+      "lead": {
+        "badge": "LEVEL 3 · PALM-LEAF PRESERVATION",
+        "title": "Bogar 7000 & Dhanvantari Mahal",
+        "lines": [
+          "RMRL & GOML safeguard twilight-code Siddha & pediatric texts",
+          "Serfoji II's Dhanvantari Mahal documented case logs & sanitation"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: RMRL & Bogar 7000 Philosophy",
+          "badge": "CH 4 · RMRL ARCHIVE",
+          "lines": [
+            "Bogar Saththa Kandam 7000, Paribhashai code & Kayakalpa",
+            "Vaithiya Sillarai Korvai (1935), Pillai Pini & Vasi Yoga"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Royal Logs"
+        },
+        {
+          "title": "Ch 5: TMSSM Sarabhendra Ratnavali",
+          "badge": "CH 5 · THANJAVUR",
+          "lines": [
+            "King Serfoji II's Dhanvantari Mahal, case logs & herb garden",
+            "1825 civic sanitation, Pakashastram & 1918 TMSSM trust"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Code Filter"
+        },
+        {
+          "title": "Paribhashai Twilight-Code Caution",
+          "badge": "BRANCH · PHILOLOGY",
+          "lines": [
+            "Never taking symbolic alchemical verse literally without guru",
+            "Reading Kayakalpa as holistic longevity & ethical vitality"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Textual Care"
+        },
+        {
+          "title": "Civic Sanitation & Culinary Wisdom",
+          "badge": "PRAXIS · PUBLIC GOOD",
+          "lines": [
+            "Honoring Serfoji II's clean waterworks & palace culinary texts",
+            "Preserving 1,200+ page historical compendiums openly"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Archival Light"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Preventive Rhythm & Mind Ethics",
+      "accent": "gold",
+      "edge_label": "Hygiene & Ethics",
+      "lead": {
+        "badge": "LEVEL 3 · PREVENTIVE LIVING",
+        "title": "Dinacharya, Sattvavajaya & Integration",
+        "lines": [
+          "Daily & seasonal rhythms prevent imbalance before illness arises",
+          "Mental tranquility, gentle breathwork & modern medicine unite"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Envagai Thervu & Routines",
+          "badge": "CH 6 · PREVENTION",
+          "lines": [
+            "Eightfold observation literacy, Dinacharya & Ritucharya",
+            "Dharaniya vs Adharaniya Vegas, Viruddha Ahara & 3 pillars"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mind & Breath"
+        },
+        {
+          "title": "Ch 7: Siddha Ethics & Sattvavajaya",
+          "badge": "CH 7 · HARMONY",
+          "lines": [
+            "Sattvavajaya, Sadvritta, non-fatalistic Karma & Pranayama",
+            "Achar Rasayana, red-flag escalation & modern care respect"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily Habits"
+        },
+        {
+          "title": "Dinacharya & Viruddha Ahara Care",
+          "badge": "PRAXIS · LIFESTYLE",
+          "lines": [
+            "Aligning sleep, food compatibility & seasonal routines daily",
+            "Honoring Trayopastambha (food, sleep & regulated vitality)"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Rhythm"
+        },
+        {
+          "title": "Red-Flag Triage & Mutual Respect",
+          "badge": "BRANCH · INTEGRATIVE",
+          "lines": [
+            "Escalating urgent symptoms promptly to licensed medical care",
+            "Bridging gentle Pranayama & ethics with clinical science"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Safe Synergy"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Preventive Dharma in Food, Rhythm & Clinical Humility",
+    "lines": [
+      "Honor Jaffna, RMRL & TMSSM heritage via Arusuvai & Dinacharya",
+      "Cultivate Sattvavajaya peace while respecting medical triage"
+    ],
+    "accent": "gold"
+  }
+}

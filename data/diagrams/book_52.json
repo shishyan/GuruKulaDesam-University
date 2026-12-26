@@ -1,0 +1,219 @@
+{
+  "book_key": "52",
+  "slug": "ilakkanaviyal",
+  "title": "Ilakkanaviyal — Five-Fold Tamil Grammar, Etymology & Logic",
+  "subtitle_footer": "ILAKKANAVIYAL · RESEARCH EDITION · BOOK 52",
+  "sources": "Tolkappiyam (1885 C.W.T.) · Ilakkana Vilakkam (1889) · Nannool · Yapparunkalam · Moli Nul (1913) · Alavai Nool (1953) · Navalar",
+  "root": {
+    "badge": "LEVEL 1 · LINGUISTIC & LOGIC FRAMEWORK",
+    "title": "Iynthu Ilakkanam — Structure of Tamil Thought",
+    "lines": [
+      "Uniting Ezhutthu, Sol, Porul, Yappu & Ani across 2,500+ years",
+      "From Tolkappiyam & Moli Nul etymology to Alavai Nool logic"
+    ],
+    "accent": "slate"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Tolkappiyam & Three Adhikarams",
+      "accent": "indigo",
+      "edge_label": "Core Grammar",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATIONAL ARCHITECTURE",
+        "title": "Five-Fold Grammar & Porulathikaram",
+        "lines": [
+          "Agattiyar lineage & Panamparanar's Payiram frame discipline",
+          "Thamotharampillai's 1885 rescue saved Porulathikaram"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Five-Fold Grammar & Payiram",
+          "badge": "CH 1 · FRAMEWORK",
+          "lines": [
+            "Agattiyar's 12 disciples, Payiram & Muthanool-Vazhinool",
+            "Vazhakku vs Seyyul usage & grammar as ethical precision"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sound & Word"
+        },
+        {
+          "title": "Ch 2: Ezhutthu & Sol Morphophonemics",
+          "badge": "CH 2 · PHONETICS",
+          "lines": [
+            "247 Tamil letters, Matrai duration & Punarchi sandhi rules",
+            "4 word classes, Thinai-Pal-En-Idam, 8 cases & Tokai"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Poetics"
+        },
+        {
+          "title": "Ch 3: Rescued Tolkappiyam Porul",
+          "badge": "CH 3 · 1885 RESCUE",
+          "lines": [
+            "C.W. Thamotharampillai's 1885 rescue of Porulathikaram",
+            "Mudarporul, Karupporul, Uripporul, Puram & Meyppadu"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Applied Clarity"
+        },
+        {
+          "title": "Punarchi & Mayangoli Precision",
+          "badge": "PRAXIS · PHONOLOGY",
+          "lines": [
+            "Mastering sandhi morphophonemics & distinguishing Mayangoli",
+            "Applying Vazhuvamaidhi rules respectfully in poetic speech"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Diction"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Prosody, Ani & Root Etymology",
+      "accent": "teal",
+      "edge_label": "Meter & Roots",
+      "lead": {
+        "badge": "LEVEL 3 · METER & PHILOLOGY",
+        "title": "Ilakkana Vilakkam & Moli Nul (1913)",
+        "lines": [
+          "Kutti Tolkappiyam & Yapparunkalam codify meter & rhetoric",
+          "Makaral Karthikeya & Pavanar trace pure Tamil roots"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Prosody, Yappu & Dandi Ani",
+          "badge": "CH 4 · METER & ANI",
+          "lines": [
+            "1889 Ilakkana Vilakkam, Yapparunkalam Virutti & Thodai",
+            "Venba, Asiriyappa, Kalippa, Vanjippa, Virutham & Ani"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Etymology"
+        },
+        {
+          "title": "Ch 5: Moli Nul & Root Etymology",
+          "badge": "CH 5 · PHILOLOGY",
+          "lines": [
+            "Makaral Karthikeya's Moli Nul (1913) sound-shift laws",
+            "Mudhanilaiyiyal, Urichol Nigandu & Pavanar's 31 volumes"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Craft & Stack"
+        },
+        {
+          "title": "Venba Cadence & Thodai Ornaments",
+          "badge": "PRAXIS · VERSE",
+          "lines": [
+            "Analyzing Edugai, Monai & Thalai discipline in Venba meters",
+            "Recognizing Uvamai & Ullekhai figures across Dandi Alankaram"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Poetic Ear"
+        },
+        {
+          "title": "Mudhanilaiyiyal Root Tracing",
+          "badge": "BRANCH · LINGUISTICS",
+          "lines": [
+            "Tracing words back to primary Tamil verb-roots systematically",
+            "Uniting Siladai punning & Chennai's 3-tier semantic stack"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Root Lineage"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamil Logic & Commentary Method",
+      "accent": "crimson",
+      "edge_label": "Logic & Prose",
+      "lead": {
+        "badge": "LEVEL 3 · EPISTEMOLOGY & EXEGESIS",
+        "title": "Alavai Nool & Sen-Tamil Prose",
+        "lines": [
+          "Sivapadasundaram codifies perception, inference & testimony",
+          "Great commentators & Navalar forge lucid Sen-Tamil prose"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Alavai Nool & Tamil Logic",
+          "badge": "CH 6 · EPISTEMOLOGY",
+          "lines": [
+            "Sivapadasundaram's Alavai Nool (1953) three Alavais",
+            "Katshi, 5-step Anumana, Urai, Uvamai & fallacy hygiene"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Exegesis"
+        },
+        {
+          "title": "Ch 7: Commentators & Sen-Tamil",
+          "badge": "CH 7 · PROSE & URAI",
+          "lines": [
+            "Nachinarkkiniyar, Parimelazhagar & Arumuka Navalar prose",
+            "Madurai 4th Sangam, Vadasol rules & Marabiyal 32 Uththis"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Reasoning"
+        },
+        {
+          "title": "Fallacy Hygiene & Pararthanumana",
+          "badge": "PRAXIS · LOGIC",
+          "lines": [
+            "Testing claims via illusion-free perception & valid Hetu",
+            "Balancing inductive observation with deductive rigor"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clear Proof"
+        },
+        {
+          "title": "Marabiyal 32 Uththis & 10 Kutrams",
+          "badge": "BRANCH · WRITING",
+          "lines": [
+            "Eliminating 10 authorial flaws using 32 classical devices",
+            "Writing crisp Sen-Tamil prose shaped by Navalar's standard"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Prose Discipline"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Grammar as the Eye of Wisdom, Clarity & Truthful Speech",
+    "lines": [
+      "Integrate Tolkappiyam's 5-fold structure with Moli Nul roots",
+      "Reason via Alavai Nool & write with Marabiyal Sen-Tamil rigor"
+    ],
+    "accent": "gold"
+  }
+}

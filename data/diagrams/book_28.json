@@ -1,0 +1,187 @@
+{
+  "title": "Kovil-Agama-Dharma — Living Temple Ecology & Heritage",
+  "subtitle_footer": "KOVIL-AGAMA-DHARMA · PhD-4 DOCTORAL RESEARCH",
+  "sources": "Mayamata · Chola Epigraphy · Oduvar & Araiyar · Sthala Vriksham · Estampage",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "The Temple as Living Cosmic & Civic Organism",
+    "lines": [
+      "Uniting sacred architecture, bronze metallurgy, liturgy & arts",
+      "Uniting civic universities, temple ecology & field preservation"
+    ],
+    "accent": "gold"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Architecture & Shilpa Bronzes",
+      "accent": "solar",
+      "edge_label": "Space & Form",
+      "lead": {
+        "badge": "LEVEL 3 · ARCHITECTURAL",
+        "title": "Kshetra-Sharira & Panchaloha Art",
+        "lines": [
+          "Vastu Purusha grids shape Pallava, Chola, Pandya & Nayak shrines",
+          "Talamana iconometry & Chola lost-wax bronzes embody cosmic rhythm"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Cosmology & Temple Architecture",
+          "badge": "VASTU & VIMANA",
+          "lines": [
+            "64/81-pada Mandalas, Dravida-Nagara-Vesara & Mamallapuram caves",
+            "Brihadeeswarar Vimanas, Pandya Gopurams & Nayak musical halls"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vimana & Mandapa"
+        },
+        {
+          "title": "Ch 2: Talamana & Panchaloha Casting",
+          "badge": "SHILPA BRONZE",
+          "lines": [
+            "Navatala-Dashatala proportions, Shila Pariksha & Madhuchista wax",
+            "Nataraja Ananda Tandava, Somaskanda, Mudras, Asanas & Vahanas"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Iconometry"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Agamic Puja & Temple Arts",
+      "accent": "purple",
+      "edge_label": "Liturgy & Arts",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING LITURGY",
+        "title": "Consecration Cycles & Sacred Music",
+        "lines": [
+          "Six-Kala Puja, Ashtabandhanam & 12-year Kumbhabhishekam renewal",
+          "Oduvar Pann-Isai, Araiyar Sevai & Periya Melam animate space"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Puja, Kumbhabhishekam & Ther",
+          "badge": "AGAMA CYCLES",
+          "lines": [
+            "Aaru-Kala Puja, Balalayam, Yagashala & Ashtabandhanam mortar",
+            "12-year Mahakumbhabhishekam, 10-day Brahmotsavam & Ther hydraulics"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Cycles"
+        },
+        {
+          "title": "Ch 4: Pann-Isai, Araiyar & Natya",
+          "badge": "TEMPLE ARTS",
+          "lines": [
+            "23 Thirumurai Panns, Oduvar liturgy & Vaishnava Araiyar Sevai",
+            "Nagaswaram-Thavil Mallari, Kudamuzha & 108 Karana Sadir reliefs"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Liturgical Arts"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Civic Economy & Ecology",
+      "accent": "teal",
+      "edge_label": "Civic Dharma",
+      "lead": {
+        "badge": "LEVEL 3 · CIVIC & GREEN",
+        "title": "Temple Universities & Green Sanctuaries",
+        "lines": [
+          "Epigraphs reveal temple colleges, hospitals, banks & water trusts",
+          "Sthala Vriksham, Pushkarini tanks & Goshalas sustain ecosystems"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Epigraphy & Civic Institutions",
+          "badge": "CIVIC DHARMA",
+          "lines": [
+            "Saraswati Bhandaram schools, Atula-Salai hospitals & rural credit",
+            "Uttaramerur Kudavolai, Eri-Variyam tanks & Appar's Uzhavarappani"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Civic Hub"
+        },
+        {
+          "title": "Ch 6: Vriksham, Pushkarini & Goshala",
+          "badge": "ECOLOGY",
+          "lines": [
+            "Native Sthala Vrikshams, Teppakulam recharge & Nandavanams",
+            "Kangeyam-Umblachery Goshalas, zero-plastic leaf prasadam & Kavus"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Ecology"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Endangered Temple Preservation",
+      "accent": "slate",
+      "edge_label": "Field Rescue",
+      "lead": {
+        "badge": "LEVEL 3 · CONSERVATION",
+        "title": "Documentation, Estampage & Revival",
+        "lines": [
+          "Protecting neglected rural temples through Agama-compliant surveys",
+          "Replacing destructive sandblasting with community-led stewardship"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Field Survey & Estampage",
+          "badge": "FIELD PROTOCOL",
+          "lines": [
+            "Measured architectural plans, elevations & wet-paper Padiyeduppu",
+            "Iconographic photo registries & anti-theft digital documentation"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Estampage"
+        },
+        {
+          "title": "Ch 7B: Agama Care & Digital Archive",
+          "badge": "TRUSTEESHIP",
+          "lines": [
+            "Agama conservation over cement-sandblasting; Uzhavarappani revival",
+            "Rural Oru-Kala Puja & Guru Kula Desam open digital temple archive"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Open Archive"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Sacred Architecture, Civic Care & Ecological Trusteeship",
+    "lines": [
+      "A Hindu temple integrates Shilpa beauty, Agamic grace, Saraswati learning & green hydrology",
+      "Field estampage, Agama-true restoration & Uzhavarappani keep rural sanctuaries alive"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "28",
+  "slug": "kovil-agama-dharma"
+}

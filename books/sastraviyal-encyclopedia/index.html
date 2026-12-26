@@ -10,7 +10,9 @@
     (function(){
       try {
         var p = new URLSearchParams(location.search).get("lang");
-        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te"); var sv = localStorage.getItem("vwa_lang_v5"); var l = ok ? p : ((sv === "ta" || sv === "en" || sv === "hi" || sv === "te") ? sv : "en");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
       } catch(e) {}
@@ -265,6 +267,26 @@
                   <p style="margin:0;font-size:0.92rem;color:var(--ink-2);">Comprehensive mastery of complete Valmiki &amp; Kamba Ramayana, Mahabharata, Vedangas, Veda Samhitas, and Meykanda/Ubhaya Vedanta Shastras.</p>
                 </div>
                 <p style="font-size:0.86rem;color:var(--ink-muted);margin:0 0 22px;border-left:2px solid var(--ink);padding-left:12px;"><strong style="color:var(--ink);"><span class="t-en">Sources:</span><span class="t-ta">மூல நூல்கள்:</span><span class="t-hi">स्रोत:</span><span class="t-te">మూలాలు:</span></strong> ஆறு தரிசனங்கள் (நியாயம், வைசேஷிகம், சாங்கியம், யோகம், மீமாம்சை, வேதாந்தம்) • 14 மெய்கண்ட சாத்திரங்கள் • ஆறு வேதாங்கங்கள் • மனு–யாஜ்ஞவல்கிய–பராசர தர்மசாத்திரங்கள் • அர்த்தசாத்திரம்</p>
+                
+                <div id="visual-scroll-atlas" style="margin:22px 0 26px;">
+                  
+                <figure class="vwa-card" style="padding:18px 20px;margin:0 0 18px;background:#ffffff;border:1px solid #cbd5e1;break-inside:avoid;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+                    <div>
+                      <div class="vwa-eyebrow" style="margin-bottom:3px;color:#1e40af;"><span class="t-en">Illuminated Visual Scroll Atlas · Book Map</span><span class="t-ta">காட்சி ஓலைச்சுவடி வரைபடம் · நூல் அமைப்பு</span><span class="t-hi">Illuminated Visual Scroll Atlas · Book Map</span><span class="t-te">Illuminated Visual Scroll Atlas · Book Map</span></div>
+                      <figcaption style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0;"><span class="t-en">Sastraviyal — Six Darshanas, Vedangas &amp; Meykanda Shastras</span><span class="t-ta">சாத்திரவியல்</span><span class="t-hi">Sastraviyal — Six Darshanas, Vedangas &amp; Meykanda Shastras</span><span class="t-te">Sastraviyal — Six Darshanas, Vedangas &amp; Meykanda Shastras</span></figcaption>
+                    </div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                      <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../../assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.jpg" target="_blank" rel="noopener"><span class="t-en">Full-Screen View</span><span class="t-ta">முழுத்திரை</span><span class="t-hi">Full-Screen View</span><span class="t-te">Full-Screen View</span></a>
+                      <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../../assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.pdf" target="_blank" rel="noopener"><span class="t-en">Atlas PDF</span><span class="t-ta">வரைபட PDF</span><span class="t-hi">Atlas PDF</span><span class="t-te">Atlas PDF</span></a>
+                      <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="../../assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.drawio" download><span class="t-en">Editable .drawio</span><span class="t-ta">.drawio கோப்பு</span><span class="t-hi">Editable .drawio</span><span class="t-te">Editable .drawio</span></a>
+                    </div>
+                  </div>
+                  <a href="../../assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.jpg" target="_blank" rel="noopener" style="display:block;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;background:#f8fafc;">
+                    <img src="../../assets/diagrams/scroll_atlas/book_30_sastraviyal-encyclopedia.jpg?v=2026.1" alt="Sastraviyal — Six Darshanas, Vedangas &amp; Meykanda Shastras" loading="lazy" style="width:100%;height:auto;display:block;">
+                  </a>
+                </figure>
+                </div>
 
                 <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-top:24px;">
                   <div><div class="vwa-eyebrow" style="margin-bottom:4px;"><span class="t-en">Syllabus</span><span class="t-ta">பாடத்திட்டம்</span><span class="t-hi">पाठ्यक्रम</span><span class="t-te">పాఠ్యప్రణాళిక</span></div><h2 class="vwa-h2" style="margin:0;"><span class="t-en">Table of Contents (7 Chapters)</span><span class="t-ta">பொருளடக்கம் (7 இயல்கள்)</span><span class="t-hi">विषय-सूची (7 अध्याय)</span><span class="t-te">విషయ సూచిక (7 అధ్యాయాలు)</span></h2></div>

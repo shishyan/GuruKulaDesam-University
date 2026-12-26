@@ -1,0 +1,183 @@
+{
+  "book_key": "68",
+  "slug": "gurugnanaviyal",
+  "title": "Gurugnanaviyal — Living Wisdom of Great Gurus",
+  "subtitle_footer": "GURUGNANAVIYAL · BOOK 68 · RESEARCH ARCHIVE",
+  "sources": "Adi Shankara · Kanchi Maha Periyava · Ramanuja · Meykandar · 18 Siddhars · Vallalar · Ramana · Yogaswami",
+  "root": {
+    "badge": "LEVEL 1 · GURU TATTVA",
+    "title": "Unbroken Guru-Shishya Lineage of Bharat & Eelam",
+    "lines": [
+      "From Silent Dakshinamurthi & Adi Shankara to Modern Rishis",
+      "Harmonizing Advaita Inquiry, Devotional Surrender & Seva"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Guru Tattva & Adi Shankaracharya",
+      "accent": "indigo",
+      "edge_label": "Advaita Spine",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Dakshinamurthi Silence & Four Amnaya Peethas",
+        "lines": [
+          "Upanishadic Satguru Criteria, Dattatreya's 24 Gurus & Discernment",
+          "Shankara's Shanmata Unity, Vivekachudamani & Sadhana Panchakam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Guru Tattva & Sri Dakshinamurthi",
+          "badge": "CHINMUDRA",
+          "lines": [
+            "Brahma-Srotriya & Brahma-Nishtha (Mundaka) & Gita 4.34",
+            "Dattatreya's 24 Siksha Gurus & Guarding Against Commercialism"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "True Satguru"
+        },
+        {
+          "title": "Ch 2: Jagadguru Adi Shankaracharya's Revival",
+          "badge": "ADVAITA",
+          "lines": [
+            "4 Amnaya Peethas, Bhaja Govindam & Adhyasa Rope-Snake",
+            "Atmabodha Panchakosha, Nirvana Shatkam & 40 Daily Steps"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tat Tvam Asi"
+        },
+        {
+          "title": "Discernment & Sadhana Chatushtaya Readiness",
+          "badge": "VIVEKA",
+          "lines": [
+            "Four Classes of Disciples & Reasoned Scriptural Grounding",
+            "Testing Character Through Simplicity, Humility & Truth"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Fitness"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Periyava, Acharyas & Siddhars",
+      "accent": "teal",
+      "edge_label": "Bhakti & Mystics",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING COMPASSION",
+        "title": "Walking Grace, Bhakti Reform & Suddha Sanmarga",
+        "lines": [
+          "Kanchi Maha Periyava's Vedic Preservation & Maitrim Bhajata",
+          "Ramanuja-Madhva-Meykandar-Basavanna & 18 Siddhars-Vallalar"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Kanchi Maha Periyava & Deivathin Kural",
+          "badge": "WALKING GRACE",
+          "lines": [
+            "Veda Rakshana Nidhi, Pidiarisi Charity & UN Maitrim Bhajata",
+            "Thiruppavai-Thiruvempavai Revival & Civic Ahimsa Seva"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vedic Simplicity"
+        },
+        {
+          "title": "Ch 4: Great Bhakti & Siddhanta Acharyas",
+          "badge": "ACHARYAS",
+          "lines": [
+            "Ramanuja, Madhva, Meykandar & Four Santanakuravars",
+            "Basavanna (Kayakave Kailasa), Chaitanya, Nanak & Kabir"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Work as Worship"
+        },
+        {
+          "title": "Ch 5: 18 Tamil Siddhars, Thayumanavar & Vallalar",
+          "badge": "ARUTPERUNJOTHI",
+          "lines": [
+            "Tirumular, Bogar, Sivavakkiyar & Vedanta-Siddhanta Unity",
+            "Vallalar's Sathya Dharma Salai & Jeevakarunya Compassion"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Compassion Key"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ramana, Yogaswami & Modern Rishis",
+      "accent": "crimson",
+      "edge_label": "Direct Inquiry",
+      "lead": {
+        "badge": "LEVEL 3 · MODERN WITNESS",
+        "title": "Who Am I?, Kailasa Parampara & Global Dharma",
+        "lines": [
+          "Arunachala Bhagavan Ramana & Jaffna Satguru Siva Yogaswami",
+          "Ramakrishna, Vivekananda, Aurobindo, Sivananda & Chidananda"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Ramana Maharshi & Jaffna Yogaswami",
+          "badge": "ATMA VICHARA",
+          "lines": [
+            "Nan Yar? Self-Inquiry, Ulladu Narpadu & Sahaja Samadhi",
+            "Kadaitswami, Chellappaswami & Yogaswami's 4 Mahavakyas"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Summa Iru"
+        },
+        {
+          "title": "Ch 7: Modern Global Rishis & Shishya Ethics",
+          "badge": "GLOBAL VEDANTA",
+          "lines": [
+            "Ramakrishna, Vivekananda (Daridra Narayana) & Sri Aurobindo",
+            "Swami Sivananda (6-Word Motto), Chidananda & Narada Bhakti"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Practical Seva"
+        },
+        {
+          "title": "21st-Century Guru-Shishya Integrity Charter",
+          "badge": "LIVING ETHICS",
+          "lines": [
+            "Scientific Discernment, Non-Sectarianism & Sivathondu Seva",
+            "Synthesizing Love, Inquiry & Daily Humility Across Traditions"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Abhaya & Seva"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · ONE TRUTH, MANY LINEAGES",
+    "title": "From Chinmudra Silence to Global Seva",
+    "lines": [
+      "Bridges Shankara, Periyava, Vallalar, Ramana & Siva Yogaswami",
+      "Practice: Self-Inquiry ('Who Am I?'), Sharing & Unbiased Seva"
+    ],
+    "accent": "gold"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "book_key": "8",
+  "slug": "poruliyal",
+  "title": "Poruliyal — Dharmic Wealth, Leadership & Governance",
+  "subtitle_footer": "PORULIYAL · GRADE 8 SACRED TEXTBOOK",
+  "sources": "Thirukkural Porutpal · Arthashastra · Vidura Niti · Chanakya Niti · Bhagavad Gita",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 8 CORE FRAMEWORK",
+    "title": "Aram-Rooted Wealth, Craft & Civic Leadership",
+    "lines": [
+      "Porul (prosperity) resting firmly on Aram (ethics) and Trusteeship",
+      "From craft & timing strategy to just governance & social wealth"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Wealth Ethics, Craft & Time",
+      "accent": "emerald",
+      "edge_label": "Ch 1–3 · Means",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Unstained Prosperity & Mastery of Effort",
+        "lines": [
+          "Earning cleanly without greed, honing imperishable skill",
+          "Applying Kural strategy of season, place & conquering sloth"
+        ],
+        "accent": "emerald"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Ethics of Wealth (Porulin Aram)",
+          "badge": "CH 1 · WEALTH",
+          "lines": [
+            "Dharma foundation, wealth as tool & refusing greed",
+            "Ethical earning, grace-prosperity & wealth of contentment"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Clean Earning"
+        },
+        {
+          "title": "Ch 2: Knowledge, Craft & Effort",
+          "badge": "CH 2 · MASTERY",
+          "lines": [
+            "Imperishable education, flawless skill & craft as Yoga",
+            "Relentless effort, discerning listening & effort over fate"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Craft as Yoga"
+        },
+        {
+          "title": "Ch 3: Stewardship of Time & Strategy",
+          "badge": "CH 3 · STRATEGY",
+          "lines": [
+            "Knowing the right season & place; conquering sloth",
+            "Planning before action, swiftness, poise & daily rhythm"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Right Timing"
+        },
+        {
+          "title": "Practice: Flawless Skill & Zero Sloth",
+          "badge": "APPLICATION",
+          "lines": [
+            "Planning projects thoroughly before acting with poise",
+            "Cultivating contentment alongside high-craft excellence"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Poised Effort"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Right Livelihood & Leadership",
+      "accent": "cobalt",
+      "edge_label": "Ch 4–5 · Rule",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Fair Commerce & Compassionate Authority",
+        "lines": [
+          "Honoring one's word, fair wages & dignified production",
+          "Leading by personal example, elder counsel & public welfare"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Right Livelihood (Aram Commerce)",
+          "badge": "CH 4 · TRADE",
+          "lines": [
+            "Balanced trade, purity of means & honor of spoken word",
+            "Dignity of production, prudent saving & fair wages"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fair Trade"
+        },
+        {
+          "title": "Ch 5: Dharmic Leadership & Counsel",
+          "badge": "CH 5 · LEADERSHIP",
+          "lines": [
+            "Just governance, counsel of elders & leader setting standard",
+            "People's welfare, fearless counsel & choosing worthy teams"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Just Counsel"
+        },
+        {
+          "title": "Practice: Pure Means & Team Integrity",
+          "badge": "APPLICATION",
+          "lines": [
+            "Paying fair wages promptly & keeping contracts sacred",
+            "Welcoming courageous truth-tellers in leadership teams"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Role Model"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Civic Prosperity & Trusteeship",
+      "accent": "crimson",
+      "edge_label": "Ch 6–7 · Eegai",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Shared Abundance & Fulfillment in Duty",
+        "lines": [
+          "Ecological water stewardship, gentle taxation & global trade",
+          "Holding wealth as sacred social trust through joyful giving"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Civic Prosperity & Ecology",
+          "badge": "CH 6 · CIVIC",
+          "lines": [
+            "Water and prosperity, pillars of nation & gentle taxation",
+            "Global dharmic trade, shared abundance & ecological care"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shared Wealth"
+        },
+        {
+          "title": "Ch 7: Generosity & Trusteeship",
+          "badge": "CH 7 · EEGAI",
+          "lines": [
+            "Unconditional giving, social reciprocity & trusteeship",
+            "Gift of longevity, selfless action & duty fulfillment"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "True Wealth"
+        },
+        {
+          "title": "Practice: Wealth as Sacred Social Trust",
+          "badge": "APPLICATION",
+          "lines": [
+            "Investing surplus into water, education & civic uplift",
+            "Measuring success by community flourishing, not hoarding"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Trustee Life"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 8 PORULIYAL",
+    "title": "Prosperity Governed by Ethics & Trusteeship",
+    "lines": [
+      "Harmonizes Kural Porutpal, Arthashastra & Vidura Niti ethics",
+      "Turns earning & rule into ecology care & social reciprocity"
+    ],
+    "accent": "gold"
+  }
+}

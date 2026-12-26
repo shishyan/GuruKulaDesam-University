@@ -1,0 +1,235 @@
+{
+  "book_key": "60",
+  "slug": "adheenaviyal",
+  "title": "Adheenaviyal — Saiva Adheenams, Guru Parampara & Libraries",
+  "subtitle_footer": "ADHEENAVIYAL · RESEARCH EDITION · BOOK 60",
+  "sources": "Dharmapuram 17,030p Thirumurai · Thiruvavaduthurai 3,884p Tirumantiram · Kasi Mutt · Madurai · Koviloor Library · Eelam Kailasa",
+  "root": {
+    "badge": "LEVEL 1 · MONASTIC STEWARDSHIP ATLAS",
+    "title": "Saiva Adheenams — Parampara, Archives & Seva",
+    "lines": [
+      "Tracing Kailaya Parampara & Santanakuravars across great Mutts",
+      "Safeguarding 17,030p Thirumurai, Oduvar Panns & Annadanam dharma"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Foundations, Madurai & Dharmapuram",
+      "accent": "indigo",
+      "edge_label": "Origins & Canon",
+      "lead": {
+        "badge": "LEVEL 3 · LINEAGE & THIRUMURAI",
+        "title": "Parampara, Madurai & 17,030p Canon",
+        "lines": [
+          "Adheenam pontiffs uphold spiritual trusteeship & humility",
+          "Madurai & Dharmapuram revived Tevaram & 24-vol Thirumurai"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Adheenam & Guru Parampara",
+          "badge": "CH 1 · LINEAGE",
+          "lines": [
+            "Kailaya Parampara, 4 Samaya & 4 Santanakuravar lineages",
+            "Pontiff qualifications, Diksha & ethical audit duties"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Revival"
+        },
+        {
+          "title": "Ch 2: Madurai & Sambandar Revival",
+          "badge": "CH 2 · MADURAI",
+          "lines": [
+            "Thirugnanasambandar, Mangaiyarkkarasiyar & Thiruneetru",
+            "Fire-flood ordeals, Madurai Adheenam & temple charities"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Publishing"
+        },
+        {
+          "title": "Ch 3: Dharmapuram 17,030p Monument",
+          "badge": "CH 3 · DHARMAPURAM",
+          "lines": [
+            "Guru Gnanasambandar, Sivabhoga Saram & 27-temple care",
+            "24-vol 17,030p Panniru Thirumurai & diaspora endowments"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Global Editions"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Thiruvavaduthurai, Kasi & Koviloor",
+      "accent": "gold",
+      "edge_label": "Swadi & Libraries",
+      "lead": {
+        "badge": "LEVEL 3 · PALM-LEAF & PRINT VAULTS",
+        "title": "Kaveri, Varanasi & 10,560-Book Archive",
+        "lines": [
+          "Thiruvavaduthurai trained U.Ve.Sa. & rescued Sangam classics",
+          "Kasi Mutt & Koviloor united North-South Saivism & Vedanta"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Thiruvavaduthurai & U.Ve.Sa.",
+          "badge": "CH 4 · KAVERI SEAT",
+          "lines": [
+            "Sivagnana Munivar's Mapadiyam & 3,884p Tirumantiram Deepam",
+            "Meenakshisundaram Pillai, U.Ve.Sa. & Pattuppattu rescue"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "North-South"
+        },
+        {
+          "title": "Ch 5: Kasi Mutt & Koviloor Library",
+          "badge": "CH 5 · KASI-KOVILOOR",
+          "lines": [
+            "Kumaraguruparar's Varanasi Kasi Mutt & university chairs",
+            "Siddhanta Deepika & Koviloor's 10,560-book open archive"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Synthesis"
+        },
+        {
+          "title": "Palm-Leaf Rescue to Open Archives",
+          "badge": "BRANCH · ACCESS",
+          "lines": [
+            "Honoring mutt libraries that preserved Sangam & Agamic texts",
+            "Bridging Koviloor & Dharmapuram editions to digital readers"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Open Knowledge"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Eelam Kailasa & Global Lineage",
+      "accent": "crimson",
+      "edge_label": "Jaffna to World",
+      "lead": {
+        "badge": "LEVEL 3 · NALLUR TO KAUAI",
+        "title": "Kailasa Parampara & Navalar Rigor",
+        "lines": [
+          "Eelam Pancha Ishwarams & Navalar anchored uncorrupted texts",
+          "Chellappaswami & Yogaswami carried 'Summa Iru' globally"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Eelam Kailasa & Nallur Line",
+          "badge": "CH 6 · EELAM PARAMPARA",
+          "lines": [
+            "Pancha Ishwarams, Arumuka Navalar & Senthinathaiyar",
+            "Kadaitswami, Chellappaswami, Yogaswami & Kauai mission"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mahavakyas"
+        },
+        {
+          "title": "Navalar Prose & Senthinathaiyar",
+          "badge": "BRANCH · SCHOLARSHIP",
+          "lines": [
+            "Enforcing uncorrupted editing & Tamil Nilakantha Bhashya",
+            "Documenting 1904 Jaffna 36-Tattva pedagogical precision"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Editorial Standard"
+        },
+        {
+          "title": "Yogaswami's Four Mahavakyas",
+          "badge": "PRAXIS · STILLNESS",
+          "lines": [
+            "'Oru Pollapum Illai', 'Summa Iru' & 'We Know Not' poise",
+            "Radiating Natchintanai clarity from Jaffna across continents"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Summa Iru"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Four Pillars of Living Dharma",
+      "accent": "teal",
+      "edge_label": "Living Service",
+      "lead": {
+        "badge": "LEVEL 3 · 21ST-CENTURY STEWARDSHIP",
+        "title": "Manuscripts, Panns, Annadanam & Audit",
+        "lines": [
+          "Adheenams thrive when scholarship, music & feeding stay pure",
+          "Transparent audits & open libraries serve global youth"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Four Pillars of Living Dharma",
+          "badge": "CH 7 · STEWARDSHIP",
+          "lines": [
+            "Palm-leaf collation, Oduvar Pann schools & Maheswara Puja",
+            "Pathasalas, audit integrity & open digital libraries"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4 Pillars"
+        },
+        {
+          "title": "Oduvar Music & Walking-Temple Ethic",
+          "badge": "PRAXIS · WORSHIP",
+          "lines": [
+            "Serving pilgrims via egalitarian Annadanam without distinction",
+            "Preserving Tirumular's 'walking temple' compassion daily"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Annadanam"
+        },
+        {
+          "title": "Audit Integrity & Youth Access",
+          "badge": "BRANCH · GOVERNANCE",
+          "lines": [
+            "Rejecting commercialization through accountable trusteeship",
+            "Putting 17,030p & 10,560-book treasures in youth hands"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Trust"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Monastic Stewardship Uniting Archives, Song & Annadanam",
+    "lines": [
+      "Guard palm-leaf canons, Oduvar Panns & Eelam Kailasa depth",
+      "Live Yogaswami's stillness with accountable Annadanam service"
+    ],
+    "accent": "gold"
+  }
+}

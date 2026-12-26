@@ -1,0 +1,198 @@
+{
+  "book_key": "4",
+  "slug": "thanmaviyal",
+  "title": "Thanmaviyal — Sanatana Dharma & Illara Dharma",
+  "subtitle_footer": "THANMAVIYAL · GRADE 4 SACRED TEXTBOOK",
+  "sources": "Dharma Shastra · Sanatana Dharma · Thirukkural Illaraviyal · Ramayana · Mahabharata",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 4 CORE FRAMEWORK",
+    "title": "Dharma Sustaining Self, Family & Earth",
+    "lines": [
+      "Concentric duty from student focus to family & public commons",
+      "Culminating in Pancha Maha Yajna and courageous moral discernment"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Cosmic, Student & Home Dharma",
+      "accent": "cobalt",
+      "edge_label": "Ch 1–3 · Home",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Duty Before Rights in Study & Home",
+        "lines": [
+          "Dharma protects those who uphold it in mind, word & deed",
+          "Linking Manava Brahmacharya with Illara family harmony"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: What Sustains Life (Cosmic Dharma)",
+          "badge": "CH 1 · DHARMA",
+          "lines": [
+            "Dharma sustains all; duty before rights & why adharma falls",
+            "Tri-karana unity (mind-word-deed) & subtle living dharma"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Order"
+        },
+        {
+          "title": "Ch 2: The Student Path (Manava Dharma)",
+          "badge": "CH 2 · STUDENT",
+          "lines": [
+            "Learning for wisdom, humility, questioning & single focus",
+            "Daily student rhythm, book reverence & walking our wisdom"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Book Reverence"
+        },
+        {
+          "title": "Ch 3: Sacred Family Dharma (Illara Aram)",
+          "badge": "CH 3 · ILLARAM",
+          "lines": [
+            "Parents' unseen sacrifice, sibling bond & joyful home chores",
+            "Guest as divine, elder wisdom & evening family prayer"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Family Legacy"
+        },
+        {
+          "title": "Practice: Student Focus & Home Prayer",
+          "badge": "APPLICATION",
+          "lines": [
+            "Honoring books, welcoming guests warmly & sharing home tasks",
+            "Uniting evening prayer with steady morning study rhythm"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Rhythm"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Civic Commons & Earth Care",
+      "accent": "emerald",
+      "edge_label": "Ch 4–5 · Earth",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Samuga Oppuravu & Mindful Trusteeship",
+        "lines": [
+          "Expanding home love into civic generosity & ecological ahimsa",
+          "Guarding shared waters, groves, cows & voiceless creatures"
+        ],
+        "accent": "emerald"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Serving the Commons (Oppuravu)",
+          "badge": "CH 4 · COMMONS",
+          "lines": [
+            "Giving like trees, guarding canals & defending the voiceless",
+            "Charity of water, honest measures & leaving places better"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Civic Service"
+        },
+        {
+          "title": "Ch 5: Guardians of Earth (Iyarkai Aram)",
+          "badge": "CH 5 · ECOLOGY",
+          "lines": [
+            "Earth is sacred; plate compassion, cow gratitude & groves",
+            "Every drop sacred; serving nature as Earth's mindful trustee"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Earth Trustee"
+        },
+        {
+          "title": "Practice: Canal Care & Ahimsa Living",
+          "badge": "APPLICATION",
+          "lines": [
+            "Conserving water, planting shade & eating compassionately",
+            "Practicing honest fairness and unity in community service"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Leave Better"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Five Offerings & Moral Choice",
+      "accent": "crimson",
+      "edge_label": "Ch 6–7 · Yajna",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Pancha Maha Yajna & Dharmic Courage",
+        "lines": [
+          "Repaying five cosmic debts in a 15-minute daily rhythm",
+          "Choosing peace & conscience even when standing alone"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Five Daily Offerings (Pancha Yajna)",
+          "badge": "CH 6 · 5 YAJNAS",
+          "lines": [
+            "Deva lamp, Rishi sacred study & honoring our ancestors",
+            "Serving fellow humans & feeding small creatures daily"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5 Cosmic Gifts"
+        },
+        {
+          "title": "Ch 7: Choosing the Right (Dharma Choice)",
+          "badge": "CH 7 · COURAGE",
+          "lines": [
+            "Standing alone for right, peace over gain & inner conscience",
+            "Wisdom by the Yaksha lake, wise counsel & joy of dharma"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Compass"
+        },
+        {
+          "title": "Practice: Fifteen-Minute Offering Rhythm",
+          "badge": "APPLICATION",
+          "lines": [
+            "Daily gratitude ritual honoring gods, sages, family & nature",
+            "Testing tough choices against quiet conscience & elders"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dharma Joy"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 4 THANMAVIYAL",
+    "title": "Dharma Lived Concentrically From Desk to Cosmos",
+    "lines": [
+      "Guides learners from study & Illara grace to Earth trusteeship",
+      "Anchors daily gratitude in Pancha Yajna & conscience-led choice"
+    ],
+    "accent": "gold"
+  }
+}

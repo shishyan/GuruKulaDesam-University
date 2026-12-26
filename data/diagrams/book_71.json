@@ -1,0 +1,183 @@
+{
+  "book_key": "71",
+  "slug": "vinniyal",
+  "title": "Vinniyal — Vedic & Tamil Astronomy & Cosmology",
+  "subtitle_footer": "VINNIYAL · BOOK 71 · RESEARCH ARCHIVE",
+  "sources": "Surya Siddhanta · Aryabhatiya · Panchasiddhantika · Tantrasangraha · Sangam Lore · Prapancha Urpatti",
+  "root": {
+    "badge": "LEVEL 1 · COSMIC ASTRONOMY",
+    "title": "Siddhantic Orbit Math, Sangam Sky & Deep Time",
+    "lines": [
+      "From Rig Vedic 12-Spoke Wheel & Paripadal to Kerala Calculus",
+      "Bridging 4.32-Billion-Year Kalpas with Modern Astrophysics"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Sacred Sky & Surya Siddhanta",
+      "accent": "sky",
+      "edge_label": "Observational Root",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Nakshatra Navigation & Spherical Geometry",
+        "lines": [
+          "Lagadha Vedanga, Sangam Canopus Lore & Paripadal 11 Planets",
+          "Surya Siddhanta Spherical Earth, Jya Tables & Shadow Eclipses"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedanga Jyotisha & Sangam Star Lore",
+          "badge": "SKY LORE",
+          "lines": [
+            "RV 12-Spoke Year, 27 Nakshatra Belt & 5-Year Yuga Cycle",
+            "Paripadal 11 Planetary Data & Tamil Canopus Sea Navigation"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kaniyar Stars"
+        },
+        {
+          "title": "Ch 2: Surya Siddhanta Orbits & Eclipses",
+          "badge": "14 CHAPTERS",
+          "lines": [
+            "Suspended Spherical Earth, Mahayuga Periods & 24-Step Jya",
+            "Shanku Gnomon Geometry, Eclipse Shadow Cone & Golayantra"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Orbit Geometry"
+        },
+        {
+          "title": "Armillary Sphere & Temple Solar Sightlines",
+          "badge": "INSTRUMENTS",
+          "lines": [
+            "Golayantra Models, Water-Clepsydra Clocks & Solstice Axes",
+            "Empirical Verification Anchoring Classical Calendar Accuracy"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Instrument Craft"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Aryabhata, Kerala School & Tamil Time",
+      "accent": "indigo",
+      "edge_label": "Mathematical Apex",
+      "lead": {
+        "badge": "LEVEL 3 · DISCOVERY",
+        "title": "Axial Spin, Geo-Heliocentrism & Luni-Solar Cycle",
+        "lines": [
+          "Aryabhata's Moving-Boat Rotation, Brahmagupta & Bhaskara II",
+          "Nilakantha's Sun-Centered Inner Orbits & Tamil 60-Year Cycle"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Aryabhata, Brahmagupta & Bhaskara II",
+          "badge": "CLASSICAL MASTERS",
+          "lines": [
+            "499 CE Earth Spin, Pi=3.1416 & Rahu-Ketu Shadow Eclipses",
+            "Varahamihira, Gravity (Akrushti) & Instantaneous Motion"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Axial Spin"
+        },
+        {
+          "title": "Ch 4: Kerala School & Nilakantha Tantrasangraha",
+          "badge": "CALCULUS & ORBIT",
+          "lines": [
+            "Madhava Series, Parameshvara's 55-Yr Drigganita & Yuktibhasha",
+            "Mercury-Venus Orbiting Sun (1500 CE) & Katapayadi Mnemonics"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pre-Tycho Model"
+        },
+        {
+          "title": "Ch 5: Tamil Luni-Solar Vakya & Thirukkanitha",
+          "badge": "TIMEKEEPING",
+          "lines": [
+            "248 Chandravakyas, Ragunatha Aiyar Reform & Nazhigai Units",
+            "50.3\"/yr Ayanamsa Precession & 60-Year Jovian-Saturn Cycle"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Precession"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Brahmanda Deep Time & Astrophysics",
+      "accent": "gold",
+      "edge_label": "Cosmology Dialogue",
+      "lead": {
+        "badge": "LEVEL 3 · COSMOS",
+        "title": "4.32-Billion-Year Kalpa & Modern Observatories",
+        "lines": [
+          "Nasadiya Sukta, 14 Manvantaras & Manikkavasagar's Multiverse",
+          "Kodaikanal, AstroSat & Aditya-L1 Dialogue with Deep Time"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Brahmanda Cosmology, Kalpas & Multiverse",
+          "badge": "DEEP TIME",
+          "lines": [
+            "Chatur-Yuga (4:3:2:1), 4.32 Gyr Kalpa & Prapancha Urpatti",
+            "Tiruvandappakuthi Atomic Wonder & Nataraja Panchakritya"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4.32 Gyr Kalpa"
+        },
+        {
+          "title": "Ch 7: Classical Vinniyal & Modern Astrophysics",
+          "badge": "DIALOGUE",
+          "lines": [
+            "Kalpa vs. 4.54 Gyr Earth, Bhaskara-Al-Biruni Hermeneutic",
+            "Kodaikanal, Kavalur, Hanle, AstroSat, Aditya-L1 & Relativity"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Humility"
+        },
+        {
+          "title": "Dark-Sky Preservation & Non-Fatalistic Rigor",
+          "badge": "ETHICS",
+          "lines": [
+            "Separating Puranic Allegory from Siddhantic Orbital Math",
+            "Inspiring Wonder & Observational Inquiry Without Superstition"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Scientific Awe"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · SIDDHANTA TO ASTROPHYSICS",
+    "title": "Cosmic Wonder Anchored in Empirical Calculation",
+    "lines": [
+      "Links Sangam Sky, Aryabhata Spin & Nilakantha with 4.32 Gyr",
+      "Ethos: Pair Math Rigor & Observation with Sky Stewardship"
+    ],
+    "accent": "teal"
+  }
+}

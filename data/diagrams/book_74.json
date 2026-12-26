@@ -1,0 +1,183 @@
+{
+  "book_key": "74",
+  "slug": "manaiyiyal",
+  "title": "Manaiyiyal — Tamil Domestic Architecture & Vastu",
+  "subtitle_footer": "MANAIYIYAL · BOOK 74 · RESEARCH ARCHIVE",
+  "sources": "TMSSM Manaiyadi Shastram (562p) · Mayamata · Manasara · Kasyapa Shilpa · Chettinad & Agrahara",
+  "root": {
+    "badge": "LEVEL 1 · SACRED DOMESTIC SPACE",
+    "title": "Home as Living Microcosm of Light, Air & Dharma",
+    "lines": [
+      "Integrating TMSSM Manaiyadi Ratios, Mandala Core & Ecology",
+      "Rational Passive Cooling & Fear-Free Modern Living"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Philosophy & TMSSM Manaiyadi",
+      "accent": "indigo",
+      "edge_label": "Proportion & Law",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "32-Limb Living House & Six-Fold Ayadi",
+        "lines": [
+          "Panchabhuta Equilibrium, Mayan Ethics & Rational Space Science",
+          "TMSSM #531 (16 MSS), Tachchu-Muzham & Eight Yoni Orientations"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Philosophy of Rational Manaiyiyal",
+          "badge": "LIVING HOME",
+          "lines": [
+            "32-Limb Anthropomorphic Home, Silappadikaram & Mayamata",
+            "Replacing Superstitious Fear with Environmental Clarity"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sthapati Ethics"
+        },
+        {
+          "title": "Ch 2: TMSSM Manaiyadi Shastram & Ayadi",
+          "badge": "PROPORTIONS",
+          "lines": [
+            "Angulam-Chan-Muzham Metrology & Six-Fold Ayadi Harmony",
+            "8 Yoni Orientations, Beam Balance & Human-Scale Thresholds"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ayadi Check"
+        },
+        {
+          "title": "Manuscript Transparency & Structural Balance",
+          "badge": "METROLOGY",
+          "lines": [
+            "Critical Synthesis Across 16 Palm-Leaf Variants (562p)",
+            "Distinguishing Monumental Temple Canons from Family Homes"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Human Scale"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Mandala, Climate & Tamil Mutram",
+      "accent": "teal",
+      "edge_label": "Passive Design",
+      "lead": {
+        "badge": "LEVEL 3 · ARCHITECTURAL CORE",
+        "title": "Breathing Brahmasthana, Solar Zoning & Mutram",
+        "lines": [
+          "64/81-Grid Mandala, Marmasthana Axes & Stormwater Drainage",
+          "Solar Azimuth, Monsoon Wind Rose & Courtyard Stack Cooling"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Vastu Purusha Mandala & Brahmasthana",
+          "badge": "SACRED GRID",
+          "lines": [
+            "Unobstructed Breathing Core & Avoiding Vital-Axis Doors",
+            "16-Grid Well Siting, Site Slope (Sarvu) & Monsoon Runoff"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Open Core"
+        },
+        {
+          "title": "Ch 4: Solar Path, Wind Rose & 8-Zone Plan",
+          "badge": "MICROCLIMATE",
+          "lines": [
+            "NE Ishanya UV-Water, SE Kitchen Ventilation & SW Thermal Mass",
+            "NW-N Airflow Aligning Human Rhythm with Solar Angles"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Circadian Zoning"
+        },
+        {
+          "title": "Ch 5: Mutram Courtyards & Chettinad Cooling",
+          "badge": "HERITAGE CRAFT",
+          "lines": [
+            "Thotti Veedu Stack Cooling, Thinnai Hospitality & Agrahara",
+            "Athangudi Tiles, Chunambu Lime, Teak & Kasyapa Jalaka Screens"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Stack Cooling"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Soil Ecology & Apartment Living",
+      "accent": "purple",
+      "edge_label": "Modern Adaptation",
+      "lead": {
+        "badge": "LEVEL 3 · SUSTAINABILITY",
+        "title": "Bhu-Pariksha, Rainwater & Zero-Demolition Flats",
+        "lines": [
+          "Subsurface Shalya Audit, Natural Lime-Earth & Nandavanam",
+          "Adapting Daylight, Airflow & Grihapravesha to Apartments"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Soil Audit, Natural Materials & Gardens",
+          "badge": "ECO-BUILDING",
+          "lines": [
+            "Bhu-Pariksha Bearing, Shalya Audit & 9-Zone Soil Bio-Check",
+            "Rainwater Recharge, Kiln-Lime-Bamboo & Root-Safe Flora"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Earth & Water"
+        },
+        {
+          "title": "Ch 7: Modern Apartments & Grihapravesha",
+          "badge": "FEAR-FREE",
+          "lines": [
+            "Cross-Airflow, Glare-Free Study & Zero-Demolition Clarity",
+            "Rental Peace of Mind, Boiled-Milk Sanctification & Hospitality"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Zero Demolition"
+        },
+        {
+          "title": "Inner Peace as True Domestic Harmony",
+          "badge": "SYNTHESIS",
+          "lines": [
+            "Acoustic Quietude, Balcony Greens & Clutter-Free Function",
+            "Harmonious Homes Raising a Noble, Kural-Guided Society"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Sanctity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · SHILPA SCIENCE TO MODERN HOMES",
+    "title": "Light-Filled, Breathable & Fear-Free Homes",
+    "lines": [
+      "Blends TMSSM Manaiyadi, Open Core, Mutram Cooling & Ecology",
+      "Rule: Optimize Sunlight, Airflow & Warmth Without Demolition"
+    ],
+    "accent": "gold"
+  }
+}

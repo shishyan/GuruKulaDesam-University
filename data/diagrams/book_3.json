@@ -1,0 +1,198 @@
+{
+  "book_key": "3",
+  "slug": "kanmaviyal",
+  "title": "Kanmaviyal — Karma, Responsibility & Manu Neethi",
+  "subtitle_footer": "KANMAVIYAL · GRADE 3 SACRED TEXTBOOK",
+  "sources": "Manu Neethi Sashtra · Garuda Purana · Mahabharata · Thirukkural",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 3 CORE FRAMEWORK",
+    "title": "Law of Karma, Moral Agency & Grace",
+    "lines": [
+      "Every thought, word & motive plants a seed on the soul's ledger",
+      "Owning choices, stewarding wealth & transcending karma via service"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Seeds, Ledger & Three Karmas",
+      "accent": "teal",
+      "edge_label": "Ch 1–3 · Law",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "How Actions Ripple Through Time",
+        "lines": [
+          "From inner motive & hidden kindness to Sanchita-Prarabdha-Agami",
+          "Seeing destiny as something we actively steer with present habits"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Seeds and Harvest (Cause & Effect)",
+          "badge": "CH 1 · SEEDS",
+          "lines": [
+            "Thought seeds action, words echo & tiny ripples grow large",
+            "Pure inner motive shapes tomorrow's harvest cleanly"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Motive Matters"
+        },
+        {
+          "title": "Ch 2: The Soul Ledger (Karma Kanakku)",
+          "badge": "CH 2 · LEDGER",
+          "lines": [
+            "Virtue deposits, own ledger & hidden kindness growing",
+            "Money vs karma, clearing debts & daily soul audit"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Soul Audit"
+        },
+        {
+          "title": "Ch 3: Three Streams of Karma",
+          "badge": "CH 3 · 3 STREAMS",
+          "lines": [
+            "Sanchita granary, Prarabdha arrow in flight & Agami in hand",
+            "Steering the sail in storms as pure habits invite grace"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Steer the Sail"
+        },
+        {
+          "title": "Practice: Daily Soul Audit & Pure Intent",
+          "badge": "APPLICATION",
+          "lines": [
+            "Checking motives before speaking and planting unseen kindness",
+            "Building purifying habits instead of blaming past fortune"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Seeds"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Responsibility, Wealth & Time",
+      "accent": "crimson",
+      "edge_label": "Ch 4–5 · Duty",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Owning Every Choice & Sacred Stewardship",
+        "lines": [
+          "Choosing effort over luck, making real amends & unseen integrity",
+          "Using honest earnings, simplicity & time for noble service"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Owning Every Choice & Amends",
+          "badge": "CH 4 · AGENCY",
+          "lines": [
+            "Effort over luck, making amends & integrity when unseen",
+            "Never forgetting kindness; trials polish the resilient soul"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Own Choices"
+        },
+        {
+          "title": "Ch 5: Dharmic Wealth & Sacred Time",
+          "badge": "CH 5 · STEWARD",
+          "lines": [
+            "One handful daily charity, clean earnings & time beats gold",
+            "Simplicity fueling service, body as vessel & well-like wealth"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Time & Wealth"
+        },
+        {
+          "title": "Practice: Unseen Integrity & Daily Giving",
+          "badge": "APPLICATION",
+          "lines": [
+            "Doing what is right even alone & setting aside daily charity",
+            "Forgiving swiftly and treating time as our rarest treasure"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Prompt Amends"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Transcending Karma & Seven Keys",
+      "accent": "cobalt",
+      "edge_label": "Ch 6–7 · Grace",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Heroes Beyond Karma & Golden Keys",
+        "lines": [
+          "How steadfast bhakti & selfless service melt karmic bonds",
+          "Seven practical keys unlocking grace in everyday life"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Heroes Beyond Karma (Vinai Vendror)",
+          "badge": "CH 6 · HEROES",
+          "lines": [
+            "Appar's stone raft, unbroken offerings & steadfast trials",
+            "Sabari's patient love & surrender bringing true royal wealth"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Grace Rescue"
+        },
+        {
+          "title": "Ch 7: Seven Golden Keys of Action",
+          "badge": "CH 7 · 7 KEYS",
+          "lines": [
+            "Silent service, instant forgiveness, feeding & pure speech",
+            "Good company, first-time excellence & gratitude"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "7 Golden Keys"
+        },
+        {
+          "title": "Practice: Uzhavaram & Gratitude Key",
+          "badge": "APPLICATION",
+          "lines": [
+            "Serving temples & community silently without seeking credit",
+            "Unlocking grace through thankfulness and disciplined speech"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Silent Seva"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 3 KANMAVIYAL",
+    "title": "Responsible Agency Purified Into Selfless Grace",
+    "lines": [
+      "Replaces fatalism with moral agency across all 3 karmas",
+      "Silent seva, honesty, forgiveness & gratitude turn duty to grace"
+    ],
+    "accent": "gold"
+  }
+}

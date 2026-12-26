@@ -1,0 +1,219 @@
+{
+  "book_key": "45",
+  "slug": "narthanaviyal",
+  "title": "Narthanaviyal — Cosmic Tandava, Bharatarnava & 108 Karanas",
+  "subtitle_footer": "NARTHANAVIYAL · RESEARCH EDITION · BOOK 45",
+  "sources": "Nandikeshwara Bharatarnava (TMSSM #74) · Abhinaya Darpana · Natya Shastra · Chidambaram 108 Karanas · Koothanool",
+  "root": {
+    "badge": "LEVEL 1 · SACRED DANCE FRAMEWORK",
+    "title": "Nataraja's Cosmic Tandava & Moving Yoga",
+    "lines": [
+      "Pancha Kritya cosmic rhythm embodied in 108 Karanas & Mudras",
+      "Synthesizing Bharatarnava, Tolkappiyam, Koothanool & Margam"
+    ],
+    "accent": "magenta"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Tandava, Treatises & 108 Karanas",
+      "accent": "indigo",
+      "edge_label": "Cosmos & Motion",
+      "lead": {
+        "badge": "LEVEL 3 · SACRED KINESIOLOGY",
+        "title": "Cosmic Dance & Structural Canons",
+        "lines": [
+          "Ananda Tandava & Chidambara Rahasyam anchor dance in Shiva",
+          "Bharatarnava & Natya Shastra codify limb, glance & Karana"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Nataraja's Tandava & Sapta Dance",
+          "badge": "CH 1 · COSMOLOGY",
+          "lines": [
+            "Ananda Tandava Pancha Kritya, Sapta Tandavas & Urdhva",
+            "Tirukkoothu Darisanam, Chidambara Rahasyam & Coomaraswamy"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Canons"
+        },
+        {
+          "title": "Ch 2: Bharatarnava & Natya Shastra",
+          "badge": "CH 2 · TEXTS",
+          "lines": [
+            "TMSSM #74 Bharatarnava, Abhinaya Darpana & Nrtta Ratnavali",
+            "Nritta, Nritya, Natya triad & Serfoji's Sangraha treatise"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kinesiology"
+        },
+        {
+          "title": "Ch 3: Angika & 108 Temple Karanas",
+          "badge": "CH 3 · KARANAS",
+          "lines": [
+            "Shiro, Ashta Drishti, Griva, Charis, Mandalas & 32 Angaharas",
+            "108 Karanas carved at Chidambaram Gopuras & Thanjavur"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Temple Stone"
+        },
+        {
+          "title": "Eye-Mind-Hand-Foot Unity Maxim",
+          "badge": "PRAXIS · ALIGNMENT",
+          "lines": [
+            "Yato hastas tato drishtir: aligning gaze, heart, hand & foot",
+            "Reading Chidambaram stone Karanas as living dynamic sculpture"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sculpted Flow"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Mudra Lexicon & Rasa Psychology",
+      "accent": "gold",
+      "edge_label": "Gesture & Soul",
+      "lead": {
+        "badge": "LEVEL 3 · SYMBOL & AFFECT",
+        "title": "Hasta Lexicon & Meyppadu Bhava",
+        "lines": [
+          "Sacred hand alphabets articulate deities, planets & cosmos",
+          "Sattvika & Tolkappiyam Meyppadu elevate technique into bhakti"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Hasta Mudra Sacred Lexicon",
+          "badge": "CH 4 · MUDRAS",
+          "lines": [
+            "28 Asamyuta, 24 Samyuta & Bharatarnava Sankara-Nanaartha",
+            "Devata, Dasavatara, Navagraha & Bandhu kinship gestures"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Feeling"
+        },
+        {
+          "title": "Ch 5: Rasa, Sattvika & Meyppadu",
+          "badge": "CH 5 · PSYCHOLOGY",
+          "lines": [
+            "Bharata Rasa Sutra 6.31, 8 Sthayi, 33 Sanchari & 8 Sattvika",
+            "Tolkappiyam Sutra 249, Ashta Nayikas & Nayaka-Nayaki bhakti"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Devotion"
+        },
+        {
+          "title": "Devata & Navagraha Gesture Grammar",
+          "badge": "BRANCH · ICONOGRAPHY",
+          "lines": [
+            "Signifying deities & planetary emblems with finger precision",
+            "Connecting mudra vocabulary directly to Agamic temple Shilpa"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Silent Speech"
+        },
+        {
+          "title": "Nayaka-Nayaki Spiritual Longing",
+          "badge": "PRAXIS · BHAKTI",
+          "lines": [
+            "Channeling romantic Nayika poetry into pure soul-to-God love",
+            "Balancing Abhinavagupta's Shanta Rasa with joyful movement"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Rasa Bhakti"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamil Koothu & Thanjavur Margam",
+      "accent": "emerald",
+      "edge_label": "Lineage & Yoga",
+      "lead": {
+        "badge": "LEVEL 3 · CONCERT & YOGA",
+        "title": "Koothanool to Thanjavur Quartet",
+        "lines": [
+          "Tamil Kuravai & Silappadikaram inspire Pan-Indian traditions",
+          "Quartet Margam & 108 Talas crown dance as Moving Yoga"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Tamil Koothu & Indian Styles",
+          "badge": "CH 6 · HERITAGE",
+          "lines": [
+            "Arangetru Kadai, Adiyarkkunallar, Koothanool & Kuravai",
+            "Sapta Lasya, Kathakali, Mohiniyattam, Odissi & Sattriya"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Margam Arc"
+        },
+        {
+          "title": "Ch 7: Thanjavur Margam & 108 Talas",
+          "badge": "CH 7 · MARGAM",
+          "lines": [
+            "Alarippu, Jatiswaram, Shabdam, Varnam, Padam to Tillana",
+            "Bharatarnava Ch. 7's 108 Talas & Narthana as Moving Yoga"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Culmination"
+        },
+        {
+          "title": "Alarippu-to-Tillana Temple Ascent",
+          "badge": "BRANCH · ARCHITECTURE",
+          "lines": [
+            "Structuring recital like walking from Gopuram into Sanctum",
+            "Unfolding from pure rhythmic blossoming to ecstatic Tillana"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sacred Journey"
+        },
+        {
+          "title": "Narthana as Moving Sadhana",
+          "badge": "PRAXIS · YOGA",
+          "lines": [
+            "Uniting Araimandi grounding, breath poise & inner stillness",
+            "Becoming a transparent witness to Shiva's cosmic rhythm"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Moving Yoga"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Cosmic Rhythm Embodied as Devotion & Stillness",
+    "lines": [
+      "Master 108 Karanas, Mudras & 108 Talas from Bharatarnava",
+      "Let every step of Thanjavur Margam unfold as Moving Yoga"
+    ],
+    "accent": "gold"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "title": "Oviyaviyal — Chitrasutra, Ajanta, Sittanavasal & Tanjore",
+  "subtitle_footer": "OVIYAVIYAL · SACRED PAINTING SCIENCE",
+  "sources": "Chitrasutra · Shadanga · Ajanta · Sittanavasal · Brihadeeswarar · Tanjore",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Sacred Indian & Tamil Painting Tradition",
+    "lines": [
+      "From Chitrasutra's inter-art unity & Shadanga to mineral alchemy",
+      "Ajanta, Sittanavasal & Chola frescoes to Kolam & digital dhyana"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Chitrasutra & Six Shadangas",
+      "accent": "indigo",
+      "edge_label": "Theory & Canons",
+      "lead": {
+        "badge": "LEVEL 3 · AESTHETIC CANON",
+        "title": "Markandeya Canon & Six Aesthetic Limbs",
+        "lines": [
+          "Painting springs from dance, music & sculpture in Chitrasutra",
+          "Yashodhara's Shadanga defines form, measure, feeling & brushwork"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Chitrasutra & Unity of Arts",
+          "badge": "CHITRASUTRA",
+          "lines": [
+            "Markandeya-Vajra dialogue, Nagnajit & 4 genres (Satya to Misra)",
+            "5 body types, 9 Rasas, 13 Sthanas & Kshayavriddhi perspective"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Four Genres"
+        },
+        {
+          "title": "Ch 2: Shadanga — Six Painting Limbs",
+          "badge": "SHADANGA",
+          "lines": [
+            "Rupabheda form, Pramana geometry & Bhava subtle emotion",
+            "Lavanya-Yojana grace, Sadrishya similitude & Varnikabhanga brush"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Limbs"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Pigments & Cave Masterpieces",
+      "accent": "emerald",
+      "edge_label": "Chemistry & Caves",
+      "lead": {
+        "badge": "LEVEL 3 · MINERAL & CAVE",
+        "title": "Lime Plaster, Earth Pigments & Caves",
+        "lines": [
+          "Sudhalepa lime-plaster, 5 primary colors & squirrel-hair brushes",
+          "Ajanta Bodhisattvas, Badami, Sittanavasal & Pallava cave murals"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Pigments, Plaster & Brush Craft",
+          "badge": "MATERIAL SCIENCE",
+          "lines": [
+            "Lapis, malachite, ochre, indigo, lampblack & Buon vs Fresco Secco",
+            "Vartika-Tulika brushes, gold leaf embossing & conservation science"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mineral Alchemy"
+        },
+        {
+          "title": "Ch 4: Ajanta, Badami & Sittanavasal",
+          "badge": "CAVE MURALS",
+          "lines": [
+            "Ajanta Padmapani & Jataka space; Bagh, Sigiriya & Ellora Kailasa",
+            "Sittanavasal Lotus Pond & Mahendravarman Panamalai-Kanchi murals"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rock-Cut Art"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Chola Frescoes & Living Styles",
+      "accent": "crimson",
+      "edge_label": "Temple & Folk",
+      "lead": {
+        "badge": "LEVEL 3 · FRESCO & FOLK",
+        "title": "Imperial Frescoes & Sacred Folk Styles",
+        "lines": [
+          "Brihadeeswarar Buon Fresco theology, Lepakshi & Madurai murals",
+          "Tanjore gold-leaf, Kerala Panchavarna, Kalamkari & Kolam art"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Chola, Pandya & Nayak Frescoes",
+          "badge": "TEMPLE FRESCOES",
+          "lines": [
+            "Brihadeeswarar Tripurantaka & Sundarar; Gangaikonda & Darasuram",
+            "Lepakshi floating textiles, Madurai Meenakshi & Srirangam murals"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chola Theology"
+        },
+        {
+          "title": "Ch 6: Tanjore, Kalamkari & Kolam",
+          "badge": "LIVING STYLES",
+          "lines": [
+            "Tanjore Maku-gems, Kerala 5-color tempera & Srikalahasti Kalamkari",
+            "Pattachitra, Mithila, Warli, Kangra & Tamil pulli-fractal Kolam"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Folk"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Oviya Chennool & Digital Yoga",
+      "accent": "slate",
+      "edge_label": "Oviya Thavam",
+      "lead": {
+        "badge": "LEVEL 3 · VISUAL MEDITATION",
+        "title": "Sangam Galleries & Contemplative Art",
+        "lines": [
+          "Silappatikaram Oviya Chennool & Paripadal Vattikai picture halls",
+          "Applying Shadanga, Dhyana Shloka & pigment forensics in AI cinema"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Sangam Galleries & Silent Upadesha",
+          "badge": "SILENT UPADESHA",
+          "lines": [
+            "Punaiya Oviyam, Ezhuthunilai Mandapam & Bhakti visual teaching",
+            "Dhyana Shloka to form: sacred proportion training inner stillness"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Visual Dhyana"
+        },
+        {
+          "title": "Ch 7B: Digital Cinema, Forensics & Tapas",
+          "badge": "OVIYA THAVAM",
+          "lines": [
+            "Applying Chitrasutra-Shadanga to AI-3D cinema & pigment forensics",
+            "Living Oviya Thavam uniting Satyam-Shivam-Sundaram as Yoga"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Artist Dharma"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Sacred Line, Earth Color & Contemplative Form",
+    "lines": [
+      "From Sittanavasal & Thanjavur walls to dawn Kolams, Indian art teaches inner stillness",
+      "Shadanga & Chitrasutra empower modern creators to infuse AI & digital cinema with soul"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "36",
+  "slug": "oviyaviyal"
+}

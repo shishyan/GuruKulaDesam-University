@@ -1,0 +1,219 @@
+{
+  "book_key": "40",
+  "slug": "brahmaviyal",
+  "title": "Brahmaviyal — Brahma Vidya, Mahavakyas & Vedanta Synthesis",
+  "subtitle_footer": "BRAHMAVIYAL · RESEARCH EDITION · BOOK 40",
+  "sources": "Brahma Sutras · Principal Upanishads · Shankara · Ramanuja · Madhva · Meykandar",
+  "root": {
+    "badge": "LEVEL 1 · SUPREME VEDANTA FRAMEWORK",
+    "title": "Brahma Vidya & Non-Dual Reality Synthesis",
+    "lines": [
+      "From Sadhana Chatushtaya qualification to Aparoksha realization",
+      "Harmonizing Nirguna, Saguna, Mahavakyas & Tamil Siddhanta"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Qualification & Cosmic Causality",
+      "accent": "teal",
+      "edge_label": "Inquiry & Cause",
+      "lead": {
+        "badge": "LEVEL 3 · PROLOGUE & DEFINITION",
+        "title": "Brahma Jijnasa & Svarupa Lakshana",
+        "lines": [
+          "Fourfold qualification opens inquiry into the Infinite Cause",
+          "Satyam Jnanam Anantam defines the undivided ground of being"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Athato Brahma Jijnasa",
+          "badge": "CH 1 · QUALIFICATION",
+          "lines": [
+            "Viveka, Viraga, Shat-Sampatti & Mumukshutva readiness",
+            "Prasthanatraya & Shad-Lingas sixfold textual harmony"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Readiness"
+        },
+        {
+          "title": "Ch 2: Svarupa & Tatastha Lakshana",
+          "badge": "CH 2 · CAUSALITY",
+          "lines": [
+            "Janmadyasya Yatah & Shakha-Chandra pointing method",
+            "Abhinna Nimitta-Upadana spider-web & clay-pot causality"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Essential Marks"
+        },
+        {
+          "title": "Sadhana Chatushtaya Discipline",
+          "badge": "PRAXIS · ETHICS",
+          "lines": [
+            "Cultivating Sama, Dama, Uparati, Titiksha & Shraddha",
+            "Discriminating eternal Sat-Chit-Ananda from fleeting forms"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Sadhana"
+        },
+        {
+          "title": "Bhuma, Akshara & Dahara Vidyas",
+          "badge": "BRANCH · MEDITATION",
+          "lines": [
+            "Upasana meditations on the Infinite & lotus heart-ether",
+            "Refuting inert Pradhana via conscious Ikshana willing"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Upasana Path"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Absolute, Mahavakyas & Maya",
+      "accent": "crimson",
+      "edge_label": "Semantics & Maya",
+      "lead": {
+        "badge": "LEVEL 3 · CORE REVELATION",
+        "title": "Nirguna-Saguna & The Four Mahavakyas",
+        "lines": [
+          "Ubhayalinga texts reconcile formless Truth with loving Ishvara",
+          "Vedic Mahavakyas reveal identity beyond superimposed limits"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Nirguna & Saguna Brahman",
+          "badge": "CH 3 · TRANSCENDENCE",
+          "lines": [
+            "Neti Neti negates finite adjuncts, never Reality itself",
+            "Saguna Ishvara as Antaryamin & dispenser of Karma fruits"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bhakti to Jnana"
+        },
+        {
+          "title": "Ch 4: The Four Great Mahavakyas",
+          "badge": "CH 4 · MAHAVAKYAS",
+          "lines": [
+            "Prajnanam Brahma, Aham Brahmasmi, Tat Tvam Asi, Ayam Atma",
+            "Jahad-Ajahad Lakshana, Avastha Traya & Panchakosha Viveka"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Identity"
+        },
+        {
+          "title": "Ch 5: Maya, Adhyasa & Vivarta",
+          "badge": "CH 5 · APPEARANCE",
+          "lines": [
+            "Adhyasa Bhashya: Avarana veiling & Vikshepa projection",
+            "Anirvachaniya three orders & Vivartavada vs Parinamavada"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Causality Debate"
+        },
+        {
+          "title": "Sravana, Manana & Nididhyasana",
+          "badge": "PRAXIS · REALIZATION",
+          "lines": [
+            "Listening, reflection & Tenth-Man direct Aparoksha shift",
+            "Using thorn-removing-thorn Upanishadic logic to drop ego"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Direct Insight"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Darshanas & Living Brahma-Nishtha",
+      "accent": "purple",
+      "edge_label": "Schools & Moksha",
+      "lead": {
+        "badge": "LEVEL 3 · COMPARATIVE SUMMIT",
+        "title": "Four Vedanta Schools & Tamil Saints",
+        "lines": [
+          "Graduated paths honor Adhikaribheda across seekers",
+          "Jivanmukti culminates in Thayumanavar & Vallalar's Light"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Four Great Vedanta Schools",
+          "badge": "CH 6 · DARSHANAS",
+          "lines": [
+            "Shankara Advaita, Ramanuja Visishtadvaita, Madhva Dvaita",
+            "Meykandar Saiva Siddhanta, Tarka Pada & Arundhati-Nyaya"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Synthesis"
+        },
+        {
+          "title": "Ch 7: Brahma-Nishtha & Jivanmukti",
+          "badge": "CH 7 · LIBERATION",
+          "lines": [
+            "Avritti meditation, Sadyo-Mukti vs Krama-Mukti Devayana",
+            "Panditya, Balya & Mauna silence of the liberated sage"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fruition"
+        },
+        {
+          "title": "Adhikaribheda Comparative Lens",
+          "badge": "BRANCH · PEDAGOGY",
+          "lines": [
+            "Mapping Jiva-Brahman relation across four classical schools",
+            "Respecting progressive steps without sectarian conflict"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Harmony"
+        },
+        {
+          "title": "Thayumanavar & Arutperunjothi",
+          "badge": "PRAXIS · TAMIL GRACE",
+          "lines": [
+            "Vedanta-Siddhanta Samarasa unity in Tamil mystic poetry",
+            "Vallalar's Vast Grace-Light as universal culmination"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Light"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Non-Dual Wisdom Lived as Compassionate Presence",
+    "lines": [
+      "Purify the mind via Viveka & Bhakti; decode Tat Tvam Asi directly",
+      "Honor all four Darshanas in Vallalar's universal Grace-Light"
+    ],
+    "accent": "gold"
+  }
+}

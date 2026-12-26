@@ -1,0 +1,199 @@
+{
+  "title": "Bhashyaviyal — Comparative Prasthana Traya Bhashyas",
+  "subtitle_footer": "BHASHYAVIYAL · PG-3 SACRED TEXTBOOK",
+  "sources": "Shankara · Ramanuja Sri Bhashya · Madhva Sarvamula · Srikantha · Idu 36,000 Padi",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Prasthana Traya Commentarial Traditions",
+    "lines": [
+      "Upanishads, Brahma Sutras & Gita across classical Darshanas",
+      "Advaita, Visishtadvaita, Dvaita, Saiva & Syncretic Bhashyas"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Advaita & Visishtadvaita",
+      "accent": "purple",
+      "edge_label": "Advaita & Sri Bhashya",
+      "lead": {
+        "badge": "LEVEL 3 · VEDANTA CORE",
+        "title": "Non-Dualism vs Qualified Non-Dualism",
+        "lines": [
+          "Shankara Nirguna Vivarta vs Ramanuja Savisesha Sharira-Shariri",
+          "Two grand readings of Brahman, world-status & liberating Jnana"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Shankara's Advaita Bhashya",
+          "badge": "ADVAITA",
+          "lines": [
+            "Adhyasa prologue, Para-Apara Brahman, Vivarta-Vada & Sattatraya",
+            "Vivekachudamani, Vidyaranya Panchadasi & Jivanmukti freedom"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vivarta-Vada"
+        },
+        {
+          "title": "Ch 2: Ramanuja's Sri Bhashya",
+          "badge": "VISISHTADVAITA",
+          "lines": [
+            "Saptavidha Anupapatti critique, Yathartha-Khyati & Aprithak-Siddhi",
+            "Sharira-Shariri universe, Dharmabhuta-Jnana & Dhruva-Anusmriti"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Aprithak-Siddhi"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Dvaita & Saiva Bhashyas",
+      "accent": "emerald",
+      "edge_label": "Dvaita & Saiva",
+      "lead": {
+        "badge": "LEVEL 3 · REALISM & ARUL",
+        "title": "Realist Pluralism & Shiva-Advaita",
+        "lines": [
+          "Madhva eternal Pancha-Bheda vs Srikantha-Meykandar Suddha Advaita",
+          "Establishing realism, divine independence & the maturity of Grace"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Madhva's Sarvamula Bhashya",
+          "badge": "DVAITA",
+          "lines": [
+            "Tattvavada realism, Pancha-Bheda, Svatantra Vishnu & Vishesha",
+            "Infallible Sakshi witness, Taratamya gradation & Anuvyakhyana"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pancha-Bheda"
+        },
+        {
+          "title": "Ch 4: Srikantha & Saiva Siddhanta",
+          "badge": "SAIVA SIDDHANTA",
+          "lines": [
+            "Srikantha Brahma Mimamsa & Appayya Dikshita Shivarkamani Dipika",
+            "Sivagnana Bodham 12 Sutras, Pati-Pasu-Pasam & Shaktinipata Arul"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Suddha Advaita"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5: Comparative Core Sutras",
+      "accent": "gold",
+      "edge_label": "4-School Exegesis",
+      "lead": {
+        "badge": "LEVEL 3 · TEXTUAL LAB",
+        "title": "Four-School Analysis of Key Texts",
+        "lines": [
+          "Side-by-side readings of BS 1.1.1–2, Mahavakyas & Charama Shloka",
+          "Testing how epistemology shapes each school's liberation model"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5A: Brahma Sutras & Tat Tvam Asi",
+          "badge": "SUTRA EXEGESIS",
+          "lines": [
+            "Athato Brahmajijnasa (1.1.1) & Janmadyasya Yatah (1.1.2) four ways",
+            "Tat Tvam Asi & Satyam Jnanam Anantam: Svarupa vs Visheshana"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sutra Debates"
+        },
+        {
+          "title": "Ch 5B: Gita 18.66, Isha 1 & Mandukya 7",
+          "badge": "COMPARATIVE",
+          "lines": [
+            "Gita Charama Shloka read as Jnana, Prapatti, Bhakti & Arul grace",
+            "Isha 1 & Turiya across Nirguna Fourth and fourfold Personal Lord"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Mantra Readings"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 6–7: Idu 36,000 & Later Schools",
+      "accent": "sky",
+      "edge_label": "Ubhaya & Syncretic",
+      "lead": {
+        "badge": "LEVEL 3 · CONTINUUM",
+        "title": "Dravida Shruti & Bhedabheda Streams",
+        "lines": [
+          "Manipravala Idu commentary meets Nimbarka, Vallabha & Chaitanya",
+          "Harmonizing classical Bhashyas through Appayya's Chaturmatasara"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Idu 36,000 Padi & Ubhaya Vedanta",
+          "badge": "IDU 36,000 PADI",
+          "lines": [
+            "Nampillai-Periyavachchan Pillai, Artha-Panchaka & Purushakara Sri",
+            "Dravida Shruti Tiruvaimozhi synthesis by Desika & Manavala Mamuni"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dravida Shruti"
+        },
+        {
+          "title": "Ch 7: Nimbarka, Vallabha & Chaitanya",
+          "badge": "SYNCRETIC",
+          "lines": [
+            "Svabhavika Dvaitadvaita, Shuddhadvaita & Achintya-Bhedabheda",
+            "Appayya Dikshita's Siddhantalesha & Chaturmatasarasangraha"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Later Vedanta"
+        },
+        {
+          "title": "Multi-Bhashya Contemplative Practice",
+          "badge": "APPLICATION",
+          "lines": [
+            "Reading divergent Bhashyas without sectarian rancor or collapse",
+            "Honoring Jnana, Prapatti, Bhakti & Arul as complementary facets"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Samanvaya"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Many Exegeses, One Infinite Prasthana Truth",
+    "lines": [
+      "Mastering Advaita, Visishtadvaita, Dvaita, Saiva & Bhedabheda side-by-side sharpens Viveka",
+      "Textual rigor matures into devotional humility, non-sectarian respect & spiritual realization"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "21",
+  "slug": "bhashyaviyal"
+}

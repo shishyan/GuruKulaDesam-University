@@ -1,0 +1,183 @@
+{
+  "book_key": "69",
+  "slug": "yagaviyal",
+  "title": "Yagaviyal — Vedic Yajna, Agnihotra & Antaryaga",
+  "subtitle_footer": "YAGAVIYAL · BOOK 69 · RESEARCH ARCHIVE",
+  "sources": "Yajurveda & Shatapatha Brahmana · Shulba-Shrauta-Grihya Sutras · Bhagavad Gita 3–4 · Agamic Homa",
+  "root": {
+    "badge": "LEVEL 1 · COSMIC RECIPROCITY",
+    "title": "Idam Na Mama — Outer Homa to Inner Antaryaga",
+    "lines": [
+      "Sacred Ecology of Mutual Nourishment Across Cosmos & Home",
+      "Culminating in the Wisdom-Fire of Self-Knowledge (Jnana Yajna)"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Idam Na Mama & Pancha Maha Yajna",
+      "accent": "gold",
+      "edge_label": "Daily Reciprocity",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Cosmic Yajna Chakra & Five Daily Debts",
+        "lines": [
+          "Gita 3.10–16 Food-Rain-Yajna Cycle & Brahmarpanam Vision",
+          "Householder Sustaining Rishis, Devas, Pitrus, Guests & Nature"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Essence of Yajna ('Idam Na Mama')",
+          "badge": "GITA CH. 3–4",
+          "lines": [
+            "Not Mine: Egoless Offering & Yajnashishta Sacred Remnant",
+            "Cosmic Yajna Chakra, Brahmarpanam & Tamil Sharing Ethics"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Egoless Giving"
+        },
+        {
+          "title": "Ch 2: Pancha Maha Yajna Householder Duties",
+          "badge": "FIVE SACRIFICES",
+          "lines": [
+            "Repaying Rina-Traya via Brahma, Deva & Pitru Yajnas",
+            "Manushya Atithi Hospitality & Bhuta Yajna Animal Care"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "3 Debts Repaid"
+        },
+        {
+          "title": "Grihastha as Sustainer of Four Ashramas",
+          "badge": "CIVIC ECOLOGY",
+          "lines": [
+            "Turning Every Household Meal & Study into Cosmic Gratitude",
+            "Zero Hoarding & Daily Compassion Across Living Species"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Gratitude"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Agnihotra, Shrauta & Kunda Geometry",
+      "accent": "crimson",
+      "edge_label": "Sacred Fire Craft",
+      "lead": {
+        "badge": "LEVEL 3 · RITUAL SCIENCE",
+        "title": "Sunrise Fire, Vedic Rites & Shulba Altars",
+        "lines": [
+          "Agni Purohita, Tretagni, Copper Pyramid & Botanical Samit",
+          "Shrauta Soma–Havir Rites, 16 Samskaras & 5 Kunda Geometries"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Agni Tattva & Daily Agnihotra Ecology",
+          "badge": "AGNIHOTRA",
+          "lines": [
+            "RV 1.1.1 Purohita, Vaishvanara & Three Sacred Tretagni Fires",
+            "Sunrise-Sunset Copper Pyramid, Ghee, Svaha & Shaiva Beacon"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sunrise Rhythm"
+        },
+        {
+          "title": "Ch 4: Shrauta & Grihya Yajna Architecture",
+          "badge": "VEDIC RITES",
+          "lines": [
+            "Aupasana Domestic Fire, 7 Haviryajnas & 7 Somayajnas",
+            "Brihadaranyaka Horse Symbolism & 16 Samskara Homas"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Life Milestones"
+        },
+        {
+          "title": "Ch 5: Yajna Kunda Geometry & Agamic Homa",
+          "badge": "SHULBA & AGAMA",
+          "lines": [
+            "Baudhayana Geometry, 5 Kunda Shapes & Shyena Falcon Altar",
+            "Kumbhabhishekam Yagashala, Sivagni & Sudarshana Homa"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Altar"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Twelve Gita Yajnas & Antaryaga",
+      "accent": "indigo",
+      "edge_label": "Inner Sacrifice",
+      "lead": {
+        "badge": "LEVEL 3 · CULMINATION",
+        "title": "From External Oblation to Jnana-Agni",
+        "lines": [
+          "Gita 4.25–37 Spectrum: Sense, Charity, Breath & Study Yajnas",
+          "Pranagnihotra Meals & Burning Vasanas in Self-Knowledge"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Twelve Yajnas of the Bhagavad Gita",
+          "badge": "GITA 4.25–37",
+          "lines": [
+            "Samyama, Dravya, Tapas, Yoga, Pranayama & Svadhyaya Yajnas",
+            "Supremacy of Jnana Yajna Reducing All Karmas to Ashes"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Wisdom Fire"
+        },
+        {
+          "title": "Ch 7: Antaryaga — Offering Ego in Awareness",
+          "badge": "INNER YAJNA",
+          "lines": [
+            "Mundaka Transcendence, Yoga Vasishtha & RV 10.90 Heart-Altar",
+            "Pranagnihotra, Shankara-Tirumular Inner Puja & Jivanmukti"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ego Purnahuti"
+        },
+        {
+          "title": "Living Every Breath as Complete Purnahuti",
+          "badge": "JIVANMUKTI",
+          "lines": [
+            "Truth, Faith & Witness Mind as Priests of Heart-Sanctum",
+            "Uniting Outer Eco-Consciousness with Inner Peace & Service"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Total Offering"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · BAHIRYAGA TO ANTARYAGA",
+    "title": "Every Act Consecrated in the Fire of Wisdom",
+    "lines": [
+      "Links Pancha Maha Yajna & Shulba Altars to Gita Jnana Yajna",
+      "Practice: Repay 5 Debts, Eat Mindfully & Offer Ego Daily"
+    ],
+    "accent": "emerald"
+  }
+}

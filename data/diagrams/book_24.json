@@ -1,0 +1,187 @@
+{
+  "title": "Madalaya-Marabiyal — Indian Mathams & Tamil Aadheenams",
+  "subtitle_footer": "MADALAYA-MARABIYAL · PG-6 SACRED TEXTBOOK",
+  "sources": "Shankara Peethas · Saiva Aadheenams · Vaishnava-Madhwa · Natha-Siddhar-Vallalar",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Living Monastic Seats & Spiritual Lineages",
+    "lines": [
+      "Pan-Indian Mathams, Tamil Aadheenams & Ashrams across millennia",
+      "Guardians of Veda, Thirumurai, Prabandham, Dasoha & Atma-Vichara"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Shankara Peethas & Aadheenams",
+      "accent": "indigo",
+      "edge_label": "Advaita & Saiva",
+      "lead": {
+        "badge": "LEVEL 3 · SOUTHERN & ALL-INDIA",
+        "title": "Amnaya Peethas & Saiva Aadheenams",
+        "lines": [
+          "Adi Shankara's fourfold cardinal charter & Dashanami sannyasa",
+          "Tamil Aadheenams preserving Panniru Thirumurai & Oduvar liturgy"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Five Advaita Peethams",
+          "badge": "SHANKARA PEETHAS",
+          "lines": [
+            "Mahanushasana: Sringeri, Kanchi, Dwarka, Puri & Jyotirmath",
+            "Dashanami ten orders, Ekadandi discipline & Veda Rakshana revival"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Amnaya Seats"
+        },
+        {
+          "title": "Ch 2: Tamil Saiva Aadheenams",
+          "badge": "AADHEENAMS",
+          "lines": [
+            "Thiruvavaduthurai, Dharmapuram, Kasi Math, Madurai, Perur",
+            "Suryanar-Velakurichi, Oduvar Pan-Isai & Thirumurai printing"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Aadheenam Trust"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Sri Vaishnava & Madhwa Mathas",
+      "accent": "cobalt",
+      "edge_label": "Vaishnava-Madhwa",
+      "lead": {
+        "badge": "LEVEL 3 · VAISHNAVA & DVAITA",
+        "title": "Ubhaya Vedanta & Dvaita Lineages",
+        "lines": [
+          "Sri Vaishnava Mathams guarding Prabandham & Araiyar Sevai",
+          "Udupi Ashta Mathas & Haridasa saints shaping Bhakti & music"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Sri Vaishnava Mathams",
+          "badge": "SRI VAISHNAVA",
+          "lines": [
+            "Ahobila, Parakala, Vanamamalai, Andavan, Melkote & Thirunagari",
+            "Munithraya Kalakshepam, Paduka lineage, Araiyar Sevai & dual canon"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ubhaya Vedanta"
+        },
+        {
+          "title": "Ch 4: Madhwa Mathas & Haridasas",
+          "badge": "MADHWA DVAITA",
+          "lines": [
+            "Udupi Ashta Matha Paryaya, Uttaradi, Raghavendra & Vyasaraja",
+            "Sode-Pejavara-Adamaru service, Purandara Dasa & Kanaka Dasa"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Paryaya & Dasas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Virashaiva, Shakta & North",
+      "accent": "crimson",
+      "edge_label": "Service & Bhakti",
+      "lead": {
+        "badge": "LEVEL 3 · PAN-INDIAN BHAKTI",
+        "title": "Dasoha Service, Shakti & Bhakti Waves",
+        "lines": [
+          "Virashaiva Kayaka-Dasoha & Shakta Peethas meet Ramakrishna Mission",
+          "Gaudiya, Pushtimarg, Nimbarka, Ramanandi & Swaminarayan traditions"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Virashaiva, Shakta & Ramakrishna",
+          "badge": "DASOHA & SHAKTI",
+          "lines": [
+            "Panchapeethas, Siddaganga-Suttur Trividha Dasoha & Basava Vachanas",
+            "Kamakhya, Kanchi Kamakshi Srividya & Ramakrishna harmony of paths"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kayaka & Shakti"
+        },
+        {
+          "title": "Ch 6: Gaudiya, Pushtimarg & Sant",
+          "badge": "NORTH & WEST",
+          "lines": [
+            "Chaitanya Gaudiya, Vallabha Haveli Sangeet, Nimbarka & Ramanandi",
+            "Tulsidas, Kabir, Ravidas & Swaminarayan Akshar-Purushottam Darshan"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pan-Indian Bhakti"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Natha, Siddhar, Vallalar & Ramana",
+      "accent": "slate",
+      "edge_label": "Siddhar & Silence",
+      "lead": {
+        "badge": "LEVEL 3 · INWARD YOGA",
+        "title": "Inward Yoga, Compassion & Inquiry",
+        "lines": [
+          "Gorakhnath & 18 Tamil Siddhars point inward to the body-temple",
+          "Vadalur Vallalar's Arutperunjothi & Arunachala Ramana's Nan Yar"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Natha & 18 Tamil Siddhars",
+          "badge": "YOGA & SIDDHARS",
+          "lines": [
+            "Gorakhnath-Matsyendranath Hatha lineage & Agastya-Thirumoolar core",
+            "Bogar, Konganar, Pattinathar & Sivavakkiyar inward truth verses"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Siddhar Lineage"
+        },
+        {
+          "title": "Ch 7B: Vallalar, Ramana & Unity",
+          "badge": "LIVING UNITY",
+          "lines": [
+            "Vadalur Dharma Salai, Sathya Gnana Sabai & Jeeva Karunya care",
+            "Tiruvannamalai Sri Ramanashramam Atma-Vichara & inter-matham unity"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Arutperunjothi"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Unbroken Guru-Parampara Sustaining Scriptural & Social Dharma",
+    "lines": [
+      "From Kanchi-Sringeri & Tamil Aadheenams to Udupi, Vadalur & Arunachala, lineages guard truth",
+      "Monastic scholarship, music, Annadanam & inner silence pulse as one living heritage"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "24",
+  "slug": "madalaya-marabiyal"
+}

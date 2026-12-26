@@ -38,6 +38,7 @@
   let CATALOG = null;
   let CERT_TRACKS = null;
   let CHAPTER_PDFS = {};
+  let SCROLL_ATLASES = {};
   let BOOK_CACHE = {};
   let pdfChapterNum = 1;
 
@@ -937,7 +938,9 @@
         </div>
         <div class="gkd-wb-topbar-group">
           ${catMeta.slug ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/books/${esc(catMeta.slug)}/">${t("Syllabus", "📑 பாடத்திட்டம்")}</a>` : ""}
+          ${(SCROLL_ATLASES[curBookKey] && SCROLL_ATLASES[curBookKey].pdf) ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/${esc(SCROLL_ATLASES[curBookKey].pdf)}" target="_blank" rel="noopener">${t("Scroll Atlas PDF", "🗺️ வரைபட PDF")}</a>` : ""}
           ${hasPdf ? `<button class="gkd-btn gkd-btn-sm gkd-btn-gold" data-wb-open-pdf="color">${t("PDF View", "📄 முழு நூல் PDF")}</button>` : ""}
+          <button class="gkd-btn gkd-btn-sm" onclick="window.print()">${t("Print / Save PDF", "🖨️ அச்சிடு")}</button>
           <button class="gkd-btn gkd-btn-sm gkd-btn-indigo" id="btnTopbarQuiz">${t("Quiz", "📝 இயல் தேர்வு")}</button>
         </div>
       </div>
@@ -986,6 +989,28 @@
               </div>
             </div>
           </section>` : ""}
+
+          ${(curChIdx === 0 && SCROLL_ATLASES[curBookKey]) ? (() => {
+            const at = SCROLL_ATLASES[curBookKey];
+            const items = [at, ...(at.bonus || [])];
+            return items.map((item) => `
+          <section class="gkd-wb-scroll-atlas" style="margin:18px 0 22px;padding:16px 18px;border-radius:14px;background:#ffffff;border:1px solid #cbd5e1;box-shadow:0 4px 18px rgba(15,23,42,0.06);break-inside:avoid;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+              <div>
+                <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#1e40af;">${t("Illuminated Scroll Atlas · Visual Hierarchy", "காட்சி ஓலைச்சுவடி வரைபடம்")}</div>
+                <div style="font-size:0.98rem;font-weight:800;color:#0f172a;">${esc(en ? (item.title_en || item.title_ta) : (item.title_ta || item.title_en))}</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="gkd-btn gkd-btn-sm" href="${BASE}/${esc(item.jpg)}" target="_blank" rel="noopener">${t("Full Screen", "முழுத்திரை")}</a>
+                <a class="gkd-btn gkd-btn-sm gkd-btn-gold" href="${BASE}/${esc(item.pdf)}" target="_blank" rel="noopener">${t("Atlas PDF", "PDF")}</a>
+                ${item.drawio ? `<a class="gkd-btn gkd-btn-sm" href="${BASE}/${esc(item.drawio)}" download>.drawio</a>` : ""}
+              </div>
+            </div>
+            <a href="${BASE}/${esc(item.jpg)}" target="_blank" rel="noopener" style="display:block;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;">
+              <img src="${BASE}/${esc(item.jpg)}?v=2026.1" alt="${esc(item.title_en || "")}" loading="lazy" style="width:100%;height:auto;display:block;">
+            </a>
+          </section>`).join("");
+          })() : ""}
 
           <section class="gkd-wb-chapter-hero">
             ${ch.hero_image ? `<div class="vwa-chapter-art-banner"><img src="${BASE}/assets/chapters/${esc(ch.hero_image.replace(/\.[^.]+$/, ".jpg"))}" alt="${esc(ch.title_en || ch.title_ta)}" loading="lazy" onerror="this.parentElement.style.display='none'"></div>` : ""}
@@ -1250,6 +1275,7 @@
           </div>
           <div class="gkd-pdf-toolbar-group">
             ${book.has_json ? `<button class="gkd-btn gkd-btn-sm gkd-btn-primary" id="btnPdfToReader">← ${t("Back to Web Reader", "வலை நூலுக்குத் திரும்புக")}</button>` : ""}
+            ${(SCROLL_ATLASES[pdfBookKey] && SCROLL_ATLASES[pdfBookKey].pdf) ? `<a class="gkd-btn gkd-btn-sm gkd-btn-gold" href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].pdf)}" target="_blank" rel="noopener">${t("Scroll Atlas PDF", "🗺️ வரைபட PDF")}</a>` : ""}
             <button class="gkd-btn gkd-btn-sm ${pdfNotesOpen ? "gkd-btn-gold" : ""}" id="btnTogglePdfNotes">${pdfNotesOpen ? t("Hide Notes", "குறிப்புகள் மறை") : t("Notes & Bookmarks", "குறிப்புகள் & பக்கம்")}</button>
             <button class="gkd-btn gkd-btn-sm" id="btnPdfFullscreen">${pdfExpanded ? t("Exit Fullscreen", "முழுத்திரை மூடு") : t("Fullscreen", "முழுத்திரை")}</button>
             ${downloadUrl ? `<a class="gkd-link-subtle" href="${esc(downloadUrl)}" target="_blank" rel="noopener">${t("Download PDF", "பதிவிறக்கம்")}</a>` : ""}
@@ -1260,7 +1286,15 @@
           <div class="gkd-pdf-frame-wrap">
             ${previewUrl
               ? `<iframe class="gkd-pdf-iframe" id="pdfIframe" src="${esc(previewUrl)}" title="${esc(book.title_en || book.title_ta)} PDF" allow="autoplay; fullscreen" allowfullscreen></iframe>`
-              : `<div class="gkd-card-block" style="margin:20px;">${t("PDF preview is unavailable for this edition.", "இந்நூலுக்கான PDF இணைப்பு கிடைக்கவில்லை.")}</div>`}
+              : (SCROLL_ATLASES[pdfBookKey]
+                  ? `<div style="padding:20px;background:#f8fafc;height:100%;overflow:auto;">
+                       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+                         <strong style="color:#0f172a;">${esc(SCROLL_ATLASES[pdfBookKey].title_en || book.title_en)} — ${t("Illuminated Scroll Atlas", "காட்சி ஓலைச்சுவடி வரைபடம்")}</strong>
+                         <a class="gkd-btn gkd-btn-sm gkd-btn-primary" href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].pdf)}" target="_blank" rel="noopener">${t("Download Vector Atlas PDF", "வரைபட PDF பதிவிறக்கம்")}</a>
+                       </div>
+                       <a href="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].jpg)}" target="_blank" rel="noopener"><img src="${BASE}/${esc(SCROLL_ATLASES[pdfBookKey].jpg)}?v=2026.1" alt="${esc(book.title_en || "")}" style="width:100%;height:auto;border-radius:10px;border:1px solid #cbd5e1;display:block;"></a>
+                     </div>`
+                  : `<div class="gkd-card-block" style="margin:20px;">${t("PDF preview is unavailable for this edition.", "இந்நூலுக்கான PDF இணைப்பு கிடைக்கவில்லை.")}</div>`)}
           </div>
 
           <aside class="gkd-pdf-notes-panel" aria-label="${t("Personal Study Notes", "தனிப்பட்ட ஆய்வுக் குறிப்புகள்")}">
@@ -2580,6 +2614,8 @@
     const certRev = encodeURIComponent((CATALOG && CATALOG.revision) || Date.now());
     CERT_TRACKS = await fetchUnifiedJson("certification_tracks.json", `?v=${certRev}`, false);
     CHAPTER_PDFS = (await fetchUnifiedJson("chapter_pdfs.json", `?v=${certRev}`, false)) || {};
+    const saData = await fetchUnifiedJson("scroll_atlases.json", `?v=${certRev}`, false);
+    SCROLL_ATLASES = (saData && saData.books) || {};
     if (!CATALOG) {
       const grid = document.getElementById("booksShelfGrid");
       if (grid) grid.innerHTML = `<div class="gkd-card-block">நூலகப் பட்டியலை ஏற்ற இயலவில்லை. பக்கத்தைப் புதுப்பிக்கவும்.</div>`;

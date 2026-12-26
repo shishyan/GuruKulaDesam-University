@@ -1,0 +1,198 @@
+{
+  "book_key": "16",
+  "slug": "bharataviyal",
+  "title": "Bharataviyal — Vyasa Mahabharata & Villibharatam",
+  "subtitle_footer": "BHARATAVIYAL · UG-4 SEMESTER 4 TEXTBOOK",
+  "sources": "Vyasa Mahabharata (18 Parvas) · Villiputhurar Bharatam · Vidura Niti · Sanatsujatiya · Shanti",
+  "root": {
+    "badge": "LEVEL 1 · UG-4 CORE FRAMEWORK",
+    "title": "Fifth Veda: Dharma Trials, War Ethics & Moksha",
+    "lines": [
+      "All 18 Parvas from Adi & Yaksha Prashna to Shanti & Swargarohana",
+      "Paired with Villiputhurar's Tamil poetic genius & Vidura Niti"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Lineage, Tapas & Peace Counsel",
+      "accent": "purple",
+      "edge_label": "Ch 1–3 · Prelude",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Adi–Sabha, Vana–Virata & Udyoga Parvas",
+        "lines": [
+          "Dharma tested in court, forest austerity & incognito humility",
+          "Vidura Niti & Sanatsujatiya illuminating Pandita self-mastery"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Adi & Sabha Parvas — Trial of Dharma",
+          "badge": "CH 1 · ADI-SABHA",
+          "lines": [
+            "Fifth Veda, Bhishma's vow, Drona Ekagrata & Agrapuja",
+            "Narada Kachchit, Draupadi's legal plea & Villi Sabha power"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sabha Inquiry"
+        },
+        {
+          "title": "Ch 2: Vana & Virata — Tapas & Yaksha",
+          "badge": "CH 2 · VANA-VIRATA",
+          "lines": [
+            "Kiratarjuniya, Nala-Damayanti, Dharmavyadha & Pativrata",
+            "Yaksha Prashna core, Virata humility & lone Arjuna victory"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Yaksha Core"
+        },
+        {
+          "title": "Ch 3: Udyoga — Vidura Niti & Sanatsujatiya",
+          "badge": "CH 3 · UDYOGA",
+          "lines": [
+            "Krishna's peace embassy & Villiputhurar's Tamil masterpiece",
+            "Vidura's Pandita statecraft & Pramada as true death"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Peace Counsel"
+        },
+        {
+          "title": "Practice: Vigilance Over Pramada",
+          "badge": "APPLICATION",
+          "lines": [
+            "Guarding against heedlessness, greed, anger & delusion",
+            "Maintaining dignity and humility through unseen trials"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pandita Poise"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "War Ethics & Shanti Statecraft",
+      "accent": "crimson",
+      "edge_label": "Ch 4–5 · Conflict",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Kurukshetra Parvas & Shanti Parva",
+        "lines": [
+          "Dharmayuddha charter & Bhagavad Gita as moral pivot",
+          "Rajadharma, crisis Apaddharma & Mokshadharma synthesis"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Bhishma to Shalya — War Ethics",
+          "badge": "CH 4 · WAR PARVAS",
+          "lines": [
+            "Dharmayuddha rules, Bhagavad Gita & Bhishma on arrows",
+            "Abhimanyu, half-truth cost, Karna & Gandhari's grief"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Gita Pivot"
+        },
+        {
+          "title": "Ch 5: Shanti Parva — Rajadharma & Moksha",
+          "badge": "CH 5 · SHANTI",
+          "lines": [
+            "Ending Matsyanyaya, honeybee taxation & crisis Apaddharma",
+            "Mokshadharma: Samkhya-Yoga & Narayaniya Ekanta Bhakti"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Welfare Rule"
+        },
+        {
+          "title": "Practice: Ethics Under Extreme Pressure",
+          "badge": "APPLICATION",
+          "lines": [
+            "Measuring every strategy against long-term moral cost",
+            "Governing gently like the honeybee without harming roots"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Crisis Ethics"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sahasranamas & Final Ascent",
+      "accent": "teal",
+      "edge_label": "Ch 6–7 · Fulfill",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Anushasana Hymns & Bharata Savitri",
+        "lines": [
+          "Bhishma's Dana Dharma & twin Vishnu-Shiva Sahasranamas",
+          "Final lessons of impermanence & Yudhishthira's Dharma dog"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Anushasana — Dana & Sahasranamas",
+          "badge": "CH 6 · ANUSHASANA",
+          "lines": [
+            "Dana Dharma, contextual Ahimsa & reverence for elders",
+            "Vishnu & Shiva Sahasranamas and Bhishma's Uttarayana"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "1000 Names"
+        },
+        {
+          "title": "Ch 7: Ashvamedha to Swargarohana & Villi",
+          "badge": "CH 7 · FINALE",
+          "lines": [
+            "Anugita, golden mongoose, Dharma dog & illusion of hell",
+            "Vyasa's Bharata Savitri cry, Villiputhurar & Madhwa"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bharata Savitri"
+        },
+        {
+          "title": "Practice: Vyasa's Raised-Arms Cry of Dharma",
+          "badge": "APPLICATION",
+          "lines": [
+            "Never abandoning loyal companions or truth for heaven",
+            "Seeking lasting Moksha and wealth strictly through Dharma"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dharma Triumph"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-4 BHARATAVIYAL",
+    "title": "Yato Dharmah Tato Jayah Across 18 Parvas",
+    "lines": [
+      "Distills Vyasa's epic & Villiputhurar's Bharatam into clear ethics",
+      "Proves across war & statecraft that joy flows solely from Dharma"
+    ],
+    "accent": "gold"
+  }
+}

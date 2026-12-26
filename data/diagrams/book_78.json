@@ -1,0 +1,183 @@
+{
+  "book_key": "78",
+  "slug": "boothaviyal",
+  "title": "Boothaviyal — Five Great Elements & Sacred Ecology",
+  "subtitle_footer": "BOOTHAVIYAL · BOOK 78 · RESEARCH ARCHIVE",
+  "sources": "Taittiriya Upanishad · Atharva Bhumi Sukta · Tolkappiyam · Pancha Bhuta Temples · Tirumantiram",
+  "root": {
+    "badge": "LEVEL 1 · AIMBOOTHANGAL SCIENCE",
+    "title": "Pancha Mahabhutas: Cosmos, Temple & Ecology",
+    "lines": [
+      "From Taittiriya Akasha & Panchikarana to Five Shiva Sthalams",
+      "Uniting Microcosm (Pindam) Yoga with Zero-Waste Conservation"
+    ],
+    "accent": "teal"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Cosmology, Tanmatras & Compounding",
+      "accent": "indigo",
+      "edge_label": "Subtle to Gross",
+      "lead": {
+        "badge": "LEVEL 3 · METAPHYSICS",
+        "title": "Aimboothangal Origin & Panchikarana Law",
+        "lines": [
+          "Taittiriya Sequence, Tolkappiyam, Purananuru 2 & Ashtamoorthi",
+          "Five Tanmatras, 1/2 + 4x(1/8) Compounding & Guna-Vriddhi"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Five Great Elements in Veda & Tolkappiyam",
+          "badge": "COSMOLOGY",
+          "lines": [
+            "Taittiriya Akasha-to-Human, Gita 7.4 & Antaryami Indweller",
+            "Purananuru 2 Cosmic Order & Shiva Ashtamoorthi Synthesis"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vedic-Tamil"
+        },
+        {
+          "title": "Ch 2: Tanmatras & Law of Panchikarana",
+          "badge": "TATTVA LADDER",
+          "lines": [
+            "24/36 Tattvas, 5 Subtle Potentials & 1/2 + 4x(1/8) Mixing",
+            "Cumulative Qualities (1 to 5), Trivritkarana & Turiya OM"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5-Fold Mixing"
+        },
+        {
+          "title": "Guna-Vriddhi Ladder: Sound to Smell",
+          "badge": "ELEMENTAL LAW",
+          "lines": [
+            "Tracing Akasha (1 Quality) Down to Prithvi (All 5 Qualities)",
+            "Meditative Dissolution of Gross Matter Back into Awareness"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Subtle Return"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Five Bhuta Temples & Pindam Body",
+      "accent": "crimson",
+      "edge_label": "Sacred Geography",
+      "lead": {
+        "badge": "LEVEL 3 · TEMPLE & BODY",
+        "title": "Kanchi-to-Chidambaram Axis & Andam-Pindam",
+        "lines": [
+          "Ekambareswarar, Jambukeswarar, Arunachala, Kalahasti, Thillai",
+          "Five Pranas, Five Chakras, Tridosha Balance & Bhuta Shuddhi"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Earth & Water — Kanchi & Thiruvanaikaval",
+          "badge": "PRITHVI & APAS",
+          "lines": [
+            "Kanchi Earth Lingam & 3,500-Yr Mango; Tamil Aintinai Soil",
+            "Jambukeswarar Perennial Spring, Kallanai & Temple Aquifers"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Soil & Water"
+        },
+        {
+          "title": "Ch 4: Fire, Air & Space — Arunachala to Thillai",
+          "badge": "TEJAS-VAYU-AKASHA",
+          "lines": [
+            "Tiruvannamalai Fire, Srikalahasti Wind Lamp & Kannappar",
+            "Chidambaram Space Rahasyam & Geo-Aligned 5-Temple Axis"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Axis"
+        },
+        {
+          "title": "Ch 5: Andam–Pindam Body & Bhuta Shuddhi",
+          "badge": "INNER YOGA",
+          "lines": [
+            "Tirumular Microcosm, 5 Sense/Action Organs & Tridosha Care",
+            "Muladhara-to-Vishuddhi Na-Ma-Si-Va-Ya & Agamic Bhuta Shuddhi"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Panchakshara"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Bhumi Sukta & Planetary Dharma",
+      "accent": "gold",
+      "edge_label": "Ecological Action",
+      "lead": {
+        "badge": "LEVEL 3 · EARTH STEWARDSHIP",
+        "title": "Atharva Conservation & Zero-Waste Balance",
+        "lines": [
+          "Earth as Mother, Sacred Kovil Kadu Groves & Vrikshayurveda",
+          "Isha Non-Coveting Consumption, Clean Air-Water & Acoustic Peace"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Bhumi Sukta & Sacred Grove Ecology",
+          "badge": "AV 12.1",
+          "lines": [
+            "Regenerative Extraction Law (AV 12.1.35) & Biodiversity",
+            "Sthala Vrikshams, Kovil Kadu Gene Banks & Yajurveda Shanti"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Groves"
+        },
+        {
+          "title": "Ch 7: Elemental Balance & Planetary Dharma",
+          "badge": "ZERO WASTE",
+          "lines": [
+            "Isha Renunciation Ethics, Biodegradable Loops & River Revival",
+            "Solar Food Mindfulness, Quiet Akasha & Wildlife Jeeva Karunyam"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Circular Dharma"
+        },
+        {
+          "title": "Daily Five-Element Reverence Pledge",
+          "badge": "FUTURE EARTH",
+          "lines": [
+            "Protecting Soil, Water, Energy, Air & Quietude From Digital Noise",
+            "Leaving the Biosphere Richer for Coming Generations"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Earth Pledge"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · ANDAM-PINDAM TO PLANETARY DHARMA",
+    "title": "Sacred Geography Mirrored in Earth Stewardship",
+    "lines": [
+      "Links Taittiriya Elements, 5 Sthalams, Yoga & Bhumi Sukta",
+      "Duty: Honor Earth Without Waste, Guard Rivers & Keep Quiet"
+    ],
+    "accent": "cobalt"
+  }
+}

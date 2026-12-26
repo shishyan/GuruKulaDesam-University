@@ -1,0 +1,183 @@
+{
+  "book_key": "65",
+  "slug": "kaumaraviyal",
+  "title": "Kaumaraviyal — Lord Murugan, Arupadaiveedu & Vel",
+  "subtitle_footer": "KAUMARAVIYAL · BOOK 65 · RESEARCH ARCHIVE",
+  "sources": "Thirumurugatruppadai · Kanda Puranam (1883) · Thanigai & Thirupporur Puranams · Thiruppugazh · Kavacham",
+  "root": {
+    "badge": "LEVEL 1 · COMPLETE KAUMARA",
+    "title": "Tamil Kadavul Murugan, Jnana-Vel & Pranava",
+    "lines": [
+      "From Sangam Seyon & Sanatkumara to Six Sacred Abodes",
+      "Dissolving Ego (Anava) into Fearless Youthful Grace"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Symbolism & Arupadaiveedu",
+      "accent": "crimson",
+      "edge_label": "Sacred Abodes",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Arumugam Architecture & Six Battle-Abodes",
+        "lines": [
+          "Swaminatha Pranava Upadesa, Jnana-Vel, Peacock & Rooster",
+          "Nakkirar's Thirumurugatruppadai Guide Across Six Hill Shrines"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Seyon, Sanatkumara & Vel Symbolism",
+          "badge": "ICONOGRAPHY",
+          "lines": [
+            "Six Sparks in Saravana Poigai & Chandogya Bhuma Vidya",
+            "Six Faces, Twelve Arms, Deep-Sharp-Broad Vel & Peacock Ego"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pranava Core"
+        },
+        {
+          "title": "Ch 2: Nakkirar & The Six Arupadaiveedu",
+          "badge": "PILGRIMAGE",
+          "lines": [
+            "Thirupparankundram, Thiruchendur, Palani & Swamimalai",
+            "Thiruttani & Pazhamudircholai in Pattuppattu & 11th Canon"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Shrines"
+        },
+        {
+          "title": "Vel, Peacock & Rooster Inner Meanings",
+          "badge": "EMBLEMS",
+          "lines": [
+            "Shakti-Vel Piercing Ignorance; Peacock Taming Prideful Ego",
+            "Rooster Banner Heralding the Dawn of Awakened Pranava"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ego Transformed"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Kanda Puranam, Arunagiri & Shrines",
+      "accent": "indigo",
+      "edge_label": "Epics & Saints",
+      "lead": {
+        "badge": "LEVEL 3 · EPIC & HYMN",
+        "title": "Surasamharam, Thiruppugazh & Sthala Puranas",
+        "lines": [
+          "Kachiyappa's Six Kandams Conquering Anava, Karma & Maya",
+          "Arunagirinathar's Chandas & Living Tamil–Eelam Shrines"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Kachiyappa's Kanda Puranam (6 Kandams)",
+          "badge": "COSMIC EPIC",
+          "lines": [
+            "Surapadma (Anava), Singamukha (Karma) & Taraka (Maya)",
+            "Surasamharam Transforming Hatred into Peacock & Rooster"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Malas Dissolved"
+        },
+        {
+          "title": "Ch 4: Arunagirinathar's Thiruppugazh & Anubhuti",
+          "badge": "VANNAM & MAUNA",
+          "lines": [
+            "Mathematical Chandas Tala & Kandar Alankaram Fearlessness",
+            "Kandar Anubhuti 'Chumma Iru Sollara' Non-Dual Silence"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Silent Grace"
+        },
+        {
+          "title": "Ch 5: Great Kaumara Sthala Puranas & Heritage",
+          "badge": "STHALA CANON",
+          "lines": [
+            "Thanigai (958p), Thirupporur (1,294p) & Kongu Hill Shrines",
+            "Nallur, Maviddapuram, Kataragama & Sengunthar Civic Piety"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living Geography"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Shadakshara, Kavachams & Sadhana",
+      "accent": "teal",
+      "edge_label": "Mantra & Vitality",
+      "lead": {
+        "badge": "LEVEL 3 · PRACTICE",
+        "title": "Saravanabhava, Protective Shields & Tejas",
+        "lines": [
+          "Six-Syllable Shadkona Yantra, Kavachams & Vel Maral Escalation",
+          "Skanda Sashti Vratam, Kavadi Humility & Kumara-Tejas"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Shadakshara Vidya & Sacred Kavachams",
+          "badge": "MANTRA SHIELD",
+          "lines": [
+            "Om Saravanabhava & Shadkona Yantra Breath Alignment",
+            "Shanmukha Kavacham, Kanda Sashti Kavacham & Vel Maral"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "6-Syllable Seal"
+        },
+        {
+          "title": "Ch 7: Kaumara Sadhana & Pranava Silence",
+          "badge": "LIVING TEJAS",
+          "lines": [
+            "Skanda Sashti Six-Day Purge, Kavadi & Thai Poosam Balance",
+            "Yogaswami's Natchintanai, Youth Brahmacharya & Chumma Iru"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kumara-Tejas"
+        },
+        {
+          "title": "Valli–Deivayanai Synthesis in Daily Life",
+          "badge": "INTEGRATION",
+          "lines": [
+            "Harmonizing Ichha (Devotion), Kriya (Action) & Jnana",
+            "Fearless Witness Awareness Guided by Compassion & Service"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Noble Courage"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · CHUMMA IRU & KUMARA-TEJAS",
+    "title": "Fearless Youthful Action in Pranava Silence",
+    "lines": [
+      "Unites Arupadaiveedu, Kanda Puranam, Thiruppugazh & Nallur",
+      "Practice: Shadakshara, Sashti Vow & Witnessing in Silence"
+    ],
+    "accent": "gold"
+  }
+}

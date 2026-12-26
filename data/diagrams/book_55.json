@@ -1,0 +1,219 @@
+{
+  "book_key": "55",
+  "slug": "sanmargaviyal",
+  "title": "Sanmargaviyal — Vallalar's Thiruvarutpa & Arutperunjothi",
+  "subtitle_footer": "SANMARGAVIYAL · RESEARCH EDITION · BOOK 55",
+  "sources": "Vallalar Ramalinga Swamigal Thiruvarutpa (6 Thirumurais) · Arutperunjothi Agaval · Jeevakarunya Ozhukkam · Manumurai Kanda Vasagam",
+  "root": {
+    "badge": "LEVEL 1 · SUDDHA SANMARGA FRAMEWORK",
+    "title": "Arutperunjothi — Universal Compassion & Light",
+    "lines": [
+      "From Marudur & Chennai awakening to Vadalur Sathya Gnana Sabhai",
+      "Jeevakarunya as the master key unlocking deathless Grace-Light"
+    ],
+    "accent": "gold"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vallalar's Life, Songs & Compassion",
+      "accent": "solar",
+      "edge_label": "Grace & Mercy",
+      "lead": {
+        "badge": "LEVEL 3 · HEART OF SANMARGA",
+        "title": "Thiruvarutpa & Jeevakarunya Key",
+        "lines": [
+          "Six Thirumurais ascend from temple bhakti to Vast Grace-Light",
+          "Relieving hunger & rejecting animal harm open liberation's door"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Life & Awakening of Vallalar",
+          "badge": "CH 1 · BIOGRAPHY",
+          "lines": [
+            "Marudur (1823), Chennai Kandakottam & Tiruvottiyur grace",
+            "Karunguzhi years, Vadalur Sangam (1865) & Mettukuppam"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Songs"
+        },
+        {
+          "title": "Ch 2: Six Thirumurais of Thiruvarutpa",
+          "badge": "CH 2 · THIRUVARUTPA",
+          "lines": [
+            "Evolution across Thirumurais 1–5 into 6th-book universalism",
+            "Divine Songs of Grace revealing Arutperunjothi awakening"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Key of Mercy"
+        },
+        {
+          "title": "Ch 3: Jeevakarunya Ozhukkam",
+          "badge": "CH 3 · COMPASSION",
+          "lines": [
+            "Jeevakarunya as Moksha key: feeding the hungry above rituals",
+            "Strict Ahimsa, Manumurai Kanda Vasagam & wilted-crop cry"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily Mercy"
+        },
+        {
+          "title": "Pasi-Pini Pokkal & Ahimsa Discipline",
+          "badge": "PRAXIS · SERVICE",
+          "lines": [
+            "Treating hunger-relief as direct worship of the indwelling Lord",
+            "Practicing non-killing & empathy toward every wilted life"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Active Mercy"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Fourfold Ozhukkam & Great Agaval",
+      "accent": "indigo",
+      "edge_label": "Conduct & Light",
+      "lead": {
+        "badge": "LEVEL 3 · ETHICS & COSMIC HYMN",
+        "title": "Four Ozhukkams & 1,596-Line Agaval",
+        "lines": [
+          "Graduated Indriya-Karana-Jeeva-Anma purity prepares the soul",
+          "Arutperunjothi Agaval reveals Anda-Pinda cosmic alchemy"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Four-Fold Ethical Ladder",
+          "badge": "CH 4 · OZHUKKAM",
+          "lines": [
+            "Indriya, Karana, Jeeva & Anma Ozhukkam daily discipline",
+            "Nithya Vidhi routine & conquering Arupagai six inner foes"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Hymn"
+        },
+        {
+          "title": "Ch 5: Arutperunjothi Agaval (1,596)",
+          "badge": "CH 5 · GREAT AGAVAL",
+          "lines": [
+            "1872 Mettukuppam hymn on Anda-Pinda & Suddha Vedi alchemy",
+            "Critique of sectarianism & Samarasa universal ecstasy"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Self-Audit"
+        },
+        {
+          "title": "Conquering Arupagai Six Inner Foes",
+          "badge": "PRAXIS · PURITY",
+          "lines": [
+            "Rooting out lust, anger, greed, delusion, pride & envy daily",
+            "Aligning senses, thoughts, society & soul in Nithya Vidhi"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Fourfold Pure"
+        },
+        {
+          "title": "Suddha Vedi Alchemy of Grace",
+          "badge": "BRANCH · MYSTICISM",
+          "lines": [
+            "Decoding the 1,596 couplets on subtle physiological wonders",
+            "Dissolving narrow dogma in Vast Grace-Light experience"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Grace Alchemy"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Vadalur Temples & Sanmarga Life",
+      "accent": "teal",
+      "edge_label": "Vadalur & Today",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING INSTITUTIONS",
+        "title": "Dharmasalai, Sabhai & Anma Neyam",
+        "lines": [
+          "Undying hearth (1867) & octagonal Hall of Wisdom embody ideals",
+          "Seven Veils part to reveal One Light & Deathless Life"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Vadalur Sacred Institutions",
+          "badge": "CH 6 · VADALUR",
+          "lines": [
+            "Sathya Dharmasalai (1867) & octagonal Sathya Gnana Sabhai",
+            "Seven Veils (Ezhu Thiraigal), Thai Poosam & Siddhi Valagam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Universalism"
+        },
+        {
+          "title": "Ch 7: Samarasa Suddha Sanmarga",
+          "badge": "CH 7 · LIGHT-BODY",
+          "lines": [
+            "Anma Neyam soul-fellowship & Maranamila Peruvazhvu",
+            "Kadavul Oruvare worship & social reform beyond caste"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "7 Veils"
+        },
+        {
+          "title": "Parting the Seven Veils Within",
+          "badge": "PRAXIS · DARSHAN",
+          "lines": [
+            "Transcending Maya's seven colored veils to behold Pure Light",
+            "Bearing the white-and-yellow Sanmarga banner of purity"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Lamp"
+        },
+        {
+          "title": "Anma Neyam Universal Brotherhood",
+          "badge": "BRANCH · LIVING",
+          "lines": [
+            "Seeing one soul-kinship across all faiths, nations & species",
+            "Sustaining Dharmasalai hospitality & compassionate reform"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "One Family"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Vast Grace-Light Awakened Through Active Compassion",
+    "lines": [
+      "Walk the fourfold Ozhukkam ladder & feed the hungry as worship",
+      "Part the Seven Veils of ego to live Anma Neyam in unity"
+    ],
+    "accent": "gold"
+  }
+}

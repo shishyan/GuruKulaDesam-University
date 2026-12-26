@@ -1,0 +1,198 @@
+{
+  "book_key": "1",
+  "slug": "panbiyal",
+  "title": "Panbiyal — Virtues & Foundations of a Golden Heart",
+  "subtitle_footer": "PANBIYAL · GRADE 1 SACRED TEXTBOOK",
+  "sources": "Aathichoodi · Kondrai Vendhan · Periyazhwar · Thirukkural · Thirumantiram · Thiruvarutpa · Bala Puranam",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 1 CORE FRAMEWORK",
+    "title": "Seven Pillars of a Golden Heart (Panbu)",
+    "lines": [
+      "49 story-driven lessons cultivating Jivakarunya, Truth & Bhakti",
+      "From dawn Surya gratitude to Kannappa & Vallalar's universal love"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Compassion & Revering Roots",
+      "accent": "teal",
+      "edge_label": "Ch 1–2 · Roots",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Jivakarunya & Pitru-Matru Devotion",
+        "lines": [
+          "Loving all creatures and honoring parents, elders & Gurus",
+          "Building tenderness toward earth, water & tiny living beings"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Compassion for All (Jivakarunya)",
+          "badge": "CH 1 · COMPASSION",
+          "lines": [
+            "Dawn Surya gratitude, gentle creature care & watering life",
+            "Hanuman's sweet words, lifting friends & thanking Earth"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "All Creatures"
+        },
+        {
+          "title": "Ch 2: Revering Our Roots (Parents & Guru)",
+          "badge": "CH 2 · REVERENCE",
+          "lines": [
+            "First visible gods, Ashram duty & Upamanyu's listening",
+            "Grain of gratitude, calming anger & nighttime blessings"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "First Gods"
+        },
+        {
+          "title": "Practice: Dawn Surya & Evening Blessings",
+          "badge": "APPLICATION",
+          "lines": [
+            "Watering plants, speaking softly & thanking parents nightly",
+            "Replacing anger with loving respect at home and school"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Gentle Home"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Truth Light & Healthy Rhythm",
+      "accent": "crimson",
+      "edge_label": "Ch 3–4 · Achara",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Vaimai Oli & Achara Nalvazhvu",
+        "lines": [
+          "Pairing fearless truth with dawn discipline & satvik vitality",
+          "Inspired by Satyakama, Karikalan, Andal, Nachiketa & Appar"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Light of Truth (Vaimai Oli)",
+          "badge": "CH 3 · TRUTH",
+          "lines": [
+            "Speaking truth, forgiveness, keeping promises & trust",
+            "Young Karikalan's fairness & fearless truth of Satyakama"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vaimai Path"
+        },
+        {
+          "title": "Ch 4: Rhythm of Health (Achara Nalvazhvu)",
+          "badge": "CH 4 · HEALTH",
+          "lines": [
+            "Andal's dawn awakening, Ganga purity & Vidura's greens",
+            "Nachiketa's focus, Appar's service & Prahlada's peace"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily Purity"
+        },
+        {
+          "title": "Practice: Turning Mistakes Into Light",
+          "badge": "APPLICATION",
+          "lines": [
+            "Admitting errors bravely, eating fresh greens & rising early",
+            "Building inner steadiness through pure habits and joy"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Living"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Gratitude, Patience & Bhakti",
+      "accent": "cobalt",
+      "edge_label": "Ch 5–7 · Grace",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Selfless Giving, Calm & Pure Love",
+        "lines": [
+          "Harvesting generosity (Eegai), gentle patience & wonder",
+          "Stories of Dadhichi, Sabari, Dhruva, Vallalar & Kannappar"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Seeds of Gratitude (Nandri & Eegai)",
+          "badge": "CH 5 · GRATITUDE",
+          "lines": [
+            "Mara Nayanar, Dadhichi, Rantideva's cup & Shankara's amla",
+            "Kuchela's contentment, Sabari's berries & Adhiyaman's gift"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Joyful Giving"
+        },
+        {
+          "title": "Ch 6: Calm of Patience (Insol Amaithi)",
+          "badge": "CH 6 · PATIENCE",
+          "lines": [
+            "Ambarisha's patience, Patanjali breath & Dhruva's resolve",
+            "Ekalavya's focus, noble dove, Nammalvar & Murugan smile"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Steady Breath"
+        },
+        {
+          "title": "Ch 7: Wonder of Devotion (Bhakti Viyappu)",
+          "badge": "CH 7 · DEVOTION",
+          "lines": [
+            "Vallalar's lamp, Kannappa Nayanar & Poosalar's heart temple",
+            "Ramanuja's tower, Govardhana & Karaikkal Ammaiyar"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Heart Temple"
+        },
+        {
+          "title": "Practice: Heart Temple & Joyful Sharing",
+          "badge": "APPLICATION",
+          "lines": [
+            "Practicing calm breathing, sharing food & loving devotion",
+            "Building a sanctuary of kindness inside the young heart"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Bhakti"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 1 PANBIYAL",
+    "title": "From Gentle Roots to a Compassionate Heart",
+    "lines": [
+      "Weaves 49 saint & Bala Puranam tales into 7 core virtues",
+      "Grounds Grade 1 in truth, health, gratitude, calm & pure love"
+    ],
+    "accent": "gold"
+  }
+}

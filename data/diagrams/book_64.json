@@ -1,0 +1,183 @@
+{
+  "book_key": "64",
+  "slug": "vaishnavaviyal",
+  "title": "Vaishnavaviyal — 12 Azhwars, Agamas & Prapatti",
+  "subtitle_footer": "VAISHNAVAVIYAL · BOOK 64 · RESEARCH ARCHIVE",
+  "sources": "Divya Prabandham · Ahirbudhnya & Lakshmi Tantra · Vimanarchana Kalpam · Ramanuja · Bhagavatam",
+  "root": {
+    "badge": "LEVEL 1 · COMPLETE VAISHNAVISM",
+    "title": "Narayana Tattva, Tamil Veda & Sharanagati",
+    "lines": [
+      "Fivefold Manifestation (Para to Archa) & 108 Divya Desams",
+      "Synthesizing Azhwar Bhakti, Agamic Liturgy & Ubhaya Vedanta"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Narayana & 12 Azhwars",
+      "accent": "indigo",
+      "edge_label": "Dravida Veda",
+      "lead": {
+        "badge": "LEVEL 3 · REVELATION",
+        "title": "Purusha Sukta & Nalayira Divya Prabandham",
+        "lines": [
+          "Narayana–Sri Lakshmi Grace & Five Divine Forms (Para–Archa)",
+          "Twelve Azhwars, Andal's Thiruppavai & Nammazhwar's Canon"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Narayana & Sri Lakshmi Tattva",
+          "badge": "TATTVA",
+          "lines": [
+            "Purusha-Narayana-Sri Suktas, Sahasranama & 14 Upanishads",
+            "Para, Vyuha, Vibhava, Antaryamin & Archa Iconography"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Five Forms"
+        },
+        {
+          "title": "Ch 2: The Twelve Azhwars & Tamil Veda",
+          "badge": "MANGALASASANAM",
+          "lines": [
+            "Mudal Azhwars, Thirumazhisai, Kulasekara & Thirumangai",
+            "Thiruppanazhwar's Equality & Madhurakavi's Acharya Nishtha"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4,000 Hymns"
+        },
+        {
+          "title": "Ch 3: Thiruppavai, Thiruvaimozhi & Pallandu",
+          "badge": "APEX HYMNS",
+          "lines": [
+            "Periyazhwar Vatsalya, Andal Margazhi & Nammazhwar's 1,000",
+            "Saranagati at Tirupati & Manipravala Idu Commentaries"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bridal & Jnana"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Agamic Liturgy & Acharya Lineage",
+      "accent": "teal",
+      "edge_label": "Agama & Vedanta",
+      "lead": {
+        "badge": "LEVEL 3 · ARCHITECTURE",
+        "title": "Pancharatra–Vaikhanasa & Ubhaya Vedanta",
+        "lines": [
+          "Ahirbudhnya, Lakshmi Tantra & Marichi's Vimanarchana Kalpam",
+          "Nathamuni, Ramanuja, Madhva, Desika & Manavala Mamunigal"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Pancharatra & Vaikhanasa Agamas",
+          "badge": "TEMPLE AGAMA",
+          "lines": [
+            "Sudarshana Shakti, Shadguna Vyuha & Panchakala Rhythm",
+            "7 Prakaras, 12 Dhruva-Bera Postures & Ashtabandhana Rite"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Consecration"
+        },
+        {
+          "title": "Ch 5: Acharya Parampara & Vedanta Schools",
+          "badge": "DARSHANAS",
+          "lines": [
+            "Nathamuni & Yamuna Recovery; Ramanuja's Sharira-Shariri",
+            "Madhva's Panchabheda, Vedanta Desika & Mamunigal Heritage"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tattva-Traya"
+        },
+        {
+          "title": "Chit-Achit-Isvara & Sapta-Vidha Critique",
+          "badge": "PHILOSOPHY",
+          "lines": [
+            "Aprithak-Siddhi Inseparable Relation of Soul, World & Lord",
+            "Synthesizing Sanskrit Prasthanatraya with Tamil Prabandham"
+          ],
+          "accent": "slate",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ubhaya Vedanta"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "108 Divya Desams & Prapatti",
+      "accent": "gold",
+      "edge_label": "Pilgrimage & Grace",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING PATH",
+        "title": "Sacred Desams, Navavidha Bhakti & Kainkarya",
+        "lines": [
+          "Srirangam to Trans-Earth Desams, Dashavatara & Uddhava Gita",
+          "Five-Limb Sharanagati, Three Rahasyas & Selfless Service"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: 108 Divya Desams & Srimad Bhagavatam",
+          "badge": "COSMOLOGY",
+          "lines": [
+            "Chola, Thondai, Pandya, Malai, Vada & Trans-Earth Desams",
+            "Dashavatara Protection, Prahlada's 9 Bhakti & Uddhava Gita"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Navavidha"
+        },
+        {
+          "title": "Ch 7: Prapatti, Rahasyas & Kainkarya Seva",
+          "badge": "SHARANAGATI",
+          "lines": [
+            "Pancha Samskara, Tirumantra, Dvaya & Gita 18.66 Sloka",
+            "Ramanuja's Gadyatraya, Bhagavata Seshatva & Archiradi Path"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Three Rahasyas"
+        },
+        {
+          "title": "Daily Panchakala & Selfless Kainkarya",
+          "badge": "PRACTICE",
+          "lines": [
+            "Abhigamana to Yoga Rhythm Anchored in Temple & Home Seva",
+            "Serving Lord & Devotees Alike with Humble Surrender"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Service"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · PRAPATTI & KAINKARYA",
+    "title": "Total Surrender Flowering into Selfless Service",
+    "lines": [
+      "Unites Narayana, 4,000 Azhwar Hymns, Agamas & Ubhaya Vedanta",
+      "Practice: Panchakala Rhythm, Ashtakshara & Humble Kainkarya"
+    ],
+    "accent": "crimson"
+  }
+}

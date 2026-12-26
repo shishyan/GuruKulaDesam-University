@@ -1,0 +1,198 @@
+{
+  "book_key": "7",
+  "slug": "vazhviyal",
+  "title": "Vazhviyal — Art of Daily Living & Civic Wisdom",
+  "subtitle_footer": "VAZHVIYAL · GRADE 7 SACRED TEXTBOOK",
+  "sources": "Thirukkural · Naladiyar · Avvaiyar Moodhurai · Bhagavad Gita · Thirumantiram",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 7 CORE FRAMEWORK",
+    "title": "Clarity, Calling, Bonds & Life Charter",
+    "lines": [
+      "Navigating modern distractions with Tamil & Gita discernment",
+      "Building health rhythm, empathetic bonds & a 90-day charter"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Clarity, Daily Rhythm & Calling",
+      "accent": "teal",
+      "edge_label": "Ch 1–3 · Focus",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Awake Perception & Mindful Svadharma",
+        "lines": [
+          "Seeing past status illusions & digital distraction into purpose",
+          "Anchoring body & mind in dawn rhythm and sacred work"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Seeing Past Modern Illusions",
+          "badge": "CH 1 · CLARITY",
+          "lines": [
+            "Education beyond resumes, guarding attention & no status fear",
+            "Rejecting tainted wealth & redefining true inner success"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Guard Focus"
+        },
+        {
+          "title": "Ch 2: Mindful Living, Health & Simplicity",
+          "badge": "CH 2 · RHYTHM",
+          "lines": [
+            "Dawn routine, balanced eating, restorative sleep & no debt",
+            "Digital balance, orderly space & sustainable daily rhythm"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Simplicity"
+        },
+        {
+          "title": "Ch 3: Finding Your Calling (Svadharma)",
+          "badge": "CH 3 · CALLING",
+          "lines": [
+            "Authentic path, three Gunas & where skill meets world need",
+            "Wise mentors, ego-free learning & every work as offering"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Work as Puja"
+        },
+        {
+          "title": "Practice: Digital Fast & Orderly Morning",
+          "badge": "APPLICATION",
+          "lines": [
+            "Protecting morning hours from screens and living debt-free",
+            "Treating daily study and chores as a sacred offering"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Present Mind"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "High-Impact Dharma & Bonds",
+      "accent": "solar",
+      "edge_label": "Ch 4–5 · Action",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Disciplined Execution & Deep Empathy",
+        "lines": [
+          "Sealing energy leaks & compounding small virtuous daily habits",
+          "Building trusting friendships, family warmth & conflict peace"
+        ],
+        "accent": "solar"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: High-Impact Dharma & Time Mastery",
+          "badge": "CH 4 · IMPACT",
+          "lines": [
+            "Time never returns; first things first & finishing starts",
+            "Sealing energy leaks, compounding habits & grace in effort"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Finish Well"
+        },
+        {
+          "title": "Ch 5: Relationships & Empathetic Dialogue",
+          "badge": "CH 5 · BONDS",
+          "lines": [
+            "Noble friends, healthy boundaries & deep empathetic listening",
+            "Peaceful conflict resolution, forgiveness & keeping trust"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "True Trust"
+        },
+        {
+          "title": "Practice: Honest Speech & Zero Leaks",
+          "badge": "APPLICATION",
+          "lines": [
+            "Listening before replying and finishing one priority deeply",
+            "Healing misunderstandings with humility and steady respect"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Deep Bonds"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Inner Strength & Life Charter",
+      "accent": "purple",
+      "edge_label": "Ch 6–7 · Charter",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Unshakable Spine & 90-Day Self-Audit",
+        "lines": [
+          "Standing steady amid praise, setbacks & toxic temptations",
+          "Drafting a living charter for health, money, family & service"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Unshakable Inner Strength",
+          "badge": "CH 6 · RESILIENCE",
+          "lines": [
+            "Smiling through setbacks, steady in praise & zero addictions",
+            "Deep breath-rest, honest daily audit & unbending moral spine"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Moral Spine"
+        },
+        {
+          "title": "Ch 7: Personal Life Charter (90-Day Plan)",
+          "badge": "CH 7 · CHARTER",
+          "lines": [
+            "Core moral principles, 5-year mastery & righteous money rule",
+            "Family pledge, 90-day life audit & living purposefully now"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "5-Year Arc"
+        },
+        {
+          "title": "Practice: Ninety-Day Life Audit Cycle",
+          "badge": "APPLICATION",
+          "lines": [
+            "Reviewing sleep, budget, study & habits every 90 days",
+            "Staying free of addictive habits with calm breath & clarity"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Audit"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 7 VAZHVIYAL",
+    "title": "Practical Self-Governance in a Distracted World",
+    "lines": [
+      "Translates Kural & Gita into focus, health & financial sanity",
+      "Equips youth with a 90-day Life Charter & moral backbone"
+    ],
+    "accent": "gold"
+  }
+}

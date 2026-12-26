@@ -10,7 +10,9 @@
     (function(){
       try {
         var p = new URLSearchParams(location.search).get("lang");
-        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te"); var sv = localStorage.getItem("vwa_lang_v5"); var l = ok ? p : ((sv === "ta" || sv === "en" || sv === "hi" || sv === "te") ? sv : "en");
+        var ok = (p === "ta" || p === "en" || p === "hi" || p === "te");
+        var saved = localStorage.getItem("vwa_lang_v5");
+        var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
       } catch(e) {}
@@ -243,7 +245,7 @@
           <div style="display:grid;grid-template-columns:repeat(3, 1fr);gap:20px;" class="vwa-pillars">
             <div class="vwa-field">
               <label for="vaName"><span class="t-en">1. Learner Name</span><span class="t-ta">1. மாணவர் பெயர்</span><span class="t-hi">1. शिक्षार्थी का नाम</span><span class="t-te">1. విద్యార్థి పేరు</span></label>
-              <input id="vaName" type="text" placeholder="e.g., Ananya / Aarav" data-placeholder-en="e.g., Ananya / Aarav" data-placeholder-ta="எ.கா. அனன்யா / ஆரவ்" data-placeholder-hi="e.g., Ananya / Aarav" data-placeholder-te="e.g., Ananya / Aarav">
+              <input id="vaName" type="text" placeholder="e.g., Ananya / Aarav" data-placeholder-en="e.g., Ananya / Aarav" data-placeholder-ta="எ.கா. அனன்யா / ஆரவ்">
             </div>
             <div class="vwa-field">
               <label for="vaAge"><span class="t-en">2. Learner Age Band</span><span class="t-ta">2. மாணவர் வயது</span><span class="t-hi">2. शिक्षार्थी का आयु वर्ग</span><span class="t-te">2. విద్యార్థి వయోవర్గం</span></label>

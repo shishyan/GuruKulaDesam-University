@@ -1,0 +1,239 @@
+{
+  "book_key": "18",
+  "slug": "shastraviyal",
+  "title": "Shastraviyal — Meykanda Shastras & Ubhaya Vedanta",
+  "subtitle_footer": "SHASTRAVIYAL · UG-6 SEMESTER 6 CAPSTONE",
+  "sources": "14 Meykanda Shastras · Sivagnana Mapadiyam · Tattva Traya · Rahasya Traya Sara · Smritis",
+  "root": {
+    "badge": "LEVEL 1 · UG-6 CAPSTONE FRAMEWORK",
+    "title": "Saiva Siddhanta, Ubhaya Vedanta & Dharma Smriti",
+    "lines": [
+      "All 14 Meykanda Shastras alongside Sri Vaishnava Rahasya classics",
+      "Crowned by Yajnavalkya, Mitakshara, Parashara & Narada Smritis"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Bodham & Siddhiyar Core",
+      "accent": "purple",
+      "edge_label": "Ch 1–2 · Saiva",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Meykandar & Arulnandi's Foundations",
+        "lines": [
+          "12 Sutras of Pati-Pasu-Pasam & Advaita",
+          "Alavai, Parapakkam critique & 36 Tattvas"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Sivagnana Bodham (12 Sutras)",
+          "badge": "CH 1 · BODHAM",
+          "lines": [
+            "Tri-fold causality, Pasu proof & 5 Avasthas",
+            "Siva's grace, Satguru, Panchakshara & puja"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "12 Sutras"
+        },
+        {
+          "title": "Ch 2: Sivagnana Siddhiyar",
+          "badge": "CH 2 · SIDDHIYAR",
+          "lines": [
+            "Alavai epistemology & Parapakkam critiques",
+            "Supakkam: 3 Malas, 36 Tattvas & Jivanmukti"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Supakkam"
+        },
+        {
+          "title": "Practice: Charya, Kriya, Yoga & Jnana",
+          "badge": "APPLICATION",
+          "lines": [
+            "Purifying Anava-Karma-Maya via Satguru grace",
+            "Anchoring daily Panchakshara & temple love"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "4-Fold Path"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Umapathi & Mapadiyam Bridge",
+      "accent": "crimson",
+      "edge_label": "Ch 3–4 · 14 Texts",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Siddhanta Ashtakam & Early Masters",
+        "lines": [
+          "All 8 treatises of Umapathi Sivachariyar",
+          "Thiruvundhiyar to Irupa Irupahdu & Mapadiyam"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Umapathi's Siddhanta Ashtakam",
+          "badge": "CH 3 · ASHTAKAM",
+          "lines": [
+            "Sivaprakasam, Thiruvarutpayan & Vinavenba",
+            "Kodikkavi, Nenjuvidu Thoothu & Dasa Karyam"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "8 Treatises"
+        },
+        {
+          "title": "Ch 4: Thiruvundhiyar to Mapadiyam",
+          "badge": "CH 4 · 14 SHASTRAS",
+          "lines": [
+            "Thiruvundhiyar, Kalitruppadiyar & Unmai Vilakkam",
+            "Irupa Irupahdu & Sivagnana Mapadiyam bridge"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mapadiyam"
+        },
+        {
+          "title": "Practice: Dasa Karyam & Grace Action",
+          "badge": "APPLICATION",
+          "lines": [
+            "Dissolving ego in grace-centered yoga",
+            "Tracing Nataraja Panchakshara in daily life"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dasa Karyam"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Sri Vaishnava Ubhaya Vedanta",
+      "accent": "cobalt",
+      "edge_label": "Ch 5–6 · Prapatti",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Tattva Traya, Rahasya & Saranagathi",
+        "lines": [
+          "Pillai Lokacharya & Vedanta Desika classics",
+          "Uniting Upanishads & Nalayira Prabandham"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Tattva Traya & Mumukshuppadi",
+          "badge": "CH 5 · RAHASYA",
+          "lines": [
+            "Chit-Achit-Ishvara & Sharira-Shariri unity",
+            "Ashtakshara, Dvaya, Charama & Acharya grace"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "3 Rahasyas"
+        },
+        {
+          "title": "Ch 6: Rahasya Traya Sara & Prapatti",
+          "badge": "CH 6 · UBHAYA",
+          "lines": [
+            "Desika's 32-chapter Summa & 6 Prapatti limbs",
+            "Divya Prabandham, Gadya Traya & Ubhaya Vedanta"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "6 Limbs"
+        },
+        {
+          "title": "Practice: Sattvika Tyaga & Panchakala",
+          "badge": "APPLICATION",
+          "lines": [
+            "Living daily Bhagavata Kainkarya without pride",
+            "Uniting Sanskrit Shruti & Tamil Tiruvaymoli"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Prapanna Life"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Dharma Smritis & UG Capstone",
+      "accent": "teal",
+      "edge_label": "Ch 7 · Smriti",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Yajnavalkya, Mitakshara & Parashara",
+        "lines": [
+          "Classical jurisprudence, ethics & atonement",
+          "Tamil–Sanskrit Shastra harmony across colleges"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 7: Dharma Smritis & Legal Ethics",
+          "badge": "CH 7 · SMRITI",
+          "lines": [
+            "Yajnavalkya Achara, Vyavahara & Prayashchitta",
+            "Mitakshara property & Parashara Kali Dharma"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dharma Law"
+        },
+        {
+          "title": "Branch: Narada Judicial Fairness",
+          "badge": "JURISPRUDENCE",
+          "lines": [
+            "Evidence standards, witnesses & fair contracts",
+            "Self-correction through honest Prayashchitta"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Fair Evidence"
+        },
+        {
+          "title": "Capstone: Saiva–Vaishnava Harmony",
+          "badge": "UG CAPSTONE",
+          "lines": [
+            "Dialogue across Saiva & Vaishnava Shastras",
+            "Readiness for PG Bhashya & research mastery"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Shastra Unity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-6 SHASTRAVIYAL",
+    "title": "Grace, Prapatti & Smriti Crown the UG Path",
+    "lines": [
+      "Unites all 14 Meykanda Shastras, Rahasyas & Dharma Smritis",
+      "Completes BA study in lived grace, Kainkarya & lawful stewardship"
+    ],
+    "accent": "gold"
+  }
+}

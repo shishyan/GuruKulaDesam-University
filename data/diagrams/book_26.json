@@ -1,0 +1,187 @@
+{
+  "title": "Olai-Chuvadiyiyal — Palm-Leaf Manuscripts & Urai Marabu",
+  "subtitle_footer": "OLAI-CHUVADIYIYAL · PhD-2 DOCTORAL RESEARCH",
+  "sources": "Saraswati Mahal · GOML · U.Ve.Sa. Library · Tamil-Brahmi · Uraiasiriyars",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Palm-Leaf Manuscriptology & Commentarial Science",
+    "lines": [
+      "From Talipot-Palmyra seasoning & Tamizhi scripts to BORI editions",
+      "Honoring U.Ve.Sa., Damodaram Pillai, Uraiasiriyars & open archives"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Chuvadi & Paleography",
+      "accent": "emerald",
+      "edge_label": "Material Craft",
+      "lead": {
+        "badge": "LEVEL 3 · CODICOLOGY",
+        "title": "Leaf Seasoning, Stylus & Evolution",
+        "lines": [
+          "Crafting, herbal-inking & binding durable palm-leaf codices",
+          "Tracing Tamizhi, Vatteluttu, Chola Tamil & Grantha scripts"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Palm-Leaf Craft & Repositories",
+          "badge": "CHUVADI CRAFT",
+          "lines": [
+            "Talipot-Palmyra seasoning, iron styli, turmeric-vasambu & tuvaram",
+            "Saraswati Mahal, GOML Chennai, Adyar U.Ve.Sa. & IFP Pondicherry"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Archives"
+        },
+        {
+          "title": "Ch 2: Tamizhi, Vatteluttu & Grantha",
+          "badge": "PALEOGRAPHY",
+          "lines": [
+            "Mangulam-Pugalur-Keeladi Tamizhi, Vatteluttu & Grantha scripts",
+            "Reading pulli-less leaves, kuril-nedil splits & pushpika colophons"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Scripts"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Epigraphy & Textual Criticism",
+      "accent": "cobalt",
+      "edge_label": "Epigraphy & Recensio",
+      "lead": {
+        "badge": "LEVEL 3 · TEXTUAL SCIENCE",
+        "title": "Stone Charters & Stemmatic Method",
+        "lines": [
+          "Estampage, copper plates & Uttaramerur constitutional inscriptions",
+          "Stemma Codicum, scribal error taxonomy & critical apparatus"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Epigraphy & Copper-Plate Grants",
+          "badge": "EPIGRAPHY",
+          "lines": [
+            "Chola Meykkirtti, Uttaramerur Kudavolai & Brihadeeswarar charters",
+            "Velvikudi, Tiruvalangadu plates, Nadukal hero stones & regnal eras"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inscriptions"
+        },
+        {
+          "title": "Ch 4: Stemmatics & Critical Apparatus",
+          "badge": "TEXTUAL CRITICISM",
+          "lines": [
+            "Recensio, archetype reconstruction, dittography-haplography errors",
+            "Tamil pulli/ra-kaa splits, Padabhedam sigla & S.M. Katre standards"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Apparatus"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Tamil Renaissance & Urai",
+      "accent": "crimson",
+      "edge_label": "Revival & Urai",
+      "lead": {
+        "badge": "LEVEL 3 · URAI MARABU",
+        "title": "19th-Century Pioneers & Uraiasiriyars",
+        "lines": [
+          "U.Ve.Sa., Damodaram Pillai, Pandithorai Thevar & Navalar rescue",
+          "Seven classical commentators establish Tamil exegetical precision"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Great Editors & 4th Tamil Sangam",
+          "badge": "RENAISSANCE",
+          "lines": [
+            "U.Ve.Sa. (Chintamani, Silappadikaram, Purananuru) & C.W. Damodaram",
+            "Pandithorai Thevar (1901), Navalar prose & Vaiyapuri Lexicon"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Print Rescue"
+        },
+        {
+          "title": "Ch 6: The Seven Great Uraiasiriyars",
+          "badge": "COMMENTATORS",
+          "lines": [
+            "Ilampuranar, Senavaraiyar, Perasiriyar & Nachinarkiniyar construal",
+            "Adiyarkkunallar music-drama, Parimelazhagar & Sivagnana Munivar"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Commentaries"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Multispectral & Open Archive",
+      "accent": "teal",
+      "edge_label": "Digital Stewardship",
+      "lead": {
+        "badge": "LEVEL 3 · PRESERVATION",
+        "title": "Cold-Light Imaging & TEI Stewardship",
+        "lines": [
+          "Non-destructive multispectral scanning rescues Siddha & Agama",
+          "Open critical editions, Kriti Sampada metadata & provenance ethics"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Multispectral & Domain Catalogs",
+          "badge": "DIGITIZATION",
+          "lines": [
+            "Cold-light imaging of brittle Siddha Vaidyam & Agama leaves",
+            "Documenting Sangam, Prabandhams & IGNCA-NMM metadata standards"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Imaging"
+        },
+        {
+          "title": "Ch 7B: TEI-XML & Custodial Ethics",
+          "badge": "STEWARDSHIP",
+          "lines": [
+            "Digital facsimile-transcription pairing with open apparatus",
+            "Intergenerational stewardship honoring hereditary leaf custodians"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Open Archive"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: From Palm-Leaf Stylus to Open Digital Preservation",
+    "lines": [
+      "Paleography, stemmatics & Uraiasiriyar exegetical canons protect textual purity",
+      "Ethical multispectral archiving ensures Tamil-Vedic wisdom endures intact for future ages"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "26",
+  "slug": "olai-chuvadiyiyal"
+}

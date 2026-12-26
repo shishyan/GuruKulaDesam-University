@@ -1,0 +1,219 @@
+{
+  "book_key": "43",
+  "slug": "isaiyiyal",
+  "title": "Isaiyiyal — Vipulananda's Yal Nul, 103 Panns & Nada Yoga",
+  "subtitle_footer": "ISAIYIYAL · RESEARCH EDITION · BOOK 43",
+  "sources": "Swami Vipulananda Yal Nul (1947) · Silappadikaram · Sama Veda · Sangita Ratnakara · Panniru Thirumurai · Venkatamakhin",
+  "root": {
+    "badge": "LEVEL 1 · SACRED MUSICOLOGY FRAMEWORK",
+    "title": "Nada Brahman & The Tamil-Vedic Musical Continuum",
+    "lines": [
+      "Uniting Sama Veda swaras, Yal Nul acoustics & 103 Thirumurai Panns",
+      "From 22-Alaku mathematical harmony to Raga Chikitsa & Nada Yoga"
+    ],
+    "accent": "cobalt"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Nada Foundations & Yal Acoustics",
+      "accent": "gold",
+      "edge_label": "Sound & Harps",
+      "lead": {
+        "badge": "LEVEL 3 · ACOUSTIC ROOTS",
+        "title": "Sama Veda, Yal Nul & 22 Alakus",
+        "lines": [
+          "Pranava Nada births triune Sangita of vocal, instrument & dance",
+          "Vipulananda decodes Silappadikaram's 4 harps & microtonal math"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Nada Brahman & Sama Veda",
+          "badge": "CH 1 · COSMIC SOUND",
+          "lines": [
+            "Seven Sama notes, Gandharva Veda & Pranava Om meditation",
+            "Triune Sangita uniting Gita, Vadya & Nritya across Marga-Desi"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Harps"
+        },
+        {
+          "title": "Ch 2: Vipulananda's Yal Nul Harps",
+          "badge": "CH 2 · ANCIENT YALS",
+          "lines": [
+            "Peri Yal (21), Makara (19), Sakoda (14) & Sengkotti (7)",
+            "Silappadikaram Arangetru Kadai & Yazhuruppiyal anatomy"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Microtones"
+        },
+        {
+          "title": "Ch 3: 22 Alakus, Vattappalai & Palai",
+          "badge": "CH 3 · ACOUSTIC MATH",
+          "lines": [
+            "22-Alaku octave, four consonance ratios & Seven Perumpalais",
+            "Vattappalai geometry & Ilikkiramam Circle of Fifths shifts"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Modal Shifts"
+        },
+        {
+          "title": "Kural Thiribu Modal Transposition",
+          "badge": "PRAXIS · TUNING",
+          "lines": [
+            "Generating seven parent scales by shifting the tonic string",
+            "Mapping Sruti Veenai intervals via pure acoustic overtones"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Scale Tuning"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "103 Panns, Melakartas & Tala",
+      "accent": "crimson",
+      "edge_label": "Panns & Grammar",
+      "lead": {
+        "badge": "LEVEL 3 · MODAL TAXONOMY",
+        "title": "Thirumurai Panns to 72 Melakartas",
+        "lines": [
+          "Tolkappiyam Thinai-Pozhuthu ecology evolves into 103 Panns",
+          "Devaram Panns bridge Sangam music with Carnatic Melas"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: 103 Tamil Panns & Oduvar Lore",
+          "badge": "CH 4 · THIRUMURAI",
+          "lines": [
+            "4 Perumpanns, 21 Thirams & 103-Pann taxonomic system",
+            "23 living Devaram Panns, Yazhppanar & Nambiyandar Nambi"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Systematization"
+        },
+        {
+          "title": "Ch 5: 72 Melakartas & Tala Geometry",
+          "badge": "CH 5 · RAGA & TALA",
+          "lines": [
+            "Sangita Ratnakara, Venkatamakhin's 72 Melas & Katapayadi",
+            "35 Suladi Talas, Chapu, Konnakol & Korvai math symmetry"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Grammar"
+        },
+        {
+          "title": "Madanga Choolamani & Panchamarabu",
+          "badge": "BRANCH · ARCHIVES",
+          "lines": [
+            "Vipulananda's dramatic treatise & ancient Isaippa genres",
+            "Preserving temple Oduvar modal purity across centuries"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pann Heritage"
+        },
+        {
+          "title": "Shiva-Shakti Cosmology of Tala",
+          "badge": "PRAXIS · RHYTHM",
+          "lines": [
+            "Mastering Ten Tala Pranas & fourfold temple percussive laya",
+            "Balancing mathematical Korvai precision with lyrical grace"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Laya Mastery"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Vaggeyakaras & Nada Yoga",
+      "accent": "teal",
+      "edge_label": "Masters & Healing",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING RESONANCE",
+        "title": "Tamil Moovar, Trinity & Raga Chikitsa",
+        "lines": [
+          "Composer-saints turn modal science into luminous bhakti",
+          "Vocal Sadhana & Raga Chikitsa harmonize breath, mind & heart"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Tamil Moovar & Carnatic Trinity",
+          "badge": "CH 6 · COMPOSERS",
+          "lines": [
+            "Madurai tradition, Arunagirinathar & Sirkazhi Tamil Moovar",
+            "Purandara Dasa, Thyagaraja, Dikshitar & Syama Sastri"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sadhana"
+        },
+        {
+          "title": "Ch 7: Nada Yoga & Raga Chikitsa",
+          "badge": "CH 7 · INNER SOUND",
+          "lines": [
+            "Anahata Nada, Midatru vocal discipline & Pranayama breath",
+            "Circadian Raga Chikitsa, Sravana Bhakti & Saraswati Veena"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Resonance"
+        },
+        {
+          "title": "24-Fret Saraswati Veena Contemplation",
+          "badge": "BRANCH · SYMBOLISM",
+          "lines": [
+            "Mapping the 24 spinal frets of the Veena to human awareness",
+            "Aligning Thinai circadian hours with peaceful listening"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Circadian Care"
+        },
+        {
+          "title": "Sravana Bhakti & Breath Discipline",
+          "badge": "PRAXIS · VOCAL YOGA",
+          "lines": [
+            "Refining clarity, breath steadiness & devotional listening",
+            "Using pure Nada to quiet mental agitation into stillness"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Nada Moksha"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Sacred Music as Mathematical Precision & Devotion",
+    "lines": [
+      "Bridge Vipulananda's 22 Alakus & 103 Panns with 72 Melakartas",
+      "Practice Midatru breath & Sravana Bhakti toward Anahata Nada"
+    ],
+    "accent": "gold"
+  }
+}

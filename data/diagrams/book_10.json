@@ -1,0 +1,198 @@
+{
+  "book_key": "10",
+  "slug": "meiyiyal",
+  "title": "Meiyiyal — Truth Inquiry & Unshakeable Mind",
+  "subtitle_footer": "MEIYIYAL · GRADE 10 SACRED TEXTBOOK",
+  "sources": "Principal Upanishads · Thirukkural Meiyunarthal · Thirumantiram · Gita · Siddhar Wisdom",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 10 CORE FRAMEWORK",
+    "title": "Meiyunarthal: Piercing Illusion to Realize Self",
+    "lines": [
+      "Upanishadic self-inquiry ('Who Am I?'), dialogues & 36 Tattvas",
+      "Uniting hymn philosophy & body-temple science into steady freedom"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Appearance vs. Self-Inquiry",
+      "accent": "purple",
+      "edge_label": "Ch 1–2 · Inquiry",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Golden Veil & Upanishadic 'Who Am I?'",
+        "lines": [
+          "Looking past surface forms to the two birds & four soul states",
+          "Testing truth via Bhrigu's fivefold tapas and salt-in-water"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Appearance and Reality",
+          "badge": "CH 1 · REALITY",
+          "lines": [
+            "Golden veil of truth, blade of grass & at death's door",
+            "Razor's edge, two golden birds & four states of soul"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Four States"
+        },
+        {
+          "title": "Ch 2: Upanishadic Self-Inquiry (Who Am I?)",
+          "badge": "CH 2 · ATMA",
+          "lines": [
+            "Bliss calculus, Bhrigu's tapas & Consciousness is Brahman",
+            "Vow of truth, seed & salt, infinite joy & reflection"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Salt & Water"
+        },
+        {
+          "title": "Practice: Witnessing Beyond Appearances",
+          "badge": "APPLICATION",
+          "lines": [
+            "Observing waking, dream & sleep as passing states in Atman",
+            "Practicing earnest 'Who Am I?' reflection in daily stillness"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Witness"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Dialogues, Pramanas & Debates",
+      "accent": "teal",
+      "edge_label": "Ch 3–5 · Logic",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Great Rishis, Kaivalya & Great Sabhas",
+        "lines": [
+          "From Maitreyi & Gargi to mind-bondage and 23 Vedantic keys",
+          "Resolving Shiva-Vishnu oneness, pot-space & 36 Tattvas"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Siddhanta & Sage Dialogues",
+          "badge": "CH 3 · SAGES",
+          "lines": [
+            "Maitreyi's immortality, Gargi's arrows & light in darkness",
+            "Voice of thunder, Brahman wheel & Pratardana's boon"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fearless Quest"
+        },
+        {
+          "title": "Ch 4: Epistemology of Truth (Kaivalya)",
+          "badge": "CH 4 · KAIVALYA",
+          "lines": [
+            "Mind makes bondage; swan clarity & 23 Vedantic keys",
+            "Childlike fearless clarity & supportless pure freedom"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Mind Mastery"
+        },
+        {
+          "title": "Ch 5: Great Upanishadic Debates",
+          "badge": "CH 5 · DEBATES",
+          "lines": [
+            "Diamond needle inquiry, inner Pranava & Shiva-Vishnu unity",
+            "Cosmic Purusha, pot-space & sky, and 36 sacred Tattvas"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "One Family"
+        },
+        {
+          "title": "Practice: Truth-Seeking Dialogue & Clarity",
+          "badge": "APPLICATION",
+          "lines": [
+            "Asking deep questions fearlessly without ego-attachment",
+            "Seeing divisions of caste & sect dissolve in Cosmic Purusha"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pot & Sky"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Hymn Wisdom & Body-Temple",
+      "accent": "crimson",
+      "edge_label": "Ch 6–7 · Union",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Akshara Pranava & Science-Vedanta",
+        "lines": [
+          "Discovering Advaita inside sacred stotras and breath sacrifice",
+          "Integrating embryology, body-temple & mental poison healing"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Philosophy in Sacred Hymns",
+          "badge": "CH 6 · HYMNS",
+          "lines": [
+            "Imperishable Om, dark to light & unborn indweller",
+            "Mind & speech, threefold Purusha, solar Self & Prana"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Solar Self"
+        },
+        {
+          "title": "Ch 7: Science Meets Vedanta (Siddhar)",
+          "badge": "CH 7 · SYNTHESIS",
+          "lines": [
+            "Embryology & vow, body as living temple & poison-clearing",
+            "Crown of Upanishads, cosmic will & sky-clad freedom"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Body Temple"
+        },
+        {
+          "title": "Practice: Unshakeable Inner Equilibrium",
+          "badge": "APPLICATION",
+          "lines": [
+            "Dissolving anger and delusion via Pranava & breath-awareness",
+            "Honoring the living body as the sacred shrine of Truth"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Free Mind"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 10 MEIYIYAL",
+    "title": "Truth-Discernment Anchoring an Unshakeable Mind",
+    "lines": [
+      "Synthesizes Upanishads, Kural Meiyunarthal & Siddhar insight",
+      "Frees the mind into fearless compassion, unity & inner peace"
+    ],
+    "accent": "gold"
+  }
+}

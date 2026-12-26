@@ -1,0 +1,219 @@
+{
+  "book_key": "42",
+  "slug": "mukthiyiyal",
+  "title": "Mukthiyiyal — Moksha Shastra, Jnana Bhumikas & Liberation",
+  "subtitle_footer": "MUKTHIYIYAL · RESEARCH EDITION · BOOK 42",
+  "sources": "Muktika Upanishad · Laghu Yoga Vasishtha · Vivekacudamani · Ashtavakra Gita · Thiruvasagam · Tirumantiram · Brahma Sutras",
+  "root": {
+    "badge": "LEVEL 1 · SUPREME MOKSHA FRAMEWORK",
+    "title": "Science of Liberation — From Bondage to Sahaja",
+    "lines": [
+      "Diagnosing Avidya-Kama-Karma & Saiva Three Malas to awaken freedom",
+      "Integrating Yoga Vasishtha, Four Yogas, Jivanmukti & Tamil Grace"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Bondage & Seven Jnana-Bhumikas",
+      "accent": "crimson",
+      "edge_label": "Diagnosis & Map",
+      "lead": {
+        "badge": "LEVEL 3 · ROOTS & SENTINELS",
+        "title": "Malas, Sentinels & Yoga Vasishtha",
+        "lines": [
+          "Identifying ignorance, desire & three Malas as root bondage",
+          "Four Sentinels & Seven Jnana-Bhumikas chart inner ascent"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Bondage & Liberation Roots",
+          "badge": "CH 1 · DIAGNOSIS",
+          "lines": [
+            "Avidya-Kama-Karma cycle, Adhyasa & Saiva Anava-Karma-Maya",
+            "Muktika Upanishad architecture & Thirukkural detachment"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Four Sentinels"
+        },
+        {
+          "title": "Ch 2: Sentinels & 7 Jnana-Bhumikas",
+          "badge": "CH 2 · ASCENT MAP",
+          "lines": [
+            "Shama, Vichara, Santosha, Satsanga & Paurusha over Daiva",
+            "Seven Bhumikas from Shubheccha to Turiya fulfillment"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vasana Audit"
+        },
+        {
+          "title": "Paurusha Over Fatalism Praxis",
+          "badge": "PRAXIS · SELF-EFFORT",
+          "lines": [
+            "Replacing fatalistic inertia with disciplined present Vichara",
+            "Filtering pure liberating Vasanas from binding mental habits"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Habit Shift"
+        },
+        {
+          "title": "Guarding the Four Moksha Gates",
+          "badge": "BRANCH · SENTINELS",
+          "lines": [
+            "Practicing daily quietude, inquiry, contentment & Satsanga",
+            "Moving steadily past the seven Ajnana stages of delusion"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Gatekeeping"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Yogas, Mukti Grades & Karma",
+      "accent": "cobalt",
+      "edge_label": "Paths & Karma",
+      "lead": {
+        "badge": "LEVEL 3 · FOURFOLD SADHANA",
+        "title": "Four Yogas, Salokya-Sayujya & Karma",
+        "lines": [
+          "Karma, Bhakti, Raja & Jnana converge with Chariya to Jnana",
+          "Understanding four Mukti grades & tri-fold Karma exhaustion"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Four Paths to Freedom",
+          "badge": "CH 3 · FOUR YOGAS",
+          "lines": [
+            "Nishkama Karma, Narada Para Bhakti, Saranagati & Samyama",
+            "Saiva Chariya-Kriya-Yoga-Jnana & Sravana-Nididhyasana"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Union Stages"
+        },
+        {
+          "title": "Ch 4: Salokya, Samipya, Sarupya, Sayujya",
+          "badge": "CH 4 · FOURFOLD MUKTI",
+          "lines": [
+            "Co-residence, nearness, likeness & non-dual Sayujya union",
+            "Pada-Mukti vs Para-Mukti across Advaita & Bhakti schools"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Timelines"
+        },
+        {
+          "title": "Ch 5: Sadyo vs Krama-Mukti & Karma",
+          "badge": "CH 5 · KARMA RESOLUTION",
+          "lines": [
+            "Immediate Sadyo-Mukti vs gradual Archiradi Krama-Mukti",
+            "Destroying Sanchita, blocking Agami, exhausting Prarabdha"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Potter's Wheel"
+        },
+        {
+          "title": "Transcending Sanchita & Agami",
+          "badge": "PRAXIS · KARMA",
+          "lines": [
+            "Acting without ego-agency so new Agami karma cannot cling",
+            "Meeting residual Prarabdha calmly like a spinning wheel"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Detached Action"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Jivanmukti & Eternal Tamil Bliss",
+      "accent": "emerald",
+      "edge_label": "Living Freedom",
+      "lead": {
+        "badge": "LEVEL 3 · EMBODIED FREEDOM",
+        "title": "Sthitaprajna, Avadhuta & Tamil Saints",
+        "lines": [
+          "Liberation realized here and now in active, compassionate life",
+          "Thiruvasagam, Alvars & Vallalar sing of boundless grace-bliss"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Jivanmukti & Witness Sage",
+          "badge": "CH 6 · JIVANMUKTI",
+          "lines": [
+            "Gita's Sthitaprajna & Gunatita beyond three Gunas",
+            "Ashtavakra instant witness shift, Avadhuta & Sahaja state"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Culmination"
+        },
+        {
+          "title": "Ch 7: Videhamukti & Tamil Grace",
+          "badge": "CH 7 · TAMIL SUMMIT",
+          "lines": [
+            "Videhamukti, Kaivalya, Thiruvasagam & Thirumandiram",
+            "Nammazhwar's 10.10.10, Thayumanavar & Suddha Sanmargam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sahaja Living"
+        },
+        {
+          "title": "Sthitaprajna Witnessing in Daily Life",
+          "badge": "PRAXIS · EQUANIMITY",
+          "lines": [
+            "Remaining unshaken by praise, blame, gain or loss in duties",
+            "Abiding in Sahaja Avastha amidst householder responsibility"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Poise"
+        },
+        {
+          "title": "Samarasa & Suddha Sanmarga Bliss",
+          "badge": "BRANCH · GRACE",
+          "lines": [
+            "Melting ego in Manikkavasagar's devotion & selfless service",
+            "Uniting Jnana clarity with Vallalar's deathless grace-light"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Universal Love"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING SYNTHESIS",
+    "title": "Freedom Realized Here as Unshakeable Peace & Love",
+    "lines": [
+      "Guard the Four Sentinels & walk the Seven Jnana-Bhumikas daily",
+      "Live as a calm Sthitaprajna rooted in Tamil devotional grace"
+    ],
+    "accent": "gold"
+  }
+}

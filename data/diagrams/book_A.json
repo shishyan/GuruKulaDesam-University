@@ -1,0 +1,186 @@
+{
+  "book_key": "A",
+  "slug": "anbiyal",
+  "title": "Anbiyal — Humantics A–Z & Tamil Uyir Virtues",
+  "subtitle_footer": "ANBIYAL · PRE-SCHOOL BALAR A (PRE-KG) TEXTBOOK",
+  "sources": "26 Humantics Virtues (A–Z) · 13 Avvaiyar Aathichoodi Uyir & Aytham · Teacher Stories",
+  "root": {
+    "badge": "LEVEL 1 · BALAR A CORE FRAMEWORK",
+    "title": "Seeds of Love: Letters & Living Virtues",
+    "lines": [
+      "26 Humantics (A–Z) paired with 13 Tamil Uyir & Aytham pearls",
+      "Gentle stories nurturing empathy, truthfulness & joyful reverence"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Heart & Truth Virtues (A–N)",
+      "accent": "teal",
+      "edge_label": "Ch 1–2 · A–N",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Compassion, Honesty & Nobility",
+        "lines": [
+          "Fourteen foundational character traits from Atma to Nobility",
+          "Rooted in universal prayer, gentle courage & truthful play"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Seeds of Love (Virtues A to G)",
+          "badge": "HUMANTICS A–G",
+          "lines": [
+            "Atma, Bravery, Compassion, Dignity & Empathy",
+            "Fortitude & Gratitude expressed in caring daily deeds"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Love Roots"
+        },
+        {
+          "title": "Ch 2: Honesty & Nobility (Virtues H to N)",
+          "badge": "HUMANTICS H–N",
+          "lines": [
+            "Honesty, Integrity, Justice, Kindness & Loyalty",
+            "Modesty & Nobility modeled through truthful merchant tales"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Truth Path"
+        },
+        {
+          "title": "Practice: Kind Words & Honest Play",
+          "badge": "APPLICATION",
+          "lines": [
+            "Morning anjali prayer, helping friends & speaking gently",
+            "Building trust at home and in the preschool circle"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Habit"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Harmony, Yoga & Jiva Love (O–Z)",
+      "accent": "cobalt",
+      "edge_label": "Ch 3–4 · O–Z",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Respect, Serenity & Living Harmony",
+        "lines": [
+          "Twelve virtues from Obedience to Ziva (reverence for all life)",
+          "Connecting quiet self-control with playful yoga & nature"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Obedience & Unity (Virtues O to U)",
+          "badge": "HUMANTICS O–U",
+          "lines": [
+            "Obedience, Prudence, Quietness, Respect & Serenity",
+            "Temperance & Unity learned through Guru-respect stories"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "O–U Harmony"
+        },
+        {
+          "title": "Ch 4: Virtue, Yoga & Jiva (Virtues V to Z)",
+          "badge": "HUMANTICS V–Z",
+          "lines": [
+            "Virtuous habits, Wisdom, Exercise, Yoga & Ziva (Jiva)",
+            "Caring for tiny ants & birds via rice-flour kolam"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "V–Z Action"
+        },
+        {
+          "title": "Practice: Rice-Flour Kolam & Morning Yoga",
+          "badge": "APPLICATION",
+          "lines": [
+            "Simple stretches, calm breathing & feeding tiny creatures",
+            "Growing joy in peaceful teamwork and healthy movement"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Care"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tamil Uyir & Aytham Aathichoodi",
+      "accent": "crimson",
+      "edge_label": "Ch 5–6 · அ–ஃ",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Avvaiyar's 13 Sacred Vowel Pearls",
+        "lines": [
+          "Twelve Uyir letters (அ–ஔ) plus Aytham (ஃ) as moral seeds",
+          "Pairing Tamil phonetics with Avvaiyar's timeless maxims"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Tamil Uyir Virtues Part 1 (அ to ஊ)",
+          "badge": "UYIR அ–ஊ",
+          "lines": [
+            "அ Aram, ஆ Calmness, இ Helping, ஈ Generosity",
+            "உ Humility & ஊ Energy taught with temple morning bells"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "அ–ஊ Pearls"
+        },
+        {
+          "title": "Ch 6: Uyir & Aytham Part 2 (எ to ஃ)",
+          "badge": "UYIR & AYTHAM",
+          "lines": [
+            "எ Learning, ஏ Self-Reliance, ஐ Sharing Food, ஒ Harmony",
+            "ஓ Daily Wisdom, ஔ Pure Heart & ஃ Honest Giving"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "எ–ஃ Crown"
+        },
+        {
+          "title": "Practice: Food Sharing & Olai Chuvadi Tales",
+          "badge": "APPLICATION",
+          "lines": [
+            "Sharing snacks joyfully before eating & honoring books",
+            "Teacher-led micro-stories anchoring each Tamil letter"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Story Recital"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · BALAR A CHARACTER FORMATION",
+    "title": "Alphabet Mastery United with a Loving Heart",
+    "lines": [
+      "Turns every vowel into a joyful cue for kindness & Jiva care",
+      "Bridges picture tales with Aathichoodi for lifelong warmth"
+    ],
+    "accent": "gold"
+  }
+}

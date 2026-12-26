@@ -1,0 +1,239 @@
+{
+  "book_key": "14",
+  "slug": "vedangaviyal",
+  "title": "Vedangaviyal — The Six Vedangas & Sacred Sciences",
+  "subtitle_footer": "VEDANGAVIYAL · UG-2 SEMESTER 2 TEXTBOOK",
+  "sources": "Paniniya Shiksha · Pingala Chandas · Ashtadhyayi · Nirukta · Surya Siddhanta · Shulba Sutras",
+  "root": {
+    "badge": "LEVEL 1 · UG-2 CORE FRAMEWORK",
+    "title": "Six Limbs of the Vedanga Purusha",
+    "lines": [
+      "Shiksha (nose), Chandas (feet), Vyakarana (mouth), Nirukta (ears)",
+      "Jyotisha (eyes) & Kalpa-Shulba (hands) bridged with Tamil classics"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Shiksha & Chandas: Sound & Metre",
+      "accent": "teal",
+      "edge_label": "Ch 1–2 · Sound",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Phonetics, Swara & Binary Prosody",
+        "lines": [
+          "Articulatory accuracy & Vedic pitch accents",
+          "Pingala's combinatorics & Tamil Yappu bridge"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Shiksha — Vedic Phonetics & Swara",
+          "badge": "CH 1 · SHIKSHA",
+          "lines": [
+            "8 Sthanas, 3 accents & Matra effort",
+            "Patha-Krama & Tolkappiyam phonetic bridge"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Pure Sound"
+        },
+        {
+          "title": "Ch 2: Chandas — Prosody & Combinatorics",
+          "badge": "CH 2 · CHANDAS",
+          "lines": [
+            "Pingala 8 Ganas, Gayatri & Meru-Prastara",
+            "Binary enumeration & Tamil Yapparungalam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Meru Triangle"
+        },
+        {
+          "title": "Practice: Patha-Krama & Metre Precision",
+          "badge": "APPLICATION",
+          "lines": [
+            "Preserving exact oral syllable integrity",
+            "Computing poetic permutations mathematically"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Oral Fidelity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Vyakarana & Nirukta: Word & Sense",
+      "accent": "cobalt",
+      "edge_label": "Ch 3–4 · Grammar",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Generative Grammar & Root Etymology",
+        "lines": [
+          "Panini's algorithmic Sutras & Sphota theory",
+          "Yaska's verbal-root semantics & Nikandu"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Vyakarana — Panini Ashtadhyayi",
+          "badge": "CH 3 · VYAKARANA",
+          "lines": [
+            "14 Maheshvara Sutras, Pratyahara & Sandhi",
+            "Karaka syntax, Samasa & Patanjali Sphota"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Panini Rules"
+        },
+        {
+          "title": "Ch 4: Nirukta — Yaska Etymology & Meaning",
+          "badge": "CH 4 · NIRUKTA",
+          "lines": [
+            "Nighantu, Padajatani & 6 Bhavavikaras",
+            "Agni-Indra-Surya roots & Tamil Nikandu"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dhatu Roots"
+        },
+        {
+          "title": "Practice: Pratyahara & Semantic Tracing",
+          "badge": "APPLICATION",
+          "lines": [
+            "Decoding Sanskrit compounds & Tamil roots",
+            "Linking sound-meaning unity via Sphota"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Root Clarity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Jyotisha: Time & Astronomy",
+      "accent": "purple",
+      "edge_label": "Ch 5 · Eyes",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Siddhanta Ephemeris & Panchangam",
+        "lines": [
+          "From Lagadha & Aryabhata to 27 Nakshatras",
+          "Mathematical astronomy of solstices & eclipses"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Jyotisha — Astronomy & Panchangam",
+          "badge": "CH 5 · JYOTISHA",
+          "lines": [
+            "Lagadha, Surya Siddhanta & Aryabhatiya",
+            "27 Nakshatras, 12 Rashis & eclipse math"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Planetary Math"
+        },
+        {
+          "title": "Branch: Five Limbs of Tamil Panchangam",
+          "badge": "SUB-DOMAIN",
+          "lines": [
+            "Tithi, Vara, Nakshatra, Yoga & Karana cycle",
+            "Uttarayana & Dakshinayana solstice tracking"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "5 Limbs"
+        },
+        {
+          "title": "Practice: Astronomical Festival Timing",
+          "badge": "APPLICATION",
+          "lines": [
+            "Computing eclipses & lunisolar calendars",
+            "Uniting observational sky science with ritual"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sky-Time"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Kalpa & Shulba: Action & Space",
+      "accent": "crimson",
+      "edge_label": "Ch 6–7 · Hands",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Ritual Conduct & Sacred Geometry",
+        "lines": [
+          "Shrauta, Grihya Samskaras & Dharma Sutras",
+          "Baudhayana theorem & falcon altar math"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Kalpa I — Shrauta, Grihya & Dharma",
+          "badge": "CH 6 · KALPA",
+          "lines": [
+            "3 sacred fires & Darsha-Purnamasa yajnas",
+            "16 Samskaras & Gautama-Baudhayana Dharma"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "16 Rites"
+        },
+        {
+          "title": "Ch 7: Kalpa II — Shulba Sutra Geometry",
+          "badge": "CH 7 · SHULBA",
+          "lines": [
+            "Baudhayana diagonal theorem & √2 approx",
+            "Circle-squaring & Syena-Chiti falcon altar"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Math"
+        },
+        {
+          "title": "Practice: Six-Limb Vedanga Synthesis",
+          "badge": "APPLICATION",
+          "lines": [
+            "Applying rope geometry & Vedic acoustics",
+            "Honoring Shishtachara in modern scholarship"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "6-Limb Unity"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-2 VEDANGAVIYAL",
+    "title": "Sound, Syntax, Time & Geometry Guarding Truth",
+    "lines": [
+      "Shows how all six Vedangas operate as one unified knowledge body",
+      "Bridges Sutra precision with Tolkappiyam, Yappu & Panchangam"
+    ],
+    "accent": "gold"
+  }
+}

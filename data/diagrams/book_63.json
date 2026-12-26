@@ -1,0 +1,183 @@
+{
+  "book_key": "63",
+  "slug": "saivaviyal",
+  "title": "Saivaviyal — Complete Shaivism & 12 Thirumurais",
+  "subtitle_footer": "SAIVAVIYAL · BOOK 63 · RESEARCH ARCHIVE",
+  "sources": "Panniru Thirumurai · Tirumantiram · Periyapuranam · 14 Meykanda Shastras · Navalar · Sri Rudram",
+  "root": {
+    "badge": "LEVEL 1 · COMPLETE SHAIVISM",
+    "title": "Mupporul (Pati-Pasu-Pasam) & Anbe Sivam",
+    "lines": [
+      "From Vedic Sri Rudram & 28 Agamas to 12 Tamil Thirumurais",
+      "Harmonizing Bhakti, Yoga, Philosophy & Uzhavarappani Seva"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Veda–Agama Roots & The Naalvar",
+      "accent": "indigo",
+      "edge_label": "Sacred Canon",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Sri Rudram, 36 Tattvas & Tevaram–Tiruvasagam",
+        "lines": [
+          "Vedic–Agamic Unity, Ashtamoorthi & Pancha Brahma Faces",
+          "Samayakuravar Fourfold Bhakti Across 276 Sthalams"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic & Agamic Foundations of Saivism",
+          "badge": "ONTOLOGY",
+          "lines": [
+            "Sri Rudram (Namakam–Chamakam) & Shvetashvatara Upanishad",
+            "Sadasiva Tattva, 28 Agamas & Pati-Pasu-Pasam 36 Tattvas"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Veda-Agama"
+        },
+        {
+          "title": "Ch 2: Samayakuravar Naalvar (Thirumurai 1–8)",
+          "badge": "BHAKTI HYMNS",
+          "lines": [
+            "Sambandar, Appar (Uzhavarappani) & Sundarar's Tevaram",
+            "Manikkavasagar's Tiruvasagam & Nambi's 12-Canon Recovery"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Four Margas"
+        },
+        {
+          "title": "Four Spiritual Paths in Naalvar Poetry",
+          "badge": "MARGA LADDER",
+          "lines": [
+            "Satputra (Sambandar), Dasa (Appar) & Sakha (Sundarar)",
+            "Sanmarga Wisdom-Love Peak in Tiruvasagam's Sivapuranam"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Grace Ascent"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Tirumantiram, Nayanmars & Neri",
+      "accent": "gold",
+      "edge_label": "Devotion & Ethics",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING CANON",
+        "title": "Love as Siva, 63 Saints & Navalar Standards",
+        "lines": [
+          "Tirumular's 9 Tantras & Heart as Great Sanctum (Tantra 7)",
+          "Sekkizhar's 63 Nayanmars & Daily Vibhuti–Panchakshara Neri"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Tirumular's Tirumantiram (10th Book)",
+          "badge": "NINE TANTRAS",
+          "lines": [
+            "Anbe Sivam, Ondrey Kulam & Body as Sacred Yoga Vessel",
+            "Ullam Perunkoyil, 6 Adharas & Nataraja Panchakshara Dance"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Love is Siva"
+        },
+        {
+          "title": "Ch 4: Periyapuranam & The 63 Nayanmars",
+          "badge": "SEVA & BHAKTI",
+          "lines": [
+            "Karaikkal Ammaiyar, Kannappar, Nandanar & Adipatthar",
+            "Zero-Barrier Devotion, Hospitality & Fidelity to Sacred Vow"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Uzhavarappani"
+        },
+        {
+          "title": "Ch 5: Sacred Symbols & Saiva Samaya Neri",
+          "badge": "NITHYA NERI",
+          "lines": [
+            "Vibhuti Tripundram, Rudraksha & Siva Panchakshara Japa",
+            "Arumuka Navalar's 1868 Dinacharya, Sivapuja & Eco-Vratas"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Daily Discipline"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Philosophy & Fourfold Liberation",
+      "accent": "teal",
+      "edge_label": "Siddhanta & Moksha",
+      "lead": {
+        "badge": "LEVEL 3 · REALIZATION",
+        "title": "Meykanda Shastras, Trika & Sayujya",
+        "lines": [
+          "14 Meykanda Shastras, Sivadvaita, Kashmir Trika & Lingayat",
+          "Charya-Kriya-Yoga-Jnana Progression & Dasakaryam Stages"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Pan-Indian Saiva Philosophical Streams",
+          "badge": "DARSHANA",
+          "lines": [
+            "Sivagnana Bodham, Nilakantha Sivadvaita & Kashmir Trika",
+            "Basavanna's Kayakave Kailasa, Vallalar & Eelam Yogaswami"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dialectic Apex"
+        },
+        {
+          "title": "Ch 7: Living Fourfold Path & Siva-Grace",
+          "badge": "LIBERATION",
+          "lines": [
+            "Saloka, Samipa, Sarupa & Sayujya via Saktinipatam Grace",
+            "Dasakaryam, Panchavastha & Surrendered Jivanmukta Ethics"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sanmarga"
+        },
+        {
+          "title": "21st-Century Anbe Sivam & Stewardship",
+          "badge": "GLOBAL SEVA",
+          "lines": [
+            "Revering Temples & Devotees Through Compassionate Action",
+            "Digital Manuscript Preservation & Universal Brotherhood"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Living Grace"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · ANBE SIVAM",
+    "title": "From Ritual Service to Non-Dual Union in Grace",
+    "lines": [
+      "Unites Rudram, Agamas, Thirumurai, 63 Saints & Meykanda Logic",
+      "Path: Wear Vibhuti, Chant Panchakshara, Serve & Abide in Love"
+    ],
+    "accent": "purple"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "title": "Vada-Shastra — Classical Indian Dialectical Debates",
+  "subtitle_footer": "VADA-SHASTRA · PhD-1 DOCTORAL RESEARCH",
+  "sources": "Advaita Siddhi · Nyayamrita · Shatadushani · Nyaya Sudha · Sivagnana Mapadiyam",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Pinnacle of Indian Dialectical Shastrartha",
+    "lines": [
+      "From Nyaya Vada & Navya-Nyaya syntax to history's grand debates",
+      "Advaita, Dvaita, Visishtadvaita & Tamil Saiva Siddhanta in logic"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Navya-Nyaya & Advaita Schools",
+      "accent": "slate",
+      "edge_label": "Logic & Advaita",
+      "lead": {
+        "badge": "LEVEL 3 · LOGIC & PRASHTANA",
+        "title": "Dialectical Grammar & Post-Shankara",
+        "lines": [
+          "Gautama's 16 categories & Gangesha Avacchedaka-Vyapti toolkit",
+          "Bhamati, Vivarana & Varttika Prasthanas articulate Advaita models"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vada, Jalpa, Vitanda & Navya-Nyaya",
+          "badge": "DIALECTICS",
+          "lines": [
+            "Chala, Jati, 22 Nigrahasthanas, Panchavayava & Hetvabhasa",
+            "Gangesha Tattvachintamani, Pratiyogi-Anuyogi & Svatah-Paratah"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Logical Toolkit"
+        },
+        {
+          "title": "Ch 2: Bhamati, Vivarana & Varttika",
+          "badge": "ADVAITA SUBSCHOOLS",
+          "lines": [
+            "Vachaspati Avaccheda vs Padmapada-Prakashatman Pratibimba-Vada",
+            "Mandana Brahmasiddhi, Sureshvara Abhasa-Vada & Appayya synthesis"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Three Prasthanas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Khandana, Nyaya Sudha & Nyayamrita",
+      "accent": "purple",
+      "edge_label": "Khandana & Dvaita",
+      "lead": {
+        "badge": "LEVEL 3 · COUNTER-DIALECTIC",
+        "title": "Pure Refutation & Dvaita Counter-Logic",
+        "lines": [
+          "Sri Harsha & Chitsukha challenge realism via Khandana logic",
+          "Jayatirtha & Vyasatirtha deploy Navya-Nyaya to defend Pancha-Bheda"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Khandanakhandakhadya & Chitsukhi",
+          "badge": "KHANDANA",
+          "lines": [
+            "Sri Harsha's Prama-Pramana critique & fourfold Bheda-Khandana",
+            "Chitsukha Svaprakashatva-Akhandartha & Vimuktatman Ishtasiddhi"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bheda Critique"
+        },
+        {
+          "title": "Ch 4: Nyaya Sudha & Nyayamrita",
+          "badge": "DVAITA POLEMICS",
+          "lines": [
+            "Jayatirtha Sakshi & Savishesha-Abheda; Vyasatirtha against Advaita",
+            "Critique of five Mithyatva definitions, Drishyatva & Bhedojjivana"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dvaita Offense"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5: Madhusudana's Advaita Siddhi",
+      "accent": "gold",
+      "edge_label": "Advaita Siddhi",
+      "lead": {
+        "badge": "LEVEL 3 · DIALECTIC APEX",
+        "title": "The Great Advaita-Dvaita Dialectic",
+        "lines": [
+          "Madhusudana Saraswati answers every objection of Nyayamrita",
+          "Sparking the multi-century Laghuchandrika vs Tarangini continuum"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5A: Defending Five Mithyatvas",
+          "badge": "MITHYATVA",
+          "lines": [
+            "Sad-Asad-Vilakshanatva, Traikalika Nishedha & Jnana-Nivartyatva",
+            "Svasrayanishtha-Atyantabhava & Sadviviktatva rigorously defended"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Five Proofs"
+        },
+        {
+          "title": "Ch 5B: Drishyatva, Akhandartha & Legacy",
+          "badge": "CONTINUUM",
+          "lines": [
+            "Re-establishing Drishyatva-Jadatva & Tat Tvam Asi identity",
+            "Brahmananda Laghuchandrika vs Vyasa-Ramacharya Tarangini debate"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Tarangini Debate"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 6–7: Shatadushani & Mapadiyam",
+      "accent": "teal",
+      "edge_label": "Desika & Tamil Vada",
+      "lead": {
+        "badge": "LEVEL 3 · UBHAYA & TAMIL",
+        "title": "Visishtadvaita & Tamil Logic Summits",
+        "lines": [
+          "Vedanta Desika's 66 Vadas defend Kalyana-Gunas & Prapatti",
+          "Sivagnana Munivar's Mapadiyam crowns Tamil logical dialectics"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Desika's Shatadushani & Saravali",
+          "badge": "SHATADUSHANI",
+          "lines": [
+            "66 dialectical vadas, Ashraya-Tirodhana & Nirguna Shruti reading",
+            "Tattvamuktakalapa 5 Tattvas, Prapatti & Adhikarana Saravali"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "66 Vadas"
+        },
+        {
+          "title": "Ch 7: Sivagnana Dravida Mapadiyam",
+          "badge": "MAPADIYAM",
+          "lines": [
+            "Thiruvavaduthurai Adhikarana-Churnikai on Sivagnana Bodham",
+            "Refuting Mayavada, Anava-Mala epistemology & Tamil Tarka Sangraha"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tamil Logic"
+        },
+        {
+          "title": "Doctoral Vada Ethics: Tattva-Bubhutsa",
+          "badge": "ETHICS",
+          "lines": [
+            "Debating purely to discover Truth (Vada), never for ego (Jalpa)",
+            "Synthesizing Sanskrit Navya-Nyaya rigor with Sat-Sabha humility"
+          ],
+          "accent": "indigo",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sat-Sabha Ethics"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Razor-Sharp Logic Serving Truth & Spiritual Humility",
+    "lines": [
+      "Mastering Nyaya, Advaita Siddhi, Nyayamrita, Shatadushani & Mapadiyam trains fearless clarity",
+      "True Vada seeks Tattva-Bubhutsa—liberating intellect while honoring every earnest seeker"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "25",
+  "slug": "vada-shastra"
+}

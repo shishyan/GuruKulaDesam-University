@@ -1,0 +1,171 @@
+{
+  "title": "Samarasa-Sampradaya — Pan-Indian Samanvaya Theology",
+  "subtitle_footer": "SAMARASA-SAMPRADAYA · PhD-3 DOCTORAL RESEARCH",
+  "sources": "Ekam Sat · Appayya Dikshita · Ubhaya Vedanta · Tayumanavar · Vallalar · Ramana",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Non-Reductive Samanvaya Across Sampradayas",
+    "lines": [
+      "Ekam Sat Vipra Bahudha Vadanti & Badarayana's Tat Tu Samanvayat",
+      "Uniting Vedic-Agamic schools, Tamil-Sanskrit canons & realization"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Samanvaya & Bilingual Unity",
+      "accent": "teal",
+      "edge_label": "Hermeneutic Core",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Scriptural Synthesis & Twin Rivers",
+        "lines": [
+          "Shad-Linga harmony & Appayya Dikshita's inter-school fairness",
+          "Ubhaya Vedanta & Thirumurai unite Sanskrit & Tamil revelations"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Philosophy of Samanvaya",
+          "badge": "SAMANVAYA",
+          "lines": [
+            "Ekam Sat, Tat Tu Samanvayat, Shivamahimna & Avibhaga-Advaita",
+            "Appayya Chaturmata-Sara, Tayumanavar Samarasa & Shad-Linga rules"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Hermeneutics"
+        },
+        {
+          "title": "Ch 2: Veda-Agama & Tamil-Sanskrit",
+          "badge": "DUAL SHRUTI",
+          "lines": [
+            "Thirumoolar Veda-Agama unity, Ubhaya Vedanta & Panniru Thirumurai",
+            "Kanchi Maha Periyava, Panchayatana Puja & Shanmata Sthapana"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bilingual Unity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–5: Ontologies, Paths & Mathams",
+      "accent": "purple",
+      "edge_label": "Ontologies & Paths",
+      "lead": {
+        "badge": "LEVEL 3 · COMPARATIVE",
+        "title": "Seven Schools, Four Yogas & Lineages",
+        "lines": [
+          "Comparing Vedanta, Saiva Siddhanta & Shakta without collapse",
+          "Four Kali Yuga paths & unbroken monastic governance across India"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Comparative Vedanta & Siddhanta",
+          "badge": "ONTOLOGIES",
+          "lines": [
+            "Advaita, Visishtadvaita, Dvaita, Saiva Siddhanta & Virashaiva",
+            "Vallabha Pushti, Achintya-Bhedabheda & Kashmir Pratyabhijna"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "7 Schools"
+        },
+        {
+          "title": "Ch 4: Four Kali Yuga Paths & Adhikara",
+          "badge": "FOUR PATHS",
+          "lines": [
+            "Gita graded ladder: Illara Grihastha Dharma as ashrama anchor",
+            "Nama-Sankirtana Bhakti, Jnana Marga & Raja Yoga toward Purna"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kali Yuga Paths"
+        },
+        {
+          "title": "Ch 5: Guru Parampara & Initiation",
+          "badge": "MONASTIC",
+          "lines": [
+            "Saiva Diksha, Pancha-Samskara, Udupi Paryaya & Dashanami Amnayas",
+            "Tamil Aadheenam Kattalais, Dasoha kitchens, Annadanam & Vidyadanam"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Parampara"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 6–7: Modern Luminaries & Synthesis",
+      "accent": "gold",
+      "edge_label": "Modern & Global",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING FRUITION",
+        "title": "Saints of Samarasa & Doctoral Synthesis",
+        "lines": [
+          "Tayumanavar, Vallalar, Ramakrishna, Vivekananda & Ramana vision",
+          "Svadharma-Nishtha with Paramata-Gaurava guides global dialogue"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Modern Samanvaya Luminaries",
+          "badge": "LUMINARIES",
+          "lines": [
+            "Tayumanavar Paraparakkanni & Vallalar Arutperunjothi Jeeva Karunya",
+            "Ramakrishna experiential harmony, Vivekananda 4 Yogas & Ramana"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Living Saints"
+        },
+        {
+          "title": "Ch 7: Global Dialogue & Dissertation",
+          "badge": "DISSERTATION",
+          "lines": [
+            "Vada ethics over Jalpa, Char Dham-Divya Desam-Jyotirlinga map",
+            "Multi-Bhashya method, 6 common pillars & 27-book synthesis"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Global Vision"
+        },
+        {
+          "title": "Svadharma-Nishtha & Paramata-Gaurava",
+          "badge": "ETHOS",
+          "lines": [
+            "Rooted fidelity to one's lineage paired with reverence for all",
+            "Serving Vasudhaiva Kutumbakam without triumphalism or dilution"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dharmic Ethos"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Rooted in Lineage, Radiant in Universal Harmony",
+    "lines": [
+      "Samanvaya honors every authentic Sampradaya while seeing One Truth shining through all",
+      "Uniting scholarly Bhashya rigor, Grihastha Dharma & Vallalar-Ramakrishna compassion"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "27",
+  "slug": "samarasa-sampradaya"
+}

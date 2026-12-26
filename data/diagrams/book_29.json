@@ -1,0 +1,187 @@
+{
+  "title": "Agamaviyal — Complete 28 Shaiva Agamas Research Edition",
+  "subtitle_footer": "AGAMAVIYAL-28 · COMPLETE 28 SHAIVA AGAMAS",
+  "sources": "Kamika to Vatula (28 Mula Agamas) · Agama Kosa · Aghorashiva · Thirumandiram",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "28 Mula Shaiva Agamas & 207 Upagamas",
+    "lines": [
+      "Kailasa revelation from Sadasiva's 5 faces (10 Shiva + 18 Rudra)",
+      "Systematic Charya-Kriya-Yoga-Jnana journey from Kamika to Vatula"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Origins & Sadyojata (1–5)",
+      "accent": "teal",
+      "edge_label": "Foundations & 1–5",
+      "lead": {
+        "badge": "LEVEL 3 · SHIVA-BHEDA I",
+        "title": "Kailasa Origin & First Shiva Pentad",
+        "lines": [
+          "Panchabrahma cosmic body maps all 28 Agamas & 207 Upagamas",
+          "Kamika, Yogaja, Cintya, Karana & Ajita govern Vastu & core liturgy"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Kailasa Revelation & Four Padas",
+          "badge": "REVELATION",
+          "lines": [
+            "Srikantha discourse, Veda-Agama unity & Sadasiva's five faces",
+            "Charya-Kriya-Yoga-Jnana ladder & Grantha palm-leaf preservation"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Panchabrahma"
+        },
+        {
+          "title": "Ch 2: Shiva-Bheda 1–5 (Kamika–Ajita)",
+          "badge": "AGAMAS 01–05",
+          "lines": [
+            "01 Kamika (Purva/Uttara), 02 Yogaja Nadis, 03 Cintya ritual fire",
+            "04 Karana Utsava, 05 Ajita Linga canons & Mrugendra Upagama"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sadyojata Pentad"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Vamadeva (6–10) & 11–16",
+      "accent": "purple",
+      "edge_label": "Agamas 6–16",
+      "lead": {
+        "badge": "LEVEL 3 · SHIVA & RUDRA",
+        "title": "Shiva-Bheda 6–10 & Early Rudra-Bheda",
+        "lines": [
+          "Dipta, Sukshma, Sahasra, Amshumat & Suprabheda complete 6–10",
+          "Vijaya through Raurava unfold earliest tantric Vidya & 36 Tattvas"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Shiva-Bheda 6–10 (Vamadeva)",
+          "badge": "AGAMAS 06–10",
+          "lines": [
+            "06 Dipta lamps, 07 Sukshma subtle Linga, 08 Sahasrakalasabhisheka",
+            "09 Amshumat (Kasyapa Silpa bronzes) & 10 Suprabheda four Padas"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vamadeva Pentad"
+        },
+        {
+          "title": "Ch 4: Rudra-Bheda 11–16 (Vijaya–Raurava)",
+          "badge": "AGAMAS 11–16",
+          "lines": [
+            "11 Vijaya, 12 Nishvasa earliest tantra, 13 Svayambhuva ontology",
+            "14 Anala tapas, 15 Vira resolve & 16 Raurava 36 Tattvas and Diksha"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Aghora & Raurava"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Makuta–Vatula (17–28)",
+      "accent": "gold",
+      "edge_label": "Agamas 17–28",
+      "lead": {
+        "badge": "LEVEL 3 · RUDRA-BHEDA II",
+        "title": "From Tatpurusha Crown to Isana Zenith",
+        "lines": [
+          "Agamas 17–22 illuminate Mukha-Linga, Panchavadya & floral grace",
+          "Agamas 23–28 culminate in Kirana rays & Vatula Shuddhagama freedom"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Rudra-Bheda 17–22 (Makuta–Lalita)",
+          "badge": "AGAMAS 17–22",
+          "lines": [
+            "17 Makuta crown, 18 Vimala, 19 Chandrajnana & 20 Mukhabimba mirror",
+            "21 Prodgita chant, 22 Lalita floral grace & Sarvajnanottara bridge"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tatpurusha"
+        },
+        {
+          "title": "Ch 6: Rudra-Bheda 23–28 (Siddha–Vatula)",
+          "badge": "AGAMAS 23–28",
+          "lines": [
+            "23 Siddha yoga, 24 Santana lineage, 25 Sarvokta & 26 Parameshvara",
+            "27 Kirana Garuda dialogue & 28 Vatula Shuddhagama pure liberation"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Isana Zenith"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Living Agamic Temple Practice",
+      "accent": "sky",
+      "edge_label": "Living Science",
+      "lead": {
+        "badge": "LEVEL 3 · TEMPLE PRACTICE",
+        "title": "Terrain, Pratishtha & Six-Kala Puja",
+        "lines": [
+          "Translating all 28 texts into living South Indian temple practice",
+          "From Bhu-Pariksha & Sivalinga rite to 12-year Kumbhabhishekam"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Terrain, Linga & Pratishtha",
+          "badge": "CONSECRATION",
+          "lines": [
+            "Bhu-Pariksha omens, Svayambhu-Bana-Manusha Lingas & Garbhagriha",
+            "Prana-Pratishtha, Ashtabandhana mortar & Samaya-to-Acharya Diksha"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sivalinga Rite"
+        },
+        {
+          "title": "Ch 7B: Six-Kala Puja & Great Temples",
+          "badge": "LIVING SHRINES",
+          "lines": [
+            "Panchashuddhi, Abhisheka, Agnikarya, Mahotsava & 12-year renewal",
+            "Living practice at Chidambaram, Madurai, Thanjavur & Arunachala"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "South Temples"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: 28 Mula Agamas from Kamika Foundation to Vatula Zenith",
+    "lines": [
+      "Uniting all 10 Shiva-Bheda and 18 Rudra-Bheda revelations with Tamil Thirumandiram",
+      "Empowering authentic temple consecration, Diksha initiation & inner Yogic realization"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "29",
+  "slug": "agamaviyal-28"
+}

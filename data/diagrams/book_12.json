@@ -1,0 +1,198 @@
+{
+  "book_key": "12",
+  "slug": "yogaviyal",
+  "title": "Yogaviyal — Iyamam, Niyamam & Union with Source",
+  "subtitle_footer": "YOGAVIYAL · GRADE 12 SACRED TEXTBOOK",
+  "sources": "Patanjali Yoga Sutras (196) · Vyasa Bhashya · Thirumantiram · Gita · Shandilya Upanishad",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 12 CORE FRAMEWORK",
+    "title": "Ashtanga Yoga: Daily Duty to Kaivalya Return",
+    "lines": [
+      "Mission-driven return to Source via Iyamam & Nithya Niyamam",
+      "Advancing through Vasi Prana, Samyama & Dharma-Megha to Kaivalya"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Iyamam: Universal Duties & Yamas",
+      "accent": "teal",
+      "edge_label": "Ch 1–2 · Iyamam",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Patanjali 5 Yamas & Thirumoolar 10 Yamas",
+        "lines": [
+          "Daily vows clearing vitarkas, Kleshas & karmic impressions",
+          "Establishing Ahimsa, Satya, Mitahara & Pratipaksha Bhavana"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Iyamam I — Five Universal Duties",
+          "badge": "CH 1 · 5 YAMAS",
+          "lines": [
+            "Ahimsa, Satya, Asteya, Brahmacharya & Aparigraha daily",
+            "Yoga as elevated return & Thirumoolar's tenfold charter"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Great Vow"
+        },
+        {
+          "title": "Ch 2: Iyamam II — Ten Yamas & Five Kleshas",
+          "badge": "CH 2 · 10 YAMAS",
+          "lines": [
+            "Kshama, Dhriti, Daya, Arjava, Mitahara & Pratipaksha",
+            "Dissecting vitarkas, five Kleshas & earning Viveka-Khyati"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Clear Kleshas"
+        },
+        {
+          "title": "Practice: Pratipaksha Bhavana in Duty",
+          "badge": "APPLICATION",
+          "lines": [
+            "Countering negative impulses instantly with opposite virtues",
+            "Keeping speech, work & moderate diet aligned with mission"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Opposite Virtue"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Niyamam: Nithya Karmas & Vows",
+      "accent": "cobalt",
+      "edge_label": "Ch 3–4 · Niyamam",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Kriya Yoga & Thirumoolar's Ten Niyamas",
+        "lines": [
+          "Daily Nithya Anushthana uniting purity, Tapas & study",
+          "Offering all action to Ishvara through unbroken Abhyasa"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Niyamam I — Five Sacred Observances",
+          "badge": "CH 3 · 5 NIYAMAS",
+          "lines": [
+            "Kriya Yoga: Saucha, Santosha, Tapas & Svadhyaya study",
+            "Ishvara Pranidhana: offering every action to the Source"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Kriya Yoga"
+        },
+        {
+          "title": "Ch 4: Niyamam II — Thirumoolar's 10 Niyamas",
+          "badge": "CH 4 · 10 NIYAMAS",
+          "lines": [
+            "Dawn Anushthana, Pancha Mahayajna, Dana & Pranava Japa",
+            "Astikya (Shraddha), Hri, Mati, Vrata & Para-Vairagya"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nithya Karma"
+        },
+        {
+          "title": "Practice: Dawn Anushthana & Pranava Japa",
+          "badge": "APPLICATION",
+          "lines": [
+            "Unbroken morning study, self-audit & remembrance of Om",
+            "Treating daily Nithya Karmas as fuel for inner stillness"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Puja"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Inward Turn, Samyama & Kaivalya",
+      "accent": "purple",
+      "edge_label": "Ch 5–7 · Samadhi",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Vasi Breath, Antaranga Yoga & Liberation",
+        "lines": [
+          "From steady Asana, Prana & sense-mastery to Nirbija Samadhi",
+          "Transcending Siddhi ego into Dharma-Megha & elevated return"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Steady Seat, Vasi Breath & Senses",
+          "badge": "CH 5 · PRANA",
+          "lines": [
+            "Sthira-Sukha, Pranayama, Vasi breath & Pratyahara mastery",
+            "Five Vrittis, nine obstacles, Chitta Prasadana & temple"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chitta Calm"
+        },
+        {
+          "title": "Ch 6: Dharana, Dhyana & Samyama",
+          "badge": "CH 6 · ANTARANGA",
+          "lines": [
+            "Dharana, Dhyana, Samadhi & Ritambhara Prajna insight",
+            "Three Parinamas & guarding humility against Siddhi ego"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Samyama"
+        },
+        {
+          "title": "Ch 7: Kaivalya — Elevated Return to Source",
+          "badge": "CH 7 · KAIVALYA",
+          "lines": [
+            "Dissolving Vasanas, witness Purusha & Dharma-Megha",
+            "Completing earthly duty & rising elevated in the Source"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Dharma-Megha"
+        },
+        {
+          "title": "Practice: Body as Temple & Free Action",
+          "badge": "APPLICATION",
+          "lines": [
+            "Clearing mind via friendliness, joy & equanimity daily",
+            "Acting freely in the world without creating karmic bondage"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Elevated Union"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 12 YOGAVIYAL",
+    "title": "Completing Earthly Duty & Rising to the Source",
+    "lines": [
+      "Unites Patanjali's 196 Sutras with Thirumoolar's Vasi & 10 Yamas",
+      "Crowns K-12 in Dharma-Megha Samadhi: pure duty & Kaivalya"
+    ],
+    "accent": "gold"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "title": "Upavedaviyal — Ayurveda, Sthapatya, Gandharva & Dhanurveda",
+  "subtitle_footer": "UPAVEDAVIYAL · PG-4 SACRED TEXTBOOK",
+  "sources": "Charaka-Sushruta · Siddha · Mayamata · Natya Shastra · 103 Panns · Surya Siddhanta",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "The Four Applied Upavedas & Tamil Sciences",
+    "lines": [
+      "Applying Vedic science to healing, temple space, music & defense",
+      "Bridging Sanskrit Samhitas, Siddha, Pann-Isai, Kallanai & Varma"
+    ],
+    "accent": "emerald"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Ayur & Tamil Siddha Vaidyam",
+      "accent": "teal",
+      "edge_label": "Ayurveda & Siddha",
+      "lead": {
+        "badge": "LEVEL 3 · UPAVEDA I",
+        "title": "Holistic Life-Science & Kayakalpa",
+        "lines": [
+          "Charaka-Sushruta Tridosha & Marma paired with Siddha 96 Tattvas",
+          "Daily preventive Dinacharya & Unave Marundhu food-as-medicine"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Ayurveda — Charaka & Sushruta",
+          "badge": "AYURVEDA",
+          "lines": [
+            "Tridosha, Sapta Dhatu, Agni-Ama, 107 Marmas & surgical instruments",
+            "Vagbhata Dinacharya-Ritucharya, Rasayana & Achara ethical living"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tridosha & Agni"
+        },
+        {
+          "title": "Ch 2: Tamil Siddha & Kayakalpa",
+          "badge": "SIDDHA VAIDYAM",
+          "lines": [
+            "Agastya six tastes, Thirumoolar body-temple & Theraiyar rules",
+            "Yugi 4,448 taxonomy, En-Vagai Nadi-Neikkuri & 96 Tattvas"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nadi & Food"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3: Sacred Architecture & Bronze",
+      "accent": "solar",
+      "edge_label": "Sthapatya & Shilpa",
+      "lead": {
+        "badge": "LEVEL 3 · UPAVEDA II",
+        "title": "Vastu Mandala, Vimanas & Panchaloha",
+        "lines": [
+          "Mayamata, Manasara & Kashyapa turn geometry into sacred abode",
+          "Engineering Dravida temples & Chola lost-wax bronze masterpieces"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3A: Mayamata, Manasara & Mandalas",
+          "badge": "VASTU SHASTRA",
+          "lines": [
+            "Sthapati ethics, Ayadi Shadvarga & 64/81 Vastu Purusha grids",
+            "Nagara, Vesara & Dravida orders crowned by Brihadeeswarar design"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vastu Geometry"
+        },
+        {
+          "title": "Ch 3B: Talamana & Panchaloha Casting",
+          "badge": "SHILPA BRONZE",
+          "lines": [
+            "Uttama Dashatala iconometry & sacred Garbhanyasa sanctum rituals",
+            "Madhuchista lost-wax casting of Chola Nataraja Panchaloha bronzes"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Lost-Wax Craft"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 4–5: Natya, Raga & Tamil Pann-Isai",
+      "accent": "purple",
+      "edge_label": "Gandharva & Pann",
+      "lead": {
+        "badge": "LEVEL 3 · UPAVEDA III",
+        "title": "Nada-Brahman, Navarasa & 103 Panns",
+        "lines": [
+          "From Bharata Natya Shastra & 72 Melakartas to Silappadikaram Yazh",
+          "Oduvar Thirumurai liturgy & 24 living Panns from dawn to night"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Natya Shastra & 72 Melakartas",
+          "badge": "GANDHARVAVEDA",
+          "lines": [
+            "Rasa Sutra, 108 Karanas, Brihaddesi Raga & Sangita Ratnakara Nada",
+            "22 Shrutis, Suladi Talas & Venkatamakhin 72-Melakarta taxonomy"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rasa & Shrutis"
+        },
+        {
+          "title": "Ch 5: Tamil Music & Thirumurai Panns",
+          "badge": "PANN-ISAI",
+          "lines": [
+            "Silappadikaram Ezhu Palai, Vattappalai & Naal-Vagai Yazh harps",
+            "24 living Panns, Rajaraja Oduvar revival, Thavil & Nagaswaram"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Oduvar Liturgy"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 6–7: Astronomy, Hydrology & Varma",
+      "accent": "cobalt",
+      "edge_label": "Jyotisha & Varma",
+      "lead": {
+        "badge": "LEVEL 3 · UPAVEDA IV",
+        "title": "Cosmic Time, Kallanai & Varma Kalai",
+        "lines": [
+          "Surya Siddhanta & Aryabhatiya trigonometry with Chola hydrology",
+          "Dhanurveda ethics & 108 Tamil Varma points for non-violent care"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Jyotisha, Panchangam & Kallanai",
+          "badge": "JYOTISHA",
+          "lines": [
+            "Surya Siddhanta Yugas, Aryabhata Jya tables & Dakargala botany",
+            "Vakyam-Drik Ganita, Sangam Naazhigai & Kallanai Eri-Variyam"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Time & Water"
+        },
+        {
+          "title": "Ch 7: Dhanurveda, Varma & Silambam",
+          "badge": "DHANURVEDA",
+          "lines": [
+            "Vasishtha warrior ethics & Agni Purana breath-posture mastery",
+            "108 Varma points (12 Padu, 96 Thodu), Adangal healing & Silambam"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Protection & Care"
+        },
+        {
+          "title": "Chatur-Upaveda Dharmic Application",
+          "badge": "SAMANVAYA",
+          "lines": [
+            "Health, space, music, astronomy & defense serve Dharma together",
+            "Restoring ecological & wellness literacy for contemporary life"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Applied Dharma"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Sacred Science Harmonizing Body, Space, Sound & Cosmos",
+    "lines": [
+      "Every Upaveda translates transcendental Veda into healing, architecture, music & stewardship",
+      "Practicing Ayurveda-Siddha, Pann-Isai & Varma-Kallanai wisdom in ethical daily service"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "22",
+  "slug": "upavedaviyal"
+}

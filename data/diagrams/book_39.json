@@ -1,0 +1,183 @@
+{
+  "title": "Atmaviyal — Science of the Self, Koshas & Atma-Vichara",
+  "subtitle_footer": "ATMAVIYAL · SCIENCE OF THE SELF (ATMA VIDYA)",
+  "sources": "Atmabodha · Mandukya · Gita Ch. 2 & 13 · Sivajnana Bodham · Ramana Nan Yar",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Atma Vidya: Realizing the Immortal Witness",
+    "lines": [
+      "Separating unchanging Seer from body, sheaths & waking-dream",
+      "Advaita Neti-Neti, Saiva-Vaishnava grace & Ramana Atma-Vichara"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–3: Atman, Panchakosha & Turiya",
+      "accent": "cobalt",
+      "edge_label": "Deconstruction",
+      "lead": {
+        "badge": "LEVEL 3 · UPANISHAD CORE",
+        "title": "Peeling Identity Across Bodies & States",
+        "lines": [
+          "Gita Ch.2 & Upanishads reveal unborn Atman as Chariot Lord",
+          "Panchakosha Viveka & Mandukya Avasthatraya point to Turiya Witness"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Immortal Atman & Chariot Lord",
+          "badge": "GITA & UPANISHADS",
+          "lines": [
+            "Unborn Gita 2.20-25, Katha Chariot & Kena Ear-of-the-Ear witness",
+            "Chandogya Tat Tvam Asi identity of individual Self & Brahman"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Immortal Self"
+        },
+        {
+          "title": "Ch 2: Sharira Traya & Five Koshas",
+          "badge": "PANCHAKOSHA",
+          "lines": [
+            "Three bodies & Annamaya to Anandamaya sheaths (Taittiriya 2)",
+            "Atmabodha crystal & rice-husk threshing reveals unstained Self"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Five Sheaths"
+        },
+        {
+          "title": "Ch 3: Avasthatraya, Turiya & 5 Avasthas",
+          "badge": "TURIYA WITNESS",
+          "lines": [
+            "Mandukya Vishva-Taijasa-Prajna mutual cancellation proves Turiya",
+            "Shankara witness audit & Saiva Kelal-Madhyal-Suddha five states"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Fourth Witness"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 4–5: Drig-Drishya & Atmabodha",
+      "accent": "purple",
+      "edge_label": "Discrimination",
+      "lead": {
+        "badge": "LEVEL 3 · VIVEKA METHOD",
+        "title": "Seer vs Seen & Neti-Neti Awakening",
+        "lines": [
+          "Separating Kutastha Kshetrajna from the 24-element field & Adhyasa",
+          "Atmabodha & Aparokshanubhuti 15-limb Yoga dissolve bondage"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Drig-Drishya & Kshetra-Kshetrajna",
+          "badge": "DRIG-DRISHYA",
+          "lines": [
+            "Seer-seen hierarchy, Gita 13.5-11 24 elements & 20 virtues",
+            "Cidabhasa reflection, rope-snake Adhyasa & sun Anvaya-Vyatireka"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Seer vs Seen"
+        },
+        {
+          "title": "Ch 5: Atmabodha & Neti-Neti Viveka",
+          "badge": "ATMABODHA",
+          "lines": [
+            "Ghatakasha jar-space, Svayam-Jyoti lamp & necklace-around-neck",
+            "Arani fire-churning, Sadhana Chatushtaya & Nirvana Shatkam"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Neti-Neti"
+        },
+        {
+          "title": "15-Limb Vedantic Yoga Readiness",
+          "badge": "SADHANA",
+          "lines": [
+            "Ethical virtues & Sadhana Chatushtaya anchor non-dual discernment",
+            "Clearing superimposition until Self shines as self-luminous truth"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Readiness"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 6–7: Saiva-Vaishnava & Atma-Vichara",
+      "accent": "emerald",
+      "edge_label": "Streams & Inquiry",
+      "lead": {
+        "badge": "LEVEL 3 · LIVING MUKTI",
+        "title": "Grace Streams & Living Jivanmukti",
+        "lines": [
+          "Saiva Sat-Asat mirror & Vaishnava Sesha-Seshi unite in Atma-light",
+          "Ramana's 'Who Am I?' & Ashtavakra-Gita anchor Sahaja Samadhi daily"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Saiva & Vaishnava Self-Vision",
+          "badge": "SAIVA & VAISHNAVA",
+          "lines": [
+            "Sivajnana Bodham 1-2, Satasat mirror (7), prince (8) & Arul grace",
+            "Ramanuja Sharira-Shariri Antaryami & Nammazhwar Sesha surrender"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Three Streams"
+        },
+        {
+          "title": "Ch 7: Atma-Vichara ('Who Am I?')",
+          "badge": "ATMA-VICHARA",
+          "lines": [
+            "Ramana Nan Yar tracing I-thought root; Gita Sthitaprajna calm",
+            "Ashtavakra non-doership, Avadhuta equanimity & Sahaja Samadhi"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Who Am I?"
+        },
+        {
+          "title": "Jivanmukti Amidst Family & Duty",
+          "badge": "SAHAJA SAMADHI",
+          "lines": [
+            "Witness awareness shining calmly inside daily family & civic life",
+            "Seeing Self in all beings (Isha 6-7 / Gita 6.29) in unbroken joy"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Daily Witness"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: From Sheath-Peeling Inquiry to Sahaja Jivanmukti",
+    "lines": [
+      "Panchakosha, Avasthatraya, Drig-Drishya & Saiva-Vaishnava grace converge on One Self",
+      "Anchored in Ramana's 'Who Am I?', witness awareness shines effortlessly in daily duty"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "39",
+  "slug": "atmaviyal"
+}

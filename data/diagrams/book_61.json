@@ -1,0 +1,183 @@
+{
+  "book_key": "61",
+  "slug": "oliyiyal-nada",
+  "title": "Oliyiyal (Nada) — Sacred Sound & Pondicherry Mystics",
+  "subtitle_footer": "OLIYYIYAL (SOUND) · BOOK 61 · RESEARCH ARCHIVE",
+  "sources": "Sri Aurobindo (Secret of the Veda, Savitri) · The Mother · Bharatiyar · Kapali Sastry · Pondicherry Siddhars",
+  "root": {
+    "badge": "LEVEL 1 · COSMIC SOUND SCIENCE",
+    "title": "Nada, Vak & Mantric Vibration Architecture",
+    "lines": [
+      "From Primordial Shabda Brahman to Supramental Overhead Mantra",
+      "Pondicherry Confluence of Vedic Rishis, Tamil Poets & Siddhars"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Vak & Sri Aurobindo's Key",
+      "accent": "teal",
+      "edge_label": "Sacred Origins",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Four Planes of Vak & Vedic Rtam",
+        "lines": [
+          "Para, Pashyanti, Madhyama & Vaikhari in Coastal Tapasya",
+          "Psychological Key to Rig Vedic Word, Agni & Truth-Order"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Pondicherry Crucible of Sacred Sound",
+          "badge": "LINEAGE",
+          "lines": [
+            "Nada, Bindu, Vak & Shabda Brahman Along Bay of Bengal",
+            "Shruti Oral Resonance, Tamil Uyir-Mei & Primordial Omkara"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4 Planes of Vak"
+        },
+        {
+          "title": "Ch 2: Sri Aurobindo's Secret of the Veda",
+          "badge": "VEDIC KEY",
+          "lines": [
+            "Agni as Kavi-Kratu, Rtam & Double-Meaning Philology",
+            "Indra-Maruts, Sarama-Angirases & Brihaspati Word-Power"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Sacrifice"
+        },
+        {
+          "title": "Acoustic Symbols: Go, Swar & Seven Rivers",
+          "badge": "PHILOLOGY",
+          "lines": [
+            "Intuitive Vedic Sound Piercing Subconscient Darkness",
+            "Bridging Rig Vedic Mantra Directly to Upanishadic Vedanta"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Symbolic Rays"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Overhead Mantra, Bharati & Siddhars",
+      "accent": "crimson",
+      "edge_label": "Poetic & Inner Nada",
+      "lead": {
+        "badge": "LEVEL 3 · TRANSMISSION",
+        "title": "Savitri Rhythm, Kuyil Song & Anahata",
+        "lines": [
+          "Overmind Cadence Descending Through Poetry & Cosmic Dance",
+          "Unstruck Inner Resonance of Karuvadikuppam & Thattanchavady"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Savitri & Overhead Mantra Rhythm",
+          "badge": "OVERMIND",
+          "lines": [
+            "Higher, Illumined, Intuitive & Overmind Poetic Planes",
+            "Truth-Substance, Soul-State & Aswapati's Epic Dhyana"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Triple Mantra"
+        },
+        {
+          "title": "Ch 4: Mahakavi Bharatiyar in Pondicherry",
+          "badge": "SHAKTI-NADA",
+          "lines": [
+            "Kuyil Pattu Nada-Longing, Veda Rishis & Oozhikkoothu",
+            "Pann Democratized in Kannan Pattu & Panchali Sabatham"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Song"
+        },
+        {
+          "title": "Ch 5: Pondicherry Siddhars & Anahata",
+          "badge": "UNSTRUCK NADA",
+          "lines": [
+            "Siddhananda, Kullaswamy, Govindaswamy & Thollakkathu",
+            "Kambaliswamy Pranava Breath & Ten Sounds into Turiya"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ahata to Anahata"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Cellular Resonance & Acoustic Hygiene",
+      "accent": "cobalt",
+      "edge_label": "Living Practice",
+      "lead": {
+        "badge": "LEVEL 3 · EMBODIMENT",
+        "title": "Tantric-Vedic Synthesis & Silent Listening",
+        "lines": [
+          "Kapali Sastry, The Mother & Suddhananda Bharati's Harmonies",
+          "Purifying Speech, Nadi Breath & Daily Sonic Ecology"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Kapali Sastry, Mother & Ashram Music",
+          "badge": "CELLULAR SOUND",
+          "lines": [
+            "Siddhanjana Commentary, Mother's Organ & Silent Mirror",
+            "Suddhananda Bharati's 25-Year Mauna & Sunil's Harmonies"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Supramental Tone"
+        },
+        {
+          "title": "Ch 7: Applied Oliyiyal & Nada Meditation",
+          "badge": "SADHANA",
+          "lines": [
+            "Listening Without Ego, Satya-Priya-Hita Speech & Mauna",
+            "Nadanusandhana, Bhramari & Omkara Hum for Neural Calm"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Resonance"
+        },
+        {
+          "title": "Acoustic Hygiene in Home, School & Work",
+          "badge": "APPLICATION",
+          "lines": [
+            "Protecting Neural Calm Against Urban & Digital Noise",
+            "Cultivating Sattvic Soundscapes Merging into Peace"
+          ],
+          "accent": "gold",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ocean of Silence"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · SHABDA TO TURIYA",
+    "title": "Sacred Sound Ascending into Silent Realization",
+    "lines": [
+      "Unites Vedic Vak, Savitri Rhythm, Bharati & Anahata Nada",
+      "Practice: Purify Speech (Satya), Tune Breath & Listen Ego-Free"
+    ],
+    "accent": "gold"
+  }
+}

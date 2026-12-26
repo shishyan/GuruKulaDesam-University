@@ -495,6 +495,8 @@ def render_shell(
 def main():
     academy = json.loads((DATA / "academy_levels.json").read_text(encoding="utf-8"))
     catalog = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
+    atlas_manifest_path = DATA / "scroll_atlases.json"
+    scroll_atlases = (json.loads(atlas_manifest_path.read_text(encoding="utf-8")).get("books", {}) if atlas_manifest_path.exists() else {})
     books = catalog["books"]
     book_map = {str(b["key"]): b for b in books}
     levels = academy["levels"]
@@ -1183,6 +1185,56 @@ def main():
         bw_btn = f'<a class="vwa-btn vwa-btn-outline" href="{r}/pdf/?pdf={e(key)}&edition=bw">{bi("Clean B&W Print PDF", "அச்சு B&W PDF")}</a>' if b.get("pdf_bw") else ""
         stage_focus = (detail.get("curriculum_profile") or {}).get("stage_focus") or lvl["meaning_en"]
 
+        # Build Illuminated Scroll Atlas showcase section (book's own atlas + any featured bonus atlases)
+        atlas_entry = scroll_atlases.get(key)
+        atlas_cards = []
+        if atlas_entry:
+            atlas_cards.append({
+                "title_en": atlas_entry.get("title_en") or f"{short_en} — Illuminated Scroll Atlas",
+                "title_ta": atlas_entry.get("title_ta") or b.get("title_ta", ""),
+                "jpg": atlas_entry["jpg"],
+                "pdf": atlas_entry["pdf"],
+                "drawio": atlas_entry.get("drawio", ""),
+                "kicker_en": "Illuminated Visual Scroll Atlas · Book Map",
+                "kicker_ta": "காட்சி ஓலைச்சுவடி வரைபடம் · நூல் அமைப்பு",
+            })
+            for bonus in atlas_entry.get("bonus", []):
+                atlas_cards.append({
+                    "title_en": bonus["title_en"],
+                    "title_ta": bonus.get("title_ta", bonus["title_en"]),
+                    "jpg": bonus["jpg"],
+                    "pdf": bonus["pdf"],
+                    "drawio": bonus.get("drawio", ""),
+                    "kicker_en": "Featured Cosmic Atlas · Deep Reference",
+                    "kicker_ta": "சிறப்பு பிரபஞ்ச வரைபடம் · ஆழமான குறிப்பு",
+                })
+        atlas_html = ""
+        if atlas_cards:
+            items_html = []
+            for ac in atlas_cards:
+                drawio_btn = f'<a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/{e(ac["drawio"])}" download>{bi("Editable .drawio", ".drawio கோப்பு")}</a>' if ac.get("drawio") else ""
+                items_html.append(f'''
+                <figure class="vwa-card" style="padding:18px 20px;margin:0 0 18px;background:#ffffff;border:1px solid #cbd5e1;break-inside:avoid;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+                    <div>
+                      <div class="vwa-eyebrow" style="margin-bottom:3px;color:#1e40af;">{bi(e(ac["kicker_en"]), e(ac["kicker_ta"]))}</div>
+                      <figcaption style="font-size:1.02rem;font-weight:800;color:#0f172a;margin:0;">{bi(e(ac["title_en"]), e(ac["title_ta"]))}</figcaption>
+                    </div>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                      <a class="vwa-btn vwa-btn-outline vwa-btn-sm" href="{r}/{e(ac["jpg"])}" target="_blank" rel="noopener">{bi("Full-Screen View", "முழுத்திரை")}</a>
+                      <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/{e(ac["pdf"])}" target="_blank" rel="noopener">{bi("Atlas PDF", "வரைபட PDF")}</a>
+                      {drawio_btn}
+                    </div>
+                  </div>
+                  <a href="{r}/{e(ac["jpg"])}" target="_blank" rel="noopener" style="display:block;border-radius:10px;overflow:hidden;border:1px solid #e2e8f0;background:#f8fafc;">
+                    <img src="{r}/{e(ac["jpg"])}?v=2026.1" alt="{e(ac["title_en"])}" loading="lazy" style="width:100%;height:auto;display:block;">
+                  </a>
+                </figure>''')
+            atlas_html = f'''
+                <div id="visual-scroll-atlas" style="margin:22px 0 26px;">
+                  {''.join(items_html)}
+                </div>'''
+
         body = f'''
         <section class="vwa-section-sm">
           <div class="vwa-container">
@@ -1218,6 +1270,7 @@ def main():
                   <p style="margin:0;font-size:0.92rem;color:var(--ink-2);">{e(stage_focus)}</p>
                 </div>
                 {f'<p style="font-size:0.86rem;color:var(--ink-muted);margin:0 0 22px;border-left:2px solid var(--ink);padding-left:12px;"><strong style="color:var(--ink);">{bi("Sources:", "மூல நூல்கள்:")}</strong> {e(sources_line)}</p>' if sources_line else ''}
+                {atlas_html}
 
                 <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-top:24px;">
                   <div><div class="vwa-eyebrow" style="margin-bottom:4px;">{bi("Syllabus", "பாடத்திட்டம்")}</div><h2 class="vwa-h2" style="margin:0;">{bi(f"Table of Contents ({len(chapters)} Chapters)", f"பொருளடக்கம் ({len(chapters)} இயல்கள்)")}</h2></div>

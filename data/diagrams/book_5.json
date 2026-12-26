@@ -1,0 +1,198 @@
+{
+  "book_key": "5",
+  "slug": "andaviyal",
+  "title": "Andaviyal — Vedic Universe & Cosmic Harmony",
+  "subtitle_footer": "ANDAVIYAL · GRADE 5 SACRED TEXTBOOK",
+  "sources": "Thirumantiram · Panniru Thirumurai · Divya Prabandham · Taittiriya Upanishad · Agamas · Jyotisha",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 5 CORE FRAMEWORK",
+    "title": "Macrocosm (Andam) & Microcosm (Pindam) Unity",
+    "lines": [
+      "From Pancha Bhutas, Kala & Sacred Canon to Pancha Koshas & Arts",
+      "Realizing Yaadhum Oore Yaavarum Kelir as cosmic kinship"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Elements, Time & Sacred Canon",
+      "accent": "sky",
+      "edge_label": "Ch 1–3 · Cosmos",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Pancha Bhutas, Kala & Scriptural Map",
+        "lines": [
+          "Five elements & five limbs of time mirroring cosmic order",
+          "Complete roadmap from 4 Vedas & 6 Vedangas to Thirukkural"
+        ],
+        "accent": "sky"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: The Five Elements (Pancha Bhutas)",
+          "badge": "CH 1 · ELEMENTS",
+          "lines": [
+            "Earth stability, Water life, Fire awareness & Prana breath",
+            "Space of consciousness linking the outer cosmos within us"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Andam=Pindam"
+        },
+        {
+          "title": "Ch 2: Cosmic Time Science (Kala & Stars)",
+          "badge": "CH 2 · TIME",
+          "lines": [
+            "Dawn advantage, 6 seasons, 5 Panchangam limbs & 27 stars",
+            "Cycles of eternity & astronomy of sacred festivals"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Right Timing"
+        },
+        {
+          "title": "Ch 3: The Sacred Canon (Vedas to Hymns)",
+          "badge": "CH 3 · CANON",
+          "lines": [
+            "4 Vedas, 6 Vedangas, 6 Darshanas, Itihasas & Puranas",
+            "Thirukkural, 12 Thirumurais & Songs of Grace"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Knowledge Map"
+        },
+        {
+          "title": "Practice: Dawn Living & Seasonal Harmony",
+          "badge": "APPLICATION",
+          "lines": [
+            "Aligning study with Brahma Muhurta & seasonal rhythms",
+            "Navigating Vedic-Tamil scriptures with holistic clarity"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Cosmic Rhythm"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Five Sheaths & Temple Sciences",
+      "accent": "teal",
+      "edge_label": "Ch 4–5 · Body-Temple",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Pancha Koshas & Sacred Agama Arts",
+        "lines": [
+          "Bhrigu's five discoveries from Annamaya to Anandamaya",
+          "Body as living temple expressed through kolam, pann & mudra"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Five Human Sheaths (Pancha Koshas)",
+          "badge": "CH 4 · 5 SHEATHS",
+          "lines": [
+            "Bhrigu's inquiry: food-medicine, Prana, emotion & discernment",
+            "Core inner Ananda peace & Siddha healing science"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Sheaths"
+        },
+        {
+          "title": "Ch 5: Sacred Temple Arts & Acoustics",
+          "badge": "CH 5 · TEMPLE ARTS",
+          "lines": [
+            "Body as temple, stone acoustics & sacred kolam geometry",
+            "Ancient Tamil Panns, music as sadhana, mudras & craft"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sacred Craft"
+        },
+        {
+          "title": "Practice: Breath, Kolam & Music Sadhana",
+          "badge": "APPLICATION",
+          "lines": [
+            "Calming mental waves with Prana & mindful satvik nutrition",
+            "Drawing sacred symmetry and singing Panns as meditation"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Body Temple"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Cosmic Lineage & One Family",
+      "accent": "magenta",
+      "edge_label": "Ch 6–7 · Unity",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Rishi Heritage & Universal Kinship",
+        "lines": [
+          "Tracing lineage from Saptarishis & Dravida Manu to kings",
+          "Bridging modern physics & dharma technology in unity"
+        ],
+        "accent": "magenta"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Our Cosmic Lineage (Rishis & Kings)",
+          "badge": "CH 6 · LINEAGE",
+          "lines": [
+            "Dawn of creation, Seven Great Rishis & Dravida Manu",
+            "Lineages of Sun & Bharata; generous kings & Rishi heirs"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Heirs of Rishis"
+        },
+        {
+          "title": "Ch 7: One Cosmic Family (Yaadhum Oore)",
+          "badge": "CH 7 · ONE FAMILY",
+          "lines": [
+            "One human family, every town ours & one truth many paths",
+            "Cosmology meets physics & technology serving dharma"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Soul Kinship"
+        },
+        {
+          "title": "Practice: Wonder, Humility & Dharma Tech",
+          "badge": "APPLICATION",
+          "lines": [
+            "Respecting all paths while honoring our timeless Rishi roots",
+            "Applying science and modern tools ethically for all beings"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Universal Love"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 5 ANDAVIYAL",
+    "title": "Andam in Pindam: Science, Art & Kinship",
+    "lines": [
+      "Unifies Pancha Bhutas, Pancha Koshas, temple arts & Rishis",
+      "Inspires scientific wonder alongside universal soul kinship"
+    ],
+    "accent": "gold"
+  }
+}

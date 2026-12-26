@@ -1,0 +1,187 @@
+{
+  "title": "Purana-Vasishthaviyal — Yoga Vasishtha & 18 Puranas",
+  "subtitle_footer": "PURANA-VASISHTHAVIYAL · PG-5 SACRED TEXTBOOK",
+  "sources": "Yoga Vasishtha · Adhyatma Ramayana · 18 Mahapuranas · Tamil Mahakavya Puranas",
+  "root": {
+    "badge": "LEVEL 1 · CORE FRAMEWORK",
+    "title": "Advaitic Narratives & Puranic Cosmology",
+    "lines": [
+      "From Vasishtha's non-dual tales to 18 Maha & Tamil Puranas",
+      "Uniting philosophical Vichara, Bhakti & living sacred geography"
+    ],
+    "accent": "purple"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Ch 1–2: Six Prakaranas of Vasishtha",
+      "accent": "indigo",
+      "edge_label": "Yoga Vasishtha",
+      "lead": {
+        "badge": "LEVEL 3 · ADVAITA STORY",
+        "title": "Chid-Akasha, Self-Effort & Enlightenment",
+        "lines": [
+          "Vairagya, Mumukshu & Utpatti awaken Paurusha over passive fate",
+          "Sthiti, Upashama & Nirvana culminate in Seven Jnana-Bhumika stages"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vairagya, Mumukshu & Utpatti",
+          "badge": "PRAKARANA I–III",
+          "lines": [
+            "Four Gatekeepers (Shama, Vichara, Santosha, Satsanga), Chid-Akasha",
+            "Queen Lila, Karkati Craving-vs-Jnana & Indu's sons mind-dominion"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Four Gatekeepers"
+        },
+        {
+          "title": "Ch 2: Sthiti, Upashama & Nirvana",
+          "badge": "PRAKARANA IV–VI",
+          "lines": [
+            "Janaka, Bali, Prahlada & Uddalaka Nirvikalpa stillness stories",
+            "Kakabhusunda, Chudala-Shikhidhvaja & Sapta Jnana-Bhumikas ascent"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Seven Bhumikas"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Ch 3–4: Adhyatma & Vaishnava Puranas",
+      "accent": "crimson",
+      "edge_label": "Rama & Vaishnava",
+      "lead": {
+        "badge": "LEVEL 3 · BHAKTI SYNTHESIS",
+        "title": "Advaitic Bhakti & Bhagavatam",
+        "lines": [
+          "Adhyatma Ramayana unites Parabrahman Rama with Navavidha Bhakti",
+          "Ashtadasha Puranas I: Panchalakshana, Kapila & Uddhava Gita"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Adhyatma Ramayana & Rama Gita",
+          "badge": "RAMA GITA",
+          "lines": [
+            "Rama-Hridayam, Ahalya-Sabari devotion & Lakshmana Gita Kriya-Jnana",
+            "Sri Rama Gita Advaitic Bhakti & Vibhishana's Chariot of Dharma"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rama & Lakshmana"
+        },
+        {
+          "title": "Ch 4: Bhagavatam, Vishnu & Vaishnava",
+          "badge": "MAHA PURANAS I",
+          "lines": [
+            "12 Skandhas, Chatushloki, Kapila Sankhya-Bhakti & Uddhava 24 Gurus",
+            "Vishnu Shakti-Traya, Padma, Narada, Garuda & Varaha Karma-theology"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Bhagavatam"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Ch 5–6: Saiva, Shakta & Upa-Puranas",
+      "accent": "emerald",
+      "edge_label": "Saiva-Shakta-Upa",
+      "lead": {
+        "badge": "LEVEL 3 · ENCYCLOPEDIC",
+        "title": "Maha & Upa-Puranic Encyclopedia",
+        "lines": [
+          "Shiva, Skanda & Devi Bhagavatam reveal Jyotirlinga & Guru Gita",
+          "Agni, Matsya, Brahmanda & 18 Upa-Puranas as Veda-Upabrimhana"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 5: Saiva & Shakta Maha Puranas",
+          "badge": "MAHA PURANAS II",
+          "lines": [
+            "Shiva Samhitas, Skanda 81k slokas, Guru Gita & Kurma Ishvara Gita",
+            "Markandeya Devi Mahatmyam (Chandi) & Devi Gita Shakta Advaita"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Shiva & Chandi"
+        },
+        {
+          "title": "Ch 6: Agni, Matsya, Brahmanda & Upa",
+          "badge": "MAHA PURANAS III",
+          "lines": [
+            "Agni shastra-encyclopedia, Matsya deluge & Brahmanda Lalita text",
+            "18 Upa-Puranas (Vishnudharmottara, Kalika) & Veda amplification"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Upabrimhana"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR IV",
+      "title": "Ch 7: Tamil Mahakavya Puranas",
+      "accent": "gold",
+      "edge_label": "Tamil Puranas",
+      "lead": {
+        "badge": "LEVEL 3 · TAMIL CANON",
+        "title": "Sekkizhar, Paranjothi & Kachiyappar",
+        "lines": [
+          "Three Tamil Puranas weave Bhakti, Sangam & Murugan Jnana",
+          "Grounding cosmic narratives in Tamil Nadu's sacred geography"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 7A: Periya Puranam & Thiruvilaiyadal",
+          "badge": "NAYANARS & LILAS",
+          "lines": [
+            "Sekkizhar 12th Thirumurai: 63 Nayanmars (Kannappar to Nandanar)",
+            "Paranjothi 64 Madurai sports: Dharumi, Nakkirar & Manikkavasagar"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "63 Nayanmars"
+        },
+        {
+          "title": "Ch 7B: Kandapuranam & Sthala Puranas",
+          "badge": "SACRED SITES",
+          "lines": [
+            "Kachiyappar 6 Kandas: Vel, Sura, Devasena & Valli theology",
+            "Koyil & Kanchi Puranas sanctify local rivers, trees & shrines"
+          ],
+          "accent": "purple",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sacred Geography"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "PRACTICAL MASTERY & LIVING INTEGRATION",
+    "title": "Living Synthesis: Stories as Mirrors of Non-Dual Consciousness",
+    "lines": [
+      "Yoga Vasishtha & Puranas translate abstract Advaita & Dharma into unforgettable archetypes",
+      "Cultivating Paurusha, Satsanga & Navavidha Bhakti to climb the Seven Jnana-Bhumikas"
+    ],
+    "accent": "gold"
+  },
+  "book_key": "23",
+  "slug": "purana-vasishthaviyal"
+}

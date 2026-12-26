@@ -1,0 +1,183 @@
+{
+  "book_key": "76",
+  "slug": "virathamiyal",
+  "title": "Virathamiyal — Science of Vows, Fasting & Festivals",
+  "subtitle_footer": "VIRATHAMIYAL · BOOK 76 · RESEARCH ARCHIVE",
+  "sources": "Skanda-Padma-Shiva Puranas · Navalar Saiva Samaya Neri · Tamil Panchangam · Mitahara Discipline",
+  "root": {
+    "badge": "LEVEL 1 · SACRED VOWS & FESTIVALS",
+    "title": "Upavasa: Dwelling Near the Divine in Balance",
+    "lines": [
+      "Transforming Lunar Cycles, Temple Festivals & Mitahara Eating",
+      "From Disciplined Willpower to a Compassionate Living Vow"
+    ],
+    "accent": "crimson"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Science of Vrata & Lunar Cycles",
+      "accent": "indigo",
+      "edge_label": "Vow & Rhythm",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Willpower, Threefold Tapas & Fortnight Vratas",
+        "lines": [
+          "Upavasa Beyond Starvation: Physical, Verbal & Mental Tapas",
+          "Ekadashi, Pradosham, Krithigai, Chaturthi & Moon-Phase Care"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Science of Vrata & Upavasa Discipline",
+          "badge": "FOUNDATION",
+          "lines": [
+            "Navalar Saiva Samaya Neri Vows & Tortoise Sense-Mastery",
+            "Safe Digestive Rest Paired with Charity, Silence & Mantra"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "3-Fold Tapas"
+        },
+        {
+          "title": "Ch 2: Lunar Fortnight Vratas & Tithi Science",
+          "badge": "LUNAR RHYTHM",
+          "lines": [
+            "Ekadashi (11 Indriyas), Pradosham Twilight & Monthly Krithigai",
+            "Sankatahara Chaturthi, Amavasya Tarpana & Pournami Girivalam"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tithi Cycle"
+        },
+        {
+          "title": "Integrating Charity, Silence & Mantra",
+          "badge": "BALANCE",
+          "lines": [
+            "Grounding Periodic Rest in Social Service & Mental Stillness",
+            "Preventing Mechanical Ritualism Through Conscious Resolve"
+          ],
+          "accent": "teal",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Pure Intention"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Great Traditions & Brahmotsavams",
+      "accent": "gold",
+      "edge_label": "Annual Festivals",
+      "lead": {
+        "badge": "LEVEL 3 · SACRED CALENDAR",
+        "title": "Shaiva, Vaishnava, Shakta & Chariot Unity",
+        "lines": [
+          "Shivaratri, Skanda Sashti, Vaikunda Ekadashi & Navaratri 3-3-3",
+          "Temple Brahmotsavam, Ratha Pulling, Music & Harvest Festivals"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Great Shaiva & Kaumara Vratas",
+          "badge": "SHAIVA-KAUMARA",
+          "lines": [
+            "Maha Shivaratri 4-Kala Vigil, Skanda Sashti & Thaipusam",
+            "Karthigai Deepam Beacon, Panguni Uthiram & Arudra Darshan"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vigil & Vel"
+        },
+        {
+          "title": "Ch 4: Vaishnava & Shakta Sacred Vratas",
+          "badge": "SHAKTA-VAISHNAVA",
+          "lines": [
+            "Vaikunda Ekadashi, Rama Navami & Navaratri Durga-Lakshmi-Vani",
+            "Golu, Ayudha Puja, Varalakshmi & Margazhi Dawn Thiruppavai"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "3-3-3 Ladder"
+        },
+        {
+          "title": "Ch 5: Brahmotsavams & Chariot Processions",
+          "badge": "CIVIC UNITY",
+          "lines": [
+            "Dwajarohanam, Body-as-Ratha Pulling & Madurai Chithirai",
+            "Nadaswaram-Pann Processions, Teppotsavam & Pongal Gratitude"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Temple Commons"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Mitahara Safety & Living Vow",
+      "accent": "emerald",
+      "edge_label": "Health & Character",
+      "lead": {
+        "badge": "LEVEL 3 · DAILY INTEGRATION",
+        "title": "Safe Fasting Exemptions & Lifelong Discipline",
+        "lines": [
+          "Gita Middle Path, Half-Food Quarter-Water & Medical Care",
+          "Daily Vows of Truth, Non-Anger, Digital Silence & Gratitude"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Mitahara & Safe Fasting Wisdom",
+          "badge": "SAFE DIET",
+          "lines": [
+            "Matrashitiya (1/2 Food, 1/4 Water) & Medical-Age Exemptions",
+            "Gentle Sattvic Parana (Amla-Agathi), Ritucharya & Annadanam"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Middle Path"
+        },
+        {
+          "title": "Ch 7: Transforming Daily Life into Living Vow",
+          "badge": "LIVING VRATA",
+          "lines": [
+            "Vows of Truth, Nilakantha Non-Anger & Digital Attention Fast",
+            "Brahma Muhurta Diary, Asymmetric Gratitude & Zero Ostentation"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Humility Vow"
+        },
+        {
+          "title": "Annadanam as the Crown of Every Fast",
+          "badge": "COMPASSION",
+          "lines": [
+            "Never Letting Fasting Become Pride or Neglect of Dependents",
+            "Channeling Saved Resources into Vallalar-Style Hunger Relief"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Feed & Serve"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · LUNAR DISCIPLINE TO LOVE",
+    "title": "Sustainable Vows Uniting Health & Compassion",
+    "lines": [
+      "Unites Lunar Vratas, Festivals, Safe Mitahara & Daily Vows",
+      "Rule: Fast Safely Without Extremes & Crown Vows with Sharing"
+    ],
+    "accent": "teal"
+  }
+}

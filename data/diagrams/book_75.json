@@ -1,0 +1,183 @@
+{
+  "book_key": "75",
+  "slug": "theerthamiyal",
+  "title": "Theerthamiyal — Sacred Waters, Temples & Tirthas",
+  "subtitle_footer": "THEERTHAMIYAL · BOOK 75 · RESEARCH ARCHIVE",
+  "sources": "RV Nadi-Apah Suktas · Skanda-Kaveri Puranas · 12 Jyotirlingas · 51 Shakti Peethas · Rameswaram · Pushkarinis",
+  "root": {
+    "badge": "LEVEL 1 · SACRED GEOGRAPHY",
+    "title": "Theertham: Rivers, Spine & Temple Aquifers",
+    "lines": [
+      "From Rig Vedic Apah Waters to Kashi–Kanchi–Rameswaram Spine",
+      "Integrating Pushkarini Hydrology & Purity of Heart (Manasa)"
+    ],
+    "accent": "sky"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Water Metaphysics & Sapta Nadi",
+      "accent": "teal",
+      "edge_label": "Living Waters",
+      "lead": {
+        "badge": "LEVEL 3 · FOUNDATION",
+        "title": "Theertham Ford, Sangama & Seven Sacred Rivers",
+        "lines": [
+          "Apomaya Cosmos, Kural 34 Inner Purity & Kalasha Sonic Resonance",
+          "Ganga, Yamuna, Lost Saraswati, Narmada, Godavari, Kaveri & Vaigai"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Metaphysics of Theertham & Purification",
+          "badge": "APOMAYA",
+          "lines": [
+            "RV 10.9 Apah Sukta, Prayagraj–Bhavani Sangama & Kumbhabhishekam",
+            "Sankalpa, Achamana, Pitru Tarpana & Zero-Pollution Bathing"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner-Outer"
+        },
+        {
+          "title": "Ch 2: Sapta Nadi & Tamil Sacred Rivers",
+          "badge": "SEVEN RIVERS",
+          "lines": [
+            "RV 10.75 Nadi Sukta, Ganga-Yamuna, Saraswati & Narmada",
+            "Ponni Kaveri, Tamirabarani Nava Kailasam & Madurai Vaigai"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Nadi Avahana"
+        },
+        {
+          "title": "Kalasha Abhishekam & Zero-Pollution Vow",
+          "badge": "PROTOCOL",
+          "lines": [
+            "Mantra Acoustic Imprinting in Sanctified Copper Vessels",
+            "Treating Living Rivers as Sacred Motherhood Never to Defile"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Clean Rivers"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Moksha Puris, Lingas & 22 Wells",
+      "accent": "indigo",
+      "edge_label": "Pan-Indian Grid",
+      "lead": {
+        "badge": "LEVEL 3 · PILGRIMAGE GRID",
+        "title": "Seven Cities, 12 Lingas, 51 Peethas & Kumbh",
+        "lines": [
+          "Kashi–Kanchi–Rameswaram Spine & Pancha Bhuta Shiva Temples",
+          "22 Rameswaram Aquifers, Mahamaham & 12-River Pushkaram"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Sapta Moksha Puris & Kashi–Rameswaram",
+          "badge": "SEVEN CITIES",
+          "lines": [
+            "Ayodhya, Mathura, Haridwar, Ujjain Meridian, Dwaraka & Kashi",
+            "Kanchipuram Ghatika & Ganga-to-Sethu Pilgrimage Spine"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cultural Spine"
+        },
+        {
+          "title": "Ch 4: 12 Jyotirlingas, 51 Peethas & Bhutas",
+          "badge": "SACRED ANATOMY",
+          "lines": [
+            "12 Lingodbhava Shrines, Tamil Shakti & 5 Pancha Bhuta Sites",
+            "276 Padal Petra Sthalams & Eelam's Five Pancha Ishwarams"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "51 Peethas"
+        },
+        {
+          "title": "Ch 5: Rameswaram 22 Wells & Kumbh Cycles",
+          "badge": "JUPITER CYCLES",
+          "lines": [
+            "22 Distinct-Salinity Temple Wells from Mahalakshmi to Kodi",
+            "12-Year Kumbh Mela, Kumbakonam Mahamaham & Pushkarams"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "22 Theerthams"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Tank Hydrology & Manasa-Theertha",
+      "accent": "gold",
+      "edge_label": "Hydrology & Heart",
+      "lead": {
+        "badge": "LEVEL 3 · ECOLOGY & INNER",
+        "title": "Pushkarini Aquifers & Pure-Heart Pilgrimage",
+        "lines": [
+          "Unlined Recharge Basins, Kalingal Weirs & Eri-Kulam Networks",
+          "Walking in Humility, Zero River Toxins & Tirumular's Sanctum"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Temple Pushkarinis & Tamil Hydrology",
+          "badge": "AQUIFERS",
+          "lines": [
+            "Agamic Tank Geometry, Silt Traps & Zero-Runoff Roof Catchments",
+            "Madurai Potramarai, Kamalalaya & Reviving Urban Sponge Tanks"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Groundwater"
+        },
+        {
+          "title": "Ch 7: Pilgrimage Ethics & Manasa-Theertha",
+          "badge": "PURE HEART",
+          "lines": [
+            "Shedding Ego, Zero River Pollution & Tulasi-Vilvam-Copper",
+            "Eight Inner Pilgrimages of Mind (Manasa) & Pitru Tarpana"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Heart Sanctum"
+        },
+        {
+          "title": "Urban Sponge Tank Revival & Water Dharma",
+          "badge": "STEWARDSHIP",
+          "lines": [
+            "Citizen Desilting, Zero-Plastic Catchments & Living Water Care",
+            "Returning Home from Every Yatra with Compassionate Action"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Sarva-Sangama"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · OUTER WATERS TO MANASA-THEERTHA",
+    "title": "Sacred Geography & Pure-Heart Pilgrimage",
+    "lines": [
+      "Unites 7 Rivers, 12 Lingas, 51 Peethas, 22 Wells & Tank Care",
+      "Rule: Restore Aquifers, Prevent Plastic & Purify the Heart"
+    ],
+    "accent": "emerald"
+  }
+}

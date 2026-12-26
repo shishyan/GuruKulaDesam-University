@@ -1,0 +1,198 @@
+{
+  "book_key": "11",
+  "slug": "gnanaviyal",
+  "title": "Gnanaviyal — Principal Upanishads & Darshanas",
+  "subtitle_footer": "GNANAVIYAL · GRADE 11 SACRED TEXTBOOK",
+  "sources": "11 Principal Upanishads · Brahma Sutras · Sivagnana Bodham · Six Darshanas · Gita",
+  "root": {
+    "badge": "LEVEL 1 · GRADE 11 CORE FRAMEWORK",
+    "title": "Darshanas, 36 Tattvas & Supreme Jnana",
+    "lines": [
+      "Systematic dialogue across Six Darshanas, Saiva Siddhanta & Nyaya",
+      "Uniting Upanishadic Mahavakyas, Itihasa wisdom & global ethics"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Darshanas & 36 Cosmic Tattvas",
+      "accent": "cobalt",
+      "edge_label": "Ch 1–2 · Systems",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Metaphysical Foundations of Indian Thought",
+        "lines": [
+          "Bridging Six Classical Darshanas with Saiva 36-Tattva ontology",
+          "Establishing scripture, soul-proof & knowing through Grace"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Six Classical Darshanas",
+          "badge": "CH 1 · DARSHANAS",
+          "lines": [
+            "Inquiry into Brahman, origin of being & scripture as source",
+            "Harmony of truth, ending threefold pain & witness-nature"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Six Visions"
+        },
+        {
+          "title": "Ch 2: Thirty-Six Cosmic Tattvas",
+          "badge": "CH 2 · TATTVAS",
+          "lines": [
+            "Cosmic Maker, grace within souls & proof of the Pasu soul",
+            "Inner instruments (Antahkarana) & knowing through grace"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Grace Bridge"
+        },
+        {
+          "title": "Practice: Mapping Consciousness & Nature",
+          "badge": "APPLICATION",
+          "lines": [
+            "Observing how inner instruments operate under pure witness",
+            "Appreciating complementary truths across all six schools"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "System Clarity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Upanishads, Siddhanta & Nyaya",
+      "accent": "purple",
+      "edge_label": "Ch 3–5 · Pramanas",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Mahavakyas & Disciplined Epistemology",
+        "lines": [
+          "Direct Upanishadic visions paired with Nyaya's four Pramanas",
+          "Training truth-seeking debate over ego-driven argumentation"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Vedanta & Siddhanta Dialogue",
+          "badge": "CH 3 · DIALOGUE",
+          "lines": [
+            "Divinity in all, power behind mind & chariot of Self",
+            "Breath & creation, two birds, four states & five sheaths"
+          ],
+          "accent": "magenta",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Chariot Self"
+        },
+        {
+          "title": "Ch 4: Upanishadic Cosmic Visions",
+          "badge": "CH 4 · MAHAVAKYA",
+          "lines": [
+            "Pragnanam Brahma, Tat Tvam Asi & light beyond darkness",
+            "Guru grace, five sacred letters & consciousness as Shiva"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Inner Light"
+        },
+        {
+          "title": "Ch 5: Logic & Epistemology (Nyaya)",
+          "badge": "CH 5 · PRAMANAS",
+          "lines": [
+            "Perception, inference & 5-step syllogism; spotting fallacies",
+            "Truth-seeking Sabha debate vs winning; Veda-science proof"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Valid Means"
+        },
+        {
+          "title": "Practice: Rigorous Sabha & Fallacy Check",
+          "badge": "APPLICATION",
+          "lines": [
+            "Verifying claims via perception, inference & reliable witness",
+            "Debating ethically to uncover truth rather than defeat foes"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Ethical Logic"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Itihasa & Global Philosophy",
+      "accent": "teal",
+      "edge_label": "Ch 6–7 · World",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Moksha Dharma & Universal Philosophy",
+        "lines": [
+          "Gita's Field-Knower & Mahabharata's Yaksha-Bhishma wisdom",
+          "Entering global dialogue with Purnam fullness & truth"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Itihasa Wisdom Discourses",
+          "badge": "CH 6 · ITIHASA",
+          "lines": [
+            "Undying Self, twofold nature, Field-Knower & cosmic tree",
+            "Yaksha's questions, conquering death & Bhishma's Moksha"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Moksha Dharma"
+        },
+        {
+          "title": "Ch 7: Global Philosophy Dialogue",
+          "badge": "CH 7 · GLOBAL",
+          "lines": [
+            "Imperishable ground, infinite joy & ethics of thunder (Da)",
+            "Satyameva Jayate, one global family & Purnam from Purnam"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Purnam Truth"
+        },
+        {
+          "title": "Practice: Da-Da-Da & Global Synthesis",
+          "badge": "APPLICATION",
+          "lines": [
+            "Living self-restraint, charity & compassion across cultures",
+            "Uniting sharp Nyaya logic with boundless Upanishadic fullness"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Fullness"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · GRADE 11 GNANAVIYAL",
+    "title": "Reason, Revelation & Global Wisdom in Harmony",
+    "lines": [
+      "Equips Grade 11 scholars with Nyaya logic & Upanishad insight",
+      "Bridges Tamil Siddhanta, Moksha Dharma & world philosophy"
+    ],
+    "accent": "gold"
+  }
+}

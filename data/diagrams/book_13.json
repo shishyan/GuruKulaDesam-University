@@ -1,0 +1,198 @@
+{
+  "book_key": "13",
+  "slug": "sutraviyal",
+  "title": "Sutraviyal — Indian Logic & Six Darshana Sutras",
+  "subtitle_footer": "SUTRAVIYAL · UG-1 SEMESTER 1 TEXTBOOK",
+  "sources": "Tarkasangraha · Nyaya & Vaisheshika Sutras · Samkhyakarika · Arthasangraha · Vedantasara",
+  "root": {
+    "badge": "LEVEL 1 · UG-1 CORE FRAMEWORK",
+    "title": "Primary Sutra Architecture of Six Darshanas",
+    "lines": [
+      "Rigorous entry into Indian logic, atomism, Samkhya & Mimamsa",
+      "Culminating in Vedantasara and Brahma Sutra Chatussutri (1.1.1–4)"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Nyaya–Vaisheshika Logic & Atomism",
+      "accent": "cobalt",
+      "edge_label": "Ch 1–3 · Pramana",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Padarthas, Pramanas & Paramanu-Vada",
+        "lines": [
+          "Annambhatta's 7 categories, Gautama's 4 Pramanas & fallacies",
+          "Kanada's atomic causality, Dik-Kala & three Karanas"
+        ],
+        "accent": "cobalt"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Tarkasangraha — Seven Padarthas",
+          "badge": "CH 1 · CATEGORIES",
+          "lines": [
+            "9 Dravyas, 24 Gunas, 5 Karmas, Samanya & Vishesha",
+            "Eternal Samavaya inherence & fourfold Abhava taxonomy"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "7 Padarthas"
+        },
+        {
+          "title": "Ch 2: Nyaya Epistemology & Hetvabhasas",
+          "badge": "CH 2 · NYAYA",
+          "lines": [
+            "16 categories, Pratyaksha Sannikarsha & 5-step Anumana",
+            "Vyapti, Upamana, Shabda Pramana & five Hetvabhasas"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "4 Pramanas"
+        },
+        {
+          "title": "Ch 3: Vaisheshika Atomism & Causality",
+          "badge": "CH 3 · ATOMISM",
+          "lines": [
+            "Paramanu-Vada, Arambhavada & three Karana causalities",
+            "Dik-Kala, atomic Manas & inferential proof of Atman"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "3 Karanas"
+        },
+        {
+          "title": "Practice: Five-Step Syllogism & Fallacy Lab",
+          "badge": "APPLICATION",
+          "lines": [
+            "Testing arguments via Vyapti and spotting five Hetvabhasas",
+            "Classifying phenomena cleanly using Annambhatta's taxonomy"
+          ],
+          "accent": "sky",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Rigorous Audit"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Samkhya Dualism & Purva Mimamsa",
+      "accent": "teal",
+      "edge_label": "Ch 4–5 · Tattvas",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "25 Prakriti Tattvas & Vedic Hermeneutics",
+        "lines": [
+          "Samkhyakarika's Satkaryavada & Purusha-Bahutva liberation",
+          "Jaimini & Arthasangraha's Vidhi, Apurva & 6 Pramanas"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Samkhyakarika — 25 Tattvas & Kaivalya",
+          "badge": "CH 4 · SAMKHYA",
+          "lines": [
+            "Dukkha-Traya, Satkaryavada, Mula-Prakriti & 25 Tattvas",
+            "Three Gunas, Purusha plurality, 50 Pratyayas & Kaivalya"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Satkaryavada"
+        },
+        {
+          "title": "Ch 5: Purva Mimamsa — Arthasangraha",
+          "badge": "CH 5 · MIMAMSA",
+          "lines": [
+            "Dharmajijnasa, Shabda-Nityatva, 4 Vidhis & Arthavada",
+            "Apurva moral potency, Arthapatti & Anupalabdhi"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Vedic Exegesis"
+        },
+        {
+          "title": "Practice: Guna Discernment & Tatparya Rules",
+          "badge": "APPLICATION",
+          "lines": [
+            "Separating witness Purusha from Buddhi's 50 states",
+            "Interpreting sacred texts via Mimamsa Vidhi-Arthavada"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Textual Rigor"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Vedantasara & Brahma Sutras",
+      "accent": "purple",
+      "edge_label": "Ch 6–7 · Vedanta",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Advaita Pedagogy & Chatussutri Gateway",
+        "lines": [
+          "Sadananda's Adhyaropa-Apavada & Lakshana exegesis",
+          "Badarayana's opening four Sutras bridging to PG Bhashyas"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Vedantasara — Sadhana Chatushtaya",
+          "badge": "CH 6 · ADVAITA",
+          "lines": [
+            "Anubandha & Sadhana Chatushtaya; Adhyaropa & Apavada",
+            "Maya dual powers, Panchikarana, Koshas & Tat Tvam Asi"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Tat Tvam Asi"
+        },
+        {
+          "title": "Ch 7: Brahma Sutra Chatussutri (1.1.1–4)",
+          "badge": "CH 7 · BRAHMA SUTRA",
+          "lines": [
+            "Athato Brahmajijnasa, Janmadi, Shastrayonitva & Samanvaya",
+            "Ikshati, Anandamaya, Avirbhava & Anavritti (4.4.22)"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Samanvaya"
+        },
+        {
+          "title": "Practice: Shravana-Manana-Nididhyasana",
+          "badge": "APPLICATION",
+          "lines": [
+            "Applying fourfold Sadhana readiness before Vedantic inquiry",
+            "Bridging UG Sutra grammar to comparative PG Bhashyas"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "PG Gateway"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-1 SUTRAVIYAL",
+    "title": "From Analytical Realism to Vedanta Inquiry",
+    "lines": [
+      "Builds mastery across Nyaya, Vaisheshika, Samkhya & Mimamsa",
+      "Culminates in Vedantasara & Chatussutri as the UG-PG bridge"
+    ],
+    "accent": "gold"
+  }
+}

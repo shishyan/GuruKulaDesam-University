@@ -1,0 +1,183 @@
+{
+  "book_key": "67",
+  "slug": "sauraviyal",
+  "title": "Sauraviyal — Surya, Gayatri & Aditya Hridayam",
+  "subtitle_footer": "SAURAVIYAL · BOOK 67 · RESEARCH ARCHIVE",
+  "sources": "Rig Veda Surya-Gayatri · Aditya Hridayam · Suryopanishad · Surya Satakam · Suryanar Kovil & Konark",
+  "root": {
+    "badge": "LEVEL 1 · COMPLETE SAURAM",
+    "title": "Pratyaksha Daivam Surya & Inner Jnana Bhaskara",
+    "lines": [
+      "From Rig Vedic Savitr & Gayatri to Agastya's Battlefield Mantra",
+      "Aligning Solar Temples, Circadian Dinacharya & Clean Ecology"
+    ],
+    "accent": "solar"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Vedic Surya, Gayatri & 12 Adityas",
+      "accent": "gold",
+      "edge_label": "Solar Theology",
+      "lead": {
+        "badge": "LEVEL 3 · VEDIC ROOT",
+        "title": "Visible Eye of Rta & Twelve-Month Rhythm",
+        "lines": [
+          "Savitr Impelling Intellect, Dawn Ushas & Golden Lid of Isha",
+          "Suryopanishad Non-Duality, 12 Adityas & Ayana Seasons"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Vedic Surya, Savitr & Gayatri Light",
+          "badge": "RIG VEDA",
+          "lines": [
+            "Pratyaksha Daivam Eye of Mitra-Varuna & Dawn Discipline",
+            "Gayatri Bhargas Contemplation & Isha Golden-Lid Prayer"
+          ],
+          "accent": "gold",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Savitr Bhargas"
+        },
+        {
+          "title": "Ch 2: Suryopanishad & Twelve Adityas",
+          "badge": "SOLAR RHYTHM",
+          "lines": [
+            "Eight-Syllable Surya Mantra & Dvadasa Adityas Calendar",
+            "Uttarayana-Dakshinayana Ritucharya & Nazhigai Ephemeris"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Cosmic Time"
+        },
+        {
+          "title": "Brahma Muhurta & Sandhya Dawn Attunement",
+          "badge": "RTA HABIT",
+          "lines": [
+            "Waking Before Ushas to Harmonize Intellect & Vital Breath",
+            "Heliocentric Self-Governance Across Solar Seasons"
+          ],
+          "accent": "crimson",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Dawn Clarity"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Aditya Hridayam, Symbols & Temples",
+      "accent": "crimson",
+      "edge_label": "Courage & Shilpa",
+      "lead": {
+        "badge": "LEVEL 3 · HEROIC LIGHT",
+        "title": "Agastya's Victory Hymn & Stone Sundials",
+        "lines": [
+          "Valmiki Ramayana 105 Dispelling Fatigue & Battlefield Fear",
+          "Seven Horses, One Wheel & Solar-Aligned Temple Architecture"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 3: Maharishi Agastya's Aditya Hridayam",
+          "badge": "VR 6.105",
+          "lines": [
+            "Hiranyagarbha Tamoghna Mantra Awaking Sri Rama's Resolve",
+            "Threefold Achamana & Japa Turning Despair into Victory"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Fearless Resolve"
+        },
+        {
+          "title": "Ch 4: Seven Horses, One Wheel & Surya Satakam",
+          "badge": "SYMBOLISM",
+          "lines": [
+            "Saptashva Spectrum & Meters; 12-Spoke Wheel of Time",
+            "Aruna Dawn Service, Mayura's 100 Verses & Tamil Gnayiru"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Solar Poetry"
+        },
+        {
+          "title": "Ch 5: Great Solar Temples Across Bharat",
+          "badge": "ARCHITECTURE",
+          "lines": [
+            "Suryanar Kovil (TN), Konark 24-Wheel Sundial & Modhera",
+            "Arasavalli Solstice Rays, Martand & Kasyapa East-West Axis"
+          ],
+          "accent": "indigo",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Ray Alignment"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Surya Namaskara & Solar Ecology",
+      "accent": "teal",
+      "edge_label": "Prana & Gratitude",
+      "lead": {
+        "badge": "LEVEL 3 · EMBODIMENT",
+        "title": "12-Step Pranic Yoga & Thai Pongal Dharma",
+        "lines": [
+          "Sandhyopasana Arghya, 12 Mantras & Circadian Digestive Agni",
+          "Uttarayana Harvest Gratitude, Anna-Brahma & Clean Solar Future"
+        ]
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Surya Namaskara & Circadian Dinacharya",
+          "badge": "PRANA & YOGA",
+          "lines": [
+            "Prashna Upanishad Prana, 12 Postures & Mitra-Bhaskara Bija",
+            "Morning Sunlight, Digestive Agni, Trataka & Sleep Hygiene"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "12 Postures"
+        },
+        {
+          "title": "Ch 7: Thai Pongal, Ratha Saptami & Ecology",
+          "badge": "SOLAR DHARMA",
+          "lines": [
+            "Makara Sankranti Harvest, Mattu Pongal & Anna-Brahma Chain",
+            "Renewable Solar Stewardship & Living as Jnana Bhaskara"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Light Gratitude"
+        },
+        {
+          "title": "Dissolving into Self-Luminous Jnana Bhaskara",
+          "badge": "ADVAITA PEAK",
+          "lines": [
+            "Integrating Outer Clean Energy with Inner Witness Radiance",
+            "Kural Universal Munificence Without Bias or Fatigue"
+          ],
+          "accent": "cobalt",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Inner Sun"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · SAVITR TO JNANA BHASKARA",
+    "title": "Illuminated Mind, Rhythmic Body & Grateful Earth",
+    "lines": [
+      "Unites Vedic Gayatri, Aditya Hridayam, Sundials & Thai Pongal",
+      "Practice: Dawn Arghya, 12 Surya Namaskara & Solar Care"
+    ],
+    "accent": "indigo"
+  }
+}

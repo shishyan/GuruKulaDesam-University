@@ -1,0 +1,198 @@
+{
+  "book_key": "17",
+  "slug": "ilakkanaviyal",
+  "title": "Ilakkanaviyal — Tolkappiyam, Nannul & Sahitya",
+  "subtitle_footer": "ILAKKANAVIYAL · UG-5 SEMESTER 5 TEXTBOOK",
+  "sources": "Tolkappiyam · Nannul · Yapparungala Karigai · Dandiyalankaram · Parimelazhagar · Dhvanyaloka",
+  "root": {
+    "badge": "LEVEL 1 · UG-5 CORE FRAMEWORK",
+    "title": "Architecture of Tamil Grammar, Poetics & Sahitya",
+    "lines": [
+      "From Tolkappiyam phonology & Akam-Puram to Nannul & Ani",
+      "Bridging Tamil Urai Marabu with Sanskrit Rasa, Dhvani & Vakrokti"
+    ],
+    "accent": "indigo"
+  },
+  "pillars": [
+    {
+      "kicker": "PILLAR I",
+      "title": "Tolkappiyam & Nannul Grammar",
+      "accent": "teal",
+      "edge_label": "Ch 1–3 · Structure",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Five-Fold Grammar & Treatise Pedagogy",
+        "lines": [
+          "Ezhuththu, Sol & Porulathikaram foundations of Tamil thought",
+          "Pavanandi's Nannul methodology, Guru-Shishya craft & cases"
+        ],
+        "accent": "teal"
+      },
+      "nodes": [
+        {
+          "title": "Ch 1: Tolkappiyam — Phonology & Syntax",
+          "badge": "CH 1 · EZHUTHTHU-SOL",
+          "lines": [
+            "Pirappiyal phonetics, Punarchchi sandhi & 4 word classes",
+            "8 Vetrumai cases, Echam-Thokai syntax & commentators"
+          ],
+          "accent": "emerald",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Sound & Case"
+        },
+        {
+          "title": "Ch 2: Tolkappiyam — Porulathikaram",
+          "badge": "CH 2 · AKAM-PURAM",
+          "lines": [
+            "5 Thinai landscapes, Purathinai, Kalaviyal & Karpiyal",
+            "Meyppattiyal 8 emotions, Ullurai simile & 34 Seyyul"
+          ],
+          "accent": "teal",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Thinai & Rasa"
+        },
+        {
+          "title": "Ch 3: Nannul — Pedagogy & Morphemes",
+          "badge": "CH 3 · NANNUL",
+          "lines": [
+            "10 Merits, 10 Defects & 32 Tantra-Yuktis of treatises",
+            "Guru-student analogies, Padhaviyal & commentary lineage"
+          ],
+          "accent": "sky",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "32 Yuktis"
+        },
+        {
+          "title": "Practice: Phonetic & Treatise Discipline",
+          "badge": "APPLICATION",
+          "lines": [
+            "Applying Nannul's 32 Tantra-Yuktis to compose lucid works",
+            "Connecting articulatory precision with ecological poetics"
+          ],
+          "accent": "emerald",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Scholar Craft"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR II",
+      "title": "Yappu, Ani & Sangam–Twin Epics",
+      "accent": "crimson",
+      "edge_label": "Ch 4–5 · Verse",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Prosody, 35 Figures & Muthamizh Classics",
+        "lines": [
+          "Musical precision of Venba, Viruttam, Thodai & Dandiyalankaram",
+          "Living ethos across Sangam anthologies & Twin Tamil Epics"
+        ],
+        "accent": "crimson"
+      },
+      "nodes": [
+        {
+          "title": "Ch 4: Yappu Karigai & Dandiyalankaram",
+          "badge": "CH 4 · YAPPU-ANI",
+          "lines": [
+            "Venba, Asiriyappa, Viruttam music & Monai-Ethugai Thodai",
+            "35 Porul-Ani figures, Siledai & Prasada poetic clarity"
+          ],
+          "accent": "solar",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "35 Figures"
+        },
+        {
+          "title": "Ch 5: Sangam Classics & Twin Epics",
+          "badge": "CH 5 · SANGAM",
+          "lines": [
+            "Purananuru, Kurunthokai, Paripadal & Thirumurugatrupadai",
+            "Silappadikaram Muthamizh truths & Manimekalai logic"
+          ],
+          "accent": "crimson",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Twin Epics"
+        },
+        {
+          "title": "Practice: Musical Meter & Civic Poetics",
+          "badge": "APPLICATION",
+          "lines": [
+            "Analyzing Venba-Viruttam cadence & Sangam civic ethics",
+            "Practicing Manimekalai's Amudhasurabhi compassion"
+          ],
+          "accent": "solar",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Muthamizh"
+        }
+      ]
+    },
+    {
+      "kicker": "PILLAR III",
+      "title": "Urai Marabu & Sanskrit Sahitya",
+      "accent": "purple",
+      "edge_label": "Ch 6–7 · Poetics",
+      "lead": {
+        "badge": "LEVEL 3 · KEYSTONE",
+        "title": "Great Commentators & Comparative Poetics",
+        "lines": [
+          "Five classical commentators & U.V.Sa.'s Olai Chuvadi rescue",
+          "Synthesizing Tamil Ullurai-Meyppadu with Rasa & Dhvani"
+        ],
+        "accent": "purple"
+      },
+      "nodes": [
+        {
+          "title": "Ch 6: Classical Tamil Urai Marabu & U.V.Sa.",
+          "badge": "CH 6 · URAI",
+          "lines": [
+            "Ilampuranar, Senavaraiyar, Nachinarkiniyar & Adiyarkkunallar",
+            "Parimelazhagar on Kural & U.V.Sa. manuscript collation"
+          ],
+          "accent": "cobalt",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Urai Lineage"
+        },
+        {
+          "title": "Ch 7: Sanskrit Sahitya & Comparative Poetics",
+          "badge": "CH 7 · SAHITYA",
+          "lines": [
+            "Bharata Rasa, Dhvanyaloka, Abhinavagupta & Vakrokti",
+            "Ullurai-Iraichchi vs Dhvani; Meyppadu vs Shanta Rasa"
+          ],
+          "accent": "purple",
+          "level": 4,
+          "dashed": false,
+          "edge_label": "Rasa & Dhvani"
+        },
+        {
+          "title": "Practice: Sahridaya Cross-Textual Reading",
+          "badge": "APPLICATION",
+          "lines": [
+            "Reading Tamil & Sanskrit poetics as one shared aesthetic",
+            "Applying Parimelazhagar & Abhinavagupta rigor to texts"
+          ],
+          "accent": "magenta",
+          "level": 5,
+          "dashed": true,
+          "edge_label": "Unified Art"
+        }
+      ]
+    }
+  ],
+  "synthesis": {
+    "badge": "LIVING SYNTHESIS · UG-5 ILAKKANAVIYAL",
+    "title": "Tamil & Sanskrit Poetics in Linguistic Mastery",
+    "lines": [
+      "Connects Tolkappiyam, Nannul & Sangam verse with Urai scholars",
+      "Reveals deep kinship of Ullurai-Meyppadu & Sanskrit Rasa-Dhvani"
+    ],
+    "accent": "gold"
+  }
+}
