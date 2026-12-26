@@ -200,6 +200,8 @@ def render_shell(
             <li><a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a></li>
             <li><a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a></li>
             <li><a href="{r}/books/">{bi("82-Book Open Library", "82 நூல் திறந்த நூலகம்")}</a></li>
+            <li><a href="{r}/videos/">{bi("Videos & Episode Series", "காணொளிகள் & தொடர்கள்")}</a></li>
+            <li><a href="{r}/audio/">{bi("Audio Songs & Chants", "பக்திப் பாடல்கள் & ஆடியோ")}</a></li>
             <li><a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a></li>
             <li><a href="{r}/pdf/">{bi("Chapter-Split PDF Study Room", "இயல் PDF வாசிப்பகம்")}</a></li>
           </ul>
@@ -245,7 +247,7 @@ def render_shell(
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=8.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=8.1">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -260,6 +262,8 @@ def render_shell(
       <nav class="vwa-nav" aria-label="Primary Navigation">
         <a href="{r}/courses/"{nav_cls("courses")}>{bi("Courses", "பாடங்கள்")}</a>
         <a href="{r}/books/"{nav_cls("books")}>{bi("Books", "நூல்கள்")}</a>
+        <a href="{r}/videos/"{nav_cls("videos")}>{bi("Videos", "காணொளிகள்")}</a>
+        <a href="{r}/audio/"{nav_cls("audio")}>{bi("Audio", "இசை")}</a>
         <a href="{r}/levels/"{nav_cls("levels")}>{bi("Levels", "நிலைகள்")}</a>
         <a href="{r}/assessment/"{nav_cls("assessment")}>{bi("Assessment", "மதிப்பீடு")}</a>
         <a href="{r}/classroom/"{nav_cls("classroom")}>{bi("Classes", "வகுப்புகள்")}</a>
@@ -286,6 +290,8 @@ def render_shell(
       <a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a>
       <a href="{r}/courses/">{bi("40 Life, Addiction & Family Mini-Books", "40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்")}</a>
       <a href="{r}/books/">{bi("82-Book Open Library", "82 நூல் திறந்த நூலகம்")}</a>
+      <a href="{r}/videos/">{bi("Videos — Episode Series & Playlists", "காணொளிகள் — தொடர்கள் & தொகுப்புகள்")}</a>
+      <a href="{r}/audio/">{bi("Audio — Devotional Songs & Podcasts", "இசை — பக்திப் பாடல்கள் & ஆடியோ")}</a>
       <a href="{r}/reader/">{bi("AI-Guided Web Book Reader", "AI ஆசிரியர் வலை வாசிப்பகம்")}</a>
       <a href="{r}/levels/">{bi("7-Level Progression", "7-நிலை பயணம்")}</a>
       <a href="{r}/assessment/">{bi("Child & Learner Assessment", "மாணவர் திறன் மதிப்பீடு")}</a>
@@ -1458,7 +1464,82 @@ def main():
         ''', academy))
         generated.append(rel_path)
 
-    print(f"SUCCESS: Generated {len(generated)} v6.5 Online School + 40 Counseling Mini-Book pages!")
+    # =====================================================================
+    # 9B. VIDEOS & AUDIO SANCTUARY (/videos/ & /audio/) — Google Drive + 3 Channels
+    # =====================================================================
+    vid_path = "videos/index.html"
+    vid_r = rel_root(vid_path)
+    write_page(
+        vid_path,
+        render_shell(
+            vid_path,
+            "Videos — Tamil Series, Devotional Songs & Playlists | Guru Kula Desam — Vedic Wisdom Institute",
+            "Watch all official Tamil devotional series, temple histories, Thirukkural, Karmic Genie, and Influenzian playlists hosted via Google Drive & fast stream.",
+            "videos",
+            f'''
+            <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
+              <div class="vwa-container">
+                <nav class="vwa-breadcrumb"><a href="{vid_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Videos & Series", "காணொளிகள் & தொடர்கள்")}</span></nav>
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
+                  <div style="max-width:780px;">
+                    <div class="vwa-eyebrow">{bi("Guru Kula Desam · Karmic Genie · Influenzian · Google Drive Vault", "குரு குல தேசம் · கார்மிக் ஜீனி · இன்ஃப்ளூயன்சியன் · Google Drive காப்பகம்")}</div>
+                    <h1 class="vwa-h1">{bi("Videos, Episode Series & Full Playlists", "காணொளிகள், தமிழ் தொடர்கள் & முழுத் தொகுப்புகள்")}</h1>
+                    <p class="vwa-lead">{bi("Browse every official episode series, temple history (Thala Varalaru), Purana story, Thirukkural chapter, and devotional film across all three channels—with complete episode lists and Google Drive + fast-stream playback.", "கோயில் தல வரலாறு, தேவி பாகவதம், 63 நாயன்மார்கள், சுத்த பக்தித் தமிழ் கதைகள், திருக்குறள், பக்திப் பாடல்கள் மற்றும் வாழ்வியல் தொடர்கள் அனைத்தையும் முழு அத்தியாயப் பட்டியலுடன் இங்கேயே காணலாம்.")}</p>
+                  </div>
+                  <a class="vwa-btn vwa-btn-crimson" href="{vid_r}/audio/">{bi("Switch to Audio & Songs →", "பக்திப் பாடல்கள் & ஆடியோ →")}</a>
+                </div>
+                <div id="vwaMediaHeroStats" class="vwa-hero-meta" style="margin-top:28px;"></div>
+              </div>
+            </section>
+            <section class="vwa-section-sm">
+              <div class="vwa-container">
+                <div id="vwaVideosApp"><div class="vwa-card">{bi("Loading Episode Series & Playlists…", "தொடர்கள் & காணொளித் தொகுப்புகள் ஏற்றப்படுகின்றன…")}</div></div>
+              </div>
+            </section>
+            ''',
+            academy,
+            extra_scripts=f'<script src="{vid_r}/assets/js/media-vault.js?v=8.1"></script>',
+        ),
+    )
+    generated.append(vid_path)
+
+    aud_path = "audio/index.html"
+    aud_r = rel_root(aud_path)
+    write_page(
+        aud_path,
+        render_shell(
+            aud_path,
+            "Audio — Tamil Devotional Songs, Chants & Podcasts | Guru Kula Desam — Vedic Wisdom Institute",
+            "Listen to Tamil devotional songs, Thiruppugazh, Thevaram, Thiruppavai, Thiruvarutpa, Kavasams, Meditation soundscapes, and Google Drive audio masters.",
+            "audio",
+            f'''
+            <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
+              <div class="vwa-container">
+                <nav class="vwa-breadcrumb"><a href="{aud_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Audio & Devotional Songs", "இசை & பக்திப் பாடல்கள்")}</span></nav>
+                <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;">
+                  <div style="max-width:780px;">
+                    <div class="vwa-eyebrow">{bi("Tamil Sacred Music · Podcasts · Google Drive Audio Masters", "தமிழ் பக்தி இசை · ஆடியோ தொடர்கள் · Google Drive மாஸ்டர்")}</div>
+                    <h1 class="vwa-h1">{bi("Devotional Songs, Sacred Chants & Audio Series", "பக்திப் பாடல்கள், திருமுறைகள் & ஆடியோ தொடர்கள்")}</h1>
+                    <p class="vwa-lead">{bi("Continuous listening sanctuary for Thiruppugazh, Thevaram, Thiruvasagam, Thiruppavai, Thiruvembavai, Thiruvarutpa, Kavasams, 7-Day Morning Pooja Jukeboxes, Thirukkural Audio, Meditation soundscapes, and direct Google Drive master albums.", "திருப்புகழ், தேவாரம், திருவாசகம், திருப்பாவை, திருவெம்பாவை, திருவருட்பா, கவசங்கள், காலை நேர பூஜை தொகுப்புகள், திருக்குறள் மற்றும் Google Drive ஆடியோ மாஸ்டர் பாடல்களைத் தொடர்ந்து கேட்கும் அமைதி இசைப் பகுதி.")}</p>
+                  </div>
+                  <a class="vwa-btn vwa-btn-crimson" href="{aud_r}/videos/">{bi("Switch to Video Series →", "காணொளித் தொடர்களுக்குச் செல்க →")}</a>
+                </div>
+                <div id="vwaAudioHeroStats" class="vwa-hero-meta" style="margin-top:28px;"></div>
+              </div>
+            </section>
+            <section class="vwa-section-sm">
+              <div class="vwa-container">
+                <div id="vwaAudioApp"><div class="vwa-card">{bi("Loading Devotional Songs & Audio Playlists…", "பக்திப் பாடல்கள் & ஆடியோ தொகுப்புகள் ஏற்றப்படுகின்றன…")}</div></div>
+              </div>
+            </section>
+            ''',
+            academy,
+            extra_scripts=f'<script src="{aud_r}/assets/js/media-vault.js?v=8.1"></script>',
+        ),
+    )
+    generated.append(aud_path)
+
+    print(f"SUCCESS: Generated {len(generated)} v8.1 Neo-Vedic Royal Academy pages (incl. /videos/ & /audio/)!")
 
 
 if __name__ == "__main__":

@@ -151,7 +151,7 @@ a { color: inherit; }
 .vwa-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 20px;
 }
 .vwa-nav a {
   text-decoration: none;
@@ -2002,14 +2002,585 @@ body.vwa-reader-page .gkd-wb-main {
   .vwa-section { padding: 56px 0; }
   .vwa-hero-split { padding: 40px 0 48px; }
 }
-/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px) */
-html[data-lang="ta"] .vwa-header-inner { gap: 12px !important; }
-html[data-lang="ta"] .vwa-nav { gap: 16px !important; }
-html[data-lang="ta"] .vwa-nav a { font-size: 0.81rem !important; }
-html[data-lang="ta"] .vwa-header-actions { gap: 8px !important; }
-html[data-lang="ta"] .vwa-role-link { padding: 4px 8px !important; font-size: 0.68rem !important; }
-html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 7px 11px !important; font-size: 0.76rem !important; }
-html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 10px !important; font-size: 0.76rem !important; }
+/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px with 7 nav links) */
+html[data-lang="ta"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand { gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand img { width: 34px !important; height: 34px !important; }
+html[data-lang="ta"] .vwa-brand-name { font-size: 0.94rem !important; }
+html[data-lang="ta"] .vwa-brand-sub { font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-nav { gap: 10px !important; }
+html[data-lang="ta"] .vwa-nav a { font-size: 0.76rem !important; }
+html[data-lang="ta"] .vwa-header-actions { gap: 6px !important; }
+html[data-lang="ta"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
+
+/* ==========================================================================
+   v8.1 NEO-VEDIC VIDEOS & AUDIO SANCTUARY (/videos/ & /audio/)
+   ========================================================================== */
+.vwa-media-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.vwa-channel-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  background: #EFECE4;
+  border: 1px solid #DFD9CC;
+  padding: 4px;
+  border-radius: 12px;
+}
+.vwa-ch-tab {
+  border: 0;
+  background: transparent;
+  color: #3A4454;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.14s ease;
+}
+.vwa-ch-tab:hover { color: #121A24; background: rgba(255, 255, 255, 0.7); }
+.vwa-ch-tab.active {
+  background: #121A24;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(18, 26, 36, 0.18);
+}
+.vwa-ch-cnt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(18, 26, 36, 0.08);
+}
+.vwa-ch-tab.active .vwa-ch-cnt {
+  background: #D4A13E;
+  color: #121A24;
+}
+.vwa-view-toggle { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Series & Official Playlists Grid */
+.vwa-series-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.vwa-series-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.vwa-series-card:hover, .vwa-series-card.active {
+  transform: translateY(-3px);
+  border-color: #121A24;
+  box-shadow: var(--shadow-md);
+}
+.vwa-series-card.active { border: 2px solid #D4A13E; }
+.vwa-series-poster {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-series-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.vwa-series-card:hover .vwa-series-poster img { transform: scale(1.04); }
+.vwa-series-count {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(18, 26, 36, 0.90);
+  color: #D4A13E;
+  border: 1px solid rgba(212, 161, 62, 0.55);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+.vwa-series-dur {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(18, 26, 36, 0.85);
+  color: #F8F6F1;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.vwa-series-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.vwa-series-kicker {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+.vwa-series-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #121A24;
+}
+html[data-lang="ta"] .vwa-series-title {
+  font-family: "Noto Sans Tamil", var(--font-sans);
+  font-size: 1.02rem;
+}
+.vwa-series-preview-eps {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vwa-mini-ep {
+  font-size: 0.8rem;
+  color: #57606F;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vwa-mini-ep span { font-weight: 700; color: #8A6214; margin-right: 4px; }
+.vwa-series-foot {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #EFECE4;
+  font-size: 0.8rem;
+}
+
+/* Royal Obsidian Video Theater + Scrollable Full Episode Rail */
+.vwa-theater-box {
+  background: linear-gradient(155deg, #121A24 0%, #192433 100%);
+  border: 1.5px solid #D4A13E;
+  border-radius: 18px;
+  padding: 22px 24px;
+  margin-bottom: 30px;
+  color: #FFFFFF;
+  box-shadow: 0 24px 60px rgba(18, 26, 36, 0.24);
+}
+.vwa-theater-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.vwa-media-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.vwa-theater-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  color: #FFFFFF;
+}
+.vwa-theater-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) 390px;
+  gap: 20px;
+  align-items: start;
+}
+.vwa-theater-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #070B11;
+  border: 1px solid #2B3A4D;
+}
+.vwa-theater-frame iframe { width: 100%; height: 100%; border: 0; }
+.vwa-theater-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.vwa-theater-ep-num {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 4px;
+}
+.vwa-theater-ep-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.4;
+}
+.vwa-theater-controls { display: flex; gap: 8px; flex-shrink: 0; }
+.vwa-player-source-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #2B3A4D;
+}
+.vwa-src-pill {
+  background: #1B2634;
+  border: 1px solid #2B3A4D;
+  color: #CBD5E1;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.14s ease;
+}
+.vwa-src-pill:hover { border-color: #D4A13E; color: #FFFFFF; }
+.vwa-src-pill.active { background: #D4A13E; color: #121A24; border-color: #D4A13E; font-weight: 700; }
+
+.vwa-episode-rail {
+  background: #0E151E;
+  border: 1px solid #2B3A4D;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  max-height: 540px;
+  overflow: hidden;
+}
+.vwa-rail-head {
+  padding: 12px 14px;
+  border-bottom: 1px solid #2B3A4D;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: #D4A13E;
+}
+.vwa-rail-search {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #2B3A4D;
+  background: #1B2634;
+  color: #FFFFFF;
+  font-size: 0.8rem;
+}
+.vwa-rail-list {
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.vwa-rail-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.03);
+  color: #E2E8F0;
+  border-radius: 9px;
+  padding: 7px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+.vwa-rail-item:hover { background: rgba(255, 255, 255, 0.08); }
+.vwa-rail-item.active {
+  background: rgba(212, 161, 62, 0.16);
+  border-color: #D4A13E;
+}
+.vwa-rail-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #D4A13E;
+  min-width: 22px;
+}
+.vwa-rail-item img {
+  width: 68px;
+  height: 40px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.vwa-rail-info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.vwa-rail-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vwa-rail-sub { font-size: 0.7rem; color: #94A3B8; display: flex; gap: 6px; align-items: center; }
+.vwa-drive-tag {
+  background: rgba(15, 110, 82, 0.22);
+  color: #34D399;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+/* Full Video Grid */
+.vwa-video-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.vwa-vid-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-vid-card:hover { transform: translateY(-3px); border-color: #121A24; box-shadow: var(--shadow-sm); }
+.vwa-vid-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-vid-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.vwa-vid-dur {
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  background: rgba(18, 26, 36, 0.88);
+  color: #FFFFFF;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.vwa-vid-drive-badge {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  background: rgba(15, 110, 82, 0.92);
+  color: #FFFFFF;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+.vwa-vid-play-ico {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 26, 36, 0.25);
+  color: #FFFFFF;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+.vwa-vid-card:hover .vwa-vid-play-ico { opacity: 1; }
+.vwa-vid-body { padding: 13px 14px 15px; }
+.vwa-vid-kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 5px;
+}
+.vwa-vid-title {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #121A24;
+  line-height: 1.36;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Audio Sanctuary Deck & Full Track Table (/audio/) */
+.vwa-audio-deck {
+  background: linear-gradient(135deg, #121A24 0%, #1B2634 100%);
+  border: 1.5px solid #D4A13E;
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 26px;
+  color: #FFFFFF;
+  box-shadow: 0 20px 48px rgba(18, 26, 36, 0.22);
+}
+.vwa-audio-deck-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.vwa-audio-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 3px;
+}
+.vwa-audio-now-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.vwa-audio-embed-bar {
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  max-height: 240px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2B3A4D;
+  background: #070B11;
+}
+.vwa-audio-embed-bar iframe { width: 100%; height: 100%; border: 0; }
+.vwa-drive-audio-frame {
+  width: 100%;
+  height: 92px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2B3A4D;
+  background: #0E151E;
+}
+.vwa-drive-audio-frame iframe { width: 100%; height: 100%; border: 0; }
+
+.vwa-audio-detail-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 16px;
+  padding: 24px 26px;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-audio-detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #EFECE4;
+}
+.vwa-drive-album-ico {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: #121A24;
+  color: #D4A13E;
+  border: 1.5px solid #D4A13E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+.vwa-track-table { display: flex; flex-direction: column; gap: 6px; }
+.vwa-track-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #EFECE4;
+  background: #FAF8F4;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.vwa-track-row:hover { background: #FFFFFF; border-color: #121A24; }
+.vwa-track-row.active { background: #FDF6E7; border-color: #D4A13E; }
+.vwa-track-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8A6214;
+  min-width: 28px;
+  text-align: center;
+}
+.vwa-track-row img {
+  width: 54px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.vwa-track-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #121A24;
+  line-height: 1.38;
+}
+.vwa-track-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1180px) {
+  .vwa-series-grid { grid-template-columns: repeat(2, 1fr); }
+  .vwa-video-grid { grid-template-columns: repeat(3, 1fr); }
+  .vwa-theater-grid { grid-template-columns: 1fr; }
+  .vwa-episode-rail { max-height: 360px; }
+}
+@media (max-width: 760px) {
+  .vwa-series-grid, .vwa-video-grid { grid-template-columns: 1fr; }
+  .vwa-track-row img { display: none; }
+}
 
 @media (max-width: 540px) {
   .vwa-header-inner { gap: 8px; }
@@ -2471,14 +3042,585 @@ html[data-lang="ta"] .vwa-h3 {
 .vwa-footer h4 { color: #D4A13E !important; }
 .vwa-footer a:hover { color: #FFFFFF !important; }
 
-/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px) */
-html[data-lang="ta"] .vwa-header-inner { gap: 12px !important; }
-html[data-lang="ta"] .vwa-nav { gap: 16px !important; }
-html[data-lang="ta"] .vwa-nav a { font-size: 0.81rem !important; }
-html[data-lang="ta"] .vwa-header-actions { gap: 8px !important; }
-html[data-lang="ta"] .vwa-role-link { padding: 4px 8px !important; font-size: 0.68rem !important; }
-html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 7px 11px !important; font-size: 0.76rem !important; }
-html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 10px !important; font-size: 0.76rem !important; }
+/* Tamil Header Compact Fit (Prevents right-edge clipping at 1280–1440px with 7 nav links) */
+html[data-lang="ta"] .vwa-header-inner { padding: 0 20px !important; gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand { gap: 8px !important; }
+html[data-lang="ta"] .vwa-brand img { width: 34px !important; height: 34px !important; }
+html[data-lang="ta"] .vwa-brand-name { font-size: 0.94rem !important; }
+html[data-lang="ta"] .vwa-brand-sub { font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-nav { gap: 10px !important; }
+html[data-lang="ta"] .vwa-nav a { font-size: 0.76rem !important; }
+html[data-lang="ta"] .vwa-header-actions { gap: 6px !important; }
+html[data-lang="ta"] .vwa-role-link { padding: 4px 6px !important; font-size: 0.66rem !important; }
+html[data-lang="ta"] .vwa-lang-btn { padding: 4px 8px !important; font-size: 0.71rem !important; }
+html[data-lang="ta"] .vwa-header .vwa-btn-sm { padding: 6px 10px !important; font-size: 0.73rem !important; }
+html[data-lang="ta"] .gkd-nav-teacher-btn { padding: 5px 8px !important; font-size: 0.72rem !important; }
+
+/* ==========================================================================
+   v8.1 NEO-VEDIC VIDEOS & AUDIO SANCTUARY (/videos/ & /audio/)
+   ========================================================================== */
+.vwa-media-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.vwa-channel-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  background: #EFECE4;
+  border: 1px solid #DFD9CC;
+  padding: 4px;
+  border-radius: 12px;
+}
+.vwa-ch-tab {
+  border: 0;
+  background: transparent;
+  color: #3A4454;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.14s ease;
+}
+.vwa-ch-tab:hover { color: #121A24; background: rgba(255, 255, 255, 0.7); }
+.vwa-ch-tab.active {
+  background: #121A24;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(18, 26, 36, 0.18);
+}
+.vwa-ch-cnt {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(18, 26, 36, 0.08);
+}
+.vwa-ch-tab.active .vwa-ch-cnt {
+  background: #D4A13E;
+  color: #121A24;
+}
+.vwa-view-toggle { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Series & Official Playlists Grid */
+.vwa-series-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.vwa-series-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.vwa-series-card:hover, .vwa-series-card.active {
+  transform: translateY(-3px);
+  border-color: #121A24;
+  box-shadow: var(--shadow-md);
+}
+.vwa-series-card.active { border: 2px solid #D4A13E; }
+.vwa-series-poster {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-series-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.vwa-series-card:hover .vwa-series-poster img { transform: scale(1.04); }
+.vwa-series-count {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(18, 26, 36, 0.90);
+  color: #D4A13E;
+  border: 1px solid rgba(212, 161, 62, 0.55);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+.vwa-series-dur {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(18, 26, 36, 0.85);
+  color: #F8F6F1;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.vwa-series-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+.vwa-series-kicker {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+.vwa-series-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #121A24;
+}
+html[data-lang="ta"] .vwa-series-title {
+  font-family: "Noto Sans Tamil", var(--font-sans);
+  font-size: 1.02rem;
+}
+.vwa-series-preview-eps {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vwa-mini-ep {
+  font-size: 0.8rem;
+  color: #57606F;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.vwa-mini-ep span { font-weight: 700; color: #8A6214; margin-right: 4px; }
+.vwa-series-foot {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #EFECE4;
+  font-size: 0.8rem;
+}
+
+/* Royal Obsidian Video Theater + Scrollable Full Episode Rail */
+.vwa-theater-box {
+  background: linear-gradient(155deg, #121A24 0%, #192433 100%);
+  border: 1.5px solid #D4A13E;
+  border-radius: 18px;
+  padding: 22px 24px;
+  margin-bottom: 30px;
+  color: #FFFFFF;
+  box-shadow: 0 24px 60px rgba(18, 26, 36, 0.24);
+}
+.vwa-theater-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.vwa-media-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.vwa-theater-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  color: #FFFFFF;
+}
+.vwa-theater-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) 390px;
+  gap: 20px;
+  align-items: start;
+}
+.vwa-theater-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #070B11;
+  border: 1px solid #2B3A4D;
+}
+.vwa-theater-frame iframe { width: 100%; height: 100%; border: 0; }
+.vwa-theater-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.vwa-theater-ep-num {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 4px;
+}
+.vwa-theater-ep-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.4;
+}
+.vwa-theater-controls { display: flex; gap: 8px; flex-shrink: 0; }
+.vwa-player-source-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #2B3A4D;
+}
+.vwa-src-pill {
+  background: #1B2634;
+  border: 1px solid #2B3A4D;
+  color: #CBD5E1;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.14s ease;
+}
+.vwa-src-pill:hover { border-color: #D4A13E; color: #FFFFFF; }
+.vwa-src-pill.active { background: #D4A13E; color: #121A24; border-color: #D4A13E; font-weight: 700; }
+
+.vwa-episode-rail {
+  background: #0E151E;
+  border: 1px solid #2B3A4D;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  max-height: 540px;
+  overflow: hidden;
+}
+.vwa-rail-head {
+  padding: 12px 14px;
+  border-bottom: 1px solid #2B3A4D;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: #D4A13E;
+}
+.vwa-rail-search {
+  width: 100%;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #2B3A4D;
+  background: #1B2634;
+  color: #FFFFFF;
+  font-size: 0.8rem;
+}
+.vwa-rail-list {
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.vwa-rail-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.03);
+  color: #E2E8F0;
+  border-radius: 9px;
+  padding: 7px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+.vwa-rail-item:hover { background: rgba(255, 255, 255, 0.08); }
+.vwa-rail-item.active {
+  background: rgba(212, 161, 62, 0.16);
+  border-color: #D4A13E;
+}
+.vwa-rail-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #D4A13E;
+  min-width: 22px;
+}
+.vwa-rail-item img {
+  width: 68px;
+  height: 40px;
+  border-radius: 5px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.vwa-rail-info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.vwa-rail-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.32;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vwa-rail-sub { font-size: 0.7rem; color: #94A3B8; display: flex; gap: 6px; align-items: center; }
+.vwa-drive-tag {
+  background: rgba(15, 110, 82, 0.22);
+  color: #34D399;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+/* Full Video Grid */
+.vwa-video-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.vwa-vid-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.vwa-vid-card:hover { transform: translateY(-3px); border-color: #121A24; box-shadow: var(--shadow-sm); }
+.vwa-vid-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #121A24;
+  overflow: hidden;
+}
+.vwa-vid-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.vwa-vid-dur {
+  position: absolute;
+  bottom: 7px;
+  right: 7px;
+  background: rgba(18, 26, 36, 0.88);
+  color: #FFFFFF;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.vwa-vid-drive-badge {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  background: rgba(15, 110, 82, 0.92);
+  color: #FFFFFF;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+.vwa-vid-play-ico {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(18, 26, 36, 0.25);
+  color: #FFFFFF;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+.vwa-vid-card:hover .vwa-vid-play-ico { opacity: 1; }
+.vwa-vid-body { padding: 13px 14px 15px; }
+.vwa-vid-kicker {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 5px;
+}
+.vwa-vid-title {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #121A24;
+  line-height: 1.36;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Audio Sanctuary Deck & Full Track Table (/audio/) */
+.vwa-audio-deck {
+  background: linear-gradient(135deg, #121A24 0%, #1B2634 100%);
+  border: 1.5px solid #D4A13E;
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 26px;
+  color: #FFFFFF;
+  box-shadow: 0 20px 48px rgba(18, 26, 36, 0.22);
+}
+.vwa-audio-deck-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.vwa-audio-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 3px;
+}
+.vwa-audio-now-title {
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.vwa-audio-embed-bar {
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  max-height: 240px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2B3A4D;
+  background: #070B11;
+}
+.vwa-audio-embed-bar iframe { width: 100%; height: 100%; border: 0; }
+.vwa-drive-audio-frame {
+  width: 100%;
+  height: 92px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2B3A4D;
+  background: #0E151E;
+}
+.vwa-drive-audio-frame iframe { width: 100%; height: 100%; border: 0; }
+
+.vwa-audio-detail-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-radius: 16px;
+  padding: 24px 26px;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-audio-detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #EFECE4;
+}
+.vwa-drive-album-ico {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  background: #121A24;
+  color: #D4A13E;
+  border: 1.5px solid #D4A13E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+.vwa-track-table { display: flex; flex-direction: column; gap: 6px; }
+.vwa-track-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #EFECE4;
+  background: #FAF8F4;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.vwa-track-row:hover { background: #FFFFFF; border-color: #121A24; }
+.vwa-track-row.active { background: #FDF6E7; border-color: #D4A13E; }
+.vwa-track-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #8A6214;
+  min-width: 28px;
+  text-align: center;
+}
+.vwa-track-row img {
+  width: 54px;
+  height: 36px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.vwa-track-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #121A24;
+  line-height: 1.38;
+}
+.vwa-track-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+@media (max-width: 1180px) {
+  .vwa-series-grid { grid-template-columns: repeat(2, 1fr); }
+  .vwa-video-grid { grid-template-columns: repeat(3, 1fr); }
+  .vwa-theater-grid { grid-template-columns: 1fr; }
+  .vwa-episode-rail { max-height: 360px; }
+}
+@media (max-width: 760px) {
+  .vwa-series-grid, .vwa-video-grid { grid-template-columns: 1fr; }
+  .vwa-track-row img { display: none; }
+}
 
 @media (max-width: 540px) {
   .vwa-header-inner { height: 64px !important; }
