@@ -2577,6 +2577,398 @@ html[data-lang="ta"] .vwa-series-title {
   .vwa-square-art-player { width: 100%; max-width: 300px; height: 280px; margin: 0 auto; }
 }
 
+/* ==========================================================================
+   v8.5 SIMPLIFIED TOP-BAR DROPDOWNS (Academy ▾ & Portals ▾)
+   ========================================================================== */
+.vwa-nav-drop {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.vwa-nav-drop-btn {
+  background: transparent;
+  border: 0;
+  color: #CBD5E1;
+  font-family: var(--font-sans);
+  font-size: 0.87rem;
+  font-weight: 500;
+  padding: 6px 2px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: color 0.14s ease;
+}
+.vwa-nav-drop-btn:hover,
+.vwa-nav-drop.open .vwa-nav-drop-btn,
+.vwa-nav-drop-btn.active { color: #FFFFFF; }
+.vwa-nav-drop-btn.active { font-weight: 600; }
+.vwa-nav-drop-btn.vwa-portal-pill {
+  background: #1B2634;
+  border: 1px solid #2B3A4D;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #E2E8F0;
+}
+.vwa-nav-drop-btn.vwa-portal-pill:hover,
+.vwa-nav-drop.open .vwa-nav-drop-btn.vwa-portal-pill {
+  border-color: #D4A13E;
+  color: #D4A13E;
+}
+.vwa-nav-drop-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 230px;
+  background: #121A24;
+  border: 1px solid rgba(212, 161, 62, 0.45);
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 300;
+}
+.vwa-nav-drop-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  height: 14px;
+}
+.vwa-nav-drop-right .vwa-nav-drop-menu { left: auto; right: 0; }
+.vwa-nav-drop.open .vwa-nav-drop-menu,
+.vwa-nav-drop:hover .vwa-nav-drop-menu { display: flex; }
+.vwa-nav-drop-menu a {
+  display: flex;
+  flex-direction: column;
+  padding: 9px 12px !important;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #F8F6F1 !important;
+  font-size: 0.84rem !important;
+  font-weight: 600 !important;
+  line-height: 1.28;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+.vwa-nav-drop-menu a small {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: #94A3B8;
+  margin-top: 2px;
+}
+.vwa-nav-drop-menu a:hover {
+  background: rgba(212, 161, 62, 0.14);
+  color: #D4A13E !important;
+}
+.vwa-nav-drop-menu a::after { display: none !important; }
+
+/* ==========================================================================
+   v8.5 GOOGLE STITCH ROYAL HARDCOVER BOOK FRONT COVERS (ALL 82 BOOKS)
+   Luxury Spine Bevel + Double 24K Temple Brass Frame + Book Name on Cover
+   ========================================================================== */
+.gkd-hardcover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px 12px 12px 4px;
+  overflow: hidden;
+  background: #121A24;
+  box-shadow:
+    -2px 0 6px rgba(18, 26, 36, 0.20),
+    8px 18px 34px -8px rgba(18, 26, 36, 0.40),
+    0 4px 10px rgba(18, 26, 36, 0.20);
+}
+.gkd-hardcover > img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  transform: scale(1.04) !important;
+  transition: transform 0.35s ease !important;
+  display: block;
+}
+.vwa-book-card:hover .gkd-hardcover > img,
+.vwa-cover-trio a:hover .gkd-hardcover > img {
+  transform: scale(1.09) !important;
+}
+.gkd-hardcover-spine {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 18px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.24) 0px,
+    rgba(0, 0, 0, 0.36) 4px,
+    rgba(0, 0, 0, 0.54) 7px,
+    rgba(255, 255, 255, 0.18) 10px,
+    rgba(0, 0, 0, 0.16) 13px,
+    transparent 18px
+  );
+  pointer-events: none;
+  z-index: 4;
+}
+.gkd-hc-frame {
+  position: absolute;
+  inset: 8px 8px 8px 16px;
+  border: 1px solid rgba(212, 161, 62, 0.68);
+  border-radius: 2px 7px 7px 2px;
+  pointer-events: none;
+  z-index: 5;
+}
+.gkd-hc-frame::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(212, 161, 62, 0.30);
+  border-radius: 1px 5px 5px 1px;
+}
+.gkd-hc-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 13px 14px 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(180deg, rgba(18, 26, 36, 0.88) 0%, rgba(18, 26, 36, 0.45) 68%, transparent 100%);
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #E8C57B;
+  z-index: 6;
+  pointer-events: none;
+}
+.gkd-hc-scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 36px 14px 14px 22px;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 26, 36, 0.0) 0%,
+    rgba(18, 26, 36, 0.78) 32%,
+    rgba(18, 26, 36, 0.96) 100%
+  );
+  text-align: center;
+  z-index: 6;
+  pointer-events: none;
+}
+.gkd-hc-title {
+  font-family: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.18;
+  color: #FFFFFF;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+  margin-bottom: 3px;
+}
+html[data-lang="ta"] .gkd-hc-title {
+  font-family: "Noto Sans Tamil", sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.28;
+}
+.gkd-hc-alt {
+  font-family: "Noto Sans Tamil", "Inter", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #E8C57B;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+.gkd-hc-seal {
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(212, 161, 62, 0.35);
+  font-family: var(--font-sans);
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(248, 246, 241, 0.78);
+}
+/* Larger Hero Hardcover Typography (/books/<slug>/ & /reader/ Front Page) */
+.vwa-book-hero-cover .gkd-hc-title,
+.gkd-wb-fp-cover .gkd-hc-title { font-size: 1.48rem; }
+html[data-lang="ta"] .vwa-book-hero-cover .gkd-hc-title,
+html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
+.vwa-book-hero-cover .gkd-hc-alt,
+.gkd-wb-fp-cover .gkd-hc-alt { font-size: 0.86rem; }
+.vwa-cover-trio a { aspect-ratio: 3 / 4.25; }
+.vwa-cover-trio .gkd-hc-title { font-size: 1.04rem; }
+.vwa-cover-trio .gkd-hc-top { font-size: 0.48rem; letter-spacing: 0.06em; padding: 10px 10px 14px 18px; white-space: nowrap; }
+.vwa-book-cover-wrap { padding: 10px; background: #EFECE4 !important; }
+
+/* Upgraded Google Stitch Reader Front Page (.gkd-wb-frontpage) */
+#paneReader,
+.gkd-wb-main,
+.gkd-wb-frontpage,
+.gkd-wb-hero,
+.gkd-wb-lesson {
+  scroll-margin-top: 138px;
+}
+.gkd-wb-frontpage {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8F6F1 68%, #EFECE4 100%) !important;
+  border: 1px solid #DFD9CC !important;
+  border-top: 4px solid #D4A13E !important;
+  box-shadow: 0 16px 40px rgba(18, 26, 36, 0.08) !important;
+}
+.gkd-wb-fp-cover {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+/* ==========================================================================
+   v8.5 PERSISTENT CROSS-PAGE FLOATING MUSIC DOCK (Bottom-Left)
+   ========================================================================== */
+.gkd-global-music-dock {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 9500;
+  width: 370px;
+  max-width: calc(100vw - 32px);
+  background: rgba(18, 26, 36, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid #D4A13E;
+  border-radius: 16px;
+  padding: 10px 12px;
+  color: #FFFFFF;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+  transition: width 0.2s ease;
+}
+.gkd-global-music-dock.expanded { width: 316px; }
+.gkd-gm-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gkd-global-music-dock.expanded .gkd-gm-top {
+  flex-direction: column;
+  align-items: stretch;
+}
+.gkd-gm-player-box {
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 161, 62, 0.55);
+  background: #070B11;
+  flex-shrink: 0;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+.gkd-global-music-dock.expanded .gkd-gm-player-box {
+  width: 100%;
+  height: 205px;
+}
+.gkd-gm-player-box.is-drive { width: 120px; height: 90px; }
+.gkd-global-music-dock.expanded .gkd-gm-player-box.is-drive { width: 100%; height: 190px; }
+.gkd-gm-player-box iframe { width: 100%; height: 100%; border: 0; }
+.gkd-gm-meta { min-width: 0; flex: 1; }
+.gkd-gm-kicker {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 2px;
+}
+.gkd-gm-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gkd-gm-album {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 8px;
+}
+.gkd-gm-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.gkd-gm-btn {
+  border: 1px solid #2B3A4D;
+  background: #1B2634;
+  color: #F8F6F1;
+  width: 30px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  text-decoration: none;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+.gkd-gm-btn:hover:not(:disabled) { border-color: #D4A13E; color: #D4A13E; }
+.gkd-gm-btn:disabled { opacity: 0.4; cursor: default; }
+.gkd-gm-close { margin-left: auto; border-color: rgba(184, 56, 20, 0.5); color: #FCA5A5; }
+.gkd-gm-close:hover { background: #B83814; color: #FFFFFF !important; border-color: #B83814 !important; }
+
+/* Indian Boards School Placeholder Grid */
+.vwa-boards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.vwa-board-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-top: 3.5px solid #121A24;
+  border-radius: 14px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-board-card.featured { border-top-color: #D4A13E; }
+.vwa-board-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #FDF6E7;
+  color: #8A6214;
+  border: 1px solid #E5D1A2;
+  width: fit-content;
+}
+.vwa-class-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.vwa-class-pill {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F8F6F1;
+  border: 1px solid #DFD9CC;
+  color: #3A4454;
+}
+@media (max-width: 1020px) { .vwa-boards-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 680px) { .vwa-boards-grid { grid-template-columns: 1fr; } }
+
 .vwa-audio-detail-card {
   scroll-margin-top: 92px;
   background: #FFFFFF;
@@ -3699,6 +4091,398 @@ html[data-lang="ta"] .vwa-series-title {
   .vwa-audio-player-split { grid-template-columns: 1fr; }
   .vwa-square-art-player { width: 100%; max-width: 300px; height: 280px; margin: 0 auto; }
 }
+
+/* ==========================================================================
+   v8.5 SIMPLIFIED TOP-BAR DROPDOWNS (Academy ▾ & Portals ▾)
+   ========================================================================== */
+.vwa-nav-drop {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.vwa-nav-drop-btn {
+  background: transparent;
+  border: 0;
+  color: #CBD5E1;
+  font-family: var(--font-sans);
+  font-size: 0.87rem;
+  font-weight: 500;
+  padding: 6px 2px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: color 0.14s ease;
+}
+.vwa-nav-drop-btn:hover,
+.vwa-nav-drop.open .vwa-nav-drop-btn,
+.vwa-nav-drop-btn.active { color: #FFFFFF; }
+.vwa-nav-drop-btn.active { font-weight: 600; }
+.vwa-nav-drop-btn.vwa-portal-pill {
+  background: #1B2634;
+  border: 1px solid #2B3A4D;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #E2E8F0;
+}
+.vwa-nav-drop-btn.vwa-portal-pill:hover,
+.vwa-nav-drop.open .vwa-nav-drop-btn.vwa-portal-pill {
+  border-color: #D4A13E;
+  color: #D4A13E;
+}
+.vwa-nav-drop-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 230px;
+  background: #121A24;
+  border: 1px solid rgba(212, 161, 62, 0.45);
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 300;
+}
+.vwa-nav-drop-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -14px;
+  height: 14px;
+}
+.vwa-nav-drop-right .vwa-nav-drop-menu { left: auto; right: 0; }
+.vwa-nav-drop.open .vwa-nav-drop-menu,
+.vwa-nav-drop:hover .vwa-nav-drop-menu { display: flex; }
+.vwa-nav-drop-menu a {
+  display: flex;
+  flex-direction: column;
+  padding: 9px 12px !important;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #F8F6F1 !important;
+  font-size: 0.84rem !important;
+  font-weight: 600 !important;
+  line-height: 1.28;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+.vwa-nav-drop-menu a small {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: #94A3B8;
+  margin-top: 2px;
+}
+.vwa-nav-drop-menu a:hover {
+  background: rgba(212, 161, 62, 0.14);
+  color: #D4A13E !important;
+}
+.vwa-nav-drop-menu a::after { display: none !important; }
+
+/* ==========================================================================
+   v8.5 GOOGLE STITCH ROYAL HARDCOVER BOOK FRONT COVERS (ALL 82 BOOKS)
+   Luxury Spine Bevel + Double 24K Temple Brass Frame + Book Name on Cover
+   ========================================================================== */
+.gkd-hardcover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px 12px 12px 4px;
+  overflow: hidden;
+  background: #121A24;
+  box-shadow:
+    -2px 0 6px rgba(18, 26, 36, 0.20),
+    8px 18px 34px -8px rgba(18, 26, 36, 0.40),
+    0 4px 10px rgba(18, 26, 36, 0.20);
+}
+.gkd-hardcover > img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  transform: scale(1.04) !important;
+  transition: transform 0.35s ease !important;
+  display: block;
+}
+.vwa-book-card:hover .gkd-hardcover > img,
+.vwa-cover-trio a:hover .gkd-hardcover > img {
+  transform: scale(1.09) !important;
+}
+.gkd-hardcover-spine {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 18px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.24) 0px,
+    rgba(0, 0, 0, 0.36) 4px,
+    rgba(0, 0, 0, 0.54) 7px,
+    rgba(255, 255, 255, 0.18) 10px,
+    rgba(0, 0, 0, 0.16) 13px,
+    transparent 18px
+  );
+  pointer-events: none;
+  z-index: 4;
+}
+.gkd-hc-frame {
+  position: absolute;
+  inset: 8px 8px 8px 16px;
+  border: 1px solid rgba(212, 161, 62, 0.68);
+  border-radius: 2px 7px 7px 2px;
+  pointer-events: none;
+  z-index: 5;
+}
+.gkd-hc-frame::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(212, 161, 62, 0.30);
+  border-radius: 1px 5px 5px 1px;
+}
+.gkd-hc-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 13px 14px 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(180deg, rgba(18, 26, 36, 0.88) 0%, rgba(18, 26, 36, 0.45) 68%, transparent 100%);
+  font-family: var(--font-sans);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #E8C57B;
+  z-index: 6;
+  pointer-events: none;
+}
+.gkd-hc-scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 36px 14px 14px 22px;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 26, 36, 0.0) 0%,
+    rgba(18, 26, 36, 0.78) 32%,
+    rgba(18, 26, 36, 0.96) 100%
+  );
+  text-align: center;
+  z-index: 6;
+  pointer-events: none;
+}
+.gkd-hc-title {
+  font-family: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.18;
+  color: #FFFFFF;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+  margin-bottom: 3px;
+}
+html[data-lang="ta"] .gkd-hc-title {
+  font-family: "Noto Sans Tamil", sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.28;
+}
+.gkd-hc-alt {
+  font-family: "Noto Sans Tamil", "Inter", sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #E8C57B;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+.gkd-hc-seal {
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(212, 161, 62, 0.35);
+  font-family: var(--font-sans);
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(248, 246, 241, 0.78);
+}
+/* Larger Hero Hardcover Typography (/books/<slug>/ & /reader/ Front Page) */
+.vwa-book-hero-cover .gkd-hc-title,
+.gkd-wb-fp-cover .gkd-hc-title { font-size: 1.48rem; }
+html[data-lang="ta"] .vwa-book-hero-cover .gkd-hc-title,
+html[data-lang="ta"] .gkd-wb-fp-cover .gkd-hc-title { font-size: 1.18rem; }
+.vwa-book-hero-cover .gkd-hc-alt,
+.gkd-wb-fp-cover .gkd-hc-alt { font-size: 0.86rem; }
+.vwa-cover-trio a { aspect-ratio: 3 / 4.25; }
+.vwa-cover-trio .gkd-hc-title { font-size: 1.04rem; }
+.vwa-cover-trio .gkd-hc-top { font-size: 0.48rem; letter-spacing: 0.06em; padding: 10px 10px 14px 18px; white-space: nowrap; }
+.vwa-book-cover-wrap { padding: 10px; background: #EFECE4 !important; }
+
+/* Upgraded Google Stitch Reader Front Page (.gkd-wb-frontpage) */
+#paneReader,
+.gkd-wb-main,
+.gkd-wb-frontpage,
+.gkd-wb-hero,
+.gkd-wb-lesson {
+  scroll-margin-top: 138px;
+}
+.gkd-wb-frontpage {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8F6F1 68%, #EFECE4 100%) !important;
+  border: 1px solid #DFD9CC !important;
+  border-top: 4px solid #D4A13E !important;
+  box-shadow: 0 16px 40px rgba(18, 26, 36, 0.08) !important;
+}
+.gkd-wb-fp-cover {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+/* ==========================================================================
+   v8.5 PERSISTENT CROSS-PAGE FLOATING MUSIC DOCK (Bottom-Left)
+   ========================================================================== */
+.gkd-global-music-dock {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 9500;
+  width: 370px;
+  max-width: calc(100vw - 32px);
+  background: rgba(18, 26, 36, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1.5px solid #D4A13E;
+  border-radius: 16px;
+  padding: 10px 12px;
+  color: #FFFFFF;
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+  transition: width 0.2s ease;
+}
+.gkd-global-music-dock.expanded { width: 316px; }
+.gkd-gm-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.gkd-global-music-dock.expanded .gkd-gm-top {
+  flex-direction: column;
+  align-items: stretch;
+}
+.gkd-gm-player-box {
+  width: 84px;
+  height: 84px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 161, 62, 0.55);
+  background: #070B11;
+  flex-shrink: 0;
+  transition: width 0.2s ease, height 0.2s ease;
+}
+.gkd-global-music-dock.expanded .gkd-gm-player-box {
+  width: 100%;
+  height: 205px;
+}
+.gkd-gm-player-box.is-drive { width: 120px; height: 90px; }
+.gkd-global-music-dock.expanded .gkd-gm-player-box.is-drive { width: 100%; height: 190px; }
+.gkd-gm-player-box iframe { width: 100%; height: 100%; border: 0; }
+.gkd-gm-meta { min-width: 0; flex: 1; }
+.gkd-gm-kicker {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #D4A13E;
+  margin-bottom: 2px;
+}
+.gkd-gm-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.gkd-gm-album {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 8px;
+}
+.gkd-gm-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.gkd-gm-btn {
+  border: 1px solid #2B3A4D;
+  background: #1B2634;
+  color: #F8F6F1;
+  width: 30px;
+  height: 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  text-decoration: none;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+.gkd-gm-btn:hover:not(:disabled) { border-color: #D4A13E; color: #D4A13E; }
+.gkd-gm-btn:disabled { opacity: 0.4; cursor: default; }
+.gkd-gm-close { margin-left: auto; border-color: rgba(184, 56, 20, 0.5); color: #FCA5A5; }
+.gkd-gm-close:hover { background: #B83814; color: #FFFFFF !important; border-color: #B83814 !important; }
+
+/* Indian Boards School Placeholder Grid */
+.vwa-boards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.vwa-board-card {
+  background: #FFFFFF;
+  border: 1px solid #DFD9CC;
+  border-top: 3.5px solid #121A24;
+  border-radius: 14px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-xs);
+}
+.vwa-board-card.featured { border-top-color: #D4A13E; }
+.vwa-board-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #FDF6E7;
+  color: #8A6214;
+  border: 1px solid #E5D1A2;
+  width: fit-content;
+}
+.vwa-class-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.vwa-class-pill {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #F8F6F1;
+  border: 1px solid #DFD9CC;
+  color: #3A4454;
+}
+@media (max-width: 1020px) { .vwa-boards-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 680px) { .vwa-boards-grid { grid-template-columns: 1fr; } }
 
 .vwa-audio-detail-card {
   scroll-margin-top: 92px;

@@ -966,8 +966,16 @@
 
           ${curChIdx === 0 ? `
           <section class="gkd-wb-frontpage" aria-label="${t("Book Front Page", "நூல் முகப்புப் பக்கம்")}">
-            <div class="gkd-wb-fp-cover">
+            <div class="gkd-wb-fp-cover gkd-hardcover">
+              <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+              <div class="gkd-hc-frame" aria-hidden="true"></div>
               <img src="${BASE}/${esc(catMeta.cover || (catMeta.cover_thumb ? "assets/covers/" + catMeta.cover_thumb : "assets/covers/cover_grade1.jpg"))}" alt="${esc(curBookData.title_en || curBookData.title_ta)}" loading="eager">
+              <div class="gkd-hc-top"><span>${t("GURU KULA DESAM", "குரு குல தேசம்")}</span><span>${t(`BOOK ${curBookKey}`, `நூல் ${curBookKey}`)}</span></div>
+              <div class="gkd-hc-scrim">
+                <div class="gkd-hc-title">${esc(en ? bookShortEn : curBookData.title_ta)}</div>
+                <div class="gkd-hc-alt">${esc(en ? curBookData.title_ta : bookShortEn)}</div>
+                <div class="gkd-hc-seal">${t("VEDIC WISDOM INSTITUTE", "வேத ஞானக் கழகம்")}</div>
+              </div>
             </div>
             <div class="gkd-wb-fp-meta">
               <div class="gkd-wb-fp-kicker">
@@ -979,9 +987,9 @@
               ${curBookData.stage_ta ? `<p class="gkd-wb-fp-stage">${esc(curBookData.stage_ta)}</p>` : ""}
               ${curBookData.sources_line ? `<div class="gkd-wb-fp-sources"><strong>${t("Classical Primary Sources:", "மூல ஆதார நூல்கள்:")}</strong> ${esc(curBookData.sources_line)}</div>` : ""}
               <div class="gkd-wb-fp-stats">
-                <span>📖 ${totalChapters} ${t("Chapters", "இயல்கள்")}</span>
-                <span>✦ ${catMeta.lessons || (totalChapters * 7)} ${t("Lessons", "பாடங்கள்")}</span>
-                <span>🏛️ ${t("Open Library Edition", "திறந்த நூலகப் பதிப்பு")}</span>
+                <span>${totalChapters} ${t("Chapters", "இயல்கள்")}</span>
+                <span>${catMeta.lessons || (totalChapters * 7)} ${t("Lessons", "பாடங்கள்")}</span>
+                <span>${t("100% Free Open Library Edition", "100% இலவசத் திறந்த நூலகப் பதிப்பு")}</span>
               </div>
             </div>
           </section>` : ""}

@@ -572,6 +572,20 @@
 
     function renderAudioDeck() {
       if (!state.isPlaying || !state.activeAlbum) return "";
+      // When the persistent global dock is actively playing, avoid rendering a duplicate playing iframe!
+      if (window.GkdMusicPlayer && window.GkdMusicPlayer.isActive() && state.userTriggered) {
+        const cur = (state.activeAlbum.tracks || [])[state.activeTrackIndex];
+        return `
+          <div class="vwa-audio-deck" id="vwaAudioDeck" style="padding:14px 20px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+              <div>
+                <div class="vwa-audio-kicker">♪ ${bi("Playing in Persistent Music Dock — Keeps Playing Across Pages!", "தொடர் இசைப் பெட்டியில் ஒலிக்கிறது — பக்கங்களை மாற்றினாலும் இசை தொடரும்!")}</div>
+                <div class="vwa-audio-now-title">${esc(cur ? cur.title : state.activeAlbum.title)}</div>
+              </div>
+              <span style="font-size:0.8rem;color:#D4A13E;font-weight:600;">↙ ${bi("Controls docked bottom-left", "கீழ்-இடது பெட்டியில் கட்டுப்பாடுகள்")}</span>
+            </div>
+          </div>`;
+      }
       const album = state.activeAlbum;
       const tracks = album.tracks || [];
       const cur = tracks[state.activeTrackIndex] || tracks[0];
@@ -841,6 +855,9 @@
             state.isPlaying = true;
             state.userTriggered = true;
             state.playFullAlbum = false;
+            if (window.GkdMusicPlayer) {
+              window.GkdMusicPlayer.play(found, 0, "release", false);
+            }
             render();
             const dk = document.getElementById("vwaAudioDeck");
             if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -885,6 +902,9 @@
           state.userTriggered = true;
           state.activeTrackIndex = 0;
           state.playFullAlbum = false;
+          if (window.GkdMusicPlayer) {
+            window.GkdMusicPlayer.play(state.activeAlbum, 0, state.activeKind, false);
+          }
           render();
           const dk = document.getElementById("vwaAudioDeck");
           if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -897,6 +917,9 @@
           state.isPlaying = true;
           state.userTriggered = true;
           state.playFullAlbum = false;
+          if (window.GkdMusicPlayer) {
+            window.GkdMusicPlayer.play(state.activeAlbum, state.activeTrackIndex, state.activeKind, false);
+          }
           render();
           const dk = document.getElementById("vwaAudioDeck");
           if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -913,6 +936,9 @@
             state.isPlaying = true;
             state.userTriggered = true;
             state.playFullAlbum = false;
+            if (window.GkdMusicPlayer) {
+              window.GkdMusicPlayer.play(found, state.activeTrackIndex, "release", false);
+            }
             render();
             const dk = document.getElementById("vwaAudioDeck");
             if (dk) dk.scrollIntoView({ behavior: "smooth", block: "start" });

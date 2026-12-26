@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=8.3">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=8.5">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
@@ -33,20 +33,36 @@
         </div>
       </a>
       <nav class="vwa-nav" aria-label="Primary Navigation">
-        <a href="../courses/"><span class="t-en">Courses</span><span class="t-ta">பாடங்கள்</span></a>
+        <div class="vwa-nav-drop">
+          <button type="button" class="vwa-nav-drop-btn" aria-expanded="false">
+            <span class="t-en">Academy</span><span class="t-ta">கழகம்</span> <span style="font-size:0.65rem;opacity:0.75;">▾</span>
+          </button>
+          <div class="vwa-nav-drop-menu">
+            <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span><small><span class="t-en">Brown to Pure White · 24.5 Years</span><span class="t-ta">பழுப்பு முதல் தூய வெண்மை வரை</span></small></a>
+            <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span><small><span class="t-en">90-Second Personalized Diagnostic</span><span class="t-ta">90 விநாடி பாடத்திட்டப் பரிந்துரை</span></small></a>
+            <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span><small><span class="t-en">Teacher Lotus, Guru & 1-on-1 Mentoring</span><span class="t-ta">ஆசிரியை தாமரை & குரு வழிகாட்டல்</span></small></a>
+            <a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><small><span class="t-en">Core Books + Parent Electives</span><span class="t-ta">கட்டாய & விருப்ப நூல் தேர்வு</span></small></a>
+            <a href="../about/"><span class="t-en">About & Authority</span><span class="t-ta">நோக்கம் & பாரத மரபு</span><small><span class="t-en">Mission & Voluntary Guru-Dakshina</span><span class="t-ta">100% இலவசம் · குருதட்சணை நெறி</span></small></a>
+          </div>
+        </div>
+        <a href="../boards/"><span class="t-en">School</span><span class="t-ta">பள்ளி</span></a>
+        <a href="../courses/"><span class="t-en">Counseling</span><span class="t-ta">ஆலோசனை</span></a>
         <a href="../books/" class="active"><span class="t-en">Books</span><span class="t-ta">நூல்கள்</span></a>
-        <a href="../videos/"><span class="t-en">Videos</span><span class="t-ta">காணொளிகள்</span></a>
-        <a href="../audio/"><span class="t-en">Audio</span><span class="t-ta">இசை</span></a>
-        <a href="../levels/"><span class="t-en">Levels</span><span class="t-ta">நிலைகள்</span></a>
-        <a href="../assessment/"><span class="t-en">Assessment</span><span class="t-ta">மதிப்பீடு</span></a>
-        <a href="../classroom/"><span class="t-en">Classes</span><span class="t-ta">வகுப்புகள்</span></a>
+        <a href="../videos/"><span class="t-en">Media</span><span class="t-ta">ஊடகம்</span></a>
+        <a href="../audio/"><span class="t-en">Music</span><span class="t-ta">இசை</span></a>
       </nav>
       <div class="vwa-header-actions">
-        <div class="vwa-role-bar" role="navigation" aria-label="School Mode Switcher">
-          <a class="vwa-role-link" data-role-nav="student" href="../student/"><span class="t-en">Student</span><span class="t-ta">மாணவர்</span></a>
-          <a class="vwa-role-link" data-role-nav="parent" href="../parent/"><span class="t-en">Parent</span><span class="t-ta">பெற்றோர்</span></a>
-          <a class="vwa-role-link" data-role-nav="teacher" href="../teacher/"><span class="t-en">Teacher</span><span class="t-ta">ஆசிரியர்</span></a>
-          <a class="vwa-role-link" data-role-nav="admin" href="../admin/"><span class="t-en">Admin</span><span class="t-ta">நிர்வாகம்</span></a>
+        <div class="vwa-nav-drop vwa-nav-drop-right">
+          <button type="button" class="vwa-nav-drop-btn vwa-portal-pill" aria-expanded="false">
+            <span class="t-en">Portals</span><span class="t-ta">பிரிவுகள்</span> <span style="font-size:0.65rem;opacity:0.8;">▾</span>
+          </button>
+          <div class="vwa-nav-drop-menu">
+            <a href="../student/"><span class="t-en">Student Mode</span><span class="t-ta">மாணவர் பிரிவு</span><small><span class="t-en">Self-Study Hub, XP & Badges</span><span class="t-ta">சுய கற்றல், XP & பதக்கங்கள்</span></small></a>
+            <a href="../parent/"><span class="t-en">Parent Mode</span><span class="t-ta">பெற்றோர் பிரிவு</span><small><span class="t-en">Family Console & Reports</span><span class="t-ta">குடும்ப கண்காணிப்பு & அறிக்கை</span></small></a>
+            <a href="../teacher/"><span class="t-en">Teacher Mode</span><span class="t-ta">ஆசிரியர் பிரிவு</span><small><span class="t-en">Cohort & Assignments Studio</span><span class="t-ta">வகுப்பு & பணி வழிகாட்டல்</span></small></a>
+            <a href="../admin/"><span class="t-en">Admin Mode</span><span class="t-ta">நிர்வாகப் பிரிவு</span><small><span class="t-en">AI Engine & LMS Control</span><span class="t-ta">AI & தளக் கட்டுப்பாடு</span></small></a>
+            <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span><small><span class="t-en">Progress & Chapter Assessments</span><span class="t-ta">இயல் தேர்வு & முன்னேற்றம்</span></small></a>
+          </div>
         </div>
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
@@ -57,18 +73,18 @@
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
     </div>
     <div id="vwaMobileDrawer" class="vwa-mobile-drawer">
+      <a href="../levels/"><span class="t-en">Academy — 7-Level Progression</span><span class="t-ta">கழகம் — 7-நிலை பயணம்</span></a>
+      <a href="../assessment/"><span class="t-en">Academy — Child & Learner Assessment</span><span class="t-ta">கழகம் — மாணவர் திறன் மதிப்பீடு</span></a>
+      <a href="../classroom/"><span class="t-en">Academy — Classes & Live Q&A</span><span class="t-ta">கழகம் — வகுப்புகள் & நேரலை Q&A</span></a>
+      <a href="../boards/"><span class="t-en">School — All Indian Boards (Classes 1–12)</span><span class="t-ta">பள்ளி — இந்திய கல்வி வாரியங்கள்</span></a>
+      <a href="../courses/"><span class="t-en">Counseling — 40 Life & Recovery Mini-Books</span><span class="t-ta">ஆலோசனை — 40 வாழ்வியல் & மீட்பு நூல்கள்</span></a>
+      <a href="../books/"><span class="t-en">Books — 82-Book Open Library</span><span class="t-ta">நூல்கள் — 82 நூல் திறந்த நூலகம்</span></a>
+      <a href="../videos/"><span class="t-en">Media — Episode Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span></a>
+      <a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span></a>
       <a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span></a>
       <a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span></a>
       <a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span></a>
       <a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span></a>
-      <a href="../courses/"><span class="t-en">40 Life, Addiction & Family Mini-Books</span><span class="t-ta">40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்</span></a>
-      <a href="../books/"><span class="t-en">82-Book Open Library</span><span class="t-ta">82 நூல் திறந்த நூலகம்</span></a>
-      <a href="../videos/"><span class="t-en">Videos — Episode Series & Playlists</span><span class="t-ta">காணொளிகள் — தொடர்கள் & தொகுப்புகள்</span></a>
-      <a href="../audio/"><span class="t-en">Audio — Devotional Songs & Podcasts</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span></a>
-      <a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span></a>
-      <a href="../levels/"><span class="t-en">7-Level Progression</span><span class="t-ta">7-நிலை பயணம்</span></a>
-      <a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a>
-      <a href="../classroom/"><span class="t-en">Classes & Live Q&A</span><span class="t-ta">வகுப்புகள் & நேரலை Q&A</span></a>
       <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll Free</span><span class="t-ta">இலவசப் பதிவு</span></a>
     </div>
   </header>
@@ -112,7 +128,17 @@
                 </div>
                 <div id="vwaCatalogCount" style="font-size:0.84rem;color:var(--ink-muted);margin-bottom:20px;"></div>
                 <div id="vwaCatalogGrid" class="vwa-book-grid"><a class="vwa-book-card" href="../books/anbiyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="அன்பியல் Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book Pre-School Vedic Wisdom Seeker Brown book A">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_gradeA.jpg" alt="Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book — அன்பியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_gradeA.jpg" alt="Anbiyal — Humantics A–Z &amp; Tamil Uyir Virtues Picture Book — அன்பியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK A</span><span class="t-ta">நூல் A</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Anbiyal</span><span class="t-ta">அன்பியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">அன்பியல்</span><span class="t-ta">Anbiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book A</span><span class="t-ta">நூல் A</span></span>
@@ -127,7 +153,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ezhuthiyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="எழுத்தியல் Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues Pre-School Vedic Wisdom Seeker Brown book B">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_gradeB.jpg" alt="Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues — எழுத்தியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_gradeB.jpg" alt="Ezhuthiyal — Tamil Mei &amp; Aathichoodi Uyirmei Virtues — எழுத்தியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK B</span><span class="t-ta">நூல் B</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ezhuthiyal</span><span class="t-ta">எழுத்தியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">எழுத்தியல்</span><span class="t-ta">Ezhuthiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book B</span><span class="t-ta">நூல் B</span></span>
@@ -142,7 +178,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/enniyal/" data-filter-tags="Pre-School,foundation,level-1" data-search-text="எண்ணியல் Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10 Pre-School Vedic Wisdom Seeker Brown book C">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_gradeC.jpg" alt="Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10 — எண்ணியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_gradeC.jpg" alt="Enniyal — Kondrai Vendhan &amp; Sacred Numbers 1–10 — எண்ணியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK C</span><span class="t-ta">நூல் C</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Enniyal</span><span class="t-ta">எண்ணியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">எண்ணியல்</span><span class="t-ta">Enniyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book C</span><span class="t-ta">நூல் C</span></span>
@@ -157,7 +203,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/panbiyal/" data-filter-tags="School,foundation,level-1" data-search-text="பண்பியல் Panbiyal — Virtues &amp; Foundations of a Golden Heart School Vedic Wisdom Seeker Brown book 1">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade1.jpg" alt="Panbiyal — Virtues &amp; Foundations of a Golden Heart — பண்பியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade1.jpg" alt="Panbiyal — Virtues &amp; Foundations of a Golden Heart — பண்பியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 1</span><span class="t-ta">நூல் 1</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Panbiyal</span><span class="t-ta">பண்பியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பண்பியல்</span><span class="t-ta">Panbiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 1</span><span class="t-ta">நூல் 1</span></span>
@@ -172,7 +228,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/gunaviyal/" data-filter-tags="School,foundation,level-2" data-search-text="குணவியல் Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits School Vedic Wisdom Disciple Blue book 2">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade2.jpg" alt="Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits — குணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade2.jpg" alt="Gunaviyal — Innate Nature, Trigunas &amp; Channeling Natural Traits — குணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 2</span><span class="t-ta">நூல் 2</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Gunaviyal</span><span class="t-ta">குணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">குணவியல்</span><span class="t-ta">Gunaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 2</span><span class="t-ta">நூல் 2</span></span>
@@ -187,7 +253,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kanmaviyal/" data-filter-tags="School,foundation,level-2" data-search-text="கன்மவியல் Kanmaviyal — Karma &amp; Manu Neethi Sashtra School Vedic Wisdom Disciple Blue book 3">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade3.jpg" alt="Kanmaviyal — Karma &amp; Manu Neethi Sashtra — கன்மவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade3.jpg" alt="Kanmaviyal — Karma &amp; Manu Neethi Sashtra — கன்மவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 3</span><span class="t-ta">நூல் 3</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kanmaviyal</span><span class="t-ta">கன்மவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கன்மவியல்</span><span class="t-ta">Kanmaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 3</span><span class="t-ta">நூல் 3</span></span>
@@ -202,7 +278,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/thanmaviyal/" data-filter-tags="School,advanced,level-3" data-search-text="தன்மவியல் Thanmaviyal — Sanatana Dharma, Dharma Shastra &amp; Illara Dharma School Vedic Wisdom Apprentice Green book 4">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade4.jpg" alt="Thanmaviyal — Sanatana Dharma, Dharma Shastra &amp; Illara Dharma — தன்மவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade4.jpg" alt="Thanmaviyal — Sanatana Dharma, Dharma Shastra &amp; Illara Dharma — தன்மவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 4</span><span class="t-ta">நூல் 4</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Thanmaviyal</span><span class="t-ta">தன்மவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">தன்மவியல்</span><span class="t-ta">Thanmaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 4</span><span class="t-ta">நூல் 4</span></span>
@@ -217,7 +303,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/andaviyal/" data-filter-tags="School,advanced,level-3" data-search-text="அண்டவியல் Andaviyal — Vedic Universe &amp; Cosmic Harmony School Vedic Wisdom Apprentice Green book 5">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade5.jpg" alt="Andaviyal — Vedic Universe &amp; Cosmic Harmony — அண்டவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade5.jpg" alt="Andaviyal — Vedic Universe &amp; Cosmic Harmony — அண்டவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 5</span><span class="t-ta">நூல் 5</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Andaviyal</span><span class="t-ta">அண்டவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">அண்டவியல்</span><span class="t-ta">Andaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 5</span><span class="t-ta">நூல் 5</span></span>
@@ -232,7 +328,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/bhakthiyiyal/" data-filter-tags="School,advanced,level-3" data-search-text="பக்தியியல் Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras School Vedic Wisdom Apprentice Green book 6">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras — பக்தியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade6.jpg" alt="Bhakthiyiyal — Bhakti Path, Saranagathi (Total Surrender), Stotras, Pathigams &amp; Mantras — பக்தியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 6</span><span class="t-ta">நூல் 6</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Bhakthiyiyal</span><span class="t-ta">பக்தியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பக்தியியல்</span><span class="t-ta">Bhakthiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 6</span><span class="t-ta">நூல் 6</span></span>
@@ -247,7 +353,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/vazhviyal/" data-filter-tags="School,advanced,level-4" data-search-text="வாழ்வியல் Vazhviyal — Art of Daily Living &amp; Civic Wisdom School Vedic Wisdom Practitioner Gold book 7">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade7.jpg" alt="Vazhviyal — Art of Daily Living &amp; Civic Wisdom — வாழ்வியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade7.jpg" alt="Vazhviyal — Art of Daily Living &amp; Civic Wisdom — வாழ்வியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 7</span><span class="t-ta">நூல் 7</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Vazhviyal</span><span class="t-ta">வாழ்வியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">வாழ்வியல்</span><span class="t-ta">Vazhviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 7</span><span class="t-ta">நூல் 7</span></span>
@@ -262,7 +378,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/poruliyal/" data-filter-tags="School,advanced,level-4" data-search-text="பொருளியல் Poruliyal — Dharmic Wealth, Leadership &amp; Governance School Vedic Wisdom Practitioner Gold book 8">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade8_poruliyal.jpg" alt="Poruliyal — Dharmic Wealth, Leadership &amp; Governance — பொருளியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade8_poruliyal.jpg" alt="Poruliyal — Dharmic Wealth, Leadership &amp; Governance — பொருளியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 8</span><span class="t-ta">நூல் 8</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Poruliyal</span><span class="t-ta">பொருளியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பொருளியல்</span><span class="t-ta">Poruliyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 8</span><span class="t-ta">நூல் 8</span></span>
@@ -277,7 +403,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/inbaviyal/" data-filter-tags="School,advanced,level-4" data-search-text="இன்பவியல் Inbaviyal — Sacred Joy, Rasa, Aesthetics &amp; Emotional Mastery School Vedic Wisdom Practitioner Gold book 9">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade9_inbaviyal.jpg" alt="Inbaviyal — Sacred Joy, Rasa, Aesthetics &amp; Emotional Mastery — இன்பவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade9_inbaviyal.jpg" alt="Inbaviyal — Sacred Joy, Rasa, Aesthetics &amp; Emotional Mastery — இன்பவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 9</span><span class="t-ta">நூல் 9</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Inbaviyal</span><span class="t-ta">இன்பவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இன்பவியல்</span><span class="t-ta">Inbaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 9</span><span class="t-ta">நூல் 9</span></span>
@@ -292,7 +428,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/meiyiyal/" data-filter-tags="School,advanced,level-4" data-search-text="மெய்யியல் Meiyiyal — Truth Inquiry, Discernment &amp; Unshakeable Mind School Vedic Wisdom Practitioner Gold book 10">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade10.jpg" alt="Meiyiyal — Truth Inquiry, Discernment &amp; Unshakeable Mind — மெய்யியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade10.jpg" alt="Meiyiyal — Truth Inquiry, Discernment &amp; Unshakeable Mind — மெய்யியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 10</span><span class="t-ta">நூல் 10</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Meiyiyal</span><span class="t-ta">மெய்யியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மெய்யியல்</span><span class="t-ta">Meiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 10</span><span class="t-ta">நூல் 10</span></span>
@@ -307,7 +453,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/gnanaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="ஞானவியல் Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom School Vedic Wisdom Master Indigo book 11">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade11.jpg" alt="Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom — ஞானவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade11.jpg" alt="Gnanaviyal — Principal Upanishads, Darshanas &amp; Supreme Wisdom — ஞானவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 11</span><span class="t-ta">நூல் 11</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Gnanaviyal</span><span class="t-ta">ஞானவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஞானவியல்</span><span class="t-ta">Gnanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 11</span><span class="t-ta">நூல் 11</span></span>
@@ -322,7 +478,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/yogaviyal/" data-filter-tags="School,mastery,level-5" data-search-text="யோகவியல் Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source School Vedic Wisdom Master Indigo book 12">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_grade12.jpg" alt="Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source — யோகவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_grade12.jpg" alt="Yogaviyal — Iyamam (Daily Duties), Niyamam (Nithya Karmas) &amp; Elevated Union with the Source — யோகவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 12</span><span class="t-ta">நூல் 12</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Yogaviyal</span><span class="t-ta">யோகவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">யோகவியல்</span><span class="t-ta">Yogaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 12</span><span class="t-ta">நூல் 12</span></span>
@@ -337,7 +503,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sutraviyal/" data-filter-tags="UG,mastery,level-5" data-search-text="சூத்திரவியல் Sutraviyal — Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras UG Vedic Wisdom Master Indigo book 13">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book13.jpg" alt="Sutraviyal — Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras — சூத்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book13.jpg" alt="Sutraviyal — Foundations of Indian Logic, Epistemology &amp; Six Darshana Sutras — சூத்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 13</span><span class="t-ta">நூல் 13</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sutraviyal</span><span class="t-ta">சூத்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சூத்திரவியல்</span><span class="t-ta">Sutraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 13</span><span class="t-ta">நூல் 13</span></span>
@@ -352,7 +528,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/vedangaviyal/" data-filter-tags="UG,mastery,level-5" data-search-text="வேதாங்கவியல் Vedangaviyal — The Six Vedangas: Shiksha, Chandas, Vyakarana, Nirukta, Jyotisha &amp; Kalpa UG Vedic Wisdom Master Indigo book 14">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book14.jpg" alt="Vedangaviyal — The Six Vedangas: Shiksha, Chandas, Vyakarana, Nirukta, Jyotisha &amp; Kalpa — வேதாங்கவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book14.jpg" alt="Vedangaviyal — The Six Vedangas: Shiksha, Chandas, Vyakarana, Nirukta, Jyotisha &amp; Kalpa — வேதாங்கவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 14</span><span class="t-ta">நூல் 14</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Vedangaviyal</span><span class="t-ta">வேதாங்கவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">வேதாங்கவியல்</span><span class="t-ta">Vedangaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 14</span><span class="t-ta">நூல் 14</span></span>
@@ -367,7 +553,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ramayanaviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="இராமாயணவியல் Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas) UG Vedic Wisdom Scholar Violet book 15">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book15.jpg" alt="Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas) — இராமாயணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book15.jpg" alt="Ramayanaviyal — Complete Unabridged Valmiki Ramayana (7 Kandas) &amp; Kamba Ramayanam (6 Kandas) — இராமாயணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 15</span><span class="t-ta">நூல் 15</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ramayanaviyal</span><span class="t-ta">இராமாயணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இராமாயணவியல்</span><span class="t-ta">Ramayanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 15</span><span class="t-ta">நூல் 15</span></span>
@@ -382,7 +578,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/bharataviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="பாரதவியல் Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam UG Vedic Wisdom Scholar Violet book 16">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book16.jpg" alt="Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam — பாரதவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book16.jpg" alt="Bharataviyal — Complete Vyasa Mahabharata (18 Parvas) &amp; Villiputhurar Bharatam — பாரதவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 16</span><span class="t-ta">நூல் 16</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Bharataviyal</span><span class="t-ta">பாரதவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பாரதவியல்</span><span class="t-ta">Bharataviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 16</span><span class="t-ta">நூல் 16</span></span>
@@ -397,7 +603,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ilakkanaviyal/" data-filter-tags="UG,mastery,level-5" data-search-text="இலக்கணவியல் Ilakkanaviyal — Tolkappiyam, Nannul, Sangam Poetics, Urai Marabu &amp; Sanskrit Sahitya UG Vedic Wisdom Master Indigo book 17">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book17.jpg" alt="Ilakkanaviyal — Tolkappiyam, Nannul, Sangam Poetics, Urai Marabu &amp; Sanskrit Sahitya — இலக்கணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book17.jpg" alt="Ilakkanaviyal — Tolkappiyam, Nannul, Sangam Poetics, Urai Marabu &amp; Sanskrit Sahitya — இலக்கணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 17</span><span class="t-ta">நூல் 17</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ilakkanaviyal</span><span class="t-ta">இலக்கணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இலக்கணவியல்</span><span class="t-ta">Ilakkanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 17</span><span class="t-ta">நூல் 17</span></span>
@@ -412,7 +628,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/shastraviyal/" data-filter-tags="UG,mastery,level-6" data-search-text="சாத்திரவியல் Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti UG Vedic Wisdom Scholar Violet book 18">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book18.jpg" alt="Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti — சாத்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book18.jpg" alt="Shastraviyal — All 14 Meykanda Shastras, Sri Vaishnava Ubhaya Vedanta &amp; Dharma Smriti — சாத்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 18</span><span class="t-ta">நூல் 18</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Shastraviyal</span><span class="t-ta">சாத்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சாத்திரவியல்</span><span class="t-ta">Shastraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 18</span><span class="t-ta">நூல் 18</span></span>
@@ -427,7 +653,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/veda-mantraviyal/" data-filter-tags="PG,mastery,level-6" data-search-text="வேதமந்திரவியல் Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas PG Vedic Wisdom Scholar Violet book 19">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book19.jpg" alt="Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas — வேதமந்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book19.jpg" alt="Veda-Mantraviyal — Four Samhitas, Vedic Swara, Sayana Bhashya, Brahmanas &amp; Aranyakas — வேதமந்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 19</span><span class="t-ta">நூல் 19</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Veda-Mantraviyal</span><span class="t-ta">வேதமந்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">வேதமந்திரவியல்</span><span class="t-ta">Veda-Mantraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 19</span><span class="t-ta">நூல் 19</span></span>
@@ -442,7 +678,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/agamaviyal/" data-filter-tags="PG,mastery,level-6" data-search-text="ஆகமவியல் Agamaviyal — The 28 Saiva, Pancharatra, Vaikhanasa &amp; Shakta Agamas PG Vedic Wisdom Scholar Violet book 20">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book20.jpg" alt="Agamaviyal — The 28 Saiva, Pancharatra, Vaikhanasa &amp; Shakta Agamas — ஆகமவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book20.jpg" alt="Agamaviyal — The 28 Saiva, Pancharatra, Vaikhanasa &amp; Shakta Agamas — ஆகமவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 20</span><span class="t-ta">நூல் 20</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Agamaviyal</span><span class="t-ta">ஆகமவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஆகமவியல்</span><span class="t-ta">Agamaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 20</span><span class="t-ta">நூல் 20</span></span>
@@ -457,7 +703,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/bhashyaviyal/" data-filter-tags="PG,mastery,level-7" data-search-text="பாடியவியல் Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta) PG Vedic Wisdom Fellow White book 21">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book21.jpg" alt="Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta) — பாடியவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book21.jpg" alt="Bhashyaviyal — Comparative Prasthana Traya Bhashyas (Advaita, Visishtadvaita, Dvaita &amp; Saiva Siddhanta) — பாடியவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 21</span><span class="t-ta">நூல் 21</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Bhashyaviyal</span><span class="t-ta">பாடியவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பாடியவியல்</span><span class="t-ta">Bhashyaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 21</span><span class="t-ta">நூல் 21</span></span>
@@ -472,7 +728,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/upavedaviyal/" data-filter-tags="PG,advanced,level-4" data-search-text="உபவேதவியல் Upavedaviyal — Ayurveda &amp; Siddha Vaidyam, Shilpa &amp; Vastu, Gandharva &amp; Pann-Isai, Jyotisha &amp; Varma PG Vedic Wisdom Practitioner Gold book 22">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book22.jpg" alt="Upavedaviyal — Ayurveda &amp; Siddha Vaidyam, Shilpa &amp; Vastu, Gandharva &amp; Pann-Isai, Jyotisha &amp; Varma — உபவேதவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book22.jpg" alt="Upavedaviyal — Ayurveda &amp; Siddha Vaidyam, Shilpa &amp; Vastu, Gandharva &amp; Pann-Isai, Jyotisha &amp; Varma — உபவேதவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 22</span><span class="t-ta">நூல் 22</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Upavedaviyal</span><span class="t-ta">உபவேதவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">உபவேதவியல்</span><span class="t-ta">Upavedaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 22</span><span class="t-ta">நூல் 22</span></span>
@@ -487,7 +753,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/purana-vasishthaviyal/" data-filter-tags="PG,mastery,level-6" data-search-text="புராண-வாசிஷ்டவியல் Purana-Vasishthaviyal — Yoga Vasishtha, Adhyatma Ramayana, 18 Maha Puranas &amp; Tamil Puranas PG Vedic Wisdom Scholar Violet book 23">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book23.jpg" alt="Purana-Vasishthaviyal — Yoga Vasishtha, Adhyatma Ramayana, 18 Maha Puranas &amp; Tamil Puranas — புராண-வாசிஷ்டவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book23.jpg" alt="Purana-Vasishthaviyal — Yoga Vasishtha, Adhyatma Ramayana, 18 Maha Puranas &amp; Tamil Puranas — புராண-வாசிஷ்டவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 23</span><span class="t-ta">நூல் 23</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Purana-Vasishthaviyal</span><span class="t-ta">புராண-வாசிஷ்டவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">புராண-வாசிஷ்டவியல்</span><span class="t-ta">Purana-Vasishthaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 23</span><span class="t-ta">நூல் 23</span></span>
@@ -502,7 +778,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/madalaya-marabiyal/" data-filter-tags="PG,mastery,level-7" data-search-text="மடாலய-மரபியல் Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas PG Vedic Wisdom Fellow White book 24">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book24.jpg" alt="Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas — மடாலய-மரபியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book24.jpg" alt="Madalaya-Marabiyal — All Living Indian Mathams, Tamil Aadheenams &amp; Sampradayas — மடாலய-மரபியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 24</span><span class="t-ta">நூல் 24</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Madalaya-Marabiyal</span><span class="t-ta">மடாலய-மரபியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மடாலய-மரபியல்</span><span class="t-ta">Madalaya-Marabiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 24</span><span class="t-ta">நூல் 24</span></span>
@@ -517,7 +803,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/vada-shastra/" data-filter-tags="PhD,mastery,level-7" data-search-text="வாத-சாத்திர ஆய்வு Vada-Shastra Research — Advaita Siddhi, Nyayamrita, Shatadushani, Nyaya Sudha &amp; Sivagnana Mapadiyam PhD Vedic Wisdom Fellow White book 25">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book25.jpg" alt="Vada-Shastra Research — Advaita Siddhi, Nyayamrita, Shatadushani, Nyaya Sudha &amp; Sivagnana Mapadiyam — வாத-சாத்திர ஆய்வு" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book25.jpg" alt="Vada-Shastra Research — Advaita Siddhi, Nyayamrita, Shatadushani, Nyaya Sudha &amp; Sivagnana Mapadiyam — வாத-சாத்திர ஆய்வு" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 25</span><span class="t-ta">நூல் 25</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Vada-Shastra Research</span><span class="t-ta">வாத-சாத்திர ஆய்வு</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">வாத-சாத்திர ஆய்வு</span><span class="t-ta">Vada-Shastra Research</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 25</span><span class="t-ta">நூல் 25</span></span>
@@ -532,7 +828,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/olai-chuvadiyiyal/" data-filter-tags="PhD,mastery,level-7" data-search-text="ஓலைச்சுவடியியல் &amp; உரைமரபு Olai-Chuvadiyiyal — Palm-Leaf Manuscriptology, Paleography, Textual Criticism &amp; Urai Marabu PhD Vedic Wisdom Fellow White book 26">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book26.jpg" alt="Olai-Chuvadiyiyal — Palm-Leaf Manuscriptology, Paleography, Textual Criticism &amp; Urai Marabu — ஓலைச்சுவடியியல் &amp; உரைமரபு" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book26.jpg" alt="Olai-Chuvadiyiyal — Palm-Leaf Manuscriptology, Paleography, Textual Criticism &amp; Urai Marabu — ஓலைச்சுவடியியல் &amp; உரைமரபு" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 26</span><span class="t-ta">நூல் 26</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Olai-Chuvadiyiyal</span><span class="t-ta">ஓலைச்சுவடியியல் &amp; உரைமரபு</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஓலைச்சுவடியியல் &amp; உரைமரபு</span><span class="t-ta">Olai-Chuvadiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 26</span><span class="t-ta">நூல் 26</span></span>
@@ -547,7 +853,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/samarasa-sampradaya/" data-filter-tags="PhD,mastery,level-7" data-search-text="சமரச-சம்பிரதாய ஆய்வு Samarasa-Sampradaya Research — Pan-Indian Matham Comparative Theology &amp; Samanvaya PhD Vedic Wisdom Fellow White book 27">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book27.jpg" alt="Samarasa-Sampradaya Research — Pan-Indian Matham Comparative Theology &amp; Samanvaya — சமரச-சம்பிரதாய ஆய்வு" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book27.jpg" alt="Samarasa-Sampradaya Research — Pan-Indian Matham Comparative Theology &amp; Samanvaya — சமரச-சம்பிரதாய ஆய்வு" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 27</span><span class="t-ta">நூல் 27</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Samarasa-Sampradaya Research</span><span class="t-ta">சமரச-சம்பிரதாய ஆய்வு</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சமரச-சம்பிரதாய ஆய்வு</span><span class="t-ta">Samarasa-Sampradaya Research</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 27</span><span class="t-ta">நூல் 27</span></span>
@@ -562,7 +878,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kovil-agama-dharma/" data-filter-tags="PhD,mastery,level-7" data-search-text="கோயில்-ஆகம-தர்ம ஆய்வு Kovil-Agama-Dharma Research — Living Temple Architecture, Iconography, Epigraphy &amp; Preservation PhD Vedic Wisdom Fellow White book 28">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book28.jpg" alt="Kovil-Agama-Dharma Research — Living Temple Architecture, Iconography, Epigraphy &amp; Preservation — கோயில்-ஆகம-தர்ம ஆய்வு" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book28.jpg" alt="Kovil-Agama-Dharma Research — Living Temple Architecture, Iconography, Epigraphy &amp; Preservation — கோயில்-ஆகம-தர்ம ஆய்வு" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 28</span><span class="t-ta">நூல் 28</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kovil-Agama-Dharma Research</span><span class="t-ta">கோயில்-ஆகம-தர்ம ஆய்வு</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கோயில்-ஆகம-தர்ம ஆய்வு</span><span class="t-ta">Kovil-Agama-Dharma Research</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 28</span><span class="t-ta">நூல் 28</span></span>
@@ -577,7 +903,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/agamaviyal-28/" data-filter-tags="Research,mastery,level-6" data-search-text="ஆகமவியல் (28 சைவ ஆகமங்கள்) Agamaviyal — Complete 28 Indian Vedic Shaiva Agamas Research Edition Research Vedic Wisdom Scholar Violet book 29">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book29.jpg" alt="Agamaviyal — Complete 28 Indian Vedic Shaiva Agamas Research Edition — ஆகமவியல் (28 சைவ ஆகமங்கள்)" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book29.jpg" alt="Agamaviyal — Complete 28 Indian Vedic Shaiva Agamas Research Edition — ஆகமவியல் (28 சைவ ஆகமங்கள்)" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 29</span><span class="t-ta">நூல் 29</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Agamaviyal</span><span class="t-ta">ஆகமவியல் (28 சைவ ஆகமங்கள்)</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஆகமவியல் (28 சைவ ஆகமங்கள்)</span><span class="t-ta">Agamaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 29</span><span class="t-ta">நூல் 29</span></span>
@@ -592,7 +928,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sastraviyal-encyclopedia/" data-filter-tags="Research,mastery,level-6" data-search-text="சாத்திரவியல் Sastraviyal — Comprehensive Vedic Shastras, Six Darshanas, Vedangas &amp; Dharmashastra Research Vedic Wisdom Scholar Violet book 30">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book30.jpg" alt="Sastraviyal — Comprehensive Vedic Shastras, Six Darshanas, Vedangas &amp; Dharmashastra — சாத்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book30.jpg" alt="Sastraviyal — Comprehensive Vedic Shastras, Six Darshanas, Vedangas &amp; Dharmashastra — சாத்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 30</span><span class="t-ta">நூல் 30</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sastraviyal</span><span class="t-ta">சாத்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சாத்திரவியல்</span><span class="t-ta">Sastraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 30</span><span class="t-ta">நூல் 30</span></span>
@@ -607,7 +953,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sutraviyal-encyclopedia/" data-filter-tags="Research,mastery,level-6" data-search-text="சூத்திரவியல் Sutraviyal — Master Sutra Corpus: Brahma, Yoga, Darshana, Bhakti &amp; Shiva Sutras Research Vedic Wisdom Scholar Violet book 31">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book31.jpg" alt="Sutraviyal — Master Sutra Corpus: Brahma, Yoga, Darshana, Bhakti &amp; Shiva Sutras — சூத்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book31.jpg" alt="Sutraviyal — Master Sutra Corpus: Brahma, Yoga, Darshana, Bhakti &amp; Shiva Sutras — சூத்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 31</span><span class="t-ta">நூல் 31</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sutraviyal</span><span class="t-ta">சூத்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சூத்திரவியல்</span><span class="t-ta">Sutraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 31</span><span class="t-ta">நூல் 31</span></span>
@@ -622,7 +978,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/mantraviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="மந்திரவியல் Mantraviyal — Vedic &amp; Agamic Mantra Shastra: Nada, Bija, Gayatri, Panchakshara &amp; Chandas Research Vedic Wisdom Scholar Violet book 32">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book32.jpg" alt="Mantraviyal — Vedic &amp; Agamic Mantra Shastra: Nada, Bija, Gayatri, Panchakshara &amp; Chandas — மந்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book32.jpg" alt="Mantraviyal — Vedic &amp; Agamic Mantra Shastra: Nada, Bija, Gayatri, Panchakshara &amp; Chandas — மந்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 32</span><span class="t-ta">நூல் 32</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Mantraviyal</span><span class="t-ta">மந்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மந்திரவியல்</span><span class="t-ta">Mantraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 32</span><span class="t-ta">நூல் 32</span></span>
@@ -637,7 +1003,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/tantraviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="தந்திரவியல் Tantraviyal — Authentic Vedic-Agamic Tantra Science: Yantra, Chakras, Kundalini &amp; Sri Vidya Research Vedic Wisdom Fellow White book 33">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book33.jpg" alt="Tantraviyal — Authentic Vedic-Agamic Tantra Science: Yantra, Chakras, Kundalini &amp; Sri Vidya — தந்திரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book33.jpg" alt="Tantraviyal — Authentic Vedic-Agamic Tantra Science: Yantra, Chakras, Kundalini &amp; Sri Vidya — தந்திரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 33</span><span class="t-ta">நூல் 33</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Tantraviyal</span><span class="t-ta">தந்திரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">தந்திரவியல்</span><span class="t-ta">Tantraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 33</span><span class="t-ta">நூல் 33</span></span>
@@ -652,7 +1028,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kalaiyiyal/" data-filter-tags="Research,mastery,level-5" data-search-text="கலையியல் Kalaiyiyal — The 64 Classical Indian Arts (Chatushashti Kalaigal / ஆயகலைகள் 64) Research Vedic Wisdom Master Indigo book 34">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book34.jpg" alt="Kalaiyiyal — The 64 Classical Indian Arts (Chatushashti Kalaigal / ஆயகலைகள் 64) — கலையியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book34.jpg" alt="Kalaiyiyal — The 64 Classical Indian Arts (Chatushashti Kalaigal / ஆயகலைகள் 64) — கலையியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 34</span><span class="t-ta">நூல் 34</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kalaiyiyal</span><span class="t-ta">கலையியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கலையியல்</span><span class="t-ta">Kalaiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 34</span><span class="t-ta">நூல் 34</span></span>
@@ -667,7 +1053,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kaviyaviyal/" data-filter-tags="Research,mastery,level-5" data-search-text="காவியவியல் Kaviyaviyal — Classical Sanskrit &amp; Tamil Mahakavyas, Five Great Epics, Alankara &amp; Dhvani Research Vedic Wisdom Master Indigo book 35">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book35.jpg" alt="Kaviyaviyal — Classical Sanskrit &amp; Tamil Mahakavyas, Five Great Epics, Alankara &amp; Dhvani — காவியவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book35.jpg" alt="Kaviyaviyal — Classical Sanskrit &amp; Tamil Mahakavyas, Five Great Epics, Alankara &amp; Dhvani — காவியவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 35</span><span class="t-ta">நூல் 35</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kaviyaviyal</span><span class="t-ta">காவியவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">காவியவியல்</span><span class="t-ta">Kaviyaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 35</span><span class="t-ta">நூல் 35</span></span>
@@ -682,7 +1078,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/oviyaviyal/" data-filter-tags="Research,mastery,level-5" data-search-text="ஓவியவியல் Oviyaviyal — Sacred Painting Science: Chitrasutra, Shadanga, Ajanta, Sittanavasal &amp; Tanjore Art Research Vedic Wisdom Master Indigo book 36">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book36.jpg" alt="Oviyaviyal — Sacred Painting Science: Chitrasutra, Shadanga, Ajanta, Sittanavasal &amp; Tanjore Art — ஓவியவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book36.jpg" alt="Oviyaviyal — Sacred Painting Science: Chitrasutra, Shadanga, Ajanta, Sittanavasal &amp; Tanjore Art — ஓவியவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 36</span><span class="t-ta">நூல் 36</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Oviyaviyal</span><span class="t-ta">ஓவியவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஓவியவியல்</span><span class="t-ta">Oviyaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 36</span><span class="t-ta">நூல் 36</span></span>
@@ -697,7 +1103,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sirpaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சிற்பவியல் Sirpaviyal — Shilpa Shastra, Manasara, Mayamata, Talamana Iconometry &amp; Chola Bronzes Research Vedic Wisdom Scholar Violet book 37">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book37.jpg" alt="Sirpaviyal — Shilpa Shastra, Manasara, Mayamata, Talamana Iconometry &amp; Chola Bronzes — சிற்பவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book37.jpg" alt="Sirpaviyal — Shilpa Shastra, Manasara, Mayamata, Talamana Iconometry &amp; Chola Bronzes — சிற்பவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 37</span><span class="t-ta">நூல் 37</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sirpaviyal</span><span class="t-ta">சிற்பவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சிற்பவியல்</span><span class="t-ta">Sirpaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 37</span><span class="t-ta">நூல் 37</span></span>
@@ -712,7 +1128,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/unaviyal/" data-filter-tags="Research,advanced,level-4" data-search-text="உணவியல் Unaviyal — Vedic Ahara Shastra, Triguna Nutrition, Six Rasas, Ayurveda &amp; Siddha Food Medicine Research Vedic Wisdom Practitioner Gold book 38">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book38.jpg" alt="Unaviyal — Vedic Ahara Shastra, Triguna Nutrition, Six Rasas, Ayurveda &amp; Siddha Food Medicine — உணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book38.jpg" alt="Unaviyal — Vedic Ahara Shastra, Triguna Nutrition, Six Rasas, Ayurveda &amp; Siddha Food Medicine — உணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 38</span><span class="t-ta">நூல் 38</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Unaviyal</span><span class="t-ta">உணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">உணவியல்</span><span class="t-ta">Unaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 38</span><span class="t-ta">நூல் 38</span></span>
@@ -727,7 +1153,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/atmaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="ஆத்மவியல் Atmaviyal — Science of the Self (Atma Vidya): Panchakosha, Avasthatraya &amp; Self-Inquiry Research Vedic Wisdom Scholar Violet book 39">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book39.jpg" alt="Atmaviyal — Science of the Self (Atma Vidya): Panchakosha, Avasthatraya &amp; Self-Inquiry — ஆத்மவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book39.jpg" alt="Atmaviyal — Science of the Self (Atma Vidya): Panchakosha, Avasthatraya &amp; Self-Inquiry — ஆத்மவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 39</span><span class="t-ta">நூல் 39</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Atmaviyal</span><span class="t-ta">ஆத்மவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஆத்மவியல்</span><span class="t-ta">Atmaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 39</span><span class="t-ta">நூல் 39</span></span>
@@ -742,7 +1178,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/brahmaviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="பிரம்மவியல் Brahmaviyal — Brahma Vidya: Nirguna &amp; Saguna Brahman, Four Mahavakyas &amp; Vedanta Synthesis Research Vedic Wisdom Fellow White book 40">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book40.jpg" alt="Brahmaviyal — Brahma Vidya: Nirguna &amp; Saguna Brahman, Four Mahavakyas &amp; Vedanta Synthesis — பிரம்மவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book40.jpg" alt="Brahmaviyal — Brahma Vidya: Nirguna &amp; Saguna Brahman, Four Mahavakyas &amp; Vedanta Synthesis — பிரம்மவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 40</span><span class="t-ta">நூல் 40</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Brahmaviyal</span><span class="t-ta">பிரம்மவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பிரம்மவியல்</span><span class="t-ta">Brahmaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 40</span><span class="t-ta">நூல் 40</span></span>
@@ -757,7 +1203,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sakthiyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சக்தியியல் Sakthiyiyal — Shakta Philosophy &amp; Divine Energy: Para Shakti, Devi Mahatmyam &amp; Lalita Sahasranama Research Vedic Wisdom Scholar Violet book 41">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book41.jpg" alt="Sakthiyiyal — Shakta Philosophy &amp; Divine Energy: Para Shakti, Devi Mahatmyam &amp; Lalita Sahasranama — சக்தியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book41.jpg" alt="Sakthiyiyal — Shakta Philosophy &amp; Divine Energy: Para Shakti, Devi Mahatmyam &amp; Lalita Sahasranama — சக்தியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 41</span><span class="t-ta">நூல் 41</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sakthiyiyal</span><span class="t-ta">சக்தியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சக்தியியல்</span><span class="t-ta">Sakthiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 41</span><span class="t-ta">நூல் 41</span></span>
@@ -772,7 +1228,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/mukthiyiyal/" data-filter-tags="Research,mastery,level-7" data-search-text="முக்தியியல் Mukthiyiyal — Science of Liberation (Moksha Shastra): Fourfold Mukti, Jivanmukti &amp; Videhamukti Research Vedic Wisdom Fellow White book 42">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book42.jpg" alt="Mukthiyiyal — Science of Liberation (Moksha Shastra): Fourfold Mukti, Jivanmukti &amp; Videhamukti — முக்தியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book42.jpg" alt="Mukthiyiyal — Science of Liberation (Moksha Shastra): Fourfold Mukti, Jivanmukti &amp; Videhamukti — முக்தியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 42</span><span class="t-ta">நூல் 42</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Mukthiyiyal</span><span class="t-ta">முக்தியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">முக்தியியல்</span><span class="t-ta">Mukthiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 42</span><span class="t-ta">நூல் 42</span></span>
@@ -787,7 +1253,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/isaiyiyal/" data-filter-tags="Research,mastery,level-5" data-search-text="இசையியல் Isaiyiyal — Sacred Music, Swami Vipulananda&#x27;s Yal Nul, 103 Panns, Sama Veda &amp; Nada Yoga Research Vedic Wisdom Master Indigo book 43">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book43.jpg" alt="Isaiyiyal — Sacred Music, Swami Vipulananda&#x27;s Yal Nul, 103 Panns, Sama Veda &amp; Nada Yoga — இசையியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book43.jpg" alt="Isaiyiyal — Sacred Music, Swami Vipulananda&#x27;s Yal Nul, 103 Panns, Sama Veda &amp; Nada Yoga — இசையியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 43</span><span class="t-ta">நூல் 43</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Isaiyiyal</span><span class="t-ta">இசையியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இசையியல்</span><span class="t-ta">Isaiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 43</span><span class="t-ta">நூல் 43</span></span>
@@ -802,7 +1278,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/nadakaviyal/" data-filter-tags="Research,mastery,level-5" data-search-text="நாடகவியல் Nadakaviyal — Sacred Theatre &amp; Drama: Bharata&#x27;s Natya Shastra, Dasharupaka, Navarasas &amp; Koothu Research Vedic Wisdom Master Indigo book 44">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book44.jpg" alt="Nadakaviyal — Sacred Theatre &amp; Drama: Bharata&#x27;s Natya Shastra, Dasharupaka, Navarasas &amp; Koothu — நாடகவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book44.jpg" alt="Nadakaviyal — Sacred Theatre &amp; Drama: Bharata&#x27;s Natya Shastra, Dasharupaka, Navarasas &amp; Koothu — நாடகவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 44</span><span class="t-ta">நூல் 44</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Nadakaviyal</span><span class="t-ta">நாடகவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">நாடகவியல்</span><span class="t-ta">Nadakaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 44</span><span class="t-ta">நூல் 44</span></span>
@@ -817,7 +1303,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/narthanaviyal/" data-filter-tags="Research,mastery,level-5" data-search-text="நர்த்தனவியல் Narthanaviyal — Sacred Classical Dance: Nataraja Cosmic Tandava, Bharatarnava, 108 Karanas &amp; Koothu Research Vedic Wisdom Master Indigo book 45">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book45.jpg" alt="Narthanaviyal — Sacred Classical Dance: Nataraja Cosmic Tandava, Bharatarnava, 108 Karanas &amp; Koothu — நர்த்தனவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book45.jpg" alt="Narthanaviyal — Sacred Classical Dance: Nataraja Cosmic Tandava, Bharatarnava, 108 Karanas &amp; Koothu — நர்த்தனவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 45</span><span class="t-ta">நூல் 45</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Narthanaviyal</span><span class="t-ta">நர்த்தனவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">நர்த்தனவியல்</span><span class="t-ta">Narthanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 45</span><span class="t-ta">நூல் 45</span></span>
@@ -832,7 +1328,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/itihasaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="இதிகாசவியல் Itihasaviyal — The Great Epics: Ramayana, Mahabharata, Bhagavad Gita &amp; Dharmic Statecraft Research Vedic Wisdom Scholar Violet book 46">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book46.jpg" alt="Itihasaviyal — The Great Epics: Ramayana, Mahabharata, Bhagavad Gita &amp; Dharmic Statecraft — இதிகாசவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book46.jpg" alt="Itihasaviyal — The Great Epics: Ramayana, Mahabharata, Bhagavad Gita &amp; Dharmic Statecraft — இதிகாசவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 46</span><span class="t-ta">நூல் 46</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Itihasaviyal</span><span class="t-ta">இதிகாசவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இதிகாசவியல்</span><span class="t-ta">Itihasaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 46</span><span class="t-ta">நூல் 46</span></span>
@@ -847,7 +1353,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/puranaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="புராணவியல் Puranaviyal — The 18 Mahapuranas, Panchalakshana, Avatars, Periyapuranam &amp; Sthala Puranas Research Vedic Wisdom Scholar Violet book 47">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book47.jpg" alt="Puranaviyal — The 18 Mahapuranas, Panchalakshana, Avatars, Periyapuranam &amp; Sthala Puranas — புராணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book47.jpg" alt="Puranaviyal — The 18 Mahapuranas, Panchalakshana, Avatars, Periyapuranam &amp; Sthala Puranas — புராணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 47</span><span class="t-ta">நூல் 47</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Puranaviyal</span><span class="t-ta">புராணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">புராணவியல்</span><span class="t-ta">Puranaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 47</span><span class="t-ta">நூல் 47</span></span>
@@ -862,7 +1378,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/upadesaviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="உபதேசவியல் (108 உபநிடதங்கள்) Upadesaviyal — Complete 108 Upanishads (Adyar Upanishad Brahma Yogin Canon), Dashopanishads &amp; Guru Upadesa Research Vedic Wisdom Fellow White book 48">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book48.jpg" alt="Upadesaviyal — Complete 108 Upanishads (Adyar Upanishad Brahma Yogin Canon), Dashopanishads &amp; Guru Upadesa — உபதேசவியல் (108 உபநிடதங்கள்)" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book48.jpg" alt="Upadesaviyal — Complete 108 Upanishads (Adyar Upanishad Brahma Yogin Canon), Dashopanishads &amp; Guru Upadesa — உபதேசவியல் (108 உபநிடதங்கள்)" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 48</span><span class="t-ta">நூல் 48</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Upadesaviyal</span><span class="t-ta">உபதேசவியல் (108 உபநிடதங்கள்)</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">உபதேசவியல் (108 உபநிடதங்கள்)</span><span class="t-ta">Upadesaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 48</span><span class="t-ta">நூல் 48</span></span>
@@ -877,7 +1403,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/maruthuvayiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="மருத்துவயியல் Maruthuvayiyal — Royal Jaffna Pararajasekaram, Tamil Siddha &amp; Classical Wellness Heritage Research Vedic Wisdom Scholar Violet book 49">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book49.jpg" alt="Maruthuvayiyal — Royal Jaffna Pararajasekaram, Tamil Siddha &amp; Classical Wellness Heritage — மருத்துவயியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book49.jpg" alt="Maruthuvayiyal — Royal Jaffna Pararajasekaram, Tamil Siddha &amp; Classical Wellness Heritage — மருத்துவயியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 49</span><span class="t-ta">நூல் 49</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Maruthuvayiyal</span><span class="t-ta">மருத்துவயியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மருத்துவயியல்</span><span class="t-ta">Maruthuvayiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 49</span><span class="t-ta">நூல் 49</span></span>
@@ -892,7 +1428,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/chintamaniyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சிந்தாமணியியல் Chintamaniyiyal — Tamil-Vedic Encyclopedic Tradition: Abithana Chintamani &amp; Indhu Kalaikkalanjiyam Research Vedic Wisdom Scholar Violet book 50">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book50.jpg" alt="Chintamaniyiyal — Tamil-Vedic Encyclopedic Tradition: Abithana Chintamani &amp; Indhu Kalaikkalanjiyam — சிந்தாமணியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book50.jpg" alt="Chintamaniyiyal — Tamil-Vedic Encyclopedic Tradition: Abithana Chintamani &amp; Indhu Kalaikkalanjiyam — சிந்தாமணியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 50</span><span class="t-ta">நூல் 50</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Chintamaniyiyal</span><span class="t-ta">சிந்தாமணியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சிந்தாமணியியல்</span><span class="t-ta">Chintamaniyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 50</span><span class="t-ta">நூல் 50</span></span>
@@ -907,7 +1453,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ilakkiyaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="இலக்கியவியல் Ilakkiyaviyal — Classical Tamil Literature: Sangam Canons, Epics, 96 Prabandhams &amp; Sitrilakkiyam Research Vedic Wisdom Scholar Violet book 51">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book51.jpg" alt="Ilakkiyaviyal — Classical Tamil Literature: Sangam Canons, Epics, 96 Prabandhams &amp; Sitrilakkiyam — இலக்கியவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book51.jpg" alt="Ilakkiyaviyal — Classical Tamil Literature: Sangam Canons, Epics, 96 Prabandhams &amp; Sitrilakkiyam — இலக்கியவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 51</span><span class="t-ta">நூல் 51</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ilakkiyaviyal</span><span class="t-ta">இலக்கியவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இலக்கியவியல்</span><span class="t-ta">Ilakkiyaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 51</span><span class="t-ta">நூல் 51</span></span>
@@ -922,7 +1478,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ilakkanaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="இலக்கணவியல் Ilakkanaviyal — Five-Fold Tamil Grammar, Tolkappiyam, Prosody, Root Etymology &amp; Tamil Logic Research Vedic Wisdom Scholar Violet book 52">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book52.jpg" alt="Ilakkanaviyal — Five-Fold Tamil Grammar, Tolkappiyam, Prosody, Root Etymology &amp; Tamil Logic — இலக்கணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book52.jpg" alt="Ilakkanaviyal — Five-Fold Tamil Grammar, Tolkappiyam, Prosody, Root Etymology &amp; Tamil Logic — இலக்கணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 52</span><span class="t-ta">நூல் 52</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ilakkanaviyal</span><span class="t-ta">இலக்கணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">இலக்கணவியல்</span><span class="t-ta">Ilakkanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 52</span><span class="t-ta">நூல் 52</span></span>
@@ -937,7 +1503,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/thalapuranaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="தலபுராணவியல் Thalapuranaviyal — Sacred Temple Chronicles: Madurai 64 Lilas, Pancha Ishwarams, Kanchi, Thanigai &amp; Thala Varalaru Research Vedic Wisdom Scholar Violet book 53">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book53.jpg" alt="Thalapuranaviyal — Sacred Temple Chronicles: Madurai 64 Lilas, Pancha Ishwarams, Kanchi, Thanigai &amp; Thala Varalaru — தலபுராணவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book53.jpg" alt="Thalapuranaviyal — Sacred Temple Chronicles: Madurai 64 Lilas, Pancha Ishwarams, Kanchi, Thanigai &amp; Thala Varalaru — தலபுராணவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 53</span><span class="t-ta">நூல் 53</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Thalapuranaviyal</span><span class="t-ta">தலபுராணவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">தலபுராணவியல்</span><span class="t-ta">Thalapuranaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 53</span><span class="t-ta">நூல் 53</span></span>
@@ -952,7 +1528,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/moorthiyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="மூர்த்தியியல் Moorthiyiyal — Agamic Deity Iconography, 64 Shiva Forms, Dhyana-Rupa-Yantra-Mantra &amp; Kasyapa Shilpa Research Vedic Wisdom Scholar Violet book 54">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book54.jpg" alt="Moorthiyiyal — Agamic Deity Iconography, 64 Shiva Forms, Dhyana-Rupa-Yantra-Mantra &amp; Kasyapa Shilpa — மூர்த்தியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book54.jpg" alt="Moorthiyiyal — Agamic Deity Iconography, 64 Shiva Forms, Dhyana-Rupa-Yantra-Mantra &amp; Kasyapa Shilpa — மூர்த்தியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 54</span><span class="t-ta">நூல் 54</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Moorthiyiyal</span><span class="t-ta">மூர்த்தியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மூர்த்தியியல்</span><span class="t-ta">Moorthiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 54</span><span class="t-ta">நூல் 54</span></span>
@@ -967,7 +1553,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sanmargaviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="சன்மார்க்கவியல் Sanmargaviyal — Vallalar&#x27;s Suddha Sanmarga, Complete Thiruvarutpa, Jeevakarunya &amp; Arutperunjothi Research Vedic Wisdom Fellow White book 55">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book55.jpg" alt="Sanmargaviyal — Vallalar&#x27;s Suddha Sanmarga, Complete Thiruvarutpa, Jeevakarunya &amp; Arutperunjothi — சன்மார்க்கவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book55.jpg" alt="Sanmargaviyal — Vallalar&#x27;s Suddha Sanmarga, Complete Thiruvarutpa, Jeevakarunya &amp; Arutperunjothi — சன்மார்க்கவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 55</span><span class="t-ta">நூல் 55</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sanmargaviyal</span><span class="t-ta">சன்மார்க்கவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சன்மார்க்கவியல்</span><span class="t-ta">Sanmargaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 55</span><span class="t-ta">நூல் 55</span></span>
@@ -982,7 +1578,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/poorvikaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="பூர்வீகவியல் Poorvikaviyal — Ancient Tamil Civilization &amp; Heritage Sourced from Kalvettiyal (Temple Epigraphy &amp; Inscriptions) Research Vedic Wisdom Scholar Violet book 56">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book56.jpg" alt="Poorvikaviyal — Ancient Tamil Civilization &amp; Heritage Sourced from Kalvettiyal (Temple Epigraphy &amp; Inscriptions) — பூர்வீகவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book56.jpg" alt="Poorvikaviyal — Ancient Tamil Civilization &amp; Heritage Sourced from Kalvettiyal (Temple Epigraphy &amp; Inscriptions) — பூர்வீகவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 56</span><span class="t-ta">நூல் 56</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Poorvikaviyal</span><span class="t-ta">பூர்வீகவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பூர்வீகவியல்</span><span class="t-ta">Poorvikaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 56</span><span class="t-ta">நூல் 56</span></span>
@@ -997,7 +1603,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/siddhanthaviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="சித்தாந்தவியல் Siddhanthaviyal — Saiva Siddhanta &amp; Sivadvaita: 14 Meykanda Shastras, Nilakantha Bhashya &amp; 36 Tattvas Research Vedic Wisdom Fellow White book 57">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book57.jpg" alt="Siddhanthaviyal — Saiva Siddhanta &amp; Sivadvaita: 14 Meykanda Shastras, Nilakantha Bhashya &amp; 36 Tattvas — சித்தாந்தவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book57.jpg" alt="Siddhanthaviyal — Saiva Siddhanta &amp; Sivadvaita: 14 Meykanda Shastras, Nilakantha Bhashya &amp; 36 Tattvas — சித்தாந்தவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 57</span><span class="t-ta">நூல் 57</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Siddhanthaviyal</span><span class="t-ta">சித்தாந்தவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சித்தாந்தவியல்</span><span class="t-ta">Siddhanthaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 57</span><span class="t-ta">நூல் 57</span></span>
@@ -1012,7 +1628,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sengunthaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="செங்குந்தவியல் Sengunthaviyal — Classical Sengunthar Heritage, Prabandha Thirattu, Ottakoothar, Inscriptions &amp; Temple Patronage Research Vedic Wisdom Scholar Violet book 58">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book58.jpg" alt="Sengunthaviyal — Classical Sengunthar Heritage, Prabandha Thirattu, Ottakoothar, Inscriptions &amp; Temple Patronage — செங்குந்தவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book58.jpg" alt="Sengunthaviyal — Classical Sengunthar Heritage, Prabandha Thirattu, Ottakoothar, Inscriptions &amp; Temple Patronage — செங்குந்தவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 58</span><span class="t-ta">நூல் 58</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sengunthaviyal</span><span class="t-ta">செங்குந்தவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">செங்குந்தவியல்</span><span class="t-ta">Sengunthaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 58</span><span class="t-ta">நூல் 58</span></span>
@@ -1027,7 +1653,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/keerthanaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="கீர்த்தனவியல் Keerthanaviyal — Tamil Devotional Keerthanai, Padam, Chindu, Thiruppugazh Chandam &amp; Sacred Songbooks Research Vedic Wisdom Scholar Violet book 59">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book59.jpg" alt="Keerthanaviyal — Tamil Devotional Keerthanai, Padam, Chindu, Thiruppugazh Chandam &amp; Sacred Songbooks — கீர்த்தனவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book59.jpg" alt="Keerthanaviyal — Tamil Devotional Keerthanai, Padam, Chindu, Thiruppugazh Chandam &amp; Sacred Songbooks — கீர்த்தனவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 59</span><span class="t-ta">நூல் 59</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Keerthanaviyal</span><span class="t-ta">கீர்த்தனவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கீர்த்தனவியல்</span><span class="t-ta">Keerthanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 59</span><span class="t-ta">நூல் 59</span></span>
@@ -1042,7 +1678,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/adheenaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="ஆதினவியல் Adheenaviyal — Historic Tamil Saiva Adheenams, Guru Parampara, Manuscript Preservation &amp; Temple Stewardship Research Vedic Wisdom Scholar Violet book 60">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book60.jpg" alt="Adheenaviyal — Historic Tamil Saiva Adheenams, Guru Parampara, Manuscript Preservation &amp; Temple Stewardship — ஆதினவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book60.jpg" alt="Adheenaviyal — Historic Tamil Saiva Adheenams, Guru Parampara, Manuscript Preservation &amp; Temple Stewardship — ஆதினவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 60</span><span class="t-ta">நூல் 60</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Adheenaviyal</span><span class="t-ta">ஆதினவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஆதினவியல்</span><span class="t-ta">Adheenaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 60</span><span class="t-ta">நூல் 60</span></span>
@@ -1057,7 +1703,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/oliyiyal-nada/" data-filter-tags="Research,mastery,level-7" data-search-text="ஒலியியல் Oliyiyal (Sound) — Science of Sacred Sound, Nada, Vak &amp; Mantric Vibration by Pondicherry Enlightened Beings Research Vedic Wisdom Fellow White book 61">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book61.jpg" alt="Oliyiyal (Sound) — Science of Sacred Sound, Nada, Vak &amp; Mantric Vibration by Pondicherry Enlightened Beings — ஒலியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book61.jpg" alt="Oliyiyal (Sound) — Science of Sacred Sound, Nada, Vak &amp; Mantric Vibration by Pondicherry Enlightened Beings — ஒலியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 61</span><span class="t-ta">நூல் 61</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Oliyiyal (Sound)</span><span class="t-ta">ஒலியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஒலியியல்</span><span class="t-ta">Oliyiyal (Sound)</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 61</span><span class="t-ta">நூல் 61</span></span>
@@ -1072,7 +1728,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/oliyiyal-jyoti/" data-filter-tags="Research,mastery,level-7" data-search-text="ஒளியியல் Oliyiyal (Light) — Science of Supreme Light, Agni-Jyoti &amp; Supramental Transformation by Pondicherry Enlightened Beings Research Vedic Wisdom Fellow White book 62">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book62.jpg" alt="Oliyiyal (Light) — Science of Supreme Light, Agni-Jyoti &amp; Supramental Transformation by Pondicherry Enlightened Beings — ஒளியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book62.jpg" alt="Oliyiyal (Light) — Science of Supreme Light, Agni-Jyoti &amp; Supramental Transformation by Pondicherry Enlightened Beings — ஒளியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 62</span><span class="t-ta">நூல் 62</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Oliyiyal (Light)</span><span class="t-ta">ஒளியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஒளியியல்</span><span class="t-ta">Oliyiyal (Light)</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 62</span><span class="t-ta">நூல் 62</span></span>
@@ -1087,7 +1753,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/saivaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சைவவியல் Saivaviyal — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram &amp; Agamic Worship Research Vedic Wisdom Scholar Violet book 63">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book63.jpg" alt="Saivaviyal — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram &amp; Agamic Worship — சைவவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book63.jpg" alt="Saivaviyal — Complete Shaivism: Panniru Thirumurai, 63 Nayanmars, Sri Rudram, Tirumantiram &amp; Agamic Worship — சைவவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 63</span><span class="t-ta">நூல் 63</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Saivaviyal</span><span class="t-ta">சைவவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சைவவியல்</span><span class="t-ta">Saivaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 63</span><span class="t-ta">நூல் 63</span></span>
@@ -1102,7 +1778,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/vaishnavaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="வைணவவியல் Vaishnavaviyal — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra &amp; Prapatti Research Vedic Wisdom Scholar Violet book 64">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book64.jpg" alt="Vaishnavaviyal — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra &amp; Prapatti — வைணவவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book64.jpg" alt="Vaishnavaviyal — Complete Vaishnavism: 12 Azhwars, Divya Prabandham, 108 Divya Desams, Pancharatra &amp; Prapatti — வைணவவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 64</span><span class="t-ta">நூல் 64</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Vaishnavaviyal</span><span class="t-ta">வைணவவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">வைணவவியல்</span><span class="t-ta">Vaishnavaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 64</span><span class="t-ta">நூல் 64</span></span>
@@ -1117,7 +1803,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kaumaraviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="கௌமாரவியல் Kaumaraviyal — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh &amp; Vel Gnana Research Vedic Wisdom Scholar Violet book 65">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book65.jpg" alt="Kaumaraviyal — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh &amp; Vel Gnana — கௌமாரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book65.jpg" alt="Kaumaraviyal — Complete Kaumara Tradition: Lord Murugan, Arupadaiveedu, Kanda Puranam, Thiruppugazh &amp; Vel Gnana — கௌமாரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 65</span><span class="t-ta">நூல் 65</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kaumaraviyal</span><span class="t-ta">கௌமாரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கௌமாரவியல்</span><span class="t-ta">Kaumaraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 65</span><span class="t-ta">நூல் 65</span></span>
@@ -1132,7 +1828,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/ganapathiyaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="கணாபத்தியியல் Ganapathiyaviyal — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms &amp; Muladhara Yoga Research Vedic Wisdom Scholar Violet book 66">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book66.jpg" alt="Ganapathiyaviyal — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms &amp; Muladhara Yoga — கணாபத்தியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book66.jpg" alt="Ganapathiyaviyal — Complete Ganapatyam: Vinayagar Agaval, Ganapati Atharvashirsha, 32 Forms &amp; Muladhara Yoga — கணாபத்தியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 66</span><span class="t-ta">நூல் 66</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Ganapathiyaviyal</span><span class="t-ta">கணாபத்தியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கணாபத்தியியல்</span><span class="t-ta">Ganapathiyaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 66</span><span class="t-ta">நூல் 66</span></span>
@@ -1147,7 +1853,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sauraviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சௌரவியல் Sauraviyal — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara &amp; Solar Temples Research Vedic Wisdom Scholar Violet book 67">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book67.jpg" alt="Sauraviyal — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara &amp; Solar Temples — சௌரவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book67.jpg" alt="Sauraviyal — Complete Sauram: Vedic Surya, Gayatri Savitr, Aditya Hridayam, Surya Namaskara &amp; Solar Temples — சௌரவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 67</span><span class="t-ta">நூல் 67</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sauraviyal</span><span class="t-ta">சௌரவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சௌரவியல்</span><span class="t-ta">Sauraviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 67</span><span class="t-ta">நூல் 67</span></span>
@@ -1162,7 +1878,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/gurugnanaviyal/" data-filter-tags="Research,mastery,level-7" data-search-text="குருஞானவியல் Gurugnanaviyal — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana &amp; Yogaswami Research Vedic Wisdom Fellow White book 68">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book68.jpg" alt="Gurugnanaviyal — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana &amp; Yogaswami — குருஞானவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book68.jpg" alt="Gurugnanaviyal — Living Wisdom of Great Gurus: Adi Shankara, Maha Periyava, Siddhars, Vallalar, Ramana &amp; Yogaswami — குருஞானவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 68</span><span class="t-ta">நூல் 68</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Gurugnanaviyal</span><span class="t-ta">குருஞானவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">குருஞானவியல்</span><span class="t-ta">Gurugnanaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 68</span><span class="t-ta">நூல் 68</span></span>
@@ -1177,7 +1903,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/yagaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="யாகவியல் Yagaviyal — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology &amp; Inner Antaryaga Research Vedic Wisdom Scholar Violet book 69">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book69.jpg" alt="Yagaviyal — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology &amp; Inner Antaryaga — யாகவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book69.jpg" alt="Yagaviyal — Science of Vedic Yajna, Agnihotra, Pancha Maha Yajna, Homa Ecology &amp; Inner Antaryaga — யாகவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 69</span><span class="t-ta">நூல் 69</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Yagaviyal</span><span class="t-ta">யாகவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">யாகவியல்</span><span class="t-ta">Yagaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 69</span><span class="t-ta">நூல் 69</span></span>
@@ -1192,7 +1928,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/sathakaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="சாதகவியல் Sathakaviyal — Classical Tamil &amp; Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi &amp; Panchangam Research Vedic Wisdom Scholar Violet book 70">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book70.jpg" alt="Sathakaviyal — Classical Tamil &amp; Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi &amp; Panchangam — சாதகவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book70.jpg" alt="Sathakaviyal — Classical Tamil &amp; Vedic Jyotisha: Jataka Alankaram, Jataka Bhaskaran, Saptarishi Nadi &amp; Panchangam — சாதகவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 70</span><span class="t-ta">நூல் 70</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Sathakaviyal</span><span class="t-ta">சாதகவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">சாதகவியல்</span><span class="t-ta">Sathakaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 70</span><span class="t-ta">நூல் 70</span></span>
@@ -1207,7 +1953,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/vinniyal/" data-filter-tags="Research,mastery,level-6" data-search-text="விண்ணியல் Vinniyal — Vedic &amp; Tamil Astronomy &amp; Cosmology: Surya Siddhanta, Aryabhata, Kerala School &amp; Cosmic Time Cycles Research Vedic Wisdom Scholar Violet book 71">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book71.jpg" alt="Vinniyal — Vedic &amp; Tamil Astronomy &amp; Cosmology: Surya Siddhanta, Aryabhata, Kerala School &amp; Cosmic Time Cycles — விண்ணியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book71.jpg" alt="Vinniyal — Vedic &amp; Tamil Astronomy &amp; Cosmology: Surya Siddhanta, Aryabhata, Kerala School &amp; Cosmic Time Cycles — விண்ணியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 71</span><span class="t-ta">நூல் 71</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Vinniyal</span><span class="t-ta">விண்ணியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">விண்ணியல்</span><span class="t-ta">Vinniyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 71</span><span class="t-ta">நூல் 71</span></span>
@@ -1222,7 +1978,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/kanithaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="கணிதவியல் Kanithaviyal — Indian &amp; Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus &amp; Tamil Fractions Research Vedic Wisdom Scholar Violet book 72">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book72.jpg" alt="Kanithaviyal — Indian &amp; Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus &amp; Tamil Fractions — கணிதவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book72.jpg" alt="Kanithaviyal — Indian &amp; Tamil Mathematical Heritage: Shulba Geometry, Zero, Lilavati, Madhava Calculus &amp; Tamil Fractions — கணிதவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 72</span><span class="t-ta">நூல் 72</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Kanithaviyal</span><span class="t-ta">கணிதவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">கணிதவியல்</span><span class="t-ta">Kanithaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 72</span><span class="t-ta">நூல் 72</span></span>
@@ -1237,7 +2003,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/agathiyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="அகத்தியல் Agathiyiyal — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam &amp; Cultural Bridge Research Vedic Wisdom Scholar Violet book 73">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book73.jpg" alt="Agathiyiyal — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam &amp; Cultural Bridge — அகத்தியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book73.jpg" alt="Agathiyiyal — Maharishi Agastya: Father of Tamil Grammar, Pothigai Siddhar Lineage, Kaveri, Aditya Hridayam &amp; Cultural Bridge — அகத்தியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 73</span><span class="t-ta">நூல் 73</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Agathiyiyal</span><span class="t-ta">அகத்தியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">அகத்தியல்</span><span class="t-ta">Agathiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 73</span><span class="t-ta">நூல் 73</span></span>
@@ -1252,7 +2028,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/manaiyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="மனையியல் Manaiyiyal — Classical Tamil Domestic Architecture &amp; Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology &amp; Sacred Homes Research Vedic Wisdom Scholar Violet book 74">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book74.jpg" alt="Manaiyiyal — Classical Tamil Domestic Architecture &amp; Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology &amp; Sacred Homes — மனையியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book74.jpg" alt="Manaiyiyal — Classical Tamil Domestic Architecture &amp; Vastu: Manaiyadi Shastram, Mayamata, Courtyard Ecology &amp; Sacred Homes — மனையியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 74</span><span class="t-ta">நூல் 74</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Manaiyiyal</span><span class="t-ta">மனையியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">மனையியல்</span><span class="t-ta">Manaiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 74</span><span class="t-ta">நூல் 74</span></span>
@@ -1267,7 +2053,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/theerthamiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="தீர்த்தமியல் Theerthamiyal — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas &amp; Pilgrimage Geography Research Vedic Wisdom Scholar Violet book 75">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book75.jpg" alt="Theerthamiyal — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas &amp; Pilgrimage Geography — தீர்த்தமியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book75.jpg" alt="Theerthamiyal — Sacred Waters, Rivers, Pushkarinis, Jyotirlingas, Shakti Peethas &amp; Pilgrimage Geography — தீர்த்தமியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 75</span><span class="t-ta">நூல் 75</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Theerthamiyal</span><span class="t-ta">தீர்த்தமியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">தீர்த்தமியல்</span><span class="t-ta">Theerthamiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 75</span><span class="t-ta">நூல் 75</span></span>
@@ -1282,7 +2078,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/virathamiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="விரதமியல் Virathamiyal — Science of Sacred Vows, Fasting &amp; Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti &amp; Navaratri Research Vedic Wisdom Scholar Violet book 76">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book76.jpg" alt="Virathamiyal — Science of Sacred Vows, Fasting &amp; Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti &amp; Navaratri — விரதமியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book76.jpg" alt="Virathamiyal — Science of Sacred Vows, Fasting &amp; Festivals: Ekadashi, Pradosham, Shivaratri, Skanda Sashti &amp; Navaratri — விரதமியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 76</span><span class="t-ta">நூல் 76</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Virathamiyal</span><span class="t-ta">விரதமியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">விரதமியல்</span><span class="t-ta">Virathamiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 76</span><span class="t-ta">நூல் 76</span></span>
@@ -1297,7 +2103,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/panpattiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="பண்பாட்டியல் Panpattiyal — Tamil &amp; Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family &amp; Living Heritage Research Vedic Wisdom Scholar Violet book 77">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book77.jpg" alt="Panpattiyal — Tamil &amp; Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family &amp; Living Heritage — பண்பாட்டியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book77.jpg" alt="Panpattiyal — Tamil &amp; Bharatiya Cultural Civilization: Hospitality, 16 Samskaras, Kolam, Family &amp; Living Heritage — பண்பாட்டியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 77</span><span class="t-ta">நூல் 77</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Panpattiyal</span><span class="t-ta">பண்பாட்டியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பண்பாட்டியல்</span><span class="t-ta">Panpattiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 77</span><span class="t-ta">நூல் 77</span></span>
@@ -1312,7 +2128,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/boothaviyal/" data-filter-tags="Research,mastery,level-6" data-search-text="பூதவியல் Boothaviyal — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples &amp; Sacred Ecology Research Vedic Wisdom Scholar Violet book 78">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book78.jpg" alt="Boothaviyal — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples &amp; Sacred Ecology — பூதவியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book78.jpg" alt="Boothaviyal — Science of the Five Great Elements (Pancha Mahabhutas), Tanmatras, Pancha Bhuta Temples &amp; Sacred Ecology — பூதவியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 78</span><span class="t-ta">நூல் 78</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Boothaviyal</span><span class="t-ta">பூதவியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">பூதவியல்</span><span class="t-ta">Boothaviyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 78</span><span class="t-ta">நூல் 78</span></span>
@@ -1327,7 +2153,17 @@
       </div>
     </a>
 <a class="vwa-book-card" href="../books/atchiyiyal/" data-filter-tags="Research,mastery,level-6" data-search-text="ஆட்சியியல் Atchiyiyal — Vedic &amp; Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti &amp; Chola Democracy Research Vedic Wisdom Scholar Violet book 79">
-      <div class="vwa-book-cover-wrap"><img src="../assets/covers/cover_book79.jpg" alt="Atchiyiyal — Vedic &amp; Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti &amp; Chola Democracy — ஆட்சியியல்" loading="lazy"></div>
+      <div class="vwa-book-cover-wrap"><div class="gkd-hardcover">
+      <div class="gkd-hardcover-spine" aria-hidden="true"></div>
+      <div class="gkd-hc-frame" aria-hidden="true"></div>
+      <img src="../assets/covers/cover_book79.jpg" alt="Atchiyiyal — Vedic &amp; Tamil Statecraft, Raja Dharma, Thirukkural Porutpal, Arthashastra, Vidura Niti &amp; Chola Democracy — ஆட்சியியல்" loading="lazy">
+      <div class="gkd-hc-top"><span><span class="t-en">GURU KULA DESAM</span><span class="t-ta">குரு குல தேசம்</span></span><span><span class="t-en">BOOK 79</span><span class="t-ta">நூல் 79</span></span></div>
+      <div class="gkd-hc-scrim">
+        <div class="gkd-hc-title"><span class="t-en">Atchiyiyal</span><span class="t-ta">ஆட்சியியல்</span></div>
+        <div class="gkd-hc-alt"><span class="t-en">ஆட்சியியல்</span><span class="t-ta">Atchiyiyal</span></div>
+        <div class="gkd-hc-seal"><span class="t-en">VEDIC WISDOM INSTITUTE</span><span class="t-ta">வேத ஞானக் கழகம்</span></div>
+      </div>
+    </div></div>
       <div class="vwa-book-body">
         <div class="vwa-book-kicker">
           <span><span class="t-en">Book 79</span><span class="t-ta">நூல் 79</span></span>
@@ -1385,8 +2221,9 @@
             <li><a href="../courses/"><span class="t-en">40 Life, Addiction & Family Mini-Books</span><span class="t-ta">40 வாழ்வியல் & குடும்ப ஆலோசனைச் சிறுநூல்கள்</span></a></li>
             <li><a href="../assessment/"><span class="t-en">Child & Learner Assessment</span><span class="t-ta">மாணவர் திறன் மதிப்பீடு</span></a></li>
             <li><a href="../books/"><span class="t-en">82-Book Open Library</span><span class="t-ta">82 நூல் திறந்த நூலகம்</span></a></li>
-            <li><a href="../videos/"><span class="t-en">Videos & Episode Series</span><span class="t-ta">காணொளிகள் & தொடர்கள்</span></a></li>
-            <li><a href="../audio/"><span class="t-en">Audio Songs & Chants</span><span class="t-ta">பக்திப் பாடல்கள் & ஆடியோ</span></a></li>
+            <li><a href="../boards/"><span class="t-en">Indian Boards School (Classes 1–12)</span><span class="t-ta">இந்திய பள்ளி வாரியங்கள் (வகுப்பு 1–12)</span></a></li>
+            <li><a href="../videos/"><span class="t-en">Media — Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span></a></li>
+            <li><a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span></a></li>
             <li><a href="../reader/"><span class="t-en">AI-Guided Web Book Reader</span><span class="t-ta">AI ஆசிரியர் வலை வாசிப்பகம்</span></a></li>
             <li><a href="../pdf/"><span class="t-en">Chapter-Split PDF Study Room</span><span class="t-ta">இயல் PDF வாசிப்பகம்</span></a></li>
           </ul>
@@ -1411,7 +2248,7 @@
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=6.0"></script>
+  <script src="../assets/js/editorial.js?v=8.5"></script>
   
 </body>
 </html>

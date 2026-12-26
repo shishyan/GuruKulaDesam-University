@@ -762,9 +762,38 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
+  function initNavDropdowns() {
+    const drops = document.querySelectorAll(".vwa-nav-drop");
+    drops.forEach((drop) => {
+      const btn = drop.querySelector(".vwa-nav-drop-btn");
+      if (!btn || btn.dataset.boundDrop) return;
+      btn.dataset.boundDrop = "1";
+      btn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        const willOpen = !drop.classList.contains("open");
+        document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+        if (willOpen) drop.classList.add("open");
+        btn.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+    if (!window.__VWA_DROP_DOC_BOUND__) {
+      window.__VWA_DROP_DOC_BOUND__ = true;
+      document.addEventListener("click", () => {
+        document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+      });
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape") {
+          document.querySelectorAll(".vwa-nav-drop.open").forEach((d) => d.classList.remove("open"));
+        }
+      });
+    }
+  }
+
+  function bootAll() {
     initLangSwitch();
     initMobileNav();
+    initNavDropdowns();
     initLevelFinder();
     initVideoPosters();
     initBooksCatalog();
@@ -774,10 +803,25 @@
     initMentorRequestForm();
     initReaderErgonomics();
     initChildAssessment();
+  }
 
-    // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all 98 pages
+  window.VWA_REINIT = bootAll;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    bootAll();
+    const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
+
+    // Auto-mount Persistent Cross-Page Music Player + PJAX Router
+    if (!window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
+      window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
+      const pm = document.createElement("script");
+      pm.src = `${root}/assets/js/persistent-music.js?v=8.5`;
+      pm.defer = true;
+      document.body.appendChild(pm);
+    }
+
+    // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
-      const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
       const s = document.createElement("script");
       s.src = `${root}/assets/js/gkd-ai-assistant.js?v=3.2`;
       s.defer = true;
