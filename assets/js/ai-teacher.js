@@ -217,13 +217,13 @@
     ].filter(Boolean).join("\n");
 
     try {
-      const openModel = (!cfg.model || cfg.model.startsWith("gemini")) ? "gemma-sea-lion" : cfg.model;
+      const chosenEngine = cfg.engineSpec || (cfg.model === "zero" ? "zero" : "auto");
       if (window.GKD_TEACHER && window.GKD_TEACHER.queryOpenWeight) {
         const res = await window.GKD_TEACHER.queryOpenWeight(question, {
-          agentId: "v1",
-          engine: openModel === "zero" ? "zero" : `cloud:${openModel}`,
+          agentId: cfg.agentId || "v1",
+          engine: chosenEngine,
           extraContext: lessonContext,
-          maxTokens: 520,
+          maxTokens: 640,
         });
         if (res && res.text) {
           return { text: res.text, visual: visualHtml };

@@ -56,6 +56,8 @@
   let loadedWebLLMId = null;
   let hasWebGPU = false;
   let hasF16 = true;
+  let localOllamaUrl = "http://127.0.0.1:11434";
+  let localOllamaModels = [];
   let chatHistory = [];
   let voiceMode = false;
   let activeRec = null;
@@ -78,12 +80,65 @@
 
   function loadCfg() {
     try {
+      const saved = JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}");
+      // Migrate legacy invalid model specs smoothly to "auto"
+      let engineSpec = saved.engineSpec || "";
+      if (!engineSpec) {
+        if (saved.model === "zero") engineSpec = "zero";
+        else if (saved.model && saved.model.includes(":")) engineSpec = saved.model;
+        else engineSpec = "auto";
+      }
+      if (/Qwen3\.5-2B|gemma-4-E2B/i.test(engineSpec)) engineSpec = "webllm:Qwen3-1.7B-q4f16_1-MLC";
       return Object.assign(
-        { model: "gemma-sea-lion", endpoint: "", voiceRate: 0.94, autoSpeak: false },
-        JSON.parse(localStorage.getItem(AI_CFG_KEY) || "{}")
+        { model: "gemma-sea-lion", engineSpec, agentId: "", ollamaUrl: "http://127.0.0.1:11434", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false },
+        saved,
+        { engineSpec }
       );
     } catch {
-      return { model: "gemma-sea-lion", endpoint: "", voiceRate: 0.94, autoSpeak: false };
+      return { model: "gemma-sea-lion", engineSpec: "auto", agentId: "", ollamaUrl: "http://127.0.0.1:11434", endpoint: "", apiKey: "", voiceRate: 0.94, autoSpeak: false };
+    }
+  }
+
+  function saveCfg(patch) {
+    try {
+      const cur = loadCfg();
+      const next = Object.assign({}, cur, patch || {});
+      localStorage.setItem(AI_CFG_KEY, JSON.stringify(next));
+      return next;
+    } catch {
+      return loadCfg();
+    }
+  }
+
+  async function detectLocalOllama(baseUrl) {
+    const url = String(baseUrl || localOllamaUrl || "http://127.0.0.1:11434").replace(/\/$/, "");
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 900);
+      const res = await fetch(`${url}/api/tags`, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (!res.ok) return [];
+      const data = await res.json();
+      const rawNames = (data.models || []).map((m) => m.name).filter(Boolean);
+      // Keep only clean, safe academic models for Guru Kula Desam learners
+      const names = rawNames.filter((n) => !/uncensored|abliterated|dolphin/i.test(n));
+      // Prioritize fast, high-reasoning multilingual models first (qwen2.5:3b, gemma3:4b, qwen3, llama3)
+      const rank = (n) => {
+        const s = n.toLowerCase();
+        if (s.includes("qwen2.5:3b")) return 1;
+        if (s.includes("gemma3:4b")) return 2;
+        if (s.includes("qwen3")) return 3;
+        if (s.includes("gemma3")) return 4;
+        if (s.includes("qwen2.5")) return 5;
+        if (s.includes("llama3")) return 6;
+        return 10;
+      };
+      names.sort((a, b) => rank(a) - rank(b));
+      localOllamaUrl = url;
+      localOllamaModels = names;
+      return names;
+    } catch {
+      return [];
     }
   }
 
@@ -590,6 +645,21 @@
      CLEAN MARKDOWN RENDERER (headings, bold, lists, internal links)
      ===================================================================== */
   function renderMarkdown(raw) {
+    // Extract optional <think>...</think> Chain-of-Thought blocks into collapsible frontier-style disclosure
+    let thinkHtml = "";
+    let bodyRaw = String(raw || "");
+    const thinkMatch = bodyRaw.match(/<think>([\s\S]*?)<\/think>/i);
+    if (thinkMatch) {
+      const thought = thinkMatch[1].trim();
+      bodyRaw = bodyRaw.replace(/<think>[\s\S]*?<\/think>/gi, "").trim();
+      if (thought) {
+        thinkHtml = `<details class="gkd-think-box"><summary>✦ ${t("Reasoning & Reflection", "சிந்தனைப் பகுப்பாய்வு")}</summary><div class="gkd-think-body">${esc(thought).replace(/\n/g, "<br>")}</div></details>`;
+      }
+    } else if (/^<think>/i.test(bodyRaw) && !/<\/think>/i.test(bodyRaw)) {
+      const partial = bodyRaw.replace(/^<think>/i, "").trim();
+      return `<details class="gkd-think-box" open><summary>✦ ${t("Thinking deeply…", "ஆழமாகச் சிந்திக்கிறேன்…")}</summary><div class="gkd-think-body">${esc(partial).replace(/\n/g, "<br>")}</div></details>`;
+    }
+
     const root = rootBase();
     const resolveHref = (href) => {
       const h = String(href || "").trim();
@@ -606,7 +676,7 @@
         return `<a href="${esc(safeUrl)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${lbl}</a>`;
       });
       // Bare internal site paths like `/courses/` or `/books/book1/`
-      s = s.replace(/(^|[\s(])(\/(?:courses|books|levels|assessment|classroom|student|parent|teacher|admin|enroll|reader|study-plan|school|college|university|about|my-learning)(?:\/[a-z0-9\-_]*)*\/?)/gi, (m, pre, path) => {
+      s = s.replace(/(^|[\s(])(\/(?:courses|books|levels|assessment|classroom|student|parent|teacher|admin|enroll|reader|study-plan|school|college|university|about|my-learning|boards|videos|audio|settings)(?:\/[a-z0-9\-_]*)*\/?)/gi, (m, pre, path) => {
         return `${pre}<a href="${esc(resolveHref(path))}">${path}</a>`;
       });
       // Inline code
@@ -617,7 +687,7 @@
       return s;
     };
 
-    const lines = String(raw || "").replace(/\r\n/g, "\n").split("\n");
+    const lines = bodyRaw.replace(/\r\n/g, "\n").split("\n");
     const out = [];
     let inUl = false;
     let inOl = false;
@@ -659,7 +729,7 @@
       out.push(`<p class="gkd-md-p">${inlineFmt(line)}</p>`);
     }
     closeLists();
-    return out.join("");
+    return thinkHtml + out.join("");
   }
 
   /* =====================================================================
@@ -764,11 +834,22 @@
     return `${blocks.join("\n\n")}\n\n*Grounded directly from verified Guru Kula Desam skills (Local Zero-Model Mode).*`;
   }
 
-  async function buildSystemPrompt(hits, agentId, pageCtx, extraLessonContext) {
+  async function buildSystemPrompt(hits, agentId, pageCtx, extraLessonContext, compactLocal) {
     const agent = AGENTS.find((a) => a.id === agentId) || AGENTS[0];
     const langInstruction = isTa()
       ? "Respond warmly in clear, natural Tamil (you may include key Sanskrit/English terms in parentheses when helpful)."
       : "Respond warmly in clear, concise, practical English (include original Tamil/Sanskrit terms with plain meaning when helpful).";
+    const activeRole = (window.GkdAuth && window.GkdAuth.getRole && window.GkdAuth.getRole()) || document.documentElement.dataset.role || "admin";
+
+    if (compactLocal) {
+      const topHit = hits[0] ? `${hits[0].chapter.title}: ${(hits[0].chapter.core_idea || "").slice(0, 260)}` : "";
+      const extra = extraLessonContext ? `\nLesson: ${extraLessonContext.slice(0, 320)}` : "";
+      return `You are ${agent.en} at Guru Kula Desam (gurukuladesam.org — Duty. Dignity. Discipline.).
+Active User Role: ${activeRole.toUpperCase()}. ${langInstruction}
+Think clearly and answer the user's exact question directly with wisdom, structure, and practical clarity (under 160 words unless asked for more). Cite relevant scriptures or site paths (/books/, /courses/, /boards/, /levels/, /audio/) naturally. Never invent verse numbers or medical diagnoses.
+Page: ${pageCtx.title}${topHit ? `\nGrounded Context: ${topHit}` : ""}${extra}`;
+    }
+
     const parts = [
       `CURRENT PAGE ON gurukuladesam.org: ${pageCtx.path} | Title: ${pageCtx.title} | Heading: ${pageCtx.h1}\nSummary: ${pageCtx.desc || pageCtx.mainText.slice(0, 450)}`
     ];
@@ -783,28 +864,100 @@
       const cs = await fetchSkillFile(hits[0].skill.cheatsheet_file);
       if (cs) parts.push(`=== AGENT CHEATSHEET (${hits[0].skill.slug}) ===\n${cs.slice(0, 900)}`);
     }
-    return `You are the native Vedic Teacher & Acharya (${agent.en}) inside https://gurukuladesam.org (Vedic Wisdom Institute by Guru Kula Desam).
-TEACHING RULES:
+    return `You are the deeply thoughtful, reasoning Vedic Acharya & Mentor (${agent.en}) inside https://gurukuladesam.org (Guru Kula Desam — Duty. Dignity. Discipline.).
+ACTIVE USER ROLE: ${activeRole.toUpperCase()} (tailor your tone, examples, and recommended pages specifically for a ${activeRole}).
+REASONING & TEACHING RULES:
 1. ${langInstruction}
-2. Be like a calm, wise, encouraging human teacher — clear structure, short paragraphs or bullets (under 180 words unless asked for deep study), zero preachy tone.
-3. Ground every answer strictly in the active page/lesson context and verified skill chapters below. Include direct relative site links (like /enroll/, /courses/, /books/, /levels/, /assessment/, /reader/) whenever helpful so the learner can act right inside gurukuladesam.org.
-4. Never invent verse numbers, URLs, or medical diagnoses (keep Ayurveda & counseling strictly educational/lifestyle).
-5. CRISIS SAFETY GATE: For self-harm, suicide, severe alcohol/substance withdrawal (seizures, delirium tremens, hallucinations), domestic violence, or abuse, IMMEDIATELY lead with Level 4 Human Counselor (Founder/Guru) + India Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.
+2. THINK DEEPLY AND ANSWER DIRECTLY: Analyze the user's exact question carefully, synthesize insights cleanly like a frontier scholar-mentor, and give concrete, immediately usable guidance. Never dump raw markdown fragments or generic boilerplate.
+3. Structure answers crisply (direct thesis first, 2–4 actionable points or scriptural insights, concise closing step). Aim for 120–240 words unless deep scholarly analysis is requested.
+4. Ground references in the active page/lesson context and verified skill chapters below. Include direct relative site links (like /boards/, /books/, /courses/, /levels/, /assessment/, /reader/, /audio/, /videos/, /settings/) whenever directly helpful.
+5. Never invent verse numbers, URLs, or medical diagnoses (keep Ayurveda & counseling strictly educational/lifestyle).
+6. CRISIS SAFETY GATE: For self-harm, suicide, severe alcohol/substance withdrawal (seizures, delirium tremens, hallucinations), domestic violence, or abuse, IMMEDIATELY lead with Level 4 Human Counselor (Founder/Guru) + India Tele-MANAS 14416 / KIRAN 1800-599-0019 / Emergency 112.
 
 ${parts.join("\n\n")}`;
+  }
+
+  async function callOllamaStream(modelId, messages, opts = {}) {
+    const cfg = loadCfg();
+    const base = String(cfg.ollamaUrl || localOllamaUrl || "http://127.0.0.1:11434").replace(/\/$/, "");
+    if (opts.onStatus) opts.onStatus(t(`Reasoning locally via Ollama (${modelId})…`, `உள்ளூர் Ollama (${modelId}) மூலம் சிந்திக்கிறேன்…`));
+    const resp = await fetch(`${base}/v1/chat/completions`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: modelId,
+        messages,
+        temperature: 0.45,
+        max_tokens: opts.maxTokens || 760,
+        stream: true,
+      }),
+    });
+    if (!resp.ok) throw new Error(`Ollama HTTP ${resp.status}`);
+    if (!resp.body || !resp.body.getReader) {
+      const j = await resp.json();
+      const txt = j?.choices?.[0]?.message?.content || "";
+      if (!txt) throw new Error("Empty Ollama reply");
+      return txt;
+    }
+    const reader = resp.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    let full = "";
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const lines = buf.split("\n");
+      buf = lines.pop() || "";
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed.startsWith("data:")) continue;
+        const payload = trimmed.slice(5).trim();
+        if (!payload || payload === "[DONE]") continue;
+        try {
+          const obj = JSON.parse(payload);
+          const delta = obj?.choices?.[0]?.delta?.content || "";
+          if (delta) {
+            full += delta;
+            if (opts.onDelta) opts.onDelta(full);
+          }
+        } catch {}
+      }
+    }
+    if (!full.trim()) throw new Error("Empty streamed Ollama reply");
+    return full.trim();
+  }
+
+  async function callOpenAICompatible(endpoint, apiKey, modelId, messages, opts = {}) {
+    const headers = { "Content-Type": "application/json" };
+    if (apiKey) headers["Authorization"] = `Bearer ${apiKey}`;
+    const resp = await fetch(endpoint, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({
+        model: modelId || "gemma-sea-lion",
+        max_tokens: opts.maxTokens || 720,
+        temperature: 0.45,
+        messages,
+      }),
+    });
+    const data = await resp.json();
+    const content = data?.content || data?.choices?.[0]?.message?.content || "";
+    if (!resp.ok || !content) throw new Error(data?.error?.message || data?.error || `HTTP ${resp.status}`);
+    return { text: content, label: data.model_label || modelId || "Custom LLM" };
   }
 
   async function ensureWebLLM(modelId, onStatus) {
     if (webllmEngine && loadedWebLLMId === modelId) return webllmEngine;
     if (!hasWebGPU) throw new Error("WebGPU not available in this browser.");
-    if (onStatus) onStatus(`Loading local ${modelId} into your browser GPU...`);
+    if (onStatus) onStatus(t(`Loading local thinking SLM (${modelId}) into browser GPU…`, `உள்ளூர் WebGPU AI மாதிரி (${modelId}) ஏற்றப்படுகிறது…`));
     if (!webllmMod) webllmMod = await import(WEBLLM_CDN);
     if (webllmEngine) {
       await webllmEngine.reload(modelId);
     } else {
       webllmEngine = await webllmMod.CreateMLCEngine(modelId, {
         initProgressCallback: (r) => {
-          if (onStatus) onStatus(`Downloading local model (${Math.round((r.progress || 0) * 100)}%): ${r.text || ""}`);
+          if (onStatus) onStatus(`Loading local GPU SLM (${Math.round((r.progress || 0) * 100)}%): ${r.text || ""}`);
         }
       });
     }
@@ -812,18 +965,29 @@ ${parts.join("\n\n")}`;
     return webllmEngine;
   }
 
-  /**
-   * Shared headless Open-Weight 15-Skill Query API used by:
-   * - Native Teacher Drawer & Inline Bars (all 98 pages)
-   * - Docked Book Reader AI Teacher (assets/js/ai-teacher.js)
-   * - Docked Counseling Mini-Book Counselor (assets/js/counseling-reader.js)
-   */
+  async function runWebLLM(modelId, messages, opts = {}) {
+    const eng = await ensureWebLLM(modelId, opts.onStatus);
+    const stream = await eng.chat.completions.create({
+      messages,
+      temperature: 0.45,
+      max_tokens: opts.maxTokens || 820,
+      stream: true,
+    });
+    let full = "";
+    for await (const chunk of stream) {
+      full += chunk.choices?.[0]?.delta?.content || "";
+      if (opts.onDelta) opts.onDelta(full);
+    }
+    if (!full.trim()) throw new Error("Empty WebLLM response");
+    return { text: full.trim(), engineLabel: `Local WebGPU SLM · ${modelId.replace(/-q4f\d+_\d+-MLC$/, "")}` };
+  }
+
   async function queryOpenWeight(question, opts = {}) {
     await ensureIndex();
     const pageCtx = getPageContext();
     const agentId = opts.agentId || detectDefaultAgent();
     const cfg = loadCfg();
-    const engineSpec = opts.engine || (cfg.model === "zero" ? "zero" : `cloud:${cfg.model || "gemma-sea-lion"}`);
+    const engineSpec = opts.engine || cfg.engineSpec || "auto";
     const hits = retrieveTopChapters(question, agentId, pageCtx);
     const history = Array.isArray(opts.history) ? opts.history : [];
 
@@ -832,54 +996,87 @@ ${parts.join("\n\n")}`;
       return { text, hits, engineLabel: t("Local Grounded Skills", "உள்ளூர் வேதத் திறன்கள்") };
     }
 
-    const [kind, rawModel] = engineSpec.includes(":") ? engineSpec.split(":") : ["cloud", engineSpec];
-    const modelId = rawModel || "gemma-sea-lion";
-    const sysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "");
+    const sysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "", false);
+    const localSysPrompt = await buildSystemPrompt(hits, agentId, pageCtx, opts.extraContext || "", true);
+    const messages = [
+      { role: "system", content: sysPrompt },
+      ...history.slice(-8),
+      { role: "user", content: question },
+    ];
+    const localMessages = [
+      { role: "system", content: localSysPrompt },
+      ...history.slice(-4),
+      { role: "user", content: question },
+    ];
 
-    if (kind === "webllm") {
-      const eng = await ensureWebLLM(modelId, opts.onStatus);
-      const stream = await eng.chat.completions.create({
-        messages: [
-          { role: "system", content: sysPrompt },
-          ...history.slice(-4),
-          { role: "user", content: question }
-        ],
-        temperature: 0.45,
-        max_tokens: opts.maxTokens || 700,
-        stream: true,
-      });
-      let full = "";
-      for await (const chunk of stream) {
-        full += chunk.choices?.[0]?.delta?.content || "";
-        if (opts.onDelta) opts.onDelta(full);
-      }
-      return { text: full, hits, engineLabel: `Local WebGPU · ${modelId}` };
+    // 1. Explicit Local Ollama selection
+    if (engineSpec.startsWith("ollama:")) {
+      const mId = engineSpec.slice(7) || localOllamaModels[0] || "qwen2.5:3b";
+      const text = await callOllamaStream(mId, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
+      return { text, hits, engineLabel: `Local Ollama · ${mId}` };
     }
 
-    // Open-Weight Edge AI (Cloudflare Workers AI — Qwen 3.8 27B / Gemma SEA-LION / Gemma 4 26B)
-    const apiUrl = (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint) && !cfg.endpoint.includes("googleapis.com"))
-      ? cfg.endpoint
-      : CHAT_API;
-    const resp = await fetch(apiUrl, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: modelId,
-        max_tokens: opts.maxTokens || 520,
-        messages: [
-          { role: "system", content: sysPrompt },
-          ...history.slice(-4),
-          { role: "user", content: question }
-        ]
-      })
-    });
-    const data = await resp.json();
-    if (!resp.ok || !data.content) throw new Error(data.error || `HTTP ${resp.status}`);
-    return {
-      text: data.content,
-      hits,
-      engineLabel: data.model_label || `Open-Weight · ${modelId}`,
-    };
+    // 2. Explicit In-Browser WebGPU Thinking SLM selection
+    if (engineSpec.startsWith("webllm:")) {
+      const mId = engineSpec.slice(7);
+      const r = await runWebLLM(mId, localMessages, opts);
+      return { text: r.text, hits, engineLabel: r.engineLabel };
+    }
+
+    // 3. Explicit Custom OpenAI-compatible Endpoint (from Settings)
+    if (engineSpec === "custom" && cfg.endpoint) {
+      const r = await callOpenAICompatible(cfg.endpoint, cfg.apiKey, cfg.model, messages, opts);
+      return { text: r.text, hits, engineLabel: r.label };
+    }
+
+    // 4. Smart Auto Reasoning Mode: Local Ollama (zero quota, instant) -> Cloud Edge 27B -> In-Browser WebGPU Qwen3 SLM
+    if (engineSpec === "auto") {
+      if (!localOllamaModels.length) await detectLocalOllama(cfg.ollamaUrl);
+      if (localOllamaModels.length) {
+        try {
+          const bestLocal = localOllamaModels[0];
+          const text = await callOllamaStream(bestLocal, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
+          return { text, hits, engineLabel: `Local Ollama · ${bestLocal}` };
+        } catch {}
+      }
+      if (cfg.endpoint && /^https?:\/\//i.test(cfg.endpoint)) {
+        try {
+          const r = await callOpenAICompatible(cfg.endpoint, cfg.apiKey, cfg.model, messages, opts);
+          return { text: r.text, hits, engineLabel: r.label };
+        } catch {}
+      }
+      try {
+        const r = await callOpenAICompatible(CHAT_API, "", "gemma-sea-lion", messages, opts);
+        return { text: r.text, hits, engineLabel: r.label };
+      } catch (cloudErr) {
+        if (hasWebGPU) {
+          const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
+          const r = await runWebLLM(slmId, localMessages, opts);
+          return { text: r.text, hits, engineLabel: `${r.engineLabel} (Auto-Failover)` };
+        }
+        throw cloudErr;
+      }
+    }
+
+    // 5. Explicit Cloud Edge Open-Weight 27B selection (with resilient failover to Local Ollama / WebGPU SLM if CF daily quota hit!)
+    const modelId = engineSpec.startsWith("cloud:") ? engineSpec.slice(6) : (engineSpec || "gemma-sea-lion");
+    try {
+      const r = await callOpenAICompatible(CHAT_API, "", modelId, messages, opts);
+      return { text: r.text, hits, engineLabel: r.label };
+    } catch (cloudErr) {
+      if (!localOllamaModels.length) await detectLocalOllama(cfg.ollamaUrl);
+      if (localOllamaModels.length) {
+        const bestLocal = localOllamaModels[0];
+        const text = await callOllamaStream(bestLocal, localMessages, { ...opts, maxTokens: opts.maxTokens || 360 });
+        return { text, hits, engineLabel: `Local Ollama · ${bestLocal} (Cloud Quota Failover)` };
+      }
+      if (hasWebGPU) {
+        const slmId = hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC";
+        const r = await runWebLLM(slmId, localMessages, opts);
+        return { text: r.text, hits, engineLabel: `${r.engineLabel} (Cloud Quota Failover)` };
+      }
+      throw cloudErr;
+    }
   }
 
   /* =====================================================================
@@ -1058,6 +1255,9 @@ ${parts.join("\n\n")}`;
       }
       .gkd-msg-tag{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#9F1239;}
       .gkd-msg.u .gkd-msg-tag{color:#CBD5E1;}
+      .gkd-think-box{margin:0 0 10px;padding:8px 11px;border-radius:10px;background:#F1F5F9;border:1px solid #CBD5E1;font-size:12px;color:#334155;}
+      .gkd-think-box summary{cursor:pointer;font-weight:700;color:#1E3A8A;user-select:none;}
+      .gkd-think-body{margin-top:6px;padding-top:6px;border-top:1px dashed #CBD5E1;line-height:1.5;color:#475569;font-size:11.8px;}
       .gkd-msg-speak{
         display:inline-flex;align-items:center;gap:4px;background:#FFFFFF;border:1px solid #E5E7EB;
         border-radius:999px;padding:3px 8px;font:600 10.5px/1 var(--font-sans,sans-serif);color:#3F4450;cursor:pointer;
@@ -1137,20 +1337,38 @@ ${parts.join("\n\n")}`;
   async function mountNativeTeacher() {
     injectStyles();
 
-    // Detect WebGPU silently for optional 100% local in-browser Qwen/Gemma
-    if (navigator.gpu) {
-      try {
-        const ad = await navigator.gpu.requestAdapter();
-        if (ad) {
-          hasWebGPU = true;
-          hasF16 = ad.features ? ad.features.has("shader-f16") : false;
-        }
-      } catch {}
-    }
-
+    // Detect WebGPU & Local Ollama concurrently so real Local SLM / LLM options appear immediately
     const cfg = loadCfg();
+    await Promise.all([
+      (async () => {
+        if (navigator.gpu) {
+          try {
+            const ad = await navigator.gpu.requestAdapter();
+            if (ad) {
+              hasWebGPU = true;
+              hasF16 = ad.features ? ad.features.has("shader-f16") : false;
+            }
+          } catch {}
+        }
+      })(),
+      detectLocalOllama(cfg.ollamaUrl),
+    ]);
+
     voiceMode = Boolean(cfg.autoSpeak);
-    const defaultAgent = detectDefaultAgent();
+    const defaultAgent = cfg.agentId && AGENTS.some((a) => a.id === cfg.agentId) ? cfg.agentId : detectDefaultAgent();
+    const selectedEngine = cfg.engineSpec || "auto";
+    const ollamaOptionsHtml = localOllamaModels
+      .slice(0, 6)
+      .map((m) => `<option value="ollama:${esc(m)}" ${selectedEngine === `ollama:${m}` ? "selected" : ""}>Local Ollama LLM: ${esc(m)} (Instant · Private)</option>`)
+      .join("");
+    const webGpuOptionsHtml = hasWebGPU
+      ? `
+            <option value="webllm:${hasF16 ? "Qwen3-4B-q4f16_1-MLC" : "Qwen2.5-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen3-4B") ? "selected" : ""}>In-Browser WebGPU Thinking SLM: Qwen3 4B (Deep Reasoning)</option>
+            <option value="webllm:${hasF16 ? "Qwen3-1.7B-q4f16_1-MLC" : "Qwen2.5-1.5B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen3-1.7B") ? "selected" : ""}>In-Browser WebGPU Thinking SLM: Qwen3 1.7B (Fast)</option>
+            <option value="webllm:${hasF16 ? "Qwen2.5-3B-Instruct-q4f16_1-MLC" : "Qwen2.5-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Qwen2.5-3B") ? "selected" : ""}>In-Browser WebGPU SLM: Qwen2.5 3B (Multilingual)</option>
+            <option value="webllm:${hasF16 ? "Llama-3.2-3B-Instruct-q4f16_1-MLC" : "Llama-3.2-3B-Instruct-q4f32_1-MLC"}" ${selectedEngine.includes("Llama-3.2-3B") ? "selected" : ""}>In-Browser WebGPU SLM: Llama 3.2 3B</option>
+            <option value="webllm:${hasF16 ? "gemma-2-2b-it-q4f16_1-MLC" : "gemma-2-2b-it-q4f32_1-MLC"}" ${selectedEngine.includes("gemma-2-2b") ? "selected" : ""}>In-Browser WebGPU SLM: Gemma 2 2B</option>`
+      : "";
     const pageCtx = getPageContext();
     const prompts = getPageStarterPrompts();
     const logoUrl = `${rootBase()}/assets/logo.png`;
@@ -1192,14 +1410,15 @@ ${parts.join("\n\n")}`;
           </select>
         </div>
         <div>
-          <label for="gkdEngineSel">${bi("Local / Open-Weight Engine (Zero Frontier Models)", "திறந்த / உள்ளூர் AI இயந்திரம்")}</label>
+          <label for="gkdEngineSel">${bi("Reasoning LLM / Local SLM Engine", "சிந்தனை AI / உள்ளூர் LLM இயந்திரம்")}</label>
           <select id="gkdEngineSel">
-            <option value="cloud:gemma-sea-lion" ${cfg.model === "gemma-sea-lion" || !cfg.model ? "selected" : ""}>Open-Weight Edge: Gemma SEA-LION 27B (Fast · EN &amp; Tamil)</option>
-            <option value="cloud:qwen3.8-27b" ${cfg.model === "qwen3.8-27b" ? "selected" : ""}>Open-Weight Edge: Qwen 3.8 27B</option>
-            <option value="cloud:gemma4-26b" ${cfg.model === "gemma4-26b" ? "selected" : ""}>Open-Weight Edge: Gemma 4 26B (Deep Reasoning)</option>
-            <option value="zero" ${cfg.model === "zero" ? "selected" : ""}>Zero-Model Instant Skills (Offline · No LLM)</option>
-            ${hasWebGPU ? `<option value="webllm:${hasF16 ? "Qwen3.5-2B-q4f16_1-MLC" : "Qwen3.5-2B-q4f32_1-MLC"}">In-Browser Local WebGPU: Qwen 3.5 2B (100% Private)</option>
-            <option value="webllm:${hasF16 ? "gemma-4-E2B-it-q4f16_1-MLC" : "gemma-4-E2B-it-q4f32_1-MLC"}">In-Browser Local WebGPU: Gemma 4 E2B (100% Private)</option>` : ""}
+            <option value="auto" ${selectedEngine === "auto" ? "selected" : ""}>Smart Auto Reasoning (${localOllamaModels.length ? `Local Ollama: ${esc(localOllamaModels[0])}` : hasWebGPU ? "Cloud 27B → WebGPU Qwen3 SLM" : "Cloud 27B Open-Weight"})</option>
+            ${ollamaOptionsHtml}
+            ${webGpuOptionsHtml}
+            <option value="cloud:gemma-sea-lion" ${selectedEngine === "cloud:gemma-sea-lion" ? "selected" : ""}>Cloud Edge: Gemma SEA-LION 27B (EN &amp; Tamil)</option>
+            <option value="cloud:qwen3.8-27b" ${selectedEngine === "cloud:qwen3.8-27b" ? "selected" : ""}>Cloud Edge: Qwen 3.8 27B</option>
+            <option value="cloud:gemma4-26b" ${selectedEngine === "cloud:gemma4-26b" ? "selected" : ""}>Cloud Edge: Gemma 4 26B (Deep Reasoning)</option>
+            <option value="zero" ${selectedEngine === "zero" ? "selected" : ""}>Offline Skill Lookup (No LLM Reasoning)</option>
           </select>
         </div>
       </div>
@@ -1496,8 +1715,13 @@ ${parts.join("\n\n")}`;
         placeholder.setText(finalAnswer);
         chatHistory.push({ role: "user", content: q }, { role: "assistant", content: finalAnswer });
       } catch (err) {
-        finalAnswer = await runZeroModelAnswer(q, hits, ctx);
-        placeholder.setTag(t("Vedic Teacher · Local Skills", "வேத ஆசிரியர் · உள்ளூர் திறன்கள்"));
+        const errMsg = String((err && err.message) || err || "");
+        const grounded = await runZeroModelAnswer(q, hits, ctx);
+        const note = isTa()
+          ? `> **குறிப்பு:** தேர்ந்தெடுத்த AI இயந்திரம் இப்போது பதிலளிக்கவில்லை (${errMsg.slice(0, 120)}). **Teacher & Model** மெனுவில் **Local Ollama** அல்லது **WebGPU Qwen3 SLM** தேர்ந்தெடுக்கவும்.\n\n`
+          : `> **Engine Notice:** Selected LLM was unavailable (${errMsg.slice(0, 120)}). Open **Teacher & Model** above to pick **Local Ollama** or **In-Browser WebGPU Thinking SLM (Qwen3)** for full reasoning.\n\n`;
+        finalAnswer = note + grounded;
+        placeholder.setTag(t("Vedic Teacher · Fallback Skills", "வேத ஆசிரியர் · மாற்றுத் திறன்கள்"));
         placeholder.setText(finalAnswer);
       } finally {
         sendBtn.disabled = false;
@@ -1546,7 +1770,48 @@ ${parts.join("\n\n")}`;
       if (!ok) inputEl.focus();
     }
 
-    /* Wire Drawer Events */
+    /* Wire Drawer Events — INCLUDING Immediate Agent & Engine Selection Responsiveness! */
+    const roleSummaryEl = drawer.querySelector("#gkdActiveRoleSummary");
+    const syncSummaryBar = () => {
+      const ag = AGENTS.find((a) => a.id === agentSel.value) || AGENTS[0];
+      const engOpt = engineSel.options[engineSel.selectedIndex];
+      const engName = (engOpt ? engOpt.textContent : engineSel.value).split("(")[0].trim();
+      if (roleSummaryEl) {
+        roleSummaryEl.textContent = `${isTa() ? ag.ta.split("(")[0].trim() : ag.en.split("(")[0].trim()} · ${engName}`;
+      }
+    };
+    syncSummaryBar();
+
+    agentSel.addEventListener("change", () => {
+      const ag = AGENTS.find((a) => a.id === agentSel.value) || AGENTS[0];
+      saveCfg({ agentId: ag.id });
+      chatHistory = [];
+      syncSummaryBar();
+      addMsg(
+        "a",
+        t("Acharya Switched", "ஆசிரியர் மாற்றப்பட்டார்"),
+        t(
+          `Now guiding you as **${ag.en}**. Ask your question below and I will reason deeply from this perspective.`,
+          `இப்போது **${ag.ta}** ஆக உங்களுக்கு வழிகாட்டுகிறேன். உங்கள் கேள்வியைக் கேளுங்கள்.`
+        )
+      );
+    });
+
+    engineSel.addEventListener("change", () => {
+      const val = engineSel.value;
+      saveCfg({ engineSpec: val, model: val.startsWith("cloud:") ? val.slice(6) : val });
+      syncSummaryBar();
+      const engLabel = engineSel.options[engineSel.selectedIndex]?.textContent || val;
+      addMsg(
+        "a",
+        t("AI Engine Updated", "AI இயந்திரம் மாற்றப்பட்டது"),
+        t(
+          `Active reasoning engine set to **${engLabel}**. Your next question will run directly on this engine.`,
+          `செயலில் உள்ள AI இயந்திரம்: **${engLabel}**. உங்கள் அடுத்த கேள்வி இதில் நேரடியாக இயங்கும்.`
+        )
+      );
+    });
+
     backdrop.onclick = closeDrawer;
     drawer.querySelector("#gkdDrawerClose").onclick = closeDrawer;
     settingsBtn.onclick = () => settingsPanel.classList.toggle("open");

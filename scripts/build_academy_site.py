@@ -231,11 +231,10 @@ def render_shell(
           </ul>
         </div>
         <div>
-          <h4>{bi("4-Role Portals & Governance", "பங்குப் பிரிவுகள் & நெறிமுறை")}</h4>
+          <h4>{bi("Account, Settings & Governance", "கணக்கு, அமைப்புகள் & நெறிமுறை")}</h4>
           <ul>
-            <li><a href="{r}/parent/">{bi("Parent Mode (Family Console)", "பெற்றோர் பிரிவு")}</a></li>
-            <li><a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a></li>
-            <li><a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a></li>
+            <li><a href="{r}/settings/">{bi("Settings & Personalization", "அமைப்புகள் & தனிப்பயனாக்கம்")}</a></li>
+            <li><a href="{r}/my-learning/">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}</a></li>
             <li><a href="{r}/study-plan/">{bi("Custom Study Plan", "தனிப்பயன் பாடத்திட்டம்")}</a></li>
             <li><a href="{r}/enroll/">{bi("Student Enrollment", "மாணவர் சேர்க்கை")}</a></li>
             <li><a href="{r}/about/">{bi("Mission & Indian Authority", "நோக்கம் & பாரத அதிகாரம்")}</a></li>
@@ -266,14 +265,22 @@ def render_shell(
         var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
+        var sess = JSON.parse(localStorage.getItem("gkd_auth_session_v1") || "null");
+        document.documentElement.dataset.role = (sess && sess.role) ? sess.role : "admin";
+        var pr = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{{}}");
+        if (pr.theme) document.documentElement.dataset.theme = pr.theme;
+        if (pr.mandala) document.documentElement.dataset.mandala = pr.mandala;
+        if (pr.tamilFont) document.documentElement.dataset.tamilFont = pr.tamilFont;
+        if (pr.reducedMotion) document.documentElement.dataset.reducedMotion = "1";
+        if (pr.fontScale) document.documentElement.style.fontSize = pr.fontScale + "%";
       }} catch(e) {{}}
     }})();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Tamil:wght@400;500;600;700;800&family=Anek+Telugu:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   {extra_head}
-  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=11.0">
+  <link rel="stylesheet" href="{r}/assets/css/editorial.css?v=11.1">
 </head>
 <body class="{body_class}">
   <header class="vwa-header no-print">
@@ -435,29 +442,13 @@ def render_shell(
         </div>
       </nav>
       <div class="vwa-header-actions">
-        <div class="vwa-mega-item">
-          <button type="button" class="vwa-nav-drop-btn vwa-portal-pill{" active" if active_nav in ("student", "parent", "teacher", "admin") else ""}" aria-expanded="false">
-            {bi("Portals", "பிரிவுகள்")} <span class="vwa-mega-caret">▾</span>
-          </button>
-          <div class="vwa-mega-panel mega-sm">
-            <div class="vwa-mega-grid cols-1">
-              <div class="vwa-mega-col">
-                <h5>☸ {bi("4-Role Workspaces", "4-பங்குப் பிரிவுகள்")}</h5>
-                <a href="{r}/student/">{bi("Student Mode", "மாணவர் பிரிவு")}<small>{bi("Self-Study Hub, XP & Badges", "சுய கற்றல், XP & பதக்கங்கள்")}</small></a>
-                <a href="{r}/parent/">{bi("Parent Mode", "பெற்றோர் பிரிவு")}<small>{bi("Family Console & Reports", "குடும்ப கண்காணிப்பு & அறிக்கை")}</small></a>
-                <a href="{r}/teacher/">{bi("Teacher Mode", "ஆசிரியர் பிரிவு")}<small>{bi("Cohort & Assignments Studio", "வகுப்பு & பணி வழிகாட்டல்")}</small></a>
-                <a href="{r}/admin/">{bi("Admin Mode", "நிர்வாகப் பிரிவு")}<small>{bi("AI Engine & LMS Control", "AI & தளக் கட்டுப்பாடு")}</small></a>
-                <a href="{r}/my-learning/">{bi("My Learning & Quizzes", "எனது கற்றல் & தேர்வுகள்")}<small>{bi("Progress & Chapter Assessments", "இயல் தேர்வு & முன்னேற்றம்")}</small></a>
-              </div>
-            </div>
-          </div>
-        </div>
+        <button type="button" class="vwa-hdr-icon-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">⌕</button>
+        <button type="button" class="vwa-hdr-icon-btn" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">⚙</button>
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
-          <button type="button" class="vwa-lang-btn" data-set-lang="hi">हिन्दी</button>
-          <button type="button" class="vwa-lang-btn" data-set-lang="te">తెలుగు</button>
         </div>
+        <div id="gkdAuthHeaderSlot"></div>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="{r}/enroll/">{bi("Enroll", "சேர்க்கை")}</a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
@@ -471,10 +462,7 @@ def render_shell(
       <a href="{r}/books/">{bi("Books — 82-Book Open Library", "நூல்கள் — 82 நூல் திறந்த நூலகம்")}</a>
       <a href="{r}/videos/">{bi("Media — Episode Series & Playlists", "ஊடகம் — தொடர்கள் & தொகுப்புகள்")}</a>
       <a href="{r}/audio/">{bi("Music — Devotional Albums & Audio", "இசை — பக்திப் பாடல்கள் & ஆடியோ")}</a>
-      <a href="{r}/student/">{bi("Student Mode (Self-Study Hub)", "மாணவர் பிரிவு")}</a>
-      <a href="{r}/parent/">{bi("Parent Mode (Family Console)", "பெற்றோர் பிரிவு")}</a>
-      <a href="{r}/teacher/">{bi("Teacher Mode (Cohort Studio)", "ஆசிரியர் பிரிவு")}</a>
-      <a href="{r}/admin/">{bi("Admin Mode (AI & LMS Control)", "நிர்வாகப் பிரிவு")}</a>
+      <div id="gkdMobileAuthSlot"></div>
       <a class="vwa-btn vwa-btn-primary" href="{r}/enroll/" style="width:100%;">{bi("Enroll", "சேர்க்கை")}</a>
     </div>
   </header>
@@ -485,7 +473,7 @@ def render_shell(
   {footer_html}
 
   <script>window.VWA_ROOT = "{r}";</script>
-  <script src="{r}/assets/js/editorial.js?v=11.0"></script>
+  <script src="{r}/assets/js/editorial.js?v=11.1"></script>
   {extra_scripts}
 </body>
 </html>
@@ -588,7 +576,7 @@ def main():
                   {bi("A complete Vedic life-coaching & online school sanctuary for students, youth overcoming modern addictions, couples & extended families, struggling parents, and businessmen—combining 40 guided 1–3 month counseling mini-books with colorful recovery badges, an interactive AI Guru Counselor, and 82 illustrated Vedic books.", "மாணவர்கள், நவீன அடிமைத்தனங்களில் சிக்கிய இளைஞர்கள், குடும்பங்கள், பெற்றோர்கள் மற்றும் தொழிலதிபர்கள் அனைவருக்குமான 40 வேத ஆலோசனைச் சிறுநூல்கள், வண்ண மீட்புப் பதக்கங்கள், AI குரு ஆலோசகர் மற்றும் 82 வண்ணப் பாடநூல்கள் கொண்ட முழுமையான இணையப் பள்ளி.")}
                 </p>
                 <div class="vwa-hero-cta">
-                  <a class="vwa-btn vwa-btn-crimson" href="{r}/student/">{bi("Enter Student Mode →", "மாணவர் பகுதிக்குள் செல்க →")}</a>
+                  <a id="gkdRolePrimaryCta" class="vwa-btn vwa-btn-crimson" href="{r}/admin/">{bi("Open Admin Console →", "நிர்வாக மையம் →")}</a>
                   <a class="vwa-btn vwa-btn-primary" href="{r}/courses/">{bi("40 Counseling Mini-Books", "40 ஆலோசனைச் சிறுநூல்கள்")}</a>
                   <a class="vwa-btn vwa-btn-outline" href="{r}/assessment/">{bi("Child Assessment", "மாணவர் மதிப்பீடு")}</a>
                 </div>
@@ -610,12 +598,13 @@ def main():
 
         <section class="vwa-section-sm" style="border-bottom:1px solid var(--border);background:#FFFFFF;">
           <div class="vwa-container">
+            <div id="gkdRoleWelcomeStrip" class="gkd-role-strip"></div>
             <div class="vwa-section-head" style="margin-bottom:24px;">
               <div>
-                <div class="vwa-eyebrow">{bi("4 Dedicated School Workspaces", "4 தனிப்பயன் பள்ளிப் பிரிவுகள்")}</div>
-                <h2 class="vwa-h2">{bi("Choose Your Mode", "உங்கள் பிரிவைத் தேர்ந்தெடுக்கவும்")}</h2>
+                <div class="vwa-eyebrow">{bi("Role-Personalized Workspace", "பங்கு அடிப்படையிலான பகுதி")}</div>
+                <h2 class="vwa-h2">{bi("Your Active Sanctuary", "உங்கள் தற்போதைய செயல்பாட்டுப் பகுதி")}</h2>
               </div>
-              <a class="vwa-section-link" href="{r}/reader/?book=1&ch=1">{bi("Launch AI Study Studio →", "AI வாசிப்பகத்தைத் திற →")}</a>
+              <a class="vwa-section-link" href="{r}/settings/">{bi("Settings & Personalization →", "அமைப்புகள் & தனிப்பயனாக்கம் →")}</a>
             </div>
             <div class="vwa-role-cards-grid">
               <a class="vwa-role-card" href="{r}/student/" style="background:#EEF2FF;border-color:#C7D2FE;">
@@ -1840,7 +1829,37 @@ def main():
     )
     generated.append(bd_path)
 
-    print(f"SUCCESS: Generated {len(generated)} v9.0 Divine Sacred Sanctuary pages (incl. /boards/, /videos/, /audio/)!")
+    # Settings & Personalization Dedicated Page (/settings/index.html)
+    st_path = "settings/index.html"
+    st_r = rel_root(st_path)
+    write_page(
+        st_path,
+        render_shell(
+            st_path,
+            "Settings & Personalization | Guru Kula Desam — Duty. Dignity. Discipline.",
+            "Manage your Google Sign-In, active role (Student, Parent, Teacher, Admin), sacred theme, mandala intensity, historic Tamil typography, saved bookmarks, and personal data backup.",
+            "settings",
+            f'''
+            <section class="vwa-section-sm vwa-page-hero" style="border-bottom:1px solid var(--border);">
+              <div class="vwa-container">
+                <nav class="vwa-breadcrumb"><a href="{st_r}/">{bi("Home", "முகப்பு")}</a> <span>/</span> <span>{bi("Settings & Personalization", "அமைப்புகள் & தனிப்பயனாக்கம்")}</span></nav>
+                <div class="vwa-eyebrow">{bi("Account · Role · Sacred Visuals · Reading Preferences", "கணக்கு · பங்கு · புனித வடிவமைப்பு · வாசிப்பு விருப்பங்கள்")}</div>
+                <h1 class="vwa-h1">{bi("Settings & Personalization", "அமைப்புகள் & தனிப்பயனாக்கம்")}</h1>
+                <p class="vwa-lead">{bi("Sign in with Google to tailor Guru Kula Desam to your role, choose your sacred surface theme and chakra mandala intensity, adjust historic Tamil typography, manage bookmarks, and export your personal study backup.", "Google மூலம் உள்நுழைந்து உங்கள் பங்கிற்கு ஏற்ப தளத்தை வடிவமைக்கவும். வண்ணத் தீம், மண்டலப் பின்னணி, தமிழ் எழுத்துரு அளவு, சேமித்த பக்கங்கள் மற்றும் காப்புப் பதிவிறக்கத்தை இங்கே நிர்வகிக்கலாம்.")}</p>
+              </div>
+            </section>
+            <section class="vwa-section-sm">
+              <div class="vwa-container">
+                <div id="gkdSettingsPageMount"><div class="vwa-card">{bi("Loading Settings & Personalization…", "அமைப்புகள் ஏற்றப்படுகின்றன…")}</div></div>
+              </div>
+            </section>
+            ''',
+            academy,
+        ),
+    )
+    generated.append(st_path)
+
+    print(f"SUCCESS: Generated {len(generated)} v9.1 Role-Based Divine Sanctuary pages (incl. /settings/, /boards/, /videos/, /audio/)!")
 
 
 if __name__ == "__main__":

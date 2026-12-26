@@ -1,0 +1,14 @@
+{
+  "google_client_id": "",
+  "default_role": "admin",
+  "authorized_origins": [
+    "https://gurukuladesam.org",
+    "https://www.gurukuladesam.org"
+  ],
+  "roles": [
+    "student",
+    "parent",
+    "teacher",
+    "admin"
+  ]
+}

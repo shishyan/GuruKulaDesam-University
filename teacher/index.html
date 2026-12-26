@@ -15,14 +15,22 @@
         var l = ok ? p : ((saved === "ta" || saved === "en" || saved === "hi" || saved === "te") ? saved : "en");
         document.documentElement.dataset.lang = l;
         document.documentElement.lang = l;
+        var sess = JSON.parse(localStorage.getItem("gkd_auth_session_v1") || "null");
+        document.documentElement.dataset.role = (sess && sess.role) ? sess.role : "admin";
+        var pr = JSON.parse(localStorage.getItem("gkd_user_prefs_v1") || "{}");
+        if (pr.theme) document.documentElement.dataset.theme = pr.theme;
+        if (pr.mandala) document.documentElement.dataset.mandala = pr.mandala;
+        if (pr.tamilFont) document.documentElement.dataset.tamilFont = pr.tamilFont;
+        if (pr.reducedMotion) document.documentElement.dataset.reducedMotion = "1";
+        if (pr.fontScale) document.documentElement.style.fontSize = pr.fontScale + "%";
       } catch(e) {}
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Tamil:wght@400;500;600;700;800&family=Anek+Telugu:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Tamil:wght@600;700;800;900&family=Playfair+Display:wght@600;700&family=Tiro+Tamil:ital@0;1&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="../assets/css/editorial.css?v=11.0">
+  <link rel="stylesheet" href="../assets/css/editorial.css?v=11.1">
 </head>
 <body class="vwa-site">
   <header class="vwa-header no-print">
@@ -184,29 +192,13 @@
         </div>
       </nav>
       <div class="vwa-header-actions">
-        <div class="vwa-mega-item">
-          <button type="button" class="vwa-nav-drop-btn vwa-portal-pill active" aria-expanded="false">
-            <span class="t-en">Portals</span><span class="t-ta">பிரிவுகள்</span><span class="t-hi">पोर्टल</span><span class="t-te">పోర్టల్స్</span> <span class="vwa-mega-caret">▾</span>
-          </button>
-          <div class="vwa-mega-panel mega-sm">
-            <div class="vwa-mega-grid cols-1">
-              <div class="vwa-mega-col">
-                <h5>☸ <span class="t-en">4-Role Workspaces</span><span class="t-ta">4-பங்குப் பிரிவுகள்</span><span class="t-hi">4-भूमिका कार्यक्षेत्र</span><span class="t-te">4-పాత్రల కార్యక్షేత్రాలు</span></h5>
-                <a href="../student/"><span class="t-en">Student Mode</span><span class="t-ta">மாணவர் பிரிவு</span><span class="t-hi">विद्यार्थी मोड</span><span class="t-te">విద్యార్థి విధానం</span><small><span class="t-en">Self-Study Hub, XP & Badges</span><span class="t-ta">சுய கற்றல், XP & பதக்கங்கள்</span><span class="t-hi">स्वाध्याय केंद्र, XP और बैज</span><span class="t-te">స్వీయ-అధ్యయన కేంద్రం, XP & పతకాలు</span></small></a>
-                <a href="../parent/"><span class="t-en">Parent Mode</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड</span><span class="t-te">తల్లిదండ్రుల విధానం</span><small><span class="t-en">Family Console & Reports</span><span class="t-ta">குடும்ப கண்காணிப்பு & அறிக்கை</span><span class="t-hi">परिवार कंसोल और रिपोर्ट</span><span class="t-te">కుటుంబ కన్సోల్ & నివేదికలు</span></small></a>
-                <a href="../teacher/"><span class="t-en">Teacher Mode</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड</span><span class="t-te">ఉపాధ్యాయ విధానం</span><small><span class="t-en">Cohort & Assignments Studio</span><span class="t-ta">வகுப்பு & பணி வழிகாட்டல்</span><span class="t-hi">समूह और गृहकार्य स्टूडियो</span><span class="t-te">బృందం & అసైన్‌మెంట్ స్టూడియో</span></small></a>
-                <a href="../admin/"><span class="t-en">Admin Mode</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड</span><span class="t-te">నిర్వాహక విధానం</span><small><span class="t-en">AI Engine & LMS Control</span><span class="t-ta">AI & தளக் கட்டுப்பாடு</span><span class="t-hi">AI इंजन और LMS नियंत्रण</span><span class="t-te">AI ఇంజిన్ & LMS నియంత్రణ</span></small></a>
-                <a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span><span class="t-hi">मेरा अध्ययन और प्रश्नोत्तरी</span><span class="t-te">నా అభ్యాసం & క్విజ్‌లు</span><small><span class="t-en">Progress & Chapter Assessments</span><span class="t-ta">இயல் தேர்வு & முன்னேற்றம்</span><span class="t-hi">प्रगति और अध्याय मूल्यांकन</span><span class="t-te">ప్రగతి & అధ్యాయ మూల్యాంకనాలు</span></small></a>
-              </div>
-            </div>
-          </div>
-        </div>
+        <button type="button" class="vwa-hdr-icon-btn" data-open-search title="Search (Ctrl+K)" aria-label="Search">⌕</button>
+        <button type="button" class="vwa-hdr-icon-btn" data-open-settings title="Settings &amp; Personalization" aria-label="Settings">⚙</button>
         <div class="vwa-lang-switch" role="group" aria-label="Switch Language">
           <button type="button" class="vwa-lang-btn" data-set-lang="en">EN</button>
           <button type="button" class="vwa-lang-btn" data-set-lang="ta">தமிழ்</button>
-          <button type="button" class="vwa-lang-btn" data-set-lang="hi">हिन्दी</button>
-          <button type="button" class="vwa-lang-btn" data-set-lang="te">తెలుగు</button>
         </div>
+        <div id="gkdAuthHeaderSlot"></div>
         <a class="vwa-btn vwa-btn-primary vwa-btn-sm" href="../enroll/"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">నమోదు</span></a>
       </div>
       <button id="vwaMenuBtn" class="vwa-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
@@ -220,10 +212,7 @@
       <a href="../books/"><span class="t-en">Books — 82-Book Open Library</span><span class="t-ta">நூல்கள் — 82 நூல் திறந்த நூலகம்</span><span class="t-hi">पुस्तकें — 82 पुस्तकों का मुक्त पुस्तकालय</span><span class="t-te">పుస్తకాలు — 82 పుస్తకాల సార్వత్రిక గ్రంథాలయం</span></a>
       <a href="../videos/"><span class="t-en">Media — Episode Series & Playlists</span><span class="t-ta">ஊடகம் — தொடர்கள் & தொகுப்புகள்</span><span class="t-hi">मीडिया — एपिसोड श्रृंखला और प्लेलिस्ट</span><span class="t-te">మీడియా — ఎపిసోడ్ ధారావాహికలు మరియు ప్లేలిస్ట్‌లు</span></a>
       <a href="../audio/"><span class="t-en">Music — Devotional Albums & Audio</span><span class="t-ta">இசை — பக்திப் பாடல்கள் & ஆடியோ</span><span class="t-hi">संगीत — भक्ति एल्बम और ऑडियो</span><span class="t-te">సంగీతం — భక్తి ఆల్బమ్‌లు మరియు ఆడియో</span></a>
-      <a href="../student/"><span class="t-en">Student Mode (Self-Study Hub)</span><span class="t-ta">மாணவர் பிரிவு</span><span class="t-hi">विद्यार्थी मोड (स्वाध्याय केंद्र)</span><span class="t-te">విద్యార్థి మోడ్ (స్వీయ-అధ్యయన కేంద్రం)</span></a>
-      <a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड (परिवार कंसोल)</span><span class="t-te">తల్లిదండ్రుల మోడ్ (కుటుంబ కన్సోల్)</span></a>
-      <a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड (समूह स्टूडियो)</span><span class="t-te">ఉపాధ్యాయ మోడ్ (బృంద స్టూడియో)</span></a>
-      <a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड (AI एवं LMS नियंत्रण)</span><span class="t-te">అడ్మిన్ మోడ్ (AI మరియు LMS నియంత్రణ)</span></a>
+      <div id="gkdMobileAuthSlot"></div>
       <a class="vwa-btn vwa-btn-primary" href="../enroll/" style="width:100%;"><span class="t-en">Enroll</span><span class="t-ta">சேர்க்கை</span><span class="t-hi">प्रवेश</span><span class="t-te">నమోదు</span></a>
     </div>
   </header>
@@ -281,11 +270,10 @@
           </ul>
         </div>
         <div>
-          <h4><span class="t-en">4-Role Portals & Governance</span><span class="t-ta">பங்குப் பிரிவுகள் & நெறிமுறை</span><span class="t-hi">4-भूमिका पोर्टल और शासन</span><span class="t-te">4-పాత్రల పోర్టల్స్ & పాలన</span></h4>
+          <h4><span class="t-en">Account, Settings & Governance</span><span class="t-ta">கணக்கு, அமைப்புகள் & நெறிமுறை</span><span class="t-hi">Account, Settings & Governance</span><span class="t-te">Account, Settings & Governance</span></h4>
           <ul>
-            <li><a href="../parent/"><span class="t-en">Parent Mode (Family Console)</span><span class="t-ta">பெற்றோர் பிரிவு</span><span class="t-hi">अभिभावक मोड (परिवार कंसोल)</span><span class="t-te">తల్లిదండ్రుల మోడ్ (కుటుంబ కన్సోల్)</span></a></li>
-            <li><a href="../teacher/"><span class="t-en">Teacher Mode (Cohort Studio)</span><span class="t-ta">ஆசிரியர் பிரிவு</span><span class="t-hi">शिक्षक मोड (समूह स्टूडियो)</span><span class="t-te">ఉపాధ్యాయ మోడ్ (బృంద స్టూడియో)</span></a></li>
-            <li><a href="../admin/"><span class="t-en">Admin Mode (AI & LMS Control)</span><span class="t-ta">நிர்வாகப் பிரிவு</span><span class="t-hi">प्रशासक मोड (AI एवं LMS नियंत्रण)</span><span class="t-te">అడ్మిన్ మోడ్ (AI మరియు LMS నియంత్రణ)</span></a></li>
+            <li><a href="../settings/"><span class="t-en">Settings & Personalization</span><span class="t-ta">அமைப்புகள் & தனிப்பயனாக்கம்</span><span class="t-hi">Settings & Personalization</span><span class="t-te">Settings & Personalization</span></a></li>
+            <li><a href="../my-learning/"><span class="t-en">My Learning & Quizzes</span><span class="t-ta">எனது கற்றல் & தேர்வுகள்</span><span class="t-hi">मेरा अध्ययन और प्रश्नोत्तरी</span><span class="t-te">నా అభ్యాసం & క్విజ్‌లు</span></a></li>
             <li><a href="../study-plan/"><span class="t-en">Custom Study Plan</span><span class="t-ta">தனிப்பயன் பாடத்திட்டம்</span><span class="t-hi">व्यक्तिगत अध्ययन योजना</span><span class="t-te">అనుకూల అధ్యయన ప్రణాళిక</span></a></li>
             <li><a href="../enroll/"><span class="t-en">Student Enrollment</span><span class="t-ta">மாணவர் சேர்க்கை</span><span class="t-hi">छात्र प्रवेश</span><span class="t-te">విద్యార్థి నమోదు</span></a></li>
             <li><a href="../about/"><span class="t-en">Mission & Indian Authority</span><span class="t-ta">நோக்கம் & பாரத அதிகாரம்</span><span class="t-hi">ध्येय और भारतीय प्राधिकार</span><span class="t-te">లక్ష్యం & భారతీయ ప్రామాణికత</span></a></li>
@@ -300,7 +288,7 @@
   </footer>
 
   <script>window.VWA_ROOT = "..";</script>
-  <script src="../assets/js/editorial.js?v=11.0"></script>
+  <script src="../assets/js/editorial.js?v=11.1"></script>
   <script src="../assets/js/school-os.js?v=7.0"></script>
 </body>
 </html>

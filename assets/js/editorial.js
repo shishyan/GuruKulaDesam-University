@@ -932,6 +932,7 @@
     initMentorRequestForm();
     initReaderErgonomics();
     initChildAssessment();
+    if (window.GkdAuth && window.GkdAuth.boot) window.GkdAuth.boot();
   }
 
   window.VWA_REINIT = bootAll;
@@ -940,11 +941,20 @@
     bootAll();
     const root = (window.VWA_ROOT || ".").replace(/\/$/, "");
 
+    // Auto-mount Google Sign-In, Role-Based Experience, Settings & Search (v9.1)
+    if (!window.__GKD_AUTH_SETTINGS_MOUNTED__) {
+      window.__GKD_AUTH_SETTINGS_MOUNTED__ = true;
+      const au = document.createElement("script");
+      au.src = `${root}/assets/js/gkd-auth-settings.js?v=9.1`;
+      au.defer = true;
+      document.body.appendChild(au);
+    }
+
     // Auto-mount Persistent Cross-Page Music Player + PJAX Router
     if (!window.__GKD_PERSISTENT_MUSIC_MOUNTED__) {
       window.__GKD_PERSISTENT_MUSIC_MOUNTED__ = true;
       const pm = document.createElement("script");
-      pm.src = `${root}/assets/js/persistent-music.js?v=9.0`;
+      pm.src = `${root}/assets/js/persistent-music.js?v=9.1`;
       pm.defer = true;
       document.body.appendChild(pm);
     }
@@ -952,7 +962,7 @@
     // Auto-mount universal 15-Skill Local/Open-Weight AI Assistant on all pages
     if (!window.__GKD_AI_ASSISTANT_MOUNTED__) {
       const s = document.createElement("script");
-      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.0`;
+      s.src = `${root}/assets/js/gkd-ai-assistant.js?v=9.1`;
       s.defer = true;
       document.body.appendChild(s);
     }
